@@ -30,11 +30,14 @@
 
 ## 参考与关键残基
 
-- **PD-L1**：UniProt Q9NZQ7，PDB 5JDS（全长胞外域），IgV域 = 残基19-127
+- **PD-L1**：UniProt Q9NZQ7
+  - 全长 ECD（IgV+IgC，残基 19-238）：**AFDB AF-Q9NZQ7-F1**（实验结构 5JDS/5O45 均为 IgV-only，见决策日志 2026-05-14）
+  - IgV 域单独参考：**PDB 5JDS** chain A 残基 19-127（1.7 Å 实验结构）
 - **PD-1**：UniProt Q15116，胞外段 = 残基34-150
-- **复合物金标准**：PDB 4ZQK
-- **PD-1结合的关键界面残基**（来自4ZQK）：Y56, E58, R113, M115, A121, D122, **Y123**, R125
-  - Y123是公认的关键残基，候选若在等价位置具备芳香性侧链应加分
+- **复合物金标准**：PDB 4ZQK（chain A = PD-L1 IgV，chain B = PD-1 UniProt 残基 33-150 fragment）
+- **PD-L1 上参与 PD-1 结合的关键残基**（来自 4ZQK，5Å 全原子接触实测）：Y56, E58, R113, M115, A121, D122, **Y123**, R125（这 8 个是 22 个界面残基的子集）
+  - Y123 是公认的关键残基，候选若在等价位置具备芳香性侧链应加分
+  - 早期版本误写为"PD-1结合的关键界面残基"，实际是 PD-L1 侧的关键残基
 
 ## 领域陷阱（必读）
 
@@ -77,3 +80,10 @@
 记录会话间需要传递的设计变更（保留最近10条）：
 
 - [2026-05] 项目启动，确认四阶段pipeline设计
+- [2026-05-14] Stage 0 设计 spec + 实施 plan 完成并审计；执行过程中修正以下事实/参数（详见 docs/decisions/）：
+  1. **PDB 来源**：5JDS 和 5O45 均为 IgV-only 截断结构；改用 AFDB AF-Q9NZQ7-F1 残基 19-238 作为 full ECD 参考。5JDS 仍用于 IgV 和界面（实验高分辨率）。
+  2. **关键残基归属**：CLAUDE.md "PD-1结合的关键界面残基"原表述歧义；经 4ZQK 实测验证，这 8 个残基是 **PD-L1 侧**而非 PD-1 侧的关键残基，所有 8 个都落在实测 22 个界面残基集合内。表述已修正。
+  3. **Tier 1 ground-truth 列表**：仅 3 个验证候选（Amuc_1100 B2UR41 + Ig-fold 控制 Intimin P19809 + Internalin A P0DJM0）。文献中没有"已发表的细菌 PD-L1 结构拟态"——这是项目新颖性来源，所以 Tier 1 只能作弱 sanity check 用。
+  4. **Stage 1 成功标准**：从"Amuc_1100 必须在 candidate_pool"软化为"≥1 of 3 Tier 1 必须在 candidate_pool"。理由：Amuc_1100 机制是 TLR2-mediated，不是直接结构拟态。
+  5. **界面残基数范围**：spec 原 6–15 → 8–25（5Å 全原子接触实测 22 残基）。
+  6. **NCBI 分类学层级变更**：NCBI 在 Bacteria 与 phylum 之间加了 clade 层级（如 "Pseudomonadati"）；Stage 2/taxonomy.py 的 phylum 启发式需要跳过 "-ati" 后缀的 clade 层。

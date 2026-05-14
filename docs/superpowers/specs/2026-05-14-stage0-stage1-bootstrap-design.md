@@ -104,24 +104,26 @@ stage1:
 ### 4.2 输入与产物
 | 输出文件 | 来源 | 残基范围 |
 |---|---|---|
-| `5JDS_full.pdb` | 5JDS chain A | 全胞外域 |
-| `5JDS_IgV.pdb` | 5JDS chain A | 残基 19–127 |
-| `5JDS_interface.pdb` | 5JDS chain A | 在 4ZQK 中 5Å 内接触 PD-1 的子集，映射回 5JDS 编号 |
+| `PDL1_full.pdb` | AFDB AF-Q9NZQ7-F1 | 残基 19–238（mature ECD = IgV+IgC） |
+| `PDL1_IgV.pdb` | 5JDS chain A | 残基 19–127（实验结构 1.7 Å） |
+| `PDL1_interface.pdb` | 5JDS chain A | 在 4ZQK 中 5Å 内接触 PD-1 的子集，映射回 5JDS 编号 |
+
+**为什么 full ECD 用 AFDB 而不是实验结构**：CHECKPOINT A 审计发现 5JDS 与 5O45 都是 IgV-only 截断结构（115 与 129 残基），不含 IgC。当前所有 PDB 中可获得的人 PD-L1 高分辨率结构基本都集中在 IgV。为了让"full vs IgV 双查询策略"真正提供两路独立信号，full 用 AFDB 预测全长 ECD（AFDB 对 ECD 区段 pLDDT 一般 >90）。
 
 ### 4.3 `prep_refs.py` 行为
-1. 从 RCSB（`https://files.rcsb.org/download/5JDS.pdb` 与 `4ZQK.pdb`）下载原始 PDB
-2. 提取 5JDS chain A，输出 `5JDS_full.pdb`
-3. 截取残基 19–127，输出 `5JDS_IgV.pdb`
-4. 加载 4ZQK，按 chain 标识区分 PD-L1 与 PD-1（基于头部 COMPND 或链长度启发，验证后写入注释）
+1. 从 RCSB 下载 5JDS 和 4ZQK；从 AFDB 下载 AF-Q9NZQ7-F1
+2. 从 AFDB 结构提取残基 19–238 → `PDL1_full.pdb`
+3. 从 5JDS chain A 截取残基 19–127 → `PDL1_IgV.pdb`
+4. 加载 4ZQK，按 COMPND 解析区分 PD-L1（chain A）与 PD-1（chain B，UniProt 残基 33-150 fragment）
 5. 对 4ZQK PD-L1 链每个残基，检查是否有原子在 PD-1 任一原子 5Å 内 → 收集这些残基编号
-6. 把 4ZQK 与 5JDS 的 PD-L1 链 Cα 对齐（Bio.PDB Superimposer），把界面残基编号映射到 5JDS（应当是同一残基编号，但仍要验证）
-7. 从 5JDS chain A 提取上述残基，输出 `5JDS_interface.pdb`
+6. 把 4ZQK 与 5JDS 的 PD-L1 链 Cα 对齐验证（同 UniProt 实体，应同编号），用 identity 映射界面残基到 5JDS
+7. 从 5JDS chain A 提取上述残基 → `PDL1_interface.pdb`
 8. **程序化断言**（失败 fail loud，不静默产出空 PDB）：
-   - 5JDS chain A 残基数 > 100
-   - `5JDS_IgV.pdb` 残基数恰好为 109（127 − 19 + 1）
-   - `5JDS_interface.pdb` 残基数在 8–25 之间（5Å cutoff + 全原子接触下 PD-1/PD-L1 界面实测约 22 残基）
-   - 界面残基集合应当包含部分文献已报告的 PD-L1 关键残基（如 Y123 的对面 PD-L1 残基，验证用）
-9. 每个输出 PDB 文件头写明：来源 PDB、提取残基范围、生成时间戳
+   - `PDL1_full.pdb` 残基数 200–220（mature ECD = 19-238 = 220 残基，允许 AFDB 截断少量）
+   - `PDL1_IgV.pdb` 残基数 100–109（127 − 19 + 1，允许 5JDS 缺失少量末端）
+   - `PDL1_interface.pdb` 残基数 8–25（5Å + 全原子接触下实测约 22）
+   - 4ZQK→5JDS 对齐 RMSD < 2.0 Å（同蛋白合理范围）
+9. 每个输出 PDB 文件头写明：来源 PDB/AFDB ID、提取残基范围、生成时间戳
 
 ## 5. Tier 1 ground-truth 列表
 

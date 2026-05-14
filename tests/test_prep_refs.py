@@ -100,10 +100,10 @@ def test_prep_refs_main_end_to_end(tmp_path):
     out_dir = tmp_path / "refs"
     out_dir.mkdir(parents=True)
     main(out_dir=out_dir)
-    full = out_dir / "5JDS_full.pdb"
-    igv = out_dir / "5JDS_IgV.pdb"
-    interface = out_dir / "5JDS_interface.pdb"
+    full = out_dir / "PDL1_full.pdb"
+    igv = out_dir / "PDL1_IgV.pdb"
+    interface = out_dir / "PDL1_interface.pdb"
     assert full.exists() and igv.exists() and interface.exists()
-    assert "REMARK 999" in full.read_text()
+    assert "REMARK 999 RES_RANGE 19-238" in full.read_text()
     assert "REMARK 999 RES_RANGE 19-127" in igv.read_text()
     assert "REMARK 999 RES_LIST" in interface.read_text()

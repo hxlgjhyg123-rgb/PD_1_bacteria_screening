@@ -1,9 +1,10 @@
 """Generate PD-L1 reference structures for Stage 0.
 
 Outputs three PDB files in this directory:
-  - 5JDS_full.pdb       : 5JDS chain A (full PD-L1 ECD)
-  - 5JDS_IgV.pdb        : 5JDS chain A residues 19-127 (IgV domain)
-  - 5JDS_interface.pdb  : 5JDS residues at the PD-1 binding face (extracted via 4ZQK)
+  - PDL1_full.pdb       : human PD-L1 ECD (residues 19-238), from AFDB AF-Q9NZQ7-F1
+                          (5JDS only contains IgV — see decision log 2026-05-14)
+  - PDL1_IgV.pdb        : 5JDS chain A residues 19-127 (IgV domain, experimental 1.7 A)
+  - PDL1_interface.pdb  : 5JDS residues at the PD-1 binding face (mapped via 4ZQK)
 
 See spec docs/superpowers/specs/2026-05-14-stage0-stage1-bootstrap-design.md §4.
 """
@@ -15,6 +16,7 @@ from datetime import datetime, timezone
 import requests
 
 RCSB_URL = "https://files.rcsb.org/download/{pdb_id}.pdb"
+AFDB_URL = "https://alphafold.ebi.ac.uk/files/AF-{accession}-F1-model_v{version}.pdb"
 
 
 def download_pdb(pdb_id: str, out_path: Path, timeout: int = 180, retries: int = 3) -> None:
@@ -40,6 +42,34 @@ def download_pdb(pdb_id: str, out_path: Path, timeout: int = 180, retries: int =
             last_exc = e
             time.sleep(2 ** attempt)
     raise RuntimeError(f"download_pdb({pdb_id}) failed after {retries} retries: {last_exc}")
+
+
+def download_afdb(accession: str, out_path: Path, version: int = 6, timeout: int = 180, retries: int = 3) -> None:
+    """Download an AlphaFold DB predicted structure for a UniProt accession.
+    Falls back to earlier versions if the requested version is missing."""
+    import time
+    last_exc: Exception | None = None
+    versions_to_try = [version, 4, 3] if version >= 6 else [version]
+    for v in versions_to_try:
+        url = AFDB_URL.format(accession=accession, version=v)
+        for attempt in range(retries):
+            try:
+                r = requests.get(url, timeout=timeout)
+                if r.status_code == 404:
+                    break  # try next version
+                r.raise_for_status()
+                text = r.text
+                if "\nATOM " not in text:
+                    raise RuntimeError(f"AFDB {accession} v{v} has no ATOM records")
+                out_path.parent.mkdir(parents=True, exist_ok=True)
+                out_path.write_text(text)
+                return
+            except (requests.exceptions.HTTPError, RuntimeError):
+                raise
+            except Exception as e:
+                last_exc = e
+                time.sleep(2 ** attempt)
+    raise RuntimeError(f"download_afdb({accession}) failed (tried versions {versions_to_try}): {last_exc}")
 
 
 from Bio.PDB import PDBParser, PDBIO, Select
@@ -254,6 +284,14 @@ def extract_residues_by_number_list(
 
 
 def main(out_dir: Path = Path("data/refs")) -> None:
+    """Generate three PD-L1 reference PDBs.
+
+    Sources (after CHECKPOINT A audit on 2026-05-14):
+      - PDL1_full.pdb: AFDB AF-Q9NZQ7-F1 residues 19-238 (mature ECD: IgV+IgC).
+                       Experimental structures 5JDS/5O45 are both IgV-only.
+      - PDL1_IgV.pdb: 5JDS chain A residues 19-127 (1.7 A experimental).
+      - PDL1_interface.pdb: 5JDS chain A interface residues (mapped via 4ZQK).
+    """
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     tmpdir = out_dir / ".tmp"
@@ -261,18 +299,24 @@ def main(out_dir: Path = Path("data/refs")) -> None:
 
     pdb_5jds = tmpdir / "5JDS.pdb"
     pdb_4zqk = tmpdir / "4ZQK.pdb"
+    pdb_afdb = tmpdir / "AF-Q9NZQ7-F1.pdb"
     download_pdb("5JDS", pdb_5jds)
     download_pdb("4ZQK", pdb_4zqk)
+    download_afdb("Q9NZQ7", pdb_afdb)
 
-    n_full = extract_chain(pdb_5jds, "A", out_dir / "5JDS_full.pdb", header_note="full PD-L1 ECD")
-    if n_full < 100:
-        raise RuntimeError(f"5JDS_full has only {n_full} residues; expected >100")
+    n_full = extract_residue_range(
+        pdb_afdb, "A", 19, 238, out_dir / "PDL1_full.pdb",
+        header_note="full PD-L1 ECD (IgV+IgC) from AFDB AF-Q9NZQ7-F1",
+    )
+    if not 200 <= n_full <= 220:
+        raise RuntimeError(f"PDL1_full has {n_full} residues; expected ~220")
 
     n_igv = extract_residue_range(
-        pdb_5jds, "A", 19, 127, out_dir / "5JDS_IgV.pdb", header_note="IgV domain"
+        pdb_5jds, "A", 19, 127, out_dir / "PDL1_IgV.pdb",
+        header_note="IgV domain from 5JDS chain A (1.7 A experimental)",
     )
     if not 100 <= n_igv <= 109:
-        raise RuntimeError(f"5JDS_IgV has {n_igv} residues; expected 100-109")
+        raise RuntimeError(f"PDL1_IgV has {n_igv} residues; expected 100-109")
 
     pdl1_chain, pd1_chain = identify_complex_chains(pdb_4zqk)
     interface_4zqk = find_interface_residues(pdb_4zqk, pdl1_chain, pd1_chain, cutoff=5.0)
@@ -287,15 +331,15 @@ def main(out_dir: Path = Path("data/refs")) -> None:
     mapped_resnums = sorted({mapping[r] for r in interface_4zqk if r in mapping})
     n_iface = extract_residues_by_number_list(
         pdb_5jds, "A", mapped_resnums,
-        out_dir / "5JDS_interface.pdb",
-        header_note=f"PD-1 binding face (from 4ZQK, cutoff 5.0A, rmsd {rmsd:.2f}A)"
+        out_dir / "PDL1_interface.pdb",
+        header_note=f"PD-1 binding face on 5JDS (from 4ZQK, cutoff 5.0A, rmsd {rmsd:.2f}A)",
     )
     if not 8 <= n_iface <= 25:
-        raise RuntimeError(f"5JDS_interface has {n_iface} residues; expected 8-25")
+        raise RuntimeError(f"PDL1_interface has {n_iface} residues; expected 8-25")
 
-    print(f"OK: 5JDS_full ({n_full} res), 5JDS_IgV ({n_igv} res), 5JDS_interface ({n_iface} res)")
+    print(f"OK: PDL1_full ({n_full} res, AFDB), PDL1_IgV ({n_igv} res, 5JDS), PDL1_interface ({n_iface} res, 5JDS)")
     print(f"    interface residues in 5JDS numbering: {mapped_resnums}")
-    print(f"    superposition RMSD: {rmsd:.3f} A")
+    print(f"    superposition RMSD (4ZQK PD-L1 vs 5JDS): {rmsd:.3f} A")
 
 
 def find_interface_residues(
