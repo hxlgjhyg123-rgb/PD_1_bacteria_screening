@@ -1,0 +1,4 @@
+query	tname	alntmscore	pident	alnlen	organism
+PDL1_full	AF-B2UR41-F1	0.518	19.0	186	Akkermansia muciniphila
+PDL1_full	AF-Q1Q1Q1-F1	0.499	17.2	175	Faecalibacterium prausnitzii
+PDL1_full	AF-K3K3K3-F1	0.466	13.4	160	Methanobrevibacter smithii

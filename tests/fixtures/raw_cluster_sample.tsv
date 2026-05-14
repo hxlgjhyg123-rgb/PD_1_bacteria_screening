@@ -1,0 +1,5 @@
+query	target	tmscore	fident	alnlen	taxname
+PDL1_full	AF-Q9NZQ7-F1	1.000	100.0	220	Homo sapiens
+PDL1_full	AF-B2UR41-F1	0.512	18.3	185	Akkermansia muciniphila ATCC BAA-835
+PDL1_full	AF-A0A1B2C3D4-F1	0.487	15.1	168	Bacteroides fragilis
+PDL1_full	MGYP123456789	0.473	14.0	172	uncultured Firmicutes bacterium
