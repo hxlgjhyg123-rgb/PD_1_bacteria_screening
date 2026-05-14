@@ -5,6 +5,7 @@ __pycache__/
 venv/
 data/cache/*.json
 data/refs/.tmp/
+data/refs/*.tmp.pdb
 results/stage1_online/cluster_foldseek/raw_*.tsv
 results/stage1_online/search_foldseek/raw_*.tsv
 *.pdb.gz

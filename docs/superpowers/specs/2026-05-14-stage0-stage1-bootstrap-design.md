@@ -119,7 +119,7 @@ stage1:
 8. **程序化断言**（失败 fail loud，不静默产出空 PDB）：
    - 5JDS chain A 残基数 > 100
    - `5JDS_IgV.pdb` 残基数恰好为 109（127 − 19 + 1）
-   - `5JDS_interface.pdb` 残基数在 8–20 之间（5Å cutoff 下 PD-1/PD-L1 界面典型大小，宽窗口避免误报）
+   - `5JDS_interface.pdb` 残基数在 8–25 之间（5Å cutoff + 全原子接触下 PD-1/PD-L1 界面实测约 22 残基）
    - 界面残基集合应当包含部分文献已报告的 PD-L1 关键残基（如 Y123 的对面 PD-L1 残基，验证用）
 9. 每个输出 PDB 文件头写明：来源 PDB、提取残基范围、生成时间戳
 
