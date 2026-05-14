@@ -21,7 +21,9 @@
 
 ## Pipeline四阶段
 
-1. **在线初筛**：cluster.foldseek.com + search.foldseek.com 用PD-L1建立先验候选池
+1. **在线初筛**：通过 search.foldseek.com 公开 API 同时查询多数据库（afdb50/mgnify_esm30/pdb100）建立先验候选池。
+   - 注：早期 spec 写"cluster.foldseek.com + search.foldseek.com"。实际审计发现 cluster.foldseek.com 是 AFDB Cluster 浏览器（按 UniProt ID 查所属 cluster），不是搜索工具；search.foldseek.com 的多数据库查询已覆盖原"两工具并行"想表达的功能空间。详见决策日志 2026-05-14。
+   - MGnify 不是肠道专属库（包含所有生境），Stage 1 广撒网保留所有 MGnify hits 并标 source_db=MGnify；Stage 2 用本地 UHGG 做真正的肠菌专项过滤。
 2. **结构精筛**：Foldseek三策略并行 → 交集 → MMseqs2过滤人源同源
 3. **复合物预测**：Foldseek-Multimer预筛 → Boltz-2/Chai-1批量 → AF3 Top候选验证
 4. **综合打分**：加权打分 + 多样性约束 → 最终10个候选 + 完整湿实验包
@@ -87,3 +89,6 @@
   4. **Stage 1 成功标准**：从"Amuc_1100 必须在 candidate_pool"软化为"≥1 of 3 Tier 1 必须在 candidate_pool"。理由：Amuc_1100 机制是 TLR2-mediated，不是直接结构拟态。
   5. **界面残基数范围**：spec 原 6–15 → 8–25（5Å 全原子接触实测 22 残基）。
   6. **NCBI 分类学层级变更**：NCBI 在 Bacteria 与 phylum 之间加了 clade 层级（如 "Pseudomonadati"）；Stage 2/taxonomy.py 的 phylum 启发式需要跳过 "-ati" 后缀的 clade 层。
+  7. **Stage 1 工具误述修正**：cluster.foldseek.com 是 AFDB Cluster 浏览器（按 UniProt ID 查所属 cluster 与邻居），不接受 PDB 上传做结构搜索；search.foldseek.com 才是搜索 API。改用 search.foldseek.com 多数据库（afdb50 + mgnify_esm30 + pdb100）一次性查询，afdb50 hits 标 tool=cluster（对应 AFDB Cluster reps），mgnify_esm30 标 tool=search，pdb100 单独存为 sanity check。
+  8. **相似度度量替换**：search.foldseek.com API 默认不返回 TM-score；改用 Foldseek `prob` 字段（0-1）作为 `raw_tm_score` 等价物。两者都是 0-1 边界的结构相似性度量，下游 merge/排序行为一致。
+  9. **MGnify 生境局限**：mgnify_esm30 不是肠道专属（包含所有生境），Stage 1 不做生境过滤；Stage 2 用本地 UHGG（Almeida et al. 2021）做真正的肠菌专项过滤。

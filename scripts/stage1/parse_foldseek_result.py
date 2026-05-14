@@ -12,9 +12,12 @@ import pandas as pd
 # Map source column aliases -> canonical name. First match wins.
 COLUMN_ALIASES = {
     "target_id": ["target", "tname", "target_id", "subject"],
-    "raw_tm_score": ["alntmscore", "tmscore", "tmalign_tmscore", "qtmscore", "ttmscore"],
-    "seq_identity": ["fident", "pident", "seq_identity"],
-    "aln_length": ["alnlen", "aln_length", "length"],
+    # `prob` is the Foldseek probability returned by search.foldseek.com API
+    # (bounded 0-1, like TM-score). When TSV is from web manual download, the
+    # column is usually alntmscore/tmscore.
+    "raw_tm_score": ["alntmscore", "tmscore", "tmalign_tmscore", "qtmscore", "ttmscore", "prob"],
+    "seq_identity": ["fident", "pident", "seq_identity", "seqid"],
+    "aln_length": ["alnlen", "aln_length", "length", "alnlength"],
     "organism": ["taxname", "organism", "taxonname"],
 }
 
