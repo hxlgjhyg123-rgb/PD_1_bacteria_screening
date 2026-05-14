@@ -6,10 +6,15 @@ provenances is kept as `tm_score`. Best (lowest) hit_rank is kept.
 """
 from __future__ import annotations
 import argparse
+import sys
 from pathlib import Path
 
 import pandas as pd
 import yaml
+
+# Allow running as `python scripts/stage1/merge_candidate_pool.py` from repo root
+if __package__ is None or __package__ == "":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from scripts.utils.taxonomy import enrich_organism_phylum
 
@@ -54,31 +59,33 @@ def merge(
         aggregated.append(_aggregate_target(group))
     merged = pd.DataFrame(aggregated).reset_index(drop=True)
 
-    enrich = enrich_organism_phylum(merged["target_id"].tolist(), cache_file=taxonomy_cache)
+    fallback_names = {
+        row["target_id"]: row["organism_raw"]
+        for _, row in merged.iterrows()
+        if row.get("organism_raw") and str(row["organism_raw"]).strip() not in ("", "nan", "None")
+    }
+    enrich = enrich_organism_phylum(
+        merged["target_id"].tolist(),
+        cache_file=taxonomy_cache,
+        fallback_organism_names=fallback_names,
+    )
     merged["organism"] = merged["target_id"].map(lambda t: enrich[t]["organism"] or "")
     merged["phylum"] = merged["target_id"].map(lambda t: enrich[t]["phylum"] or "")
-    merged.loc[merged["organism"] == "", "organism"] = merged["organism_raw"].fillna("")
+    merged["_kingdom"] = merged["target_id"].map(lambda t: enrich[t]["kingdom"])
+    # Fall back to organism from Foldseek taxname when UniProt lookup is empty
+    raw_org = merged["organism_raw"].fillna("").astype(str)
+    needs_fallback = merged["organism"].isin(["", "None"]) | merged["organism"].isna()
+    merged.loc[needs_fallback, "organism"] = raw_org[needs_fallback]
 
-    def _is_archaea_phylum(name: str) -> bool:
-        return name in (
-            "Methanobacteriota", "Euryarchaeota", "Thermoproteota",
-            "Asgardarchaeota", "Crenarchaeota", "Nanoarchaeota",
-            "Thaumarchaeota", "Korarchaeota",
-        )
-
-    def _classify(row):
-        ph = row["phylum"]
-        if _is_archaea_phylum(ph):
-            return "archaea"
-        if ph:
-            return "bacteria"
-        return "unknown"
-
-    merged["_kingdom"] = merged.apply(_classify, axis=1)
     if taxonomy_filter == "Bacteria":
+        # Hard-exclude eukaryotes and viruses
+        eukaryote_mask = merged["_kingdom"].isin(["eukaryota", "viruses"])
+        merged = merged[~eukaryote_mask].copy()
+        # Flag archaea
         if keep_archaea_flagged:
             arch_mask = merged["_kingdom"] == "archaea"
             merged.loc[arch_mask, "notes"] = merged.loc[arch_mask, "notes"] + ";archaea_flagged"
+            # Keep bacteria + archaea + unknown (MGnify entries with no UniProt lookup)
             keep = merged["_kingdom"].isin(["bacteria", "archaea", "unknown"])
         else:
             keep = merged["_kingdom"] == "bacteria"

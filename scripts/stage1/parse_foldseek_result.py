@@ -30,7 +30,7 @@ def _find_col(canonical: str, header: list[str]) -> str | None:
 
 
 def infer_source_db(target_id: str) -> str:
-    if re.match(r"^AF-[A-Z0-9]+-F\d+", target_id):
+    if re.match(r"^AF-[A-Z0-9]+(?:-\d+)?-F\d+", target_id):
         return "AFDB"
     if re.match(r"^MGYP\d+", target_id):
         return "MGnify"

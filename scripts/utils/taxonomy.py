@@ -25,8 +25,9 @@ from pathlib import Path
 import requests
 
 UNIPROT_URL = "https://rest.uniprot.org/uniprotkb/{acc}.json"
+UNIPROT_TAXONOMY_URL = "https://rest.uniprot.org/taxonomy/search"
 
-AFDB_ID_RX = re.compile(r"^AF-([A-Z0-9]+)-F\d+")
+AFDB_ID_RX = re.compile(r"^AF-([A-Z0-9]+)(?:-\d+)?-F\d+")
 UNIPROT_ID_RX = re.compile(
     r"^([OPQ][0-9][A-Z0-9]{3}[0-9]"
     r"|[A-NR-Z][0-9]([A-Z][A-Z0-9]{2}[0-9]){1,2})$"
@@ -106,23 +107,98 @@ def phylum_from_lineage(lineage: list[dict]) -> str | None:
     return None
 
 
-def enrich_organism_phylum(target_ids: list[str], cache_file: Path) -> dict[str, dict]:
-    """Returns {target_id: {"organism": str|None, "phylum": str|None, "accession": str|None}}.
+def kingdom_from_lineage(lineage: list[dict]) -> str:
+    """Return 'bacteria', 'archaea', 'eukaryota', 'viruses', or 'unknown' based
+    on the domain marker in the UniProt lineage."""
+    names = {t.get("scientificName") or "" for t in lineage}
+    if "Bacteria" in names:
+        return "bacteria"
+    if "Archaea" in names:
+        return "archaea"
+    if "Eukaryota" in names:
+        return "eukaryota"
+    if "Viruses" in names:
+        return "viruses"
+    return "unknown"
+
+
+def fetch_taxonomy_by_name(organism_name: str, cache_file: Path) -> dict:
+    """Look up a taxonomy entry by scientific name (used when the UniProt entry
+    is deprecated/inactive). Cache is the same JSON keyed by `_byname::<name>`."""
+    if not organism_name:
+        return {"lineage": [], "missing": True}
+    cache = _load_cache(cache_file)
+    cache_key = f"_byname::{organism_name}"
+    if cache_key in cache:
+        return cache[cache_key]
+    params = {"query": organism_name, "format": "json", "size": 1, "fields": "lineage"}
+    r = requests.get(UNIPROT_TAXONOMY_URL, params=params, timeout=30)
+    if r.status_code != 200:
+        cache[cache_key] = {"lineage": [], "missing": True}
+        _save_cache(cache_file, cache)
+        return cache[cache_key]
+    data = r.json()
+    results = data.get("results") or []
+    if not results:
+        cache[cache_key] = {"lineage": [], "missing": True}
+        _save_cache(cache_file, cache)
+        time.sleep(0.2)
+        return cache[cache_key]
+    # UniProt taxonomy "lineage" is a list of taxon objects with scientificName/rank
+    raw = results[0].get("lineage") or []
+    norm = []
+    for entry in raw:
+        if isinstance(entry, str):
+            norm.append({"scientificName": entry, "taxonId": None})
+        else:
+            norm.append({
+                "scientificName": entry.get("scientificName"),
+                "taxonId": entry.get("taxonId"),
+            })
+    result = {"lineage": norm}
+    cache[cache_key] = result
+    _save_cache(cache_file, cache)
+    time.sleep(0.2)
+    return result
+
+
+def enrich_organism_phylum(
+    target_ids: list[str],
+    cache_file: Path,
+    fallback_organism_names: dict[str, str] | None = None,
+) -> dict[str, dict]:
+    """Returns {target_id: {"organism", "phylum", "kingdom", "accession"}}.
 
     Targets without a resolvable UniProt accession (e.g. MGnify IDs) get
-    `accession=None`; their organism/phylum must be resolved by Stage 2's
-    local pipeline.
+    `accession=None` and `kingdom='unknown'`; their organism/kingdom must be
+    resolved by Stage 2's local pipeline against UHGG/MGnify metadata.
+
+    If `fallback_organism_names` is provided and a target's UniProt lookup
+    returned empty lineage (e.g. inactive/deprecated entry), the function
+    falls back to UniProt's taxonomy search by organism scientific name.
+    This rescues kingdom classification for deprecated UniProt accessions
+    that AFDB still has structures for.
     """
+    fallback_organism_names = fallback_organism_names or {}
     out: dict[str, dict] = {}
     for tid in target_ids:
         acc = accession_from_afdb_id(tid)
         if acc is None:
-            out[tid] = {"organism": None, "phylum": None, "accession": None}
+            out[tid] = {"organism": None, "phylum": None, "kingdom": "unknown", "accession": None}
             continue
         info = fetch_uniprot_lineage(acc, cache_file)
+        lineage = info.get("lineage", [])
+        organism = info.get("organism")
+        if not lineage and tid in fallback_organism_names:
+            name = fallback_organism_names[tid]
+            tax_info = fetch_taxonomy_by_name(name, cache_file)
+            lineage = tax_info.get("lineage", [])
+            if not organism:
+                organism = name
         out[tid] = {
-            "organism": info.get("organism"),
-            "phylum": phylum_from_lineage(info.get("lineage", [])),
+            "organism": organism,
+            "phylum": phylum_from_lineage(lineage),
+            "kingdom": kingdom_from_lineage(lineage),
             "accession": acc,
         }
     return out
