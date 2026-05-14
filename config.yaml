@@ -1,0 +1,39 @@
+references:
+  pdb_pdl1: "5JDS"
+  pdb_complex: "4ZQK"
+  igv_residues: [19, 127]
+  interface_distance_A: 5.0
+  pd1_key_residues: [56, 58, 113, 115, 121, 122, 123, 125]
+
+human_homology_exclude:
+  evalue_max: 1.0e-10
+  identity_min_pct: 30
+
+diversity_constraint:
+  min_phyla: 5
+  min_subcellular_categories: 3
+
+stage1:
+  taxonomy_filter: "Bacteria"
+  keep_archaea_flagged: true
+  candidate_pool_schema:
+    - target_id
+    - source_db
+    - query_type
+    - tool
+    - tm_score
+    - seq_identity
+    - aln_length
+    - organism
+    - phylum
+    - hit_rank
+    - notes
+
+paths:
+  refs_dir: "data/refs"
+  tier1_tsv: "data/tier1_groundtruth.tsv"
+  cache_dir: "data/cache"
+  stage1_raw_cluster: "results/stage1_online/cluster_foldseek"
+  stage1_raw_search: "results/stage1_online/search_foldseek"
+  stage1_parsed: "results/stage1_online/parsed"
+  stage1_pool: "results/stage1_online/candidate_pool.tsv"

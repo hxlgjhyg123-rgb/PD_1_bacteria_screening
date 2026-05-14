@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+data/cache/*.json
+data/refs/.tmp/
+results/stage1_online/cluster_foldseek/raw_*.tsv
+results/stage1_online/search_foldseek/raw_*.tsv
+*.pdb.gz
+.vscode/
+.idea/
