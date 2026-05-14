@@ -1,0 +1,4 @@
+uniprot_id	organism	phylum	source_citation	evidence_type	expected_in_stage1
+B2UR41	Akkermansia muciniphila ATCC BAA-835	Verrucomicrobiota	PMID:27892954;PMID:29097494;PMID:39016683	immunomodulatory	uncertain
+P19809	Escherichia coli O127:H6 (strain E2348/69 EPEC)	Pseudomonadota	PMID:11017079	ig_fold_control	uncertain
+P0DJM0	Listeria monocytogenes serovar 1/2a EGD-e	Bacillota	PMID:12526809	ig_fold_control	uncertain

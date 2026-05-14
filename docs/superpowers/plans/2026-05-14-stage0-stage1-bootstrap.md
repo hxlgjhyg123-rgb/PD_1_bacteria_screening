@@ -239,7 +239,7 @@ Template (fill with real findings):
 ## Selected candidates
 
 ### Amuc_1100 — Akkermansia muciniphila
-- UniProt: B2UM07
+- UniProt: B2UR41
 - Organism: Akkermansia muciniphila ATCC BAA-835
 - Phylum: Verrucomicrobiota
 - Evidence: outer membrane protein; immune-modulatory in mice (Plovier et al. Nat Med 2017, PMID 27892954); linked to anti-PD-1 efficacy (Routy et al. Science 2018, PMID 29097494)
@@ -256,12 +256,12 @@ Columns: `uniprot_id\torganism\tphylum\tsource_citation\tevidence_type\texpected
 
 Example row:
 ```
-B2UM07	Akkermansia muciniphila ATCC BAA-835	Verrucomicrobiota	PMID:29097494	immunomodulatory	uncertain
+B2UR41	Akkermansia muciniphila ATCC BAA-835	Verrucomicrobiota	PMID:29097494	immunomodulatory	uncertain
 ```
 
 Save with UTF-8 encoding, no BOM, tab-separated. Verify by running:
 ```powershell
-python -c "import pandas as pd; df = pd.read_csv('data/tier1_groundtruth.tsv', sep='\t'); print(df); assert 'B2UM07' in df['uniprot_id'].values"
+python -c "import pandas as pd; df = pd.read_csv('data/tier1_groundtruth.tsv', sep='\t'); print(df); assert 'B2UR41' in df['uniprot_id'].values"
 ```
 
 Expected: prints dataframe with at least Amuc_1100 row; assertion passes.
@@ -1059,7 +1059,7 @@ If a column is missing, output NaN for that field — don't fail. If schema is f
 ```
 query	target	tmscore	fident	alnlen	taxname
 5JDS_A	AF-Q9NZQ7-F1	1.000	100.0	220	Homo sapiens
-5JDS_A	AF-B2UM07-F1	0.512	18.3	185	Akkermansia muciniphila ATCC BAA-835
+5JDS_A	AF-B2UR41-F1	0.512	18.3	185	Akkermansia muciniphila ATCC BAA-835
 5JDS_A	AF-A0A1B2C3D4-F1	0.487	15.1	168	Bacteroides fragilis
 5JDS_A	MGYP123456789	0.473	14.0	172	uncultured Firmicutes bacterium
 ```
@@ -1067,7 +1067,7 @@ query	target	tmscore	fident	alnlen	taxname
 `tests/fixtures/raw_search_sample.tsv`:
 ```
 query	tname	alntmscore	pident	alnlen	organism
-5JDS_A	AF-B2UM07-F1	0.518	19.0	186	Akkermansia muciniphila
+5JDS_A	AF-B2UR41-F1	0.518	19.0	186	Akkermansia muciniphila
 5JDS_A	AF-Q1Q1Q1-F1	0.499	17.2	175	Faecalibacterium prausnitzii
 5JDS_A	AF-K3K3K3-F1	0.466	13.4	160	Methanobrevibacter smithii
 ```
@@ -1091,7 +1091,7 @@ def test_parse_cluster_sample(tmp_path):
         "target_id", "raw_tm_score", "seq_identity", "aln_length", "organism", "source_db", "hit_rank"
     ]
     assert len(df) == 4
-    assert df.iloc[1]["target_id"] == "AF-B2UM07-F1"
+    assert df.iloc[1]["target_id"] == "AF-B2UR41-F1"
     assert df.iloc[1]["organism"].startswith("Akkermansia")
     assert df.iloc[1]["source_db"] == "AFDB"
     assert df.iloc[3]["source_db"] == "MGnify"
@@ -1100,7 +1100,7 @@ def test_parse_cluster_sample(tmp_path):
 def test_parse_search_sample(tmp_path):
     out = tmp_path / "parsed.tsv"
     df = parse(FIX / "raw_search_sample.tsv", out)
-    assert df.iloc[0]["target_id"] == "AF-B2UM07-F1"
+    assert df.iloc[0]["target_id"] == "AF-B2UR41-F1"
     assert df.iloc[0]["raw_tm_score"] == pytest.approx(0.518)
     assert df.iloc[0]["source_db"] == "AFDB"
 
@@ -1264,7 +1264,7 @@ from scripts.utils.taxonomy import (
 
 def test_accession_from_afdb_id():
     assert accession_from_afdb_id("AF-Q9NZQ7-F1-model_v4") == "Q9NZQ7"
-    assert accession_from_afdb_id("AF-B2UM07-F1") == "B2UM07"
+    assert accession_from_afdb_id("AF-B2UR41-F1") == "B2UR41"
     assert accession_from_afdb_id("Q9NZQ7") == "Q9NZQ7"
     assert accession_from_afdb_id("MGYP123") is None
 
@@ -1282,16 +1282,16 @@ def test_phylum_from_lineage_taxids_offline():
 @pytest.mark.network
 def test_fetch_uniprot_lineage_amuc1100(tmp_path):
     cache = tmp_path / "uniprot.json"
-    result = fetch_uniprot_lineage("B2UM07", cache_file=cache)
+    result = fetch_uniprot_lineage("B2UR41", cache_file=cache)
     assert "lineage" in result
     assert any("Verrucomicrob" in t.get("scientificName", "") for t in result["lineage"])
     # Cache should now contain the entry
-    assert "B2UM07" in json.loads(cache.read_text())
+    assert "B2UR41" in json.loads(cache.read_text())
 
 def test_enrich_uses_cache(tmp_path, monkeypatch):
     cache = tmp_path / "uniprot.json"
     cache.write_text(json.dumps({
-        "B2UM07": {
+        "B2UR41": {
             "organism": "Akkermansia muciniphila",
             "lineage": [
                 {"scientificName": "cellular organisms"},
@@ -1305,9 +1305,9 @@ def test_enrich_uses_cache(tmp_path, monkeypatch):
         raise AssertionError("network should not be called when cache is hot")
     monkeypatch.setattr("requests.get", fake_get)
 
-    out = enrich_organism_phylum(["AF-B2UM07-F1"], cache_file=cache)
-    assert out["AF-B2UM07-F1"]["organism"] == "Akkermansia muciniphila"
-    assert out["AF-B2UM07-F1"]["phylum"] == "Verrucomicrobiota"
+    out = enrich_organism_phylum(["AF-B2UR41-F1"], cache_file=cache)
+    assert out["AF-B2UR41-F1"]["organism"] == "Akkermansia muciniphila"
+    assert out["AF-B2UR41-F1"]["phylum"] == "Verrucomicrobiota"
 ```
 
 Add to `pytest.ini` or `pyproject.toml` (create `pytest.ini` at repo root):
@@ -1447,7 +1447,7 @@ Expected: 3 PASS (skipping `test_fetch_uniprot_lineage_amuc1100`).
 pytest tests/test_taxonomy.py::test_fetch_uniprot_lineage_amuc1100 -v -m network
 ```
 
-Expected: PASS. If it fails because the lineage doesn't contain "Verrucomicrob*" anymore (NCBI sometimes renames phyla), open `data/cache/uniprot_lineage.json` after the test and read what UniProt actually returned for B2UM07. Update the assertion if needed.
+Expected: PASS. If it fails because the lineage doesn't contain "Verrucomicrob*" anymore (NCBI sometimes renames phyla), open `data/cache/uniprot_lineage.json` after the test and read what UniProt actually returned for B2UR41. Update the assertion if needed.
 
 - [ ] **Step 6: Commit**
 
@@ -1470,21 +1470,21 @@ git commit -m "feat(stage1): taxonomy.py UniProt + phylum lookup with JSON cache
 `tests/fixtures/parsed_cluster_full.tsv`:
 ```
 target_id	raw_tm_score	seq_identity	aln_length	organism	source_db	hit_rank
-AF-B2UM07-F1	0.512	18.3	185	Akkermansia muciniphila ATCC BAA-835	AFDB	1
+AF-B2UR41-F1	0.512	18.3	185	Akkermansia muciniphila ATCC BAA-835	AFDB	1
 AF-X1X1X1-F1	0.480	14.0	170	Bacteroides fragilis	AFDB	2
 ```
 
 `tests/fixtures/parsed_cluster_IgV.tsv`:
 ```
 target_id	raw_tm_score	seq_identity	aln_length	organism	source_db	hit_rank
-AF-B2UM07-F1	0.518	19.0	186	Akkermansia muciniphila ATCC BAA-835	AFDB	1
+AF-B2UR41-F1	0.518	19.0	186	Akkermansia muciniphila ATCC BAA-835	AFDB	1
 AF-Y2Y2Y2-F1	0.470	12.1	155	Clostridium difficile	AFDB	2
 ```
 
 `tests/fixtures/parsed_search_full.tsv`:
 ```
 target_id	raw_tm_score	seq_identity	aln_length	organism	source_db	hit_rank
-AF-B2UM07-F1	0.520	19.5	186	Akkermansia muciniphila	AFDB	1
+AF-B2UR41-F1	0.520	19.5	186	Akkermansia muciniphila	AFDB	1
 AF-Z3Z3Z3-F1	0.460	13.0	160	Faecalibacterium prausnitzii	AFDB	2
 AF-K3K3K3-F1	0.450	12.5	158	Methanobrevibacter smithii	AFDB	3
 ```
@@ -1513,7 +1513,7 @@ FIX = Path(__file__).parent / "fixtures"
 def mock_taxonomy_cache(tmp_path):
     cache = tmp_path / "uniprot.json"
     cache.write_text(json.dumps({
-        "B2UM07": {
+        "B2UR41": {
             "organism": "Akkermansia muciniphila",
             "lineage": [
                 {"scientificName": "cellular organisms"},
@@ -1560,8 +1560,8 @@ def test_merge_dedups_and_aggregates_provenance(tmp_path, mock_taxonomy_cache, m
         keep_archaea_flagged=True,
     )
     assert out.exists()
-    # B2UM07 appears in 3 parsed inputs -> 1 merged row with 3 provenances
-    b2 = df[df["target_id"] == "AF-B2UM07-F1"]
+    # B2UR41 appears in 3 parsed inputs -> 1 merged row with 3 provenances
+    b2 = df[df["target_id"] == "AF-B2UR41-F1"]
     assert len(b2) == 1
     assert b2.iloc[0]["phylum"] == "Verrucomicrobiota"
     notes = b2.iloc[0]["notes"]
@@ -1822,16 +1822,19 @@ print(f"Phyla in pool: {sorted(set(pool['phylum'].dropna()) - {''})}")
 print(f"Phyla count: {len(set(pool['phylum'].dropna()) - {''})}")
 print()
 print("Tier 1 rediscovery:")
+n_found = 0
 for _, row in tier1.iterrows():
     acc = row["uniprot_id"]
-    afdb_id = f"AF-{acc}-F1"
     hits = pool[pool["target_id"].str.contains(acc, na=False)]
     status = "FOUND" if len(hits) else "MISSING"
-    print(f"  [{status}] {acc} ({row['organism']})")
+    if len(hits): n_found += 1
+    print(f"  [{status}] {acc} ({row['organism']}) — evidence={row['evidence_type']}")
+print(f"\nTier 1 hit rate: {n_found}/{len(tier1)}")
+assert n_found >= 1, "Stage 1 success criterion failed: 0 Tier 1 hits"
 PY
 ```
 
-Expected output includes `[FOUND] B2UM07 (Akkermansia muciniphila ...)`. If Amuc_1100 is MISSING, **do not proceed to Stage 2** — investigate per spec §8.3.
+Expected: at least 1 of 3 Tier 1 candidates is `[FOUND]`. If `n_found == 0`, **do not proceed to Stage 2** — investigate per spec §8.3 (likely cross-kingdom Foldseek sensitivity issue).
 
 - [ ] **Step 7: Commit parsed and merged outputs**
 
@@ -1848,7 +1851,7 @@ git commit -m "data(stage1): parsed Foldseek results and merged candidate_pool.t
 
 Before triggering Stage 2 brainstorming, the user reviews:
 
-- ✅ Amuc_1100 (B2UM07) is in `candidate_pool.tsv` — **required**
+- ✅ At least 1 of 3 Tier 1 candidates (B2UR41/P19809/P0DJM0) is in `candidate_pool.tsv` — **required** (revised; see `docs/decisions/tier1_selection.md`)
 - ✅ Pool size in 200–5000 — flag if outside this range
 - ✅ At least 3 phyla covered
 - ✅ Manually spot-check 5–10 top-TM-score rows: do organisms look plausible (gut bacteria, not contamination)?

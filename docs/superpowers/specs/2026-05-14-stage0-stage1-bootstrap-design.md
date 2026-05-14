@@ -210,7 +210,9 @@ Stage 1:
 - 决定是否进 Stage 2，或是否需要调整 Stage 1 参数（如换浏览器查询参数、补充查询）
 
 ### 8.2 Stage 1 成功标准
-- ✅ **Amuc_1100 出现在 `candidate_pool.tsv` 中**：必要条件。未命中则先 debug（可能 Foldseek 在线工具的 AFDB 版本不包含、或 5JDS 与 Amuc_1100 的 3Di profile 差异过大），**不进 Stage 2**。
+**Tier 1 rediscovery 标准已根据文献现实修订**：直接 PD-L1 结构拟态在文献中尚未报道（这是本项目的新颖性来源），所以 Tier 1 候选不能强制全部命中，只能做"至少捕获一个 Ig-fold 同源信号"的弱 sanity check。
+
+- ✅ **Tier 1 ground-truth 中至少 1 个候选出现在 `candidate_pool.tsv` 中**：必要条件。0 个命中 → 跨界 Foldseek 灵敏度可能不足，先 debug 不进 Stage 2。详见 `docs/decisions/tier1_selection.md`。
 - ✅ `candidate_pool.tsv` 行数在 200–5000 之间：
   - < 200：查询参数或工具有问题，需排查
   - \> 5000：噪声过多，Stage 2 需在本地用更严的预过滤
