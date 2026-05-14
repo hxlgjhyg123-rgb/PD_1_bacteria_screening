@@ -1,0 +1,4 @@
+target_id	raw_tm_score	seq_identity	aln_length	organism	source_db	hit_rank
+AF-B2UR41-F1	0.520	19.5	186	Akkermansia muciniphila	AFDB	1
+AF-Z3Z3Z3-F1	0.460	13.0	160	Faecalibacterium prausnitzii	AFDB	2
+AF-K3K3K3-F1	0.450	12.5	158	Methanobrevibacter smithii	AFDB	3

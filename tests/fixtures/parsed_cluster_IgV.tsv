@@ -1,0 +1,3 @@
+target_id	raw_tm_score	seq_identity	aln_length	organism	source_db	hit_rank
+AF-B2UR41-F1	0.518	19.0	186	Akkermansia muciniphila ATCC BAA-835	AFDB	1
+AF-Y2Y2Y2-F1	0.470	12.1	155	Clostridium difficile	AFDB	2
