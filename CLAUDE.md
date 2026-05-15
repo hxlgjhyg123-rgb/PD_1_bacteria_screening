@@ -92,3 +92,9 @@
   7. **Stage 1 工具误述修正**：cluster.foldseek.com 是 AFDB Cluster 浏览器（按 UniProt ID 查所属 cluster 与邻居），不接受 PDB 上传做结构搜索；search.foldseek.com 才是搜索 API。改用 search.foldseek.com 多数据库（afdb50 + mgnify_esm30 + pdb100）一次性查询，afdb50 hits 标 tool=cluster（对应 AFDB Cluster reps），mgnify_esm30 标 tool=search，pdb100 单独存为 sanity check。
   8. **相似度度量替换**：search.foldseek.com API 默认不返回 TM-score；改用 Foldseek `prob` 字段（0-1）作为 `raw_tm_score` 等价物。两者都是 0-1 边界的结构相似性度量，下游 merge/排序行为一致。
   9. **MGnify 生境局限**：mgnify_esm30 不是肠道专属（包含所有生境），Stage 1 不做生境过滤；Stage 2 用本地 UHGG（Almeida et al. 2021）做真正的肠菌专项过滤。
+- [2026-05-15] Stage 1 完成。最终候选池：3940 candidates（1995 AFDB + 1945 MGnify）。
+  1. **taxfilter=Bacteria（NCBI taxid 2）**：第二次提交 afdb50 时加入此参数，成功排除脊椎动物 PD-L1 旁系物（第一次不加 filter 时 top 1000 被 prob=1.0 的人/小鼠 PD-L1 饱和）。
+  2. **Tier 1 recovery（0/3）**：B2UR41/P19809/P0DJM0 均不在 top 1000，符合预期（CLAUDE.md expected_in_stage1=uncertain；Amuc_1100 为 TLR2 机制非结构拟态；Tier 1 仅为弱 sanity check）。
+  3. **分类多样性**：AFDB 条目覆盖 75 个不同门/纲，含 Bacillota/Bacteroidota/Pseudomonadota/FCB group/PVC group 等主要肠菌相关门。
+  4. **网络重试**：taxonomy.py 加入 `_get_with_retry(retries=5, 指数退避≤30s)`，解决从中国访问 UniProt HTTPS 时频发的 WinError 10054（连接被对端重置）。
+  5. **输出文件**：`results/stage1_online/candidate_pool.tsv`（3940行，列：target_id, source_db, query_type, tool, tm_score, seq_identity, aln_length, organism, phylum, hit_rank, notes）。

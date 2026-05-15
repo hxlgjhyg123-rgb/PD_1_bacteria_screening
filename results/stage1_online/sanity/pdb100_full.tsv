@@ -1,1001 +1,288 @@
 query	target	prob	seqid	alnlen	taxname	eval	score
-job_A	5jdr-assembly1.cif.gz_B	1	100	209	Homo sapiens	5.507e-40	1761
-job_A	8aom-assembly1.cif.gz_A	1	99	217	Homo sapiens	9.884e-40	1688
-job_A	6pv9-assembly1.cif.gz_A	1	96.6	211	Homo sapiens	4.545e-38	1608
-job_A	7xad-assembly4.cif.gz_H	1	99	208	Homo sapiens	1.047e-36	1593
-job_A	7xad-assembly1.cif.gz_A	1	99	207	Homo sapiens	7.099e-36	1551
-job_A	5xj4-assembly1.cif.gz_A	1	96.6	208	Homo sapiens	1.689e-36	1550
-job_A	7xyq-assembly1.cif.gz_A	1	98	207	Homo sapiens	1.849e-35	1530
-job_A	3sbw-assembly1.cif.gz_C	1	98.1	211	Homo sapiens	1.366e-36	1500
-job_A	7xad-assembly2.cif.gz_D	1	97.1	210	Homo sapiens	3.318e-35	1480
-job_A	5grj-assembly1.cif.gz_A	1	98.1	215	Homo sapiens	2.585e-36	1471
-job_A	7xad-assembly3.cif.gz_F	1	77.2	207	Homo sapiens	6.603e-25	1005
-job_A	6nm8-assembly1.cif.gz_A	1	99.1	116	Homo sapiens	4.666e-20	908
-job_A	7czd-assembly1.cif.gz_B	1	100	116	Homo sapiens	1.036e-19	884
-job_A	7nld-assembly1.cif.gz_D	1	98.2	115	Homo sapiens	1.352e-19	876
-job_A	7yds-assembly1.cif.gz_A	1	99.1	116	Homo sapiens	3.164e-19	865
-job_A	5c3t-assembly1.cif.gz_A	1	99.1	116	Homo sapiens	3.164e-19	865
-job_A	6noj-assembly1.cif.gz_A	1	99.1	116	Homo sapiens	3.001e-19	864
-job_A	4zqk-assembly1.cif.gz_A	1	100	114	Homo sapiens	4.591e-19	852
-job_A	6np9-assembly1.cif.gz_A-2	1	96.5	116	Homo sapiens	4.353e-19	851
-job_A	5x8m-assembly1.cif.gz_A	1	99.1	115	Homo sapiens	1.019e-18	849
-job_A	5n2d-assembly1.cif.gz_D	1	100	115	Homo sapiens	7.813e-19	834
-job_A	6nnv-assembly4.cif.gz_D	1	97.4	116	Homo sapiens	4.764e-18	808
-job_A	5x8l-assembly5.cif.gz_E	1	98.2	115	Homo sapiens	8.107e-18	801
-job_A	7ux5-assembly6.cif.gz_K	1	97.3	113	Homo sapiens	1.707e-17	790
-job_A	6sru-assembly7.cif.gz_G	1	76.7	116	Mus musculus	1.058e-17	769
-job_A	6sru-assembly1.cif.gz_A	1	78.4	116	Mus musculus	8.107e-18	764
-job_A	5x8l-assembly1.cif.gz_A	1	96.4	113	Homo sapiens	1.115e-17	763
-job_A	6sru-assembly5.cif.gz_E	1	78.4	116	Mus musculus	2.348e-17	748
-job_A	6sru-assembly10.cif.gz_J	1	75.8	116	Mus musculus	3.789e-17	744
-job_A	6sru-assembly4.cif.gz_D	1	77.3	115	Mus musculus	8.412e-17	733
-job_A	6sru-assembly9.cif.gz_I	1	75.6	115	Mus musculus	1.287e-16	727
-job_A	7uxp-assembly2.cif.gz_B	1	86.4	111	Homo sapiens	3.609e-14	628
-job_A	5xxy-assembly1.cif.gz_A	1	85	114	Homo sapiens	5.823e-14	601
-job_A	3bp5-assembly1.cif.gz_B	1	35.5	208	unclassified	4.146e-16	562
-job_A	3bp6-assembly1.cif.gz_B	1	34.9	206	unclassified	4.611e-16	561
-job_A	3rnq-assembly1.cif.gz_B	1	35.2	207	Mus musculus	7.442e-16	511
-job_A	4hh8-assembly1.cif.gz_A	1	20.5	214	Bos taurus	1.837e-15	508
-job_A	8dfy-assembly2.cif.gz_B	1	21.2	216	Homo sapiens	2.965e-15	496
-job_A	4f9l-assembly1.cif.gz_B	1	20.3	216	Homo sapiens	7.597e-14	483
-job_A	6xlq-assembly3.cif.gz_G	1	19.9	216	Homo sapiens	9.397e-14	464
-job_A	6x4g-assembly1.cif.gz_C	1	21.3	215	Homo sapiens	1.102e-13	457
-job_A	6yjp-assembly3.cif.gz_E	1	18	227	Homo sapiens	3.367e-13	452
-job_A	6yjp-assembly1.cif.gz_C	1	18.9	232	Homo sapiens	1.779e-13	442
-job_A	6x4t-assembly1.cif.gz_A	1	20.8	216	Homo sapiens	8.911e-14	441
-job_A	4f80-assembly1.cif.gz_A-2	1	19.9	216	Homo sapiens	4.165e-13	439
-job_A	6yjp-assembly2.cif.gz_D-2	1	18.9	227	Homo sapiens	4.392e-13	433
-job_A	4f8t-assembly1.cif.gz_A-2	1	20.2	217	Homo sapiens	1.516e-13	430
-job_A	3pv7-assembly1.cif.gz_A	1	19.4	226	Homo sapiens	5.433e-13	429
-job_A	1i8l-assembly1.cif.gz_A	1	21	209	Homo sapiens	1.687e-13	423
-job_A	6x4t-assembly2.cif.gz_C	1	21.4	210	Homo sapiens	2.87e-13	423
-job_A	4zso-assembly2.cif.gz_F	1	18.8	228	Homo sapiens	4.165e-13	423
-job_A	3pv6-assembly1.cif.gz_A	1	19.2	228	Homo sapiens	3.744e-13	422
-job_A	4f9p-assembly1.cif.gz_B	1	20.4	215	Homo sapiens	1.341e-12	416
-job_A	4zso-assembly1.cif.gz_E	1	18.7	229	Homo sapiens	2.283e-12	412
-job_A	4f9p-assembly1.cif.gz_A	1	20.2	217	Homo sapiens	1.573e-12	410
-job_A	4f8q-assembly1.cif.gz_A	1	21.1	218	Homo sapiens	1.492e-12	391
-job_A	4gos-assembly1.cif.gz_A	1	27.4	113	Homo sapiens	5.971e-09	367
-job_A	4i0k-assembly1.cif.gz_A-2	1	28.7	202	Mus musculus	3.949e-13	335
-job_A	1py9-assembly1.cif.gz_A-2	1	22.6	115	Mus musculus	1.054e-07	327
-job_A	1pkq-assembly2.cif.gz_J	1	22.6	115	Rattus norvegicus	1.054e-07	323
-job_A	5zo1-assembly1.cif.gz_A	1	21.5	213	Mus musculus	1.05e-10	323
-job_A	3csp-assembly1.cif.gz_A	1	22.1	113	Rattus norvegicus	1.702e-07	318
-job_A	3j6m-assembly1.cif.gz_B	1	22.5	120	Homo sapiens	6.534e-08	315
-job_A	1dgi-assembly1.cif.gz_R	1	16	224	Homo sapiens	1.211e-09	307
-job_A	1pko-assembly1.cif.gz_A	1	23.9	121	Rattus norvegicus	2.746e-07	304
-job_A	5opi-assembly1.cif.gz_C	1	17.4	224	Homo sapiens	2.592e-10	304
-job_A	6o3o-assembly1.cif.gz_D	1	16	218	Homo sapiens	2.592e-10	302
-job_A	6o3o-assembly1.cif.gz_C-2	1	17.6	226	Homo sapiens	1.231e-10	299
-job_A	4k55-assembly1.cif.gz_A	1	25.2	115	Homo sapiens	1.237e-07	293
-job_A	4ofd-assembly1.cif.gz_B	1	19.8	222	Mus musculus	6.069e-10	291
-job_A	8ef2-assembly1.cif.gz_L	1	14.4	228	Macaca mulatta	4.031e-11	289
-job_A	3j6n-assembly1.cif.gz_K	1	17.6	221	Homo sapiens	7.119e-10	281
-job_A	6igt-assembly1.cif.gz_D	1	18.6	118	Homo sapiens	8.387e-07	276
-job_A	6iek-assembly2.cif.gz_F	1	14.6	226	Homo sapiens	1.369e-10	262
-job_A	8eez-assembly1.cif.gz_L	1	13.3	232	Macaca mulatta	6.75e-10	253
-job_A	7b0b-assembly1.cif.gz_H	1	15.2	230	Homo sapiens	8.487e-11	247
-job_A	6dg2-assembly1.cif.gz_A	1	15.8	227	Mus musculus	6.4e-10	245
-job_A	7ora-assembly2.cif.gz_H	1	14.4	235	Homo sapiens	2.21e-10	245
-job_A	8eee-assembly1.cif.gz_B	1	14.9	227	Macaca mulatta	1.278e-09	242
-job_A	6iea-assembly1.cif.gz_L	1	15.6	230	Homo sapiens	1.089e-09	242
-job_A	6mwr-assembly1.cif.gz_C	1	13.8	231	Homo sapiens	6.4e-10	241
-job_A	1url-assembly1.cif.gz_A	1	20	120	Mus musculus	3.92e-06	240
-job_A	1bbj-assembly2.cif.gz_B	1	15.3	222	unclassified	4.652e-10	240
-job_A	6id4-assembly2.cif.gz_D	1	14.8	229	Homo sapiens	2.174e-09	240
-job_A	7ps5-assembly1.cif.gz_H	1	14.1	234	Homo sapiens	2.458e-10	240
-job_A	1e4w-assembly1.cif.gz_H	1	16.3	220	Mus musculus	2.836e-09	239
-job_A	7jtg-assembly1.cif.gz_A	1	12.7	235	Macaca mulatta	1.278e-09	239
-job_A	6urm-assembly1.cif.gz_D	1	15	232	Homo sapiens	1.211e-09	236
-job_A	6mqr-assembly1.cif.gz_H	1	14.2	231	Macaca mulatta	1.854e-09	236
-job_A	3ntc-assembly1.cif.gz_H	1	12.9	231	unclassified	3.761e-10	235
-job_A	7k0x-assembly1.cif.gz_C	1	14.9	221	Monodelphis domestica	8.806e-10	235
-job_A	8ojs-assembly2.cif.gz_H	1	14.5	234	Homo sapiens	4.115e-09	234
-job_A	1a0q-assembly1.cif.gz_H	1	16.3	220	Mus musculus	4.577e-09	233
-job_A	6ev1-assembly4.cif.gz_G	1	13.1	228	Mus musculus	5.091e-09	233
-job_A	7xsa-assembly1.cif.gz_B	1	13.2	227	Homo sapiens	5.369e-09	233
-job_A	8gf2-assembly2.cif.gz_X	1	16.5	230	Homo sapiens	1.854e-09	233
-job_A	1e4x-assembly2.cif.gz_I	1	16.1	229	Mus musculus	5.971e-09	232
-job_A	8dfw-assembly1.cif.gz_G	1	12.4	241	Homo sapiens	2.418e-09	231
-job_A	7czt-assembly1.cif.gz_M	1	16.4	225	Homo sapiens	1.499e-09	230
-job_A	1n7m-assembly1.cif.gz_L	1	15.3	221	unclassified	2.69e-09	229
-job_A	5xaj-assembly3.cif.gz_F	1	13.9	223	Homo sapiens	1.667e-09	228
-job_A	4jzo-assembly3.cif.gz_D	1	14.6	226	Homo sapiens	4.115e-09	227
-job_A	6uul-assembly2.cif.gz_C	1	18.2	225	Homo sapiens	1.149e-09	227
-job_A	8ojv-assembly1.cif.gz_H	1	13.7	233	Homo sapiens	2.062e-09	227
-job_A	8ath-assembly2.cif.gz_E	1	13	222	Homo sapiens	6.641e-09	226
-job_A	3wif-assembly1.cif.gz_A	1	15.7	222	Mus musculus	7.507e-10	226
-job_A	6oej-assembly2.cif.gz_B	1	13.8	239	Homo sapiens	1.58e-09	226
-job_A	5w42-assembly1.cif.gz_H	1	13	238	Homo sapiens	2.69e-09	226
-job_A	7s4g-assembly3.cif.gz_E	1	12	224	Homo sapiens	5.662e-09	225
-job_A	5n4j-assembly1.cif.gz_H	1	10.7	223	Homo sapiens	5.971e-09	225
-job_A	6hig-assembly1.cif.gz_H	1	16.7	221	Mus musculus	3.155e-09	224
-job_A	7u8e-assembly1.cif.gz_L	1	14.6	232	Homo sapiens	1.149e-09	224
-job_A	5w06-assembly1.cif.gz_H	1	16.7	227	Mus musculus	2.293e-09	224
-job_A	7rfc-assembly1.cif.gz_A	1	13.9	230	Homo sapiens	3.509e-09	224
-job_A	8ath-assembly1.cif.gz_H	1	12.9	224	Homo sapiens	9.636e-09	223
-job_A	7l7e-assembly3.cif.gz_H	1	13.4	230	Homo sapiens	7.004e-09	223
-job_A	4qex-assembly1.cif.gz_H	1	17.8	218	Mus musculus	1.499e-09	222
-job_A	7v8q-assembly3.cif.gz_F	1	16	225	Mus musculus	4.34e-09	222
-job_A	8dgw-assembly2.cif.gz_A	1	12.1	230	Homo sapiens	2.991e-09	222
-job_A	4hk3-assembly1.cif.gz_J	1	13.7	232	Homo sapiens	5.091e-09	222
-job_A	6o3u-assembly2.cif.gz_B	1	13.4	231	Homo sapiens	2.69e-09	222
-job_A	6umg-assembly1.cif.gz_H	1	13.8	239	Homo sapiens	5.662e-09	222
-job_A	6fg1-assembly1.cif.gz_A	1	13.3	240	Homo sapiens	2.174e-09	222
-job_A	6l7z-assembly1.cif.gz_A	1	23	113	Mus musculus	9.177e-06	221
-job_A	6x8s-assembly1.cif.gz_H	1	14.4	228	Mus musculus	8.664e-09	221
-job_A	3mac-assembly1.cif.gz_H	1	14.3	230	Homo sapiens	2.174e-09	221
-job_A	6c6z-assembly1.cif.gz_C	1	14	235	Homo sapiens	2.418e-09	221
-job_A	7n6p-assembly1.cif.gz_H	1	14.7	237	Homo sapiens	4.577e-09	221
-job_A	7sgm-assembly1.cif.gz_K	1	15.5	225	Homo sapiens	3.902e-09	220
-job_A	6o41-assembly3.cif.gz_D	1	12.7	235	Homo sapiens	3.327e-09	220
-job_A	5ggr-assembly1.cif.gz_A	1	14.2	224	Homo sapiens	1.398e-08	219
-job_A	7mw3-assembly1.cif.gz_H	1	15.1	224	Homo sapiens	2.836e-09	219
-job_A	8fgx-assembly1.cif.gz_B	1	14.9	227	Homo sapiens	2.836e-09	219
-job_A	1hkl-assembly1.cif.gz_H	1	15.4	226	Homo sapiens	1.64e-08	219
-job_A	8j7e-assembly2.cif.gz_C	1	14.1	233	Homo sapiens	9.636e-09	219
-job_A	6vbq-assembly4.cif.gz_C	1	11.5	233	Homo sapiens	3.327e-09	219
-job_A	4d9q-assembly3.cif.gz_E	1	14.6	226	Homo sapiens	3.509e-09	218
-job_A	6ani-assembly1.cif.gz_I	1	14.1	226	Homo sapiens	1.555e-08	218
-job_A	7oxn-assembly1.cif.gz_H	1	13.3	224	Homo sapiens	9.137e-09	218
-job_A	7s13-assembly2.cif.gz_I	1	17.4	218	Rattus	1.13e-08	217
-job_A	5tkj-assembly3.cif.gz_G	1	15	226	Mus musculus	9.636e-09	217
-job_A	7f35-assembly2.cif.gz_D	1	17.9	217	Mus musculus	9.137e-09	217
-job_A	4ffv-assembly1.cif.gz_H	1	16.8	226	Mus musculus	6.641e-09	217
-job_A	5gis-assembly1.cif.gz_H	1	17.1	222	Mus musculus	8.215e-09	217
-job_A	7sgm-assembly1.cif.gz_H	1	15	226	Homo sapiens	3.902e-09	217
-job_A	5mo9-assembly1.cif.gz_H	1	14.3	223	Mus musculus	1.398e-08	217
-job_A	5n7w-assembly1.cif.gz_A	1	12.9	231	Homo sapiens	4.34e-09	217
-job_A	7kmg-assembly2.cif.gz_D	1	13.4	230	Homo sapiens	7.004e-09	217
-job_A	8oju-assembly1.cif.gz_H	1	14.5	233	Homo sapiens	3.509e-09	217
-job_A	6ous-assembly2.cif.gz_S	1	15.3	235	Homo sapiens	1.016e-08	217
-job_A	4nrz-assembly1.cif.gz_H	1	16.1	236	Homo sapiens	5.091e-09	217
-job_A	4j1u-assembly3.cif.gz_F	1	14	221	Mus musculus	1.192e-08	216
-job_A	1gaf-assembly1.cif.gz_H	1	13.7	226	Homo sapiens	1.13e-08	216
-job_A	7so7-assembly2.cif.gz_Y	1	15.8	221	Homo sapiens	1.555e-08	216
-job_A	6mto-assembly1.cif.gz_H	1	13.8	231	Homo sapiens	1.192e-08	216
-job_A	8fax-assembly1.cif.gz_A	1	13	230	Homo sapiens	4.577e-09	216
-job_A	5ibu-assembly1.cif.gz_G	1	15.1	237	Homo sapiens	4.577e-09	216
-job_A	7uce-assembly1.cif.gz_H	1	12.7	235	Homo sapiens	6.297e-09	216
-job_A	6wx2-assembly2.cif.gz_H	1	16.8	225	Mus musculus	1.64e-08	215
-job_A	7lf8-assembly1.cif.gz_H	1	12.7	228	Homo sapiens	8.215e-09	215
-job_A	7zf3-assembly1.cif.gz_H	1	13.5	228	Homo sapiens	1.257e-08	215
-job_A	4d9l-assembly1.cif.gz_H	1	14	235	Homo sapiens	1.13e-08	215
-job_A	5tqa-assembly2.cif.gz_A	1	11.2	240	Homo sapiens	1.072e-08	215
-job_A	6woq-assembly1.cif.gz_A	1	13.2	226	Homo sapiens	4.115e-09	214
-job_A	7trh-assembly1.cif.gz_H	1	14.2	238	Homo sapiens	1.64e-08	214
-job_A	4rdq-assembly1.cif.gz_G	1	17.6	221	Mus musculus	1.729e-08	213
-job_A	7m51-assembly1.cif.gz_H	1	15.7	229	Mus musculus	7.79e-09	213
-job_A	5k8a-assembly3.cif.gz_F	1	15.8	233	Mus musculus	9.137e-09	213
-job_A	5ggr-assembly2.cif.gz_H	1	13.5	221	Homo sapiens	9.636e-09	212
-job_A	1mju-assembly1.cif.gz_H	1	17.5	222	Mus musculus	1.64e-08	212
-job_A	6tkc-assembly1.cif.gz_HHH	1	14.9	221	Homo sapiens	3.7e-09	212
-job_A	6p9h-assembly2.cif.gz_H	1	12.4	225	Homo sapiens	6.641e-09	212
-job_A	6wno-assembly1.cif.gz_B	1	12.9	224	Homo sapiens	9.137e-09	212
-job_A	5f9w-assembly1.cif.gz_B	1	12.1	231	Homo sapiens	1.824e-08	212
-job_A	6al5-assembly1.cif.gz_H	1	14.5	234	Homo sapiens	1.13e-08	212
-job_A	5l6y-assembly1.cif.gz_H	1	11.2	239	Homo sapiens	3.155e-09	212
-job_A	7uvf-assembly1.cif.gz_H	1	15.5	225	Homo sapiens	1.824e-08	211
-job_A	6wvz-assembly1.cif.gz_H	1	11.7	230	Homo sapiens	1.923e-08	211
-job_A	6ym0-assembly1.cif.gz_H	1	14.9	228	Homo sapiens	1.824e-08	211
-job_A	7u5b-assembly2.cif.gz_H	1	14.8	229	synthetic construct	7.79e-09	211
-job_A	7qf1-assembly1.cif.gz_E	1	13.8	231	Homo sapiens	2.256e-08	211
-job_A	6was-assembly2.cif.gz_A	1	11.8	228	Homo sapiens	3.452e-08	211
-job_A	6o3j-assembly2.cif.gz_A	1	12.9	231	Homo sapiens	1.824e-08	211
-job_A	6uym-assembly2.cif.gz_A	1	15.2	236	Homo sapiens	2.55e-09	211
-job_A	6ucf-assembly1.cif.gz_H	1	13.5	237	Homo sapiens	5.662e-09	211
-job_A	5t4z-assembly1.cif.gz_H	1	14.5	241	Macaca mulatta	3.902e-09	211
-job_A	8duz-assembly1.cif.gz_A	1	15.4	226	Mus musculus	1.64e-08	210
-job_A	6vl9-assembly2.cif.gz_A	1	14.3	223	Mus musculus	2.139e-08	210
-job_A	6ol5-assembly1.cif.gz_A	1	17.4	223	Mus musculus	6.297e-09	210
-job_A	6ias-assembly1.cif.gz_H	1	12.7	228	synthetic construct	5.369e-09	210
-job_A	4irz-assembly1.cif.gz_H	1	12.4	225	Homo sapiens	2.791e-08	210
-job_A	5anm-assembly2.cif.gz_D	1	16.4	231	Homo sapiens	1.016e-08	210
-job_A	6fxn-assembly1.cif.gz_F	1	13.8	231	Homo sapiens	9.137e-09	210
-job_A	7amr-assembly1.cif.gz_H	1	13.4	230	Homo sapiens	8.664e-09	210
-job_A	8d54-assembly1.cif.gz_A	1	15	232	Mus musculus	2.509e-08	210
-job_A	7dk0-assembly1.cif.gz_A	1	13.7	232	Homo sapiens	3.509e-09	210
-job_A	4ydl-assembly2.cif.gz_B	1	11.9	234	Homo sapiens	1.326e-08	210
-job_A	7sl5-assembly1.cif.gz_A	1	11.5	243	Homo sapiens	4.503e-08	210
-job_A	3u0t-assembly2.cif.gz_B	1	13.5	222	Homo sapiens	1.64e-08	209
-job_A	6p8d-assembly1.cif.gz_A	1	15.6	224	Mus musculus	1.923e-08	209
-job_A	7v64-assembly1.cif.gz_B	1	16	224	Mus musculus	4.27e-08	209
-job_A	6xpx-assembly1.cif.gz_B	1	15.6	224	Homo sapiens	1.326e-08	209
-job_A	7qxd-assembly1.cif.gz_HHH	1	14.1	226	Homo sapiens	2.028e-08	209
-job_A	6l8t-assembly3.cif.gz_C	1	12.2	229	Homo sapiens	1.016e-08	209
-job_A	7o30-assembly1.cif.gz_H	1	14.9	228	Mus musculus	1.192e-08	209
-job_A	6wzj-assembly1.cif.gz_A	1	12.1	230	Homo sapiens	1.257e-08	209
-job_A	8fb7-assembly2.cif.gz_H	1	14.5	233	Mus musculus	1.729e-08	209
-job_A	5n2k-assembly2.cif.gz_D	1	12.9	224	Homo sapiens	2.379e-08	209
-job_A	2n4i-assembly1.cif.gz_A	1	21.2	113	Mus musculus	2.52e-05	208
-job_A	6xli-assembly1.cif.gz_A	1	13.8	217	Mus musculus	1.474e-08	208
-job_A	4khx-assembly1.cif.gz_H	1	14.2	225	Homo sapiens	1.016e-08	208
-job_A	5gir-assembly1.cif.gz_H	1	16.8	220	Mus musculus	2.509e-08	208
-job_A	6dwi-assembly6.cif.gz_L	1	13.3	225	Homo sapiens	5.875e-08	208
-job_A	6ev1-assembly3.cif.gz_E	1	14.3	230	Mus musculus	7.79e-09	208
-job_A	5i1j-assembly1.cif.gz_H	1	14.5	227	Homo sapiens	1.64e-08	208
-job_A	4jzj-assembly1.cif.gz_A	1	13.6	227	Mus musculus	2.139e-08	208
-job_A	6blh-assembly1.cif.gz_H	1	13.4	231	Homo sapiens	2.256e-08	208
-job_A	7phw-assembly2.cif.gz_E	1	13.9	236	Gallus gallus	3.641e-08	208
-job_A	7kzc-assembly1.cif.gz_H	1	14.3	223	Homo sapiens	1.016e-08	207
-job_A	8dtt-assembly2.cif.gz_E	1	12.4	225	Homo sapiens	4.049e-08	207
-job_A	6amm-assembly1.cif.gz_H	1	13.4	223	Homo sapiens	2.791e-08	207
-job_A	6cr1-assembly1.cif.gz_L	1	16.5	235	Homo sapiens	2.836e-09	207
-job_A	6y54-assembly1.cif.gz_H	1	16.5	223	Mus musculus	1.398e-08	207
-job_A	8trt-assembly2.cif.gz_B	1	13.7	226	Homo sapiens	4.049e-08	207
-job_A	4xgz-assembly1.cif.gz_A	1	14.9	227	Homo sapiens	1.398e-08	207
-job_A	6zer-assembly2.cif.gz_B	1	13.8	231	Homo sapiens	2.028e-08	207
-job_A	4hk0-assembly2.cif.gz_C	1	13.3	233	Homo sapiens	5.662e-09	207
-job_A	7coe-assembly2.cif.gz_B	1	13.5	236	Homo sapiens	1.13e-08	207
-job_A	7mzn-assembly1.cif.gz_H	1	13	237	Homo sapiens	3.104e-08	207
-job_A	7ucx-assembly1.cif.gz_H	1	13.3	218	Homo sapiens	2.943e-08	206
-job_A	8szy-assembly1.cif.gz_A	1	15.7	216	Homo sapiens	2.509e-08	206
-job_A	6rlm-assembly7.cif.gz_M	1	16.2	227	Homo sapiens	1.555e-08	206
-job_A	8el2-assembly2.cif.gz_I	1	11.6	231	Homo sapiens	4.115e-09	206
-job_A	7kfw-assembly3.cif.gz_F	1	13.9	229	Homo sapiens	1.555e-08	206
-job_A	7s8h-assembly1.cif.gz_H	1	13.4	230	Homo sapiens	2.509e-08	206
-job_A	5jo5-assembly2.cif.gz_A	1	14.7	231	Homo sapiens	3.104e-08	206
-job_A	4odh-assembly1.cif.gz_H	1	13.1	235	Homo sapiens	6.196e-08	206
-job_A	6wmw-assembly1.cif.gz_M	1	16.3	232	Homo sapiens	7.386e-09	206
-job_A	6qn7-assembly1.cif.gz_H	1	13.8	239	Bos taurus	2.028e-08	206
-job_A	6ur5-assembly1.cif.gz_A	1	14.5	241	Homo sapiens	2.379e-08	206
-job_A	5dk3-assembly1.cif.gz_G	1	14.7	230	Homo sapiens	1.923e-08	206
-job_A	6dwi-assembly2.cif.gz_C	1	14.7	224	Homo sapiens	1.398e-08	205
-job_A	5n2k-assembly8.cif.gz_P	1	13.6	220	Homo sapiens	4.503e-08	205
-job_A	1emt-assembly1.cif.gz_H	1	17.6	221	Mus musculus	3.839e-08	205
-job_A	8bk2-assembly2.cif.gz_D	1	13.8	224	Homo sapiens	1.923e-08	205
-job_A	4kxz-assembly1.cif.gz_J	1	12.7	228	Homo sapiens	6.196e-08	205
-job_A	7wg3-assembly1.cif.gz_F	1	15.4	227	Mus musculus	3.452e-08	205
-job_A	6nrw-assembly2.cif.gz_C	1	22.4	116	Drosophila melanogaster	2.956e-05	204
-job_A	7lka-assembly2.cif.gz_A	1	13.3	224	Homo sapiens	8.989e-08	204
-job_A	6az2-assembly1.cif.gz_A	1	13.5	221	Homo sapiens	6.196e-08	204
-job_A	6nms-assembly2.cif.gz_B	1	14	227	Homo sapiens	7.267e-08	204
-job_A	7qny-assembly1.cif.gz_H	1	15	226	Homo sapiens	2.509e-08	204
-job_A	5v7u-assembly1.cif.gz_H	1	13.5	228	Homo sapiens	1.923e-08	204
-job_A	7amp-assembly1.cif.gz_H	1	13.3	232	Homo sapiens	3.641e-08	204
-job_A	3bj9-assembly1.cif.gz_1	1	15.2	118	Homo sapiens	3.856e-05	203
-job_A	6p64-assembly1.cif.gz_D-3	1	11.8	203	Homo sapiens	1.376e-07	203
-job_A	5myx-assembly2.cif.gz_D	1	17.7	220	Mus musculus	2.791e-08	203
-job_A	7re9-assembly1.cif.gz_H	1	15.1	225	Homo sapiens	1.64e-08	203
-job_A	7bg1-assembly1.cif.gz_H	1	16.2	222	Mus musculus	4.749e-08	203
-job_A	5i1k-assembly1.cif.gz_H	1	15.8	221	Homo sapiens	1.64e-08	203
-job_A	4hs6-assembly2.cif.gz_H	1	13.4	230	Homo sapiens	1.257e-08	203
-job_A	6ddm-assembly1.cif.gz_B	1	15.7	228	Mus musculus	8.215e-09	203
-job_A	6vvu-assembly1.cif.gz_G	1	13.5	228	Homo sapiens	3.273e-08	203
-job_A	7lka-assembly3.cif.gz_C	1	12.6	230	Homo sapiens	5.282e-08	203
-job_A	5utz-assembly4.cif.gz_J	1	13	230	Homo sapiens	2.791e-08	203
-job_A	5vl7-assembly1.cif.gz_H	1	13.4	230	Homo sapiens	2.379e-08	203
-job_A	5anm-assembly1.cif.gz_B-2	1	16	231	Homo sapiens	1.326e-08	203
-job_A	4k3j-assembly1.cif.gz_H	1	13.7	232	unclassified	5.009e-08	203
-job_A	7xco-assembly1.cif.gz_O	1	12.7	235	Homo sapiens	2.256e-08	203
-job_A	8gv4-assembly1.cif.gz_A	1	14.8	236	Homo sapiens	2.943e-08	203
-job_A	7xsc-assembly1.cif.gz_A	1	12.7	220	Homo sapiens	4.049e-08	202
-job_A	6dc7-assembly1.cif.gz_H	1	15.6	223	Mus musculus	4.049e-08	202
-job_A	6mek-assembly2.cif.gz_F	1	11.8	227	Homo sapiens	6.196e-08	202
-job_A	6qu9-assembly2.cif.gz_A	1	18.1	220	Mus musculus	3.273e-08	202
-job_A	7jln-assembly1.cif.gz_A	1	15.7	228	Mus musculus	1.824e-08	202
-job_A	3qq9-assembly1.cif.gz_H	1	15.6	224	unclassified	3.273e-08	202
-job_A	7lf7-assembly1.cif.gz_A	1	12.6	229	Homo sapiens	3.641e-08	202
-job_A	3u7w-assembly1.cif.gz_H	1	12.1	238	Homo sapiens	6.891e-08	202
-job_A	8skv-assembly1.cif.gz_E	1	14.6	219	Homo sapiens	3.273e-08	202
-job_A	7sjs-assembly1.cif.gz_H	1	13.2	226	Homo sapiens	2.646e-08	201
-job_A	4ag4-assembly1.cif.gz_H	1	18.8	218	Mus musculus	5.875e-08	201
-job_A	5ado-assembly1.cif.gz_H	1	14	220	Homo sapiens	2.379e-08	201
-job_A	6arp-assembly2.cif.gz_B	1	14.1	226	Homo sapiens	1.824e-08	201
-job_A	5tzu-assembly1.cif.gz_H	1	13	230	Homo sapiens	5.091e-09	201
-job_A	6w7y-assembly1.cif.gz_H	1	15.5	225	Homo sapiens	1.016e-08	201
-job_A	8bjz-assembly2.cif.gz_A	1	14.7	230	Mus musculus	9.636e-09	201
-job_A	8cn9-assembly4.cif.gz_Q	1	15	226	Homo sapiens	2.646e-08	201
-job_A	6wo5-assembly2.cif.gz_C	1	13.3	225	Homo sapiens	1.64e-08	201
-job_A	6e64-assembly1.cif.gz_H	1	13	230	Rattus norvegicus	1.729e-08	201
-job_A	4lvh-assembly4.cif.gz_K	1	13.5	222	Mus musculus	2.379e-08	201
-job_A	7rth-assembly5.cif.gz_P	1	14.1	233	Homo sapiens	1.923e-08	201
-job_A	4k8r-assembly3.cif.gz_H	1	12.3	234	Homo sapiens	9.137e-09	201
-job_A	6ule-assembly1.cif.gz_A	1	14.5	233	Homo sapiens	3.839e-08	201
-job_A	5gzn-assembly1.cif.gz_H	1	12.6	237	Homo sapiens	3.641e-08	201
-job_A	6oc3-assembly1.cif.gz_A	1	14.1	234	Homo sapiens	1.398e-08	201
-job_A	7nab-assembly1.cif.gz_H	1	14.4	236	Homo sapiens	4.049e-08	201
-job_A	7xjf-assembly1.cif.gz_A	1	11.7	239	Homo sapiens	1.923e-08	201
-job_A	6o89-assembly1.cif.gz_H	1	15.4	252	Homo sapiens	6.891e-08	201
-job_A	8d01-assembly1.cif.gz_A	1	13.7	225	Macaca mulatta	3.839e-08	200
-job_A	6mi2-assembly1.cif.gz_A	1	16.5	223	Homo sapiens	4.749e-08	200
-job_A	7mw6-assembly1.cif.gz_F	1	15.2	223	Homo sapiens	7.664e-08	200
-job_A	3g5y-assembly1.cif.gz_B	1	15.5	219	Mus musculus	2.646e-08	200
-job_A	7xil-assembly1.cif.gz_H	1	12.5	224	Homo sapiens	1.729e-08	200
-job_A	8fat-assembly1.cif.gz_A	1	13.2	227	Mus musculus	1.923e-08	200
-job_A	6tkf-assembly1.cif.gz_HHH	1	13.5	229	Homo sapiens	2.028e-08	200
-job_A	6h06-assembly1.cif.gz_H	1	13.1	228	Homo sapiens	2.028e-08	200
-job_A	5tzt-assembly2.cif.gz_H	1	12.7	227	Homo sapiens	8.989e-08	200
-job_A	7chp-assembly1.cif.gz_H	1	11.3	230	Homo sapiens	1.474e-08	200
-job_A	8hwt-assembly1.cif.gz_D	1	12.5	231	Homo sapiens	3.104e-08	200
-job_A	4lsq-assembly1.cif.gz_H	1	13.6	234	Homo sapiens	3.839e-08	200
-job_A	2qql-assembly1.cif.gz_H	1	14.1	233	Homo sapiens	3.452e-08	200
-job_A	7lfd-assembly1.cif.gz_H	1	14.2	232	Homo sapiens	1.824e-08	200
-job_A	8ttw-assembly1.cif.gz_K	1	15.8	240	Homo sapiens	8.215e-09	200
-job_A	5anm-assembly2.cif.gz_H	1	16.8	219	Homo sapiens	1.257e-08	199
-job_A	4otx-assembly2.cif.gz_I	1	15.9	219	Mus musculus	5.875e-08	199
-job_A	6ewb-assembly1.cif.gz_H	1	15.9	220	Mus musculus	5.571e-08	199
-job_A	6vl8-assembly3.cif.gz_E	1	14.6	219	Mus musculus	8.083e-08	199
-job_A	2jb5-assembly1.cif.gz_H	1	13.7	226	Homo sapiens	8.664e-09	199
-job_A	6y1k-assembly1.cif.gz_H	1	14.3	230	Homo sapiens	1.64e-08	199
-job_A	6o25-assembly3.cif.gz_I	1	12.5	231	Homo sapiens	1.474e-08	199
-job_A	6eg1-assembly2.cif.gz_C	1	12.2	245	Drosophila melanogaster	2.139e-08	199
-job_A	4rrp-assembly1.cif.gz_G	1	13.9	230	Homo sapiens	2.646e-08	199
-job_A	6vtu-assembly1.cif.gz_H	1	13.7	232	Homo sapiens	3.273e-08	199
-job_A	7qny-assembly1.cif.gz_A	1	13.7	233	Homo sapiens	6.534e-08	199
-job_A	7rth-assembly2.cif.gz_D	1	13.3	239	Homo sapiens	2.028e-08	199
-job_A	7tca-assembly1.cif.gz_H	1	14.3	237	Homo sapiens	4.049e-08	199
-job_A	5njd-assembly3.cif.gz_X	1	14.6	225	Homo sapiens	3.104e-08	198
-job_A	6vl8-assembly4.cif.gz_H	1	14.7	217	Mus musculus	6.534e-08	198
-job_A	1p2c-assembly1.cif.gz_B	1	15.8	221	Mus musculus	7.664e-08	198
-job_A	1ine-assembly1.cif.gz_H	1	16.5	223	Mus musculus	6.534e-08	198
-job_A	4xtr-assembly1.cif.gz_C	1	13.1	228	unclassified	4.503e-08	198
-job_A	7lq7-assembly1.cif.gz_F	1	12.3	234	Homo sapiens	1.555e-08	198
-job_A	7e5o-assembly1.cif.gz_H	1	14.7	231	Homo sapiens	3.641e-08	198
-job_A	8euq-assembly2.cif.gz_I	1	14.1	234	Homo sapiens	1.13e-08	198
-job_A	2qqn-assembly1.cif.gz_H	1	13.7	233	Homo sapiens	7.267e-08	198
-job_A	8ema-assembly1.cif.gz_A	1	16.8	237	Mus musculus	1.64e-08	198
-job_A	4h5s-assembly1.cif.gz_A	1	22.8	105	Homo sapiens	6.563e-05	197
-job_A	2zpk-assembly1.cif.gz_H	1	16.3	226	Mus musculus	5.009e-08	197
-job_A	7f6z-assembly1.cif.gz_H	1	13.2	227	Homo sapiens	2.646e-08	197
-job_A	5tru-assembly1.cif.gz_H	1	13.5	228	Homo sapiens	2.943e-08	197
-job_A	6u9u-assembly1.cif.gz_H	1	12.5	231	Homo sapiens	1.64e-08	197
-job_A	4xwo-assembly3.cif.gz_O	1	13.4	230	unclassified	2.379e-08	197
-job_A	6d01-assembly2.cif.gz_G	1	12.6	230	Homo sapiens	6.534e-08	197
-job_A	6wk4-assembly1.cif.gz_A	1	14.7	230	Mus musculus	3.641e-08	197
-job_A	8r61-assembly6.cif.gz_P	1	15.3	234	Homo sapiens	1.072e-08	197
-job_A	8f9v-assembly3.cif.gz_E	1	13.6	235	Mus musculus	4.503e-08	197
-job_A	8t9y-assembly1.cif.gz_H	1	14.3	237	Homo sapiens	4.503e-08	197
-job_A	4fqq-assembly2.cif.gz_D	1	14.2	239	Homo sapiens	2.646e-08	197
-job_A	2g60-assembly1.cif.gz_H	1	17.6	221	Mus musculus	1.173e-07	196
-job_A	8gc1-assembly1.cif.gz_H	1	15	226	Homo sapiens	5.571e-08	196
-job_A	4xzu-assembly2.cif.gz_E	1	15.9	219	Mus musculus	1.702e-07	196
-job_A	7wvl-assembly1.cif.gz_H	1	15.5	219	Mus musculus	4.503e-08	196
-job_A	8gf2-assembly1.cif.gz_C	1	13.8	224	Homo sapiens	9.48e-08	196
-job_A	7jmo-assembly1.cif.gz_H	1	14	228	Homo sapiens	8.083e-08	196
-job_A	6mhr-assembly1.cif.gz_D	1	15	220	Homo sapiens	5.571e-08	196
-job_A	8tb7-assembly1.cif.gz_H	1	13.6	234	Homo sapiens	2.791e-08	196
-job_A	7bnv-assembly1.cif.gz_H	1	15.3	235	Homo sapiens	2.791e-08	196
-job_A	7upl-assembly1.cif.gz_F	1	14.9	234	Homo sapiens	1.257e-08	196
-job_A	5bk1-assembly2.cif.gz_C	1	14.2	238	Homo sapiens	3.641e-08	196
-job_A	3mlw-assembly2.cif.gz_I	1	14.2	239	Homo sapiens	1.996e-07	196
-job_A	7usl-assembly1.cif.gz_H	1	15.2	118	Homo sapiens	1.647e-05	195
-job_A	5ayq-assembly1.cif.gz_B	1	17.2	116	Mus musculus	5.306e-05	195
-job_A	6sv2-assembly1.cif.gz_H	1	17	223	Mus musculus	3.452e-08	195
-job_A	7lr3-assembly1.cif.gz_H	1	16.5	218	Mus musculus	3.641e-08	195
-job_A	6vbo-assembly1.cif.gz_H	1	14.6	225	Homo sapiens	8.989e-08	195
-job_A	3qny-assembly1.cif.gz_B	1	14.4	228	Homo sapiens	2.791e-08	195
-job_A	7so7-assembly2.cif.gz_X	1	13.7	225	Homo sapiens	2.509e-08	195
-job_A	7zf3-assembly1.cif.gz_A	1	14.6	225	Homo sapiens	4.749e-08	195
-job_A	7bsd-assembly2.cif.gz_H	1	12.3	226	Homo sapiens	6.534e-08	195
-job_A	8ib1-assembly1.cif.gz_B	1	13.9	230	Homo sapiens	3.104e-08	195
-job_A	6bzu-assembly1.cif.gz_A	1	12.2	228	Mus musculus	2.943e-08	195
-job_A	7kn4-assembly1.cif.gz_H	1	14.3	230	Homo sapiens	1.555e-08	195
-job_A	6o39-assembly1.cif.gz_B	1	13.9	229	Homo sapiens	8.083e-08	195
-job_A	6mhr-assembly2.cif.gz_A	1	14.3	230	Homo sapiens	6.196e-08	195
-job_A	1ce1-assembly1.cif.gz_H	1	12.7	228	Homo sapiens	8.989e-08	195
-job_A	7n3e-assembly1.cif.gz_H	1	14.2	232	Homo sapiens	3.839e-08	195
-job_A	4gsd-assembly1.cif.gz_H	1	12.8	234	Homo sapiens	2.139e-08	195
-job_A	6sne-assembly1.cif.gz_B	1	13.1	236	Homo sapiens	1.729e-08	195
-job_A	3idm-assembly1.cif.gz_B	1	15	239	Homo sapiens	3.452e-08	195
-job_A	5c8j-assembly2.cif.gz_C	1	14.6	239	Homo sapiens	8.083e-08	195
-job_A	8hq7-assembly1.cif.gz_H	1	14.4	243	Homo sapiens	1.192e-08	195
-job_A	7lq7-assembly1.cif.gz_P	1	10.3	241	Homo sapiens	5.875e-08	195
-job_A	1mrf-assembly2.cif.gz_H-2	1	16	218	Mus musculus	5.282e-08	194
-job_A	6anp-assembly2.cif.gz_B	1	13.5	221	Homo sapiens	1.173e-07	194
-job_A	7w71-assembly2.cif.gz_H	1	16.5	223	Mus musculus	7.664e-08	194
-job_A	7dr4-assembly2.cif.gz_A	1	14.2	224	Mus musculus	6.534e-08	194
-job_A	8fja-assembly1.cif.gz_E	1	12.8	226	Homo sapiens	3.452e-08	194
-job_A	4zyk-assembly1.cif.gz_H	1	14.1	226	Homo sapiens	5.282e-08	194
-job_A	4jlr-assembly2.cif.gz_A	1	15	226	Homo sapiens	6.196e-08	194
-job_A	6xli-assembly3.cif.gz_H	1	13.7	226	Mus musculus	4.749e-08	194
-job_A	3p11-assembly1.cif.gz_H	1	14.4	229	Homo sapiens	4.749e-08	194
-job_A	6db9-assembly1.cif.gz_H	1	14.7	230	synthetic construct	5.875e-08	194
-job_A	8f5i-assembly1.cif.gz_X	1	12.1	231	Homo sapiens	3.641e-08	194
-job_A	2fjh-assembly1.cif.gz_H	1	14.2	232	Homo sapiens	3.452e-08	194
-job_A	7neh-assembly1.cif.gz_H	1	13.4	230	Homo sapiens	3.104e-08	194
-job_A	4n9g-assembly4.cif.gz_M	1	14.5	234	Macaca mulatta	6.891e-08	194
-job_A	8d4r-assembly1.cif.gz_H	1	13.8	238	Homo sapiens	2.379e-08	194
-job_A	6dw2-assembly1.cif.gz_B	1	12.1	238	Homo sapiens	3.273e-08	194
-job_A	5vl3-assembly2.cif.gz_R	1	16.2	222	Homo sapiens	5.571e-08	194
-job_A	7a5r-assembly1.cif.gz_I	1	16.2	227	Homo sapiens	4.503e-08	193
-job_A	6o3b-assembly2.cif.gz_G	1	14.4	228	Homo sapiens	5.282e-08	193
-job_A	7bh8-assembly1.cif.gz_E	1	15.3	222	Mus musculus	2.509e-08	193
-job_A	7k9z-assembly1.cif.gz_B	1	13.2	227	Homo sapiens	8.989e-08	193
-job_A	6p91-assembly1.cif.gz_H	1	13.9	230	Homo sapiens	1.376e-07	193
-job_A	7ps0-assembly2.cif.gz_B	1	14	228	Homo sapiens	6.196e-08	193
-job_A	6zdh-assembly1.cif.gz_D	1	12.3	235	Homo sapiens	4.503e-08	193
-job_A	6dc4-assembly1.cif.gz_H	1	12.9	232	Homo sapiens	1.729e-08	193
-job_A	4s1r-assembly1.cif.gz_H	1	13.5	243	Homo sapiens	6.891e-08	193
-job_A	5wnb-assembly2.cif.gz_M	1	13.4	215	Homo sapiens	1.794e-07	192
-job_A	5f3h-assembly1.cif.gz_A	1	13.5	221	Mus musculus	1.112e-07	192
-job_A	8bk2-assembly3.cif.gz_F	1	13.7	226	Homo sapiens	5.571e-08	192
-job_A	5d6c-assembly1.cif.gz_B	1	14.7	223	Homo sapiens	9.998e-08	192
-job_A	4lu5-assembly1.cif.gz_I	1	15.4	220	Mus musculus	7.664e-08	192
-job_A	6xc3-assembly1.cif.gz_B	1	13.9	229	Homo sapiens	6.196e-08	192
-job_A	3iu4-assembly1.cif.gz_H	1	15.3	228	unclassified	5.571e-08	192
-job_A	5dd6-assembly1.cif.gz_H	1	13.7	232	Macaca mulatta	3.839e-08	192
-job_A	4xgz-assembly2.cif.gz_C	1	14.8	229	Homo sapiens	2.791e-08	192
-job_A	8d48-assembly1.cif.gz_H	1	12.3	235	Homo sapiens	6.891e-08	192
-job_A	7rdl-assembly2.cif.gz_D	1	11.8	236	Homo sapiens	1.729e-08	192
-job_A	6db8-assembly1.cif.gz_H	1	15	232	synthetic construct	8.989e-08	192
-job_A	3s37-assembly1.cif.gz_H	1	12.9	224	unclassified	1.892e-07	191
-job_A	1tet-assembly1.cif.gz_H	1	15.7	222	Mus musculus	1.702e-07	191
-job_A	6hjp-assembly1.cif.gz_G	1	12.2	229	Homo sapiens	4.27e-08	191
-job_A	7kn7-assembly1.cif.gz_H	1	13.1	229	Homo sapiens	4.049e-08	191
-job_A	6xsw-assembly4.cif.gz_H	1	12.7	228	Rattus norvegicus	8.083e-08	191
-job_A	6d11-assembly2.cif.gz_C	1	12.9	232	Homo sapiens	7.267e-08	191
-job_A	7pr0-assembly2.cif.gz_C	1	12.2	236	Homo sapiens	9.998e-08	191
-job_A	7myt-assembly1.cif.gz_A	1	11.8	236	Homo sapiens	3.839e-08	191
-job_A	5nj3-assembly1.cif.gz_E	1	17.2	220	Mus musculus	8.083e-08	190
-job_A	6c6y-assembly2.cif.gz_H	1	15.3	222	Macaca mulatta	6.891e-08	190
-job_A	6pe9-assembly3.cif.gz_E	1	13.5	221	Homo sapiens	7.664e-08	190
-job_A	5adp-assembly1.cif.gz_H	1	13.9	223	Homo sapiens	5.875e-08	190
-job_A	8t7g-assembly1.cif.gz_A	1	15.8	227	Homo sapiens	1.304e-07	190
-job_A	8gv1-assembly1.cif.gz_A	1	12	224	Homo sapiens	8.989e-08	190
-job_A	6vbp-assembly1.cif.gz_H	1	14.9	227	Homo sapiens	5.571e-08	190
-job_A	8ti4-assembly1.cif.gz_H	1	13.5	228	Homo sapiens	1.112e-07	190
-job_A	5tjd-assembly1.cif.gz_H	1	13.5	229	Homo sapiens	5.571e-08	190
-job_A	6p8n-assembly2.cif.gz_B	1	12	232	Mus musculus	6.534e-08	190
-job_A	1yy9-assembly1.cif.gz_D	1	13.4	231	unclassified	3.273e-08	190
-job_A	5ggv-assembly1.cif.gz_H	1	13.6	235	Homo sapiens	9.998e-08	190
-job_A	7rth-assembly3.cif.gz_J	1	14.2	238	Homo sapiens	2.509e-08	190
-job_A	7sl5-assembly3.cif.gz_G	1	12.2	244	Homo sapiens	1.996e-07	190
-job_A	6amj-assembly2.cif.gz_B	1	12.5	224	Homo sapiens	8.989e-08	189
-job_A	5bo1-assembly1.cif.gz_I	1	14	228	Homo sapiens	9.48e-08	189
-job_A	7ps1-assembly1.cif.gz_A	1	12.4	225	Homo sapiens	8.524e-08	189
-job_A	6xsw-assembly1.cif.gz_A	1	12.7	227	Rattus norvegicus	9.48e-08	189
-job_A	7np1-assembly2.cif.gz_I	1	12.7	228	Homo sapiens	1.451e-07	189
-job_A	7t86-assembly1.cif.gz_H	1	14.4	228	Homo sapiens	1.054e-07	189
-job_A	7dun-assembly1.cif.gz_H	1	13.9	230	Homo sapiens	2.22e-07	189
-job_A	6uda-assembly1.cif.gz_C	1	11	227	Homo sapiens	1.451e-07	189
-job_A	8db4-assembly1.cif.gz_A	1	13.7	233	Homo sapiens	8.083e-08	189
-job_A	6mef-assembly1.cif.gz_H	1	13.9	236	Homo sapiens	4.749e-08	189
-job_A	7lm8-assembly1.cif.gz_H	1	11.7	239	Homo sapiens	3.641e-08	189
-job_A	7skz-assembly1.cif.gz_H	1	12.6	238	Homo sapiens	9.48e-08	189
-job_A	3q6f-assembly4.cif.gz_H	1	15	240	Homo sapiens	4.27e-08	189
-job_A	5f3h-assembly2.cif.gz_E	1	12.9	224	Mus musculus	1.376e-07	188
-job_A	6wqo-assembly1.cif.gz_B	1	13.2	227	Homo sapiens	1.996e-07	188
-job_A	2r0k-assembly1.cif.gz_H	1	14.5	227	Homo sapiens	1.237e-07	188
-job_A	6c6x-assembly4.cif.gz_H	1	15.2	223	Macaca mulatta	1.53e-07	188
-job_A	2qr0-assembly1.cif.gz_B	1	13.6	227	Homo sapiens	8.989e-08	188
-job_A	4zyk-assembly2.cif.gz_A	1	14.4	229	Homo sapiens	7.267e-08	188
-job_A	3kr3-assembly1.cif.gz_H	1	13.7	232	Homo sapiens	1.451e-07	188
-job_A	7o4y-assembly1.cif.gz_H	1	13.4	231	Homo sapiens	8.989e-08	188
-job_A	6qkd-assembly3.cif.gz_J	1	14.5	233	Lama glama	2.22e-07	188
-job_A	7vsu-assembly2.cif.gz_B	1	12.9	232	Homo sapiens	3.104e-08	188
-job_A	5dr5-assembly1.cif.gz_H	1	12.8	233	Homo sapiens	4.27e-08	188
-job_A	8eed-assembly1.cif.gz_F	1	16.2	123	Macaca mulatta	9.029e-05	187
-job_A	4xxd-assembly2.cif.gz_E	1	13.5	222	Homo sapiens	1.376e-07	187
-job_A	6kvf-assembly2.cif.gz_A	1	13.1	221	Homo sapiens	3.104e-08	187
-job_A	5f6h-assembly2.cif.gz_I	1	12.4	225	Macaca mulatta	1.794e-07	187
-job_A	7ljb-assembly1.cif.gz_E	1	16.6	222	Mus musculus	6.891e-08	187
-job_A	4qhu-assembly1.cif.gz_H	1	12.3	227	Homo sapiens	8.083e-08	187
-job_A	4krp-assembly1.cif.gz_D	1	13.3	225	unclassified	8.524e-08	187
-job_A	7yiz-assembly1.cif.gz_B	1	14.5	227	Homo sapiens	8.083e-08	187
-job_A	7o2z-assembly1.cif.gz_H	1	13.6	227	Mus musculus	7.267e-08	187
-job_A	8db4-assembly2.cif.gz_G	1	13.6	234	Homo sapiens	1.054e-07	187
-job_A	7rth-assembly4.cif.gz_N	1	13	237	Homo sapiens	6.534e-08	187
-job_A	5i1l-assembly1.cif.gz_H	1	14.8	236	Homo sapiens	4.749e-08	187
-job_A	3q6f-assembly5.cif.gz_J	1	14.9	241	Homo sapiens	6.534e-08	187
-job_A	1fe8-assembly2.cif.gz_I	1	19	221	Mus musculus	1.237e-07	186
-job_A	5d72-assembly1.cif.gz_H	1	13.1	229	Homo sapiens	6.196e-08	186
-job_A	5mhr-assembly1.cif.gz_R	1	16.5	223	Mus musculus	7.267e-08	186
-job_A	2hff-assembly1.cif.gz_B	1	14.9	228	Homo sapiens	1.53e-07	186
-job_A	8aon-assembly1.cif.gz_B	1	15.3	228	Homo sapiens	8.083e-08	186
-job_A	5jof-assembly2.cif.gz_C	1	11.6	231	Homo sapiens	1.702e-07	186
-job_A	4r7n-assembly5.cif.gz_I	1	12.7	228	Homo sapiens	9.48e-08	186
-job_A	7wn2-assembly1.cif.gz_H	1	13.5	229	Homo sapiens	1.451e-07	186
-job_A	5jo4-assembly1.cif.gz_A	1	12.9	231	Homo sapiens	9.998e-08	186
-job_A	3qpx-assembly1.cif.gz_H	1	14.8	236	unclassified	1.112e-07	186
-job_A	6gfe-assembly1.cif.gz_H	1	12.3	226	Homo sapiens	1.794e-07	186
-job_A	5f3h-assembly2.cif.gz_G	1	12.9	224	Mus musculus	1.892e-07	185
-job_A	7s6d-assembly1.cif.gz_D	1	14.1	219	Homo sapiens	2.341e-07	185
-job_A	7lki-assembly1.cif.gz_AAA	1	15.7	222	Mus musculus	1.613e-07	185
-job_A	7su0-assembly2.cif.gz_I	1	12.7	227	Homo sapiens	1.53e-07	185
-job_A	6aod-assembly1.cif.gz_B	1	12.3	226	Homo sapiens	5.875e-08	185
-job_A	6txz-assembly4.cif.gz_K	1	13.3	225	Homo sapiens	2.896e-07	185
-job_A	4hs6-assembly1.cif.gz_B	1	11.6	232	Homo sapiens	4.049e-08	185
-job_A	6i04-assembly2.cif.gz_C	1	15.1	224	Homo sapiens	1.451e-07	185
-job_A	7kf0-assembly1.cif.gz_H	1	15.4	227	Homo sapiens	9.998e-08	185
-job_A	4dke-assembly2.cif.gz_H	1	14.8	229	Homo sapiens	2.105e-07	185
-job_A	7n0a-assembly1.cif.gz_B	1	13.7	232	Homo sapiens	7.664e-08	185
-job_A	3ulv-assembly1.cif.gz_H	1	13.9	230	Homo sapiens	1.794e-07	185
-job_A	6ue9-assembly1.cif.gz_C	1	16.1	229	Homo sapiens	1.237e-07	185
-job_A	5ihz-assembly1.cif.gz_A	1	13.5	222	Homo sapiens	2.22e-07	184
-job_A	2q76-assembly2.cif.gz_D	1	15.7	222	Mus musculus	1.702e-07	184
-job_A	7ox2-assembly1.cif.gz_A	1	13.8	231	Homo sapiens	1.702e-07	184
-job_A	5mv3-assembly2.cif.gz_C	1	15.1	225	Mus musculus	1.451e-07	184
-job_A	7chz-assembly1.cif.gz_H	1	13.3	224	Homo sapiens	8.524e-08	184
-job_A	7mzl-assembly1.cif.gz_H	1	13.3	232	Homo sapiens	1.237e-07	184
-job_A	7rfb-assembly2.cif.gz_H	1	12.8	233	Homo sapiens	8.083e-08	184
-job_A	7ycn-assembly2.cif.gz_E	1	15.3	221	Homo sapiens	2.469e-07	184
-job_A	3uls-assembly2.cif.gz_B	1	14.9	227	Homo sapiens	7.267e-08	184
-job_A	8dn7-assembly2.cif.gz_A	1	14.9	234	synthetic construct	1.451e-07	184
-job_A	7whd-assembly1.cif.gz_D	1	14.4	229	Homo sapiens	4.503e-08	184
-job_A	5y2m-assembly3.cif.gz_K	1	14.8	236	Homo sapiens	1.794e-07	184
-job_A	5k9k-assembly1.cif.gz_A	1	13.1	236	Homo sapiens	1.112e-07	184
-job_A	5d9q-assembly1.cif.gz_N	1	13.1	236	Homo sapiens	3.839e-08	184
-job_A	5eu7-assembly1.cif.gz_F	1	14.1	241	Homo sapiens	5.009e-08	184
-job_A	4lf3-assembly2.cif.gz_E	1	14	242	Mus musculus	1.173e-07	184
-job_A	5n2k-assembly4.cif.gz_H	1	12.8	218	Homo sapiens	5.78e-07	183
-job_A	5tdp-assembly1.cif.gz_B	1	13.9	223	Homo sapiens	3.054e-07	183
-job_A	7mfr-assembly2.cif.gz_Y	1	14.6	226	Oryctolagus cuniculus	2.22e-07	183
-job_A	5cp7-assembly1.cif.gz_H	1	17.5	222	Mus musculus	1.53e-07	183
-job_A	6wfw-assembly1.cif.gz_H	1	11.8	228	Homo sapiens	1.173e-07	183
-job_A	6pe9-assembly4.cif.gz_H	1	13.7	226	Homo sapiens	5.875e-08	183
-job_A	7rd3-assembly1.cif.gz_A	1	12.6	229	Mus musculus	9.998e-08	183
-job_A	7t1w-assembly5.cif.gz_H5	1	13.5	229	Homo sapiens	1.376e-07	183
-job_A	4yhp-assembly1.cif.gz_E	1	13.4	230	Homo sapiens	1.702e-07	183
-job_A	3lrs-assembly1.cif.gz_H	1	14.3	230	Homo sapiens	2.341e-07	183
-job_A	6p67-assembly3.cif.gz_E	1	12.5	232	Mus musculus	8.524e-08	183
-job_A	2r0l-assembly1.cif.gz_H	1	14.8	229	unclassified	9.48e-08	183
-job_A	6qkd-assembly2.cif.gz_I	1	14.7	231	Lama glama	2.746e-07	183
-job_A	7u0q-assembly1.cif.gz_J	1	15	232	Homo sapiens	9.48e-08	183
-job_A	5xax-assembly1.cif.gz_A	1	17.8	112	Mus musculus	5.901e-05	182
-job_A	7dce-assembly1.cif.gz_H	1	17.4	224	Oryctolagus cuniculus	2.341e-07	182
-job_A	7e9b-assembly1.cif.gz_H	1	14.4	221	Homo sapiens	8.083e-08	182
-job_A	4d3c-assembly1.cif.gz_H	1	14.3	223	Oryctolagus cuniculus	2.105e-07	182
-job_A	5i1d-assembly2.cif.gz_B	1	14.4	222	Homo sapiens	2.105e-07	182
-job_A	6pe7-assembly1.cif.gz_H	1	14.7	223	Homo sapiens	1.112e-07	182
-job_A	7c88-assembly2.cif.gz_A	1	15.4	226	Mus musculus	3.054e-07	182
-job_A	7mzf-assembly1.cif.gz_H	1	13.1	228	Homo sapiens	3.221e-07	182
-job_A	7ce2-assembly1.cif.gz_Z	1	13.5	228	Homo sapiens	1.451e-07	182
-job_A	1b2w-assembly1.cif.gz_H	1	13.7	226	unclassified	3.778e-07	182
-job_A	4m6o-assembly1.cif.gz_H	1	13.1	236	Homo sapiens	2.469e-07	182
-job_A	6phg-assembly1.cif.gz_A	1	12.3	234	Homo sapiens	1.304e-07	182
-job_A	6mam-assembly1.cif.gz_A	1	14.3	237	Homo sapiens	1.054e-07	182
-job_A	6phh-assembly2.cif.gz_A	1	13	237	Homo sapiens	5.875e-08	182
-job_A	4uv4-assembly1.cif.gz_H	1	13.2	242	Homo sapiens	7.664e-08	182
-job_A	6mam-assembly1.cif.gz_E	1	13.5	243	Homo sapiens	9.998e-08	182
-job_A	5e2v-assembly1.cif.gz_H	1	13.1	220	Mus musculus	1.451e-07	181
-job_A	7kpj-assembly2.cif.gz_C	1	14.6	226	Mus musculus	9.998e-08	181
-job_A	5whk-assembly1.cif.gz_H	1	12.4	225	Homo sapiens	2.469e-07	181
-job_A	4lkx-assembly1.cif.gz_A	1	12.8	226	Homo sapiens	1.173e-07	181
-job_A	7bej-assembly1.cif.gz_H	1	13.9	229	Homo sapiens	1.613e-07	181
-job_A	2vxs-assembly1.cif.gz_K	1	13.1	229	Homo sapiens	2.896e-07	181
-job_A	4xgz-assembly11.cif.gz_U	1	15.2	229	Homo sapiens	9.48e-08	181
-job_A	6cxg-assembly1.cif.gz_M	1	11.8	236	Homo sapiens	2.341e-07	181
-job_A	5k9k-assembly2.cif.gz_H	1	13.8	231	Homo sapiens	1.376e-07	181
-job_A	3jcb-assembly1.cif.gz_C	1	12.6	237	Homo sapiens	4.503e-08	181
-job_A	6efy-assembly1.cif.gz_A-2	1	17	229	Drosophila melanogaster	1.192e-08	181
-job_A	6on6-assembly1.cif.gz_A-2	1	20.3	118	Caenorhabditis elegans	9.029e-05	180
-job_A	5njd-assembly6.cif.gz_N	1	12.6	221	Homo sapiens	6.891e-08	180
-job_A	5wnb-assembly2.cif.gz_I	1	14	228	Homo sapiens	1.304e-07	180
-job_A	6uig-assembly1.cif.gz_H	1	13.4	230	Homo sapiens	1.996e-07	180
-job_A	6txz-assembly1.cif.gz_H	1	12.3	227	Homo sapiens	1.054e-07	180
-job_A	6oz9-assembly1.cif.gz_H	1	12.6	230	Homo sapiens	1.304e-07	180
-job_A	7uvo-assembly1.cif.gz_A	1	11.8	237	Homo sapiens	6.891e-08	180
-job_A	7ox1-assembly2.cif.gz_C	1	13.9	237	Homo sapiens	5.875e-08	180
-job_A	7rku-assembly2.cif.gz_J	1	13.1	236	Homo sapiens	1.702e-07	180
-job_A	3mbx-assembly1.cif.gz_H	1	14.2	238	unclassified	1.613e-07	180
-job_A	5xaw-assembly1.cif.gz_A	1	16	112	Homo sapiens	7.698e-05	179
-job_A	4why-assembly1.cif.gz_I	1	14.1	226	Rattus norvegicus	1.217e-06	179
-job_A	4ong-assembly1.cif.gz_H	1	15.8	221	Mus musculus	3.054e-07	179
-job_A	6ug8-assembly1.cif.gz_H	1	14.6	226	Mus musculus	7.664e-08	179
-job_A	7or9-assembly1.cif.gz_A	1	13.5	229	Homo sapiens	8.989e-08	179
-job_A	3r1g-assembly1.cif.gz_H	1	13.7	232	Homo sapiens	8.989e-08	179
-job_A	4rnr-assembly1.cif.gz_A	1	14.4	229	Homo sapiens	1.173e-07	179
-job_A	7uvq-assembly1.cif.gz_C	1	12.5	231	Homo sapiens	2.746e-07	179
-job_A	4fql-assembly1.cif.gz_H	1	13	238	Homo sapiens	1.112e-07	179
-job_A	6qna-assembly4.cif.gz_E	1	15.7	235	Bos taurus	1.304e-07	179
-job_A	6lx3-assembly1.cif.gz_P	1	15.5	231	Homo sapiens	3.839e-08	179
-job_A	5gkr-assembly1.cif.gz_A	1	13.3	218	Homo sapiens	2.746e-07	178
-job_A	7yiz-assembly2.cif.gz_D	1	13.5	222	Homo sapiens	3.221e-07	178
-job_A	2z91-assembly1.cif.gz_A	1	16.1	217	Mus musculus	3.221e-07	178
-job_A	8b9v-assembly1.cif.gz_H	1	13.3	225	Homo sapiens	8.524e-08	178
-job_A	6df2-assembly2.cif.gz_B	1	14.1	226	synthetic construct	3.221e-07	178
-job_A	7mzj-assembly2.cif.gz_F	1	13.3	224	Homo sapiens	5.197e-07	178
-job_A	7kf1-assembly4.cif.gz_G	1	14.7	230	Homo sapiens	1.112e-07	178
-job_A	6xq2-assembly2.cif.gz_F	1	13.9	230	Homo sapiens	1.054e-07	178
-job_A	5dd0-assembly1.cif.gz_H	1	12.7	235	Macaca mulatta	9.48e-08	178
-job_A	4oqt-assembly2.cif.gz_H-3	1	13.9	230	Homo sapiens	2.746e-07	178
-job_A	6apd-assembly1.cif.gz_F	1	12.6	230	Homo sapiens	4.049e-08	178
-job_A	5dd3-assembly1.cif.gz_H	1	14	235	Macaca mulatta	4.27e-08	178
-job_A	6my4-assembly1.cif.gz_A	1	13.9	236	Homo sapiens	2.469e-07	178
-job_A	6glx-assembly1.cif.gz_C	1	12.6	237	Lama glama	4.503e-08	178
-job_A	3u46-assembly1.cif.gz_H	1	12	240	Homo sapiens	2.896e-07	178
-job_A	4jm4-assembly1.cif.gz_H	1	13.9	237	Homo sapiens	2.746e-07	178
-job_A	6wgb-assembly1.cif.gz_A	1	13.6	220	Homo sapiens	3.582e-07	177
-job_A	6nfn-assembly3.cif.gz_D	1	12.5	223	Mus musculus	8.989e-08	177
-job_A	5lsp-assembly1.cif.gz_S	1	13.5	228	Homo sapiens	4.928e-07	177
-job_A	8cn9-assembly1.cif.gz_B	1	14.1	226	Homo sapiens	3.582e-07	177
-job_A	6tcn-assembly1.cif.gz_H	1	12.1	231	Homo sapiens	1.53e-07	177
-job_A	1tzh-assembly1.cif.gz_H	1	16	230	Mus musculus	1.613e-07	177
-job_A	1kcr-assembly1.cif.gz_H	1	14.2	225	Mus musculus	2.341e-07	177
-job_A	7pry-assembly2.cif.gz_H	1	12.6	229	Homo sapiens	8.524e-08	177
-job_A	6w16-assembly1.cif.gz_H	1	15.4	227	Homo sapiens	2.341e-07	177
-job_A	6nfn-assembly6.cif.gz_P	1	13.4	223	Mus musculus	3.221e-07	176
-job_A	3n85-assembly1.cif.gz_H	1	14.2	225	Homo sapiens	6.78e-07	176
-job_A	8ag1-assembly2.cif.gz_h	1	12.7	228	Homo sapiens	4.928e-07	176
-job_A	4yhy-assembly2.cif.gz_H	1	13.5	228	Homo sapiens	4.201e-07	176
-job_A	6isa-assembly1.cif.gz_A	1	14.1	241	Mus musculus	5.282e-08	176
-job_A	3sob-assembly1.cif.gz_H	1	14.1	233	Homo sapiens	3.396e-07	176
-job_A	7f46-assembly1.cif.gz_H	1	12.4	233	Homo sapiens	9.837e-07	176
-job_A	4ofp-assembly3.cif.gz_C	1	14.2	210	Caenorhabditis elegans	1.353e-06	175
-job_A	7d9z-assembly1.cif.gz_H	1	16.2	227	Oryctolagus cuniculus	1.237e-07	175
-job_A	7doh-assembly1.cif.gz_H	1	14.9	221	Mus musculus	2.896e-07	175
-job_A	8cwj-assembly2.cif.gz_U	1	14.5	227	Homo sapiens	1.112e-07	175
-job_A	7urq-assembly1.cif.gz_H	1	12.7	227	Homo sapiens	1.054e-07	175
-job_A	6u6o-assembly1.cif.gz_H	1	13.7	226	Macaca mulatta	7.952e-07	175
-job_A	6o1f-assembly1.cif.gz_H	1	12.3	227	Homo sapiens	2.341e-07	175
-job_A	7y72-assembly1.cif.gz_O	1	13	230	Homo sapiens	5.282e-08	175
-job_A	2xra-assembly1.cif.gz_H	1	13.3	233	Homo sapiens	2.341e-07	175
-job_A	7n04-assembly1.cif.gz_H	1	14.8	236	Homo sapiens	1.794e-07	175
-job_A	6mh2-assembly1.cif.gz_B	1	13.3	218	Homo sapiens	1.094e-06	174
-job_A	5cp3-assembly1.cif.gz_H	1	17.5	222	Mus musculus	4.201e-07	174
-job_A	7pqz-assembly1.cif.gz_H	1	12.3	227	Homo sapiens	2.746e-07	174
-job_A	7u2e-assembly1.cif.gz_H	1	12.4	233	Homo sapiens	4.201e-07	174
-job_A	6bf4-assembly2.cif.gz_H	1	12.8	234	Homo sapiens	9.998e-08	174
-job_A	4i3s-assembly1.cif.gz_H	1	14.7	231	Homo sapiens	1.702e-07	174
-job_A	7mzj-assembly2.cif.gz_H	1	13.1	235	Homo sapiens	1.702e-07	174
-job_A	6usf-assembly1.cif.gz_K	1	12.6	237	Homo sapiens	2.105e-07	174
-job_A	5jxa-assembly1.cif.gz_H	1	13.3	239	Homo sapiens	8.989e-08	174
-job_A	5d93-assembly1.cif.gz_C	1	14.8	222	Mus musculus	4.673e-07	173
-job_A	7kgu-assembly3.cif.gz_F	1	13.8	224	Homo sapiens	7.15e-07	173
-job_A	8bf0-assembly1.cif.gz_H	1	13.8	224	Mus musculus	2.341e-07	173
-job_A	6c6x-assembly2.cif.gz_C	1	14.8	222	Macaca mulatta	4.201e-07	173
-job_A	7eyc-assembly1.cif.gz_H	1	12.8	226	Mus musculus	1.376e-07	173
-job_A	6vjn-assembly1.cif.gz_H	1	15.4	227	Homo sapiens	2.469e-07	173
-job_A	5fhc-assembly1.cif.gz_H	1	13.7	225	Homo sapiens	3.221e-07	173
-job_A	7bm5-assembly5.cif.gz_K	1	13.2	226	Homo sapiens	2.746e-07	173
-job_A	7pkl-assembly1.cif.gz_H	1	12.8	233	Homo sapiens	4.201e-07	173
-job_A	5bzd-assembly2.cif.gz_D	1	13.5	237	Homo sapiens	3.221e-07	173
-job_A	8dcc-assembly1.cif.gz_H	1	12	241	Homo sapiens	7.664e-08	173
-job_A	5cp7-assembly4.cif.gz_F	1	18.8	217	Mus musculus	1.237e-07	172
-job_A	6qna-assembly3.cif.gz_C	1	16.2	240	Bos taurus	2.105e-07	172
-job_A	2q6w-assembly2.cif.gz_E	1	17.1	99	Homo sapiens	0.0005505	171
-job_A	7ke1-assembly1.cif.gz_A	1	13.9	230	Homo sapiens	1.154e-06	171
-job_A	7x2h-assembly2.cif.gz_C	1	12.9	231	Homo sapiens	1.996e-07	171
-job_A	4xnz-assembly2.cif.gz_B	1	12.7	228	Homo sapiens	1.217e-06	171
-job_A	6nb8-assembly1.cif.gz_H	1	10.7	242	Homo sapiens	4.431e-07	171
-job_A	6otc-assembly2.cif.gz_H	1	13.4	230	synthetic construct	5.78e-07	170
-job_A	4qhk-assembly3.cif.gz_O	1	13.4	231	Homo sapiens	2.746e-07	170
-job_A	7cho-assembly1.cif.gz_H	1	12.6	230	Homo sapiens	3.396e-07	170
-job_A	5ig7-assembly4.cif.gz_J	1	12.3	234	Homo sapiens	6.78e-07	170
-job_A	3g6j-assembly1.cif.gz_F	1	14.6	232	Homo sapiens	4.431e-07	170
-job_A	5esv-assembly1.cif.gz_C	1	13.2	241	Homo sapiens	3.396e-07	170
-job_A	5ihz-assembly4.cif.gz_H	1	13.1	228	Homo sapiens	8.387e-07	169
-job_A	8ecq-assembly1.cif.gz_H	1	11.3	283	Bos taurus	1.451e-07	169
-job_A	5d7k-assembly1.cif.gz_D	1	12.1	189	Homo sapiens	2.429e-06	168
-job_A	4jzn-assembly2.cif.gz_C	1	12.2	221	Homo sapiens	4.431e-07	168
-job_A	4ocy-assembly1.cif.gz_H	1	17.4	223	Mus musculus	7.54e-07	168
-job_A	7yow-assembly1.cif.gz_H	1	12	224	Homo sapiens	2.469e-07	168
-job_A	6c6y-assembly1.cif.gz_A	1	17	223	Macaca mulatta	3.582e-07	168
-job_A	3fzu-assembly2.cif.gz_C	1	12.3	226	Homo sapiens	9.837e-07	168
-job_A	4yhp-assembly1.cif.gz_A	1	13.4	231	Homo sapiens	6.096e-07	168
-job_A	6x4t-assembly1.cif.gz_D	1	12.8	233	Homo sapiens	4.673e-07	168
-job_A	7fab-assembly1.cif.gz_H	1	14.4	229	Homo sapiens	4.673e-07	167
-job_A	4ub0-assembly1.cif.gz_H	1	14.1	226	Homo sapiens	1.353e-06	167
-job_A	1y0l-assembly1.cif.gz_H	1	10.5	236	unclassified	4.431e-07	167
-job_A	6oo0-assembly1.cif.gz_H	1	10	278	Bos taurus	1.451e-07	167
-job_A	7jwq-assembly1.cif.gz_A	1	15.2	229	Homo sapiens	6.096e-07	166
-job_A	2fjg-assembly1.cif.gz_H	1	13.4	230	Homo sapiens	1.037e-06	166
-job_A	3bn9-assembly2.cif.gz_F	1	13.4	238	Homo sapiens	1.427e-06	166
-job_A	6q20-assembly1.cif.gz_H	1	11.7	238	Homo sapiens	2.746e-07	166
-job_A	6uvo-assembly1.cif.gz_H	1	12.9	240	Homo sapiens	2.896e-07	166
-job_A	3tyg-assembly1.cif.gz_H	1	12.4	241	Homo sapiens	1.996e-07	166
-job_A	6gfe-assembly1.cif.gz_K	1	12.6	230	Homo sapiens	5.197e-07	166
-job_A	7e88-assembly1.cif.gz_A	1	13.3	224	Homo sapiens	6.78e-07	165
-job_A	6xpr-assembly2.cif.gz_E	1	13	237	Homo sapiens	5.78e-07	165
-job_A	7u8j-assembly1.cif.gz_H	1	13.6	235	Homo sapiens	8.845e-07	165
-job_A	1y18-assembly1.cif.gz_H	1	11	236	unclassified	5.481e-07	165
-job_A	7s1b-assembly1.cif.gz_H	1	12.2	237	Homo sapiens	4.201e-07	164
-job_A	6p3r-assembly1.cif.gz_A	1	13.5	236	Homo sapiens	4.201e-07	164
-job_A	6t9d-assembly1.cif.gz_HHH	1	12.8	225	Homo sapiens	6.78e-07	163
-job_A	8dw2-assembly1.cif.gz_H	1	14.4	235	Homo sapiens	3.778e-07	163
-job_A	8df5-assembly1.cif.gz_M	1	12	232	Homo sapiens	3.778e-07	162
-job_A	7sl5-assembly4.cif.gz_J	1	12	248	Homo sapiens	4.359e-06	162
-job_A	7qtk-assembly1.cif.gz_B	1	13.3	240	Homo sapiens	1.094e-06	162
-job_A	2e9w-assembly1.cif.gz_A	1	15.9	226	Homo sapiens	3.054e-07	162
-job_A	6uea-assembly1.cif.gz_C	1	14.5	248	Homo sapiens	1.996e-07	162
-job_A	4h26-assembly1.cif.gz_B	1	16.3	98	Homo sapiens	0.0006123	161
-job_A	4tuj-assembly2.cif.gz_C	1	16.9	218	Mus musculus	9.328e-07	161
-job_A	7t0i-assembly4.cif.gz_F	1	14.7	224	Mus musculus	2.429e-06	161
-job_A	7jwq-assembly2.cif.gz_C	1	15.1	231	Homo sapiens	1.037e-06	161
-job_A	2vxq-assembly1.cif.gz_H	1	13.2	226	Homo sapiens	6.096e-07	161
-job_A	7o31-assembly1.cif.gz_H	1	12.3	235	Mus musculus	6.429e-07	161
-job_A	6wgb-assembly2.cif.gz_C	1	12.9	217	Homo sapiens	2.303e-06	160
-job_A	6isc-assembly1.cif.gz_A	1	14.9	241	Mus musculus	2.746e-07	160
-job_A	7u2d-assembly1.cif.gz_H	1	13.1	236	Homo sapiens	1.505e-06	160
-job_A	4nnp-assembly2.cif.gz_X	1	12.6	238	Homo sapiens	1.037e-06	160
-job_A	3qg6-assembly2.cif.gz_H	1	15.7	216	Mus musculus	2.849e-06	159
-job_A	4r7d-assembly8.cif.gz_O	1	12.2	228	Homo sapiens	1.283e-06	159
-job_A	2xkn-assembly2.cif.gz_B	1	15.6	217	Mus musculus	1.505e-06	159
-job_A	4rfe-assembly4.cif.gz_E	1	15.2	223	Macaca mulatta	1.154e-06	159
-job_A	6xpq-assembly1.cif.gz_B	1	12.7	236	Homo sapiens	9.837e-07	159
-job_A	4exp-assembly1.cif.gz_X-2	1	15.3	221	Mus musculus	7.035e-06	159
-job_A	7rqr-assembly1.cif.gz_A	1	12.7	227	Homo sapiens	7.952e-07	158
-job_A	5dd1-assembly1.cif.gz_H	1	14.1	233	Macaca mulatta	2.896e-07	158
-job_A	7n19-assembly1.cif.gz_B	1	17.3	98	Homo sapiens	0.0008884	157
-job_A	3wex-assembly4.cif.gz_H	1	17.3	98	Homo sapiens	0.0009369	157
-job_A	7n2p-assembly1.cif.gz_D	1	14.7	197	Homo sapiens	1.404e-05	157
-job_A	8eqc-assembly2.cif.gz_B	1	13.9	230	Homo sapiens	6.096e-07	157
-job_A	3qg7-assembly1.cif.gz_H	1	15.8	215	Mus musculus	2.429e-06	154
-job_A	4r7d-assembly7.cif.gz_M	1	12.9	224	Homo sapiens	2.562e-06	152
-job_A	1f3j-assembly1.cif.gz_E	1	16.1	99	Mus musculus	0.002313	151
-job_A	5vl3-assembly4.cif.gz_T	1	15.7	228	Homo sapiens	1.283e-06	151
-job_A	3s4s-assembly1.cif.gz_B	1	16.4	97	Homo sapiens	0.001594	150
-job_A	3c5z-assembly1.cif.gz_H	1	15.3	98	Mus musculus	0.001289	150
-job_A	7apz-assembly1.cif.gz_A	1	16.5	103	Gallus gallus	0.004152	149
-job_A	1dlh-assembly1.cif.gz_B	1	17.3	98	Homo sapiens	0.001512	149
-job_A	2wub-assembly1.cif.gz_R	1	14.4	221	Homo sapiens	2.849e-06	149
-job_A	4ov5-assembly5.cif.gz_N	1	16	100	Homo sapiens	0.00354	148
-job_A	6nis-assembly1.cif.gz_H	1	12.9	217	Homo sapiens	3.005e-06	148
-job_A	1jl4-assembly1.cif.gz_B	1	15.3	98	Mus musculus	0.001773	147
-job_A	2wv3-assembly1.cif.gz_A	1	12.9	224	Rattus norvegicus	2.746e-07	147
-job_A	4p4r-assembly2.cif.gz_D	1	16.3	98	Homo sapiens	0.001681	147
-job_A	6kvm-assembly1.cif.gz_A	1	16.5	103	Gallus gallus	0.004152	145
-job_A	5fgc-assembly1.cif.gz_E	1	12.6	230	Homo sapiens	3.92e-06	145
-job_A	1hdm-assembly1.cif.gz_A	1	18	105	Homo sapiens	0.002194	144
-job_A	6cqq-assembly1.cif.gz_B	1	17.1	99	Homo sapiens	0.004618	144
-job_A	7zfr-assembly1.cif.gz_B	1	17.3	98	Homo sapiens	0.002862	144
-job_A	4mdi-assembly1.cif.gz_B	1	18.1	99	Homo sapiens	0.001681	144
-job_A	5v4m-assembly4.cif.gz_L	1	18.3	98	Homo sapiens	0.001681	144
-job_A	7yxb-assembly2.cif.gz_D	1	17.3	98	Homo sapiens	0.002573	143
-job_A	5lax-assembly1.cif.gz_B	1	17.5	97	Homo sapiens	0.002862	143
-job_A	6fgb-assembly1.cif.gz_H	1	11.1	234	Homo sapiens	3.169e-06	143
-job_A	7yx9-assembly2.cif.gz_D	1	18.1	99	Homo sapiens	0.002313	142
-job_A	7t6i-assembly1.cif.gz_B	1	14.7	102	Homo sapiens	0.006353	140
-job_A	1bx2-assembly1.cif.gz_B	1	17.1	99	Homo sapiens	0.003356	140
-job_A	1iao-assembly1.cif.gz_B	1	16.3	98	Mus musculus	0.00187	140
-job_A	4p23-assembly1.cif.gz_D	1	16.1	99	Mus musculus	0.003018	140
-job_A	3c60-assembly2.cif.gz_H	1	16	100	Mus musculus	0.006024	140
-job_A	5wux-assembly1.cif.gz_A	1	14	228	Homo sapiens	5.687e-06	140
-job_A	1h15-assembly1.cif.gz_B	1	16.3	98	Homo sapiens	0.003183	139
-job_A	1ktd-assembly1.cif.gz_B	1	15.4	97	Columba livia	0.004152	139
-job_A	7jz4-assembly2.cif.gz_C	1	13.6	234	Homo sapiens	2.849e-06	139
-job_A	6cpo-assembly2.cif.gz_E	1	17	100	Homo sapiens	0.006024	138
-job_A	6bir-assembly1.cif.gz_B	1	17.3	98	Homo sapiens	0.00354	136
-job_A	2fse-assembly2.cif.gz_D	1	15.6	96	Mus musculus	0.003733	136
-job_A	6cpn-assembly1.cif.gz_B	1	18.3	98	Homo sapiens	0.003937	136
-job_A	4p57-assembly1.cif.gz_B	1	15.3	98	Homo sapiens	0.004152	136
-job_A	6kru-assembly2.cif.gz_C	1	14.6	211	Mus musculus	4.848e-06	136
-job_A	8euq-assembly2.cif.gz_G	1	16.1	99	Influenza A virus	0.009218	136
-job_A	1r5v-assembly1.cif.gz_B	1	16.4	97	Mus musculus	0.003356	135
-job_A	3rdt-assembly1.cif.gz_D	1	15.3	98	synthetic construct	0.004618	135
-job_A	2iad-assembly1.cif.gz_B	1	20	95	Mus musculus	0.001773	135
-job_A	2bc4-assembly2.cif.gz_C	1	15.8	107	Homo sapiens	0.006353	134
-job_A	2icw-assembly1.cif.gz_B	1	15.7	95	Homo sapiens	0.004618	133
-job_A	3s4s-assembly2.cif.gz_E	1	16.4	97	Homo sapiens	0.006024	133
-job_A	6biz-assembly1.cif.gz_B	1	18.1	99	Homo sapiens	0.004618	133
-job_A	8c1c-assembly1.cif.gz_X	1	15.5	218	Homo sapiens	1.737e-05	133
-job_A	4l4j-assembly1.cif.gz_B	1	15.1	204	Homo sapiens	4.523e-05	132
-job_A	3qxd-assembly2.cif.gz_D	1	15.4	97	Homo sapiens	0.00487	131
-job_A	7pdy-assembly2.cif.gz_C	1	16.1	105	Gallus gallus	0.00354	131
-job_A	7t2b-assembly2.cif.gz_G	1	16.6	96	Homo sapiens	0.004618	131
-job_A	1i3r-assembly1.cif.gz_B	1	15.3	98	Mus musculus	0.005136	131
-job_A	4gbx-assembly2.cif.gz_B	1	16	100	Homo sapiens	0.0114	130
-job_A	4p5m-assembly2.cif.gz_D	1	16.4	97	Homo sapiens	0.005416	130
-job_A	2icw-assembly2.cif.gz_E	1	15.7	95	Homo sapiens	0.0067	128
-job_A	7zak-assembly1.cif.gz_B	1	17.1	99	Homo sapiens	0.005416	127
-job_A	4c56-assembly2.cif.gz_E	1	18.4	92	Homo sapiens	0.003937	127
-job_A	4h1l-assembly2.cif.gz_E	1	17.2	93	Homo sapiens	0.005416	126
-job_A	4p5m-assembly3.cif.gz_F	1	15	93	Homo sapiens	0.004618	126
-job_A	4p5m-assembly4.cif.gz_H	1	17.5	91	Homo sapiens	0.003018	125
-job_A	6dfw-assembly2.cif.gz_D	1	19.3	93	Mus musculus	0.006024	124
-job_A	4d8p-assembly2.cif.gz_D	1	16.1	93	Triticum aestivum	0.003733	124
-job_A	6blx-assembly1.cif.gz_B	1	19.1	94	Mus musculus	0.01081	124
-job_A	1fne-assembly1.cif.gz_B	1	15.4	97	Mus musculus	0.01202	124
-job_A	3mbe-assembly2.cif.gz_F	1	15.1	99	Mus musculus	0.0184	123
-job_A	4ozh-assembly1.cif.gz_B	1	15.2	92	Homo sapiens	0.001594	123
-job_A	2p24-assembly1.cif.gz_B	1	18.5	97	Mus musculus	0.007859	123
-job_A	5v4n-assembly1.cif.gz_C	1	15.1	99	Homo sapiens	0.005136	122
-job_A	6lf9-assembly3.cif.gz_G	1	17.5	97	Sus scrofa	0.01654	122
-job_A	1muj-assembly1.cif.gz_B	1	15.3	98	Mus musculus	0.0141	121
-job_A	2z31-assembly1.cif.gz_D	1	10.4	173	Mus musculus	0.001773	121
-job_A	6mno-assembly1.cif.gz_D	1	17.7	96	Mus musculus	0.004618	121
-job_A	3lqz-assembly1.cif.gz_B	1	14.2	98	Homo sapiens	0.005136	121
-job_A	7xqs-assembly1.cif.gz_B	1	9.2	97	Felis catus	0.0184	120
-job_A	1zgl-assembly1.cif.gz_A	1	16.5	103	Homo sapiens	0.01025	120
-job_A	1es0-assembly1.cif.gz_B	1	17.3	92	Homo sapiens	0.00874	120
-job_A	1hxy-assembly1.cif.gz_B	1	19.4	77	Homo sapiens	0.01202	119
-job_A	2ian-assembly1.cif.gz_B	1	17.3	98	Homo sapiens	0.0114	119
-job_A	4fqx-assembly3.cif.gz_B	1	17.3	92	Homo sapiens	0.004618	119
-job_A	6qza-assembly1.cif.gz_BBB	1	17	94	Homo sapiens	0.006024	119
-job_A	4i0p-assembly1.cif.gz_D	1	13	100	Homo sapiens	0.01025	119
-job_A	6mng-assembly1.cif.gz_D	1	19.3	93	Mus musculus	0.005712	119
-job_A	5moj-assembly1.cif.gz_A	1	15	213	Homo sapiens	0.0001802	119
-job_A	1j8h-assembly1.cif.gz_B	1	16.4	97	Homo sapiens	0.007452	118
-job_A	5ujt-assembly2.cif.gz_E	1	13.2	98	Homo sapiens	0.0194	118
-job_A	8w84-assembly1.cif.gz_D	1	16.6	96	Homo sapiens	0.008288	118
-job_A	6blr-assembly1.cif.gz_B	1	18.5	97	Mus musculus	0.01202	118
-job_A	6bga-assembly1.cif.gz_B	1	14.8	94	Mus musculus	0.0114	118
-job_A	7jz1-assembly1.cif.gz_H	1	14.7	265	Homo sapiens	5.998e-06	118
-job_A	7nzf-assembly1.cif.gz_AAA	1	15.4	97	Homo sapiens	0.01569	117
-job_A	5v4n-assembly2.cif.gz_F	1	16.8	95	Homo sapiens	0.007452	117
-job_A	4ah2-assembly1.cif.gz_B	1	16.3	92	Homo sapiens	0.007452	117
-job_A	6xcp-assembly1.cif.gz_C	1	13.8	101	Homo sapiens	0.007859	117
-job_A	1lnu-assembly4.cif.gz_H	1	15.3	98	Mus musculus	0.01487	117
-job_A	5g64-assembly1.cif.gz_B	1	12.3	235	Homo sapiens	0.000131	117
-job_A	8fhu-assembly1.cif.gz_B	1	12.7	94	Mus musculus	0.01569	116
-job_A	3s5l-assembly1.cif.gz_A	1	15.4	97	Homo sapiens	0.009218	116
-job_A	1iea-assembly2.cif.gz_C	1	17.3	104	Mus musculus	0.01081	116
-job_A	5ujt-assembly1.cif.gz_B	1	13.4	97	Homo sapiens	0.0194	116
-job_A	6dfw-assembly1.cif.gz_B	1	18.7	96	Mus musculus	0.009218	116
-job_A	8gqw-assembly2.cif.gz_E	1	12.1	99	Sus scrofa	0.01337	115
-job_A	7z50-assembly1.cif.gz_B	1	18.5	97	Mus musculus	0.008288	115
-job_A	4p5k-assembly2.cif.gz_E	1	14.8	94	Homo sapiens	0.009218	115
-job_A	2fse-assembly2.cif.gz_C	1	20	95	Homo sapiens	0.009721	114
-job_A	4p57-assembly2.cif.gz_D	1	17.3	92	Homo sapiens	0.0067	114
-job_A	7pdy-assembly3.cif.gz_F	1	14.1	99	Marek's disease herpesvirus (strain MD11/75C/R2)	0.02969	114
-job_A	7apz-assembly1.cif.gz_B-2	1	14.2	98	Gallus gallus	0.04085	114
-job_A	4ozh-assembly1.cif.gz_A	1	17	100	Homo sapiens	0.007066	113
-job_A	3pl6-assembly1.cif.gz_B	1	15.2	92	Homo sapiens	0.01487	113
-job_A	3c5j-assembly1.cif.gz_B	1	15.1	99	Homo sapiens	0.02158	113
-job_A	4h25-assembly2.cif.gz_E	1	18.6	91	Homo sapiens	0.0067	113
-job_A	5zo2-assembly1.cif.gz_A	1	14.3	223	Mus musculus	2.39e-05	113
-job_A	7dc6-assembly2.cif.gz_D	1	13	100	Ailuropoda melanoleuca	0.01654	112
-job_A	7cjq-assembly2.cif.gz_E	1	14.4	97	Canis lupus familiaris	0.03302	112
-job_A	6mnn-assembly1.cif.gz_D	1	19.3	93	Mus musculus	0.01337	112
-job_A	1jl4-assembly1.cif.gz_A	1	16.3	104	Mus musculus	0.0184	111
-job_A	6dig-assembly1.cif.gz_B	1	17.2	93	Homo sapiens	0.009721	111
-job_A	5o4e-assembly1.cif.gz_C	1	15.4	207	Homo sapiens	0.0003598	111
-job_A	1d5x-assembly1.cif.gz_B	1	16.4	97	Homo sapiens	0.0114	111
-job_A	6ati-assembly2.cif.gz_E	1	10.7	176	Homo sapiens	0.004379	111
-job_A	3t0e-assembly1.cif.gz_B	1	17.7	96	Homo sapiens	0.02046	111
-job_A	1kt2-assembly2.cif.gz_D	1	10.4	172	unclassified	0.003733	111
-job_A	1ieb-assembly1.cif.gz_B	1	15.4	97	Mus musculus	0.03483	111
-job_A	8e4c-assembly1.cif.gz_A	1	11.5	216	Mus musculus	8.562e-05	111
-job_A	1i3r-assembly1.cif.gz_A	1	17.3	104	Mus musculus	0.01654	110
-job_A	1k2d-assembly1.cif.gz_A	1	17.4	103	Mus musculus	0.0267	110
-job_A	8euq-assembly1.cif.gz_B	1	17	100	Influenza A virus	0.01487	110
-job_A	6j2f-assembly2.cif.gz_E	1	14.7	95	Pteropus alecto	0.01654	109
-job_A	6v0y-assembly1.cif.gz_B	1	16.4	97	Homo sapiens	0.03302	109
-job_A	4fqx-assembly2.cif.gz_C	1	16.8	107	Homo sapiens	0.02815	109
-job_A	3c6l-assembly1.cif.gz_H	1	10.9	174	Mus musculus	0.00354	109
-job_A	5f1n-assembly2.cif.gz_E	1	13.8	94	Canis lupus familiaris	0.024	108
-job_A	1s9v-assembly1.cif.gz_B	1	15.2	92	Homo sapiens	0.007452	108
-job_A	6xco-assembly1.cif.gz_B	1	16.3	92	Homo sapiens	0.01487	108
-job_A	8w86-assembly1.cif.gz_D	1	15.3	91	Homo sapiens	0.01268	108
-job_A	1fyt-assembly1.cif.gz_B	1	17.5	91	Homo sapiens	0.01202	107
-job_A	4e41-assembly1.cif.gz_B	1	17.5	91	Homo sapiens	0.01569	106
-job_A	1fne-assembly1.cif.gz_A	1	17.3	104	Mus musculus	0.02531	106
-job_A	7pdy-assembly2.cif.gz_D	1	13.4	104	Marek's disease herpesvirus (strain MD11/75C/R2)	0.0114	106
-job_A	3ws3-assembly2.cif.gz_C	1	14.1	99	Mus musculus	0.07732	105
-job_A	4l8s-assembly1.cif.gz_C	1	12.1	99	Bos taurus	0.02969	105
-job_A	7rno-assembly1.cif.gz_B	1	13.1	99	Bos taurus	0.04543	104
-job_A	5ksu-assembly2.cif.gz_E	1	16.4	91	Homo sapiens	0.0141	104
-job_A	4p23-assembly1.cif.gz_C	1	15	100	Mus musculus	0.03483	104
-job_A	7sg1-assembly2.cif.gz_G	1	15.2	92	Homo sapiens	0.01654	104
-job_A	4ozi-assembly1.cif.gz_B	1	16.1	93	Homo sapiens	0.0194	104
-job_A	7t6i-assembly1.cif.gz_A	1	11.2	98	Homo sapiens	0.0267	104
-job_A	4i5b-assembly2.cif.gz_D	1	20	110	Homo sapiens	0.006353	104
-job_A	1d9k-assembly6.cif.gz_D	1	16.6	96	Mus musculus	0.0194	104
-job_A	6blq-assembly1.cif.gz_B	1	19.1	94	Mus musculus	0.02815	104
-job_A	7q15-assembly1.cif.gz_C	1	14.5	96	Homo sapiens	0.09564	104
-job_A	4iiq-assembly1.cif.gz_C	1	13.4	97	Bos taurus	0.06592	104
-job_A	7cpo-assembly1.cif.gz_B	1	11.3	97	Anolis carolinensis	0.03302	103
-job_A	1hdm-assembly1.cif.gz_B	1	11.8	101	Homo sapiens	0.05329	103
-job_A	6xc9-assembly1.cif.gz_A	1	18.2	104	Homo sapiens	0.0141	103
-job_A	6dfx-assembly1.cif.gz_B	1	16.3	92	Homo sapiens	0.01745	103
-job_A	7sht-assembly1.cif.gz_B	1	12.8	233	Homo sapiens	0.0002005	103
-job_A	8bp6-assembly1.cif.gz_A	1	12.2	98	Homo sapiens	0.06592	103
-job_A	2yez-assembly1.cif.gz_B	1	10.7	93	Gallus gallus	0.03673	102
-job_A	4aen-assembly1.cif.gz_B	1	18.6	91	Homo sapiens	0.02276	102
-job_A	7z50-assembly2.cif.gz_C	1	14.8	101	Mus musculus	0.02531	102
-job_A	2iad-assembly1.cif.gz_A	1	14.8	101	Mus musculus	0.02276	102
-job_A	6u3n-assembly1.cif.gz_A	1	20.3	103	Homo sapiens	0.01569	101
-job_A	8bp6-assembly2.cif.gz_B	1	12.5	96	Homo sapiens	0.08154	101
-job_A	5jzi-assembly1.cif.gz_B	1	11	100	Homo sapiens	0.03673	100
-job_A	7q15-assembly1.cif.gz_A	1	14.5	96	Homo sapiens	0.1388	100
-job_A	3tzv-assembly1.cif.gz_D	0.999	11.9	92	Homo sapiens	0.05329	99
-job_A	6px6-assembly1.cif.gz_A	0.999	17	100	Homo sapiens	0.02158	99
-job_A	2x1w-assembly1.cif.gz_N	0.999	11.8	227	Homo sapiens	0.0001382	99
-job_A	6v19-assembly1.cif.gz_B	0.999	17.5	97	Homo sapiens	0.05053	98
-job_A	7t2b-assembly3.cif.gz_L	0.999	17.5	91	Homo sapiens	0.02815	98
-job_A	6jo7-assembly2.cif.gz_B	0.999	14	257	Mus musculus	0.0001117	98
-job_A	7rno-assembly1.cif.gz_A	0.999	11.8	93	Homo sapiens	0.03131	98
-job_A	3he7-assembly1.cif.gz_B	0.999	12.5	96	Mus musculus	0.07732	97
-job_A	7t2a-assembly1.cif.gz_B	0.999	16.6	90	Homo sapiens	0.01268	97
-job_A	3wex-assembly1.cif.gz_A	0.999	10.3	97	Homo sapiens	0.04791	97
-job_A	6mfg-assembly1.cif.gz_F	0.999	15.3	91	Homo sapiens	0.03302	97
-job_A	1exu-assembly1.cif.gz_A	0.999	14.5	96	Homo sapiens	0.1717	97
-job_A	5ujt-assembly2.cif.gz_D	0.999	18.1	99	Homo sapiens	0.02815	96
-job_A	4x5x-assembly2.cif.gz_D	0.999	17.7	90	Homo sapiens	0.03131	96
-job_A	5oqf-assembly2.cif.gz_B	0.999	12.7	102	Mus musculus	0.03873	96
-job_A	5oqi-assembly2.cif.gz_B	0.999	12.2	98	Mus musculus	0.05927	96
-job_A	6v15-assembly1.cif.gz_B	0.998	15.6	96	Homo sapiens	0.05329	95
-job_A	6blq-assembly1.cif.gz_A	0.998	14.8	101	Mus musculus	0.05053	95
-job_A	4z7w-assembly2.cif.gz_D	0.998	14.2	91	Homo sapiens	0.0267	94
-job_A	6xc9-assembly2.cif.gz_H	0.998	14.5	96	Homo sapiens	0.0562	94
-job_A	6mkr-assembly1.cif.gz_D	0.998	8.8	236	Mus musculus	0.001972	94
-job_A	7zfr-assembly1.cif.gz_A	0.998	13	100	Homo sapiens	0.06592	93
-job_A	6mff-assembly1.cif.gz_C	0.998	14.4	90	Homo sapiens	0.01745	93
-job_A	7sih-assembly1.cif.gz_A	0.998	15.3	104	Homo sapiens	0.1183	93
-job_A	3myz-assembly1.cif.gz_A	0.997	12	100	Homo sapiens	0.06592	92
-job_A	6kvm-assembly1.cif.gz_B	0.997	12.5	96	Gallus gallus	0.06251	92
-job_A	3o6f-assembly2.cif.gz_F	0.997	18.8	90	Homo sapiens	0.04085	92
-job_A	5ujt-assembly3.cif.gz_H	0.997	13.1	91	Homo sapiens	0.05329	91
-job_A	7rdv-assembly1.cif.gz_A	0.997	16	100	Mus musculus	0.1183	91
-job_A	6dfx-assembly2.cif.gz_E	0.997	13.3	90	Homo sapiens	0.0562	91
-job_A	5wmq-assembly1.cif.gz_A	0.997	15.8	107	Homo sapiens	0.1122	91
-job_A	3ciq-assembly1.cif.gz_H	0.996	11.7	94	Homo sapiens	0.09069	90
-job_A	1zgl-assembly4.cif.gz_K	0.995	18.6	91	Homo sapiens	0.06592	88
-job_A	3ln5-assembly1.cif.gz_A	0.995	15	100	Homo sapiens	0.277	88
-job_A	7t2b-assembly3.cif.gz_K	0.994	11.7	94	Homo sapiens	0.1064	87
-job_A	4u1l-assembly1.cif.gz_A	0.994	13.5	103	Homo sapiens	0.1316	87
-job_A	7wt5-assembly2.cif.gz_E	0.993	11.3	97	Homo sapiens	0.1316	86
-job_A	3x13-assembly1.cif.gz_A	0.993	14.7	102	Homo sapiens	0.1248	86
-job_A	5dmk-assembly4.cif.gz_H	0.992	19.5	92	Mus musculus	0.1183	85
-job_A	6npr-assembly2.cif.gz_C	0.992	14.2	98	Mus musculus	0.2921	85
-job_A	6p64-assembly1.cif.gz_A	0.992	16.4	97	Homo sapiens	0.2013	85
-job_A	7stf-assembly1.cif.gz_H	0.991	13.9	229	Homo sapiens	0.002713	84
-job_A	2x1w-assembly1.cif.gz_M	0.99	12	216	Homo sapiens	0.000495	83
-job_A	2clz-assembly1.cif.gz_A	0.988	13.5	103	Mus musculus	0.2239	82
-job_A	6lbe-assembly2.cif.gz_C	0.986	25	88	Ctenopharyngodon idella	0.06592	81
-job_A	1hcf-assembly1.cif.gz_Y	0.984	10.6	103	Homo sapiens	0.02046	80
-job_A	5d2l-assembly2.cif.gz_H	0.981	8	100	Homo sapiens	0.1183	79
-job_A	6j2a-assembly1.cif.gz_A	0.981	7.2	193	Homo sapiens	0.1009	79
-job_A	8gqw-assembly1.cif.gz_A	0.978	16.1	99	Sus scrofa	0.2491	78
-job_A	7sif-assembly1.cif.gz_A	0.978	15.6	102	Homo sapiens	0.2123	78
-job_A	6e1i-assembly1.cif.gz_A	0.975	12.2	98	Homo sapiens	0.3614	77
-job_A	3tbs-assembly1.cif.gz_A	0.971	6.9	286	Mus musculus	0.02158	76
-job_A	5weu-assembly1.cif.gz_A	0.971	12.3	97	Mus musculus	0.1388	76
-job_A	6m2k-assembly1.cif.gz_A	0.971	8.9	290	Oryctolagus cuniculus	0.02531	76
-job_A	6pyw-assembly1.cif.gz_A	0.971	15.5	103	Homo sapiens	0.2627	76
-job_A	5h94-assembly2.cif.gz_D	0.967	10.4	288	Sus scrofa	0.03302	75
-job_A	3sko-assembly1.cif.gz_A	0.956	14.8	101	Homo sapiens	0.3811	73
-job_A	7qpd-assembly1.cif.gz_M	0.956	8	286	Homo sapiens	0.024	73
-job_A	6mt6-assembly1.cif.gz_A	0.956	15.5	103	Homo sapiens	0.3811	73
-job_A	4u1m-assembly1.cif.gz_A	0.956	14.5	103	Homo sapiens	0.3426	73
-job_A	6mp0-assembly1.cif.gz_A	0.956	14.4	104	Mus musculus	0.277	73
-job_A	7tlt-assembly2.cif.gz_C	0.941	8.3	289	Homo sapiens	0.05329	71
-job_A	7ssh-assembly9.cif.gz_Q	0.941	7.6	288	Human papillomavirus 16	0.02276	71
-job_A	3rgv-assembly3.cif.gz_C	0.933	7.6	286	Mus musculus	0.05329	70
-job_A	3fom-assembly1.cif.gz_A	0.923	9.7	287	Mus musculus	0.03673	69
-job_A	2j8u-assembly2.cif.gz_H	0.923	8.6	290	Homo sapiens	0.04543	69
-job_A	1r3h-assembly3.cif.gz_E	0.912	9.6	165	Mus musculus	0.1909	68
-job_A	2zsv-assembly1.cif.gz_A	0.912	8.4	285	Mus musculus	0.03673	68
-job_A	2uwe-assembly2.cif.gz_H	0.912	8.2	290	Homo sapiens	0.04791	68
-job_A	6puj-assembly2.cif.gz_C	0.9	7.3	286	Homo sapiens	0.02046	67
-job_A	5d7j-assembly1.cif.gz_E	0.887	5.9	285	Homo sapiens	0.02158	66
-job_A	2jcc-assembly2.cif.gz_H	0.887	7.9	290	Homo sapiens	0.06251	66
-job_A	1efx-assembly1.cif.gz_A	0.887	9.4	297	Homo sapiens	0.06251	66
-job_A	7zt7-assembly1.cif.gz_A	0.872	7.3	286	Homo sapiens	0.03131	65
-job_A	7n5p-assembly1.cif.gz_A	0.872	9.5	282	Mus musculus	0.02531	65
-job_A	3tie-assembly2.cif.gz_D	0.872	7.7	285	Mus musculus	0.04308	65
-job_A	6ghn-assembly2.cif.gz_C	0.855	7.5	291	Homo sapiens	0.1183	64
-job_A	6j1w-assembly1.cif.gz_A	0.855	7.8	292	Homo sapiens	0.08599	64
-job_A	6d7g-assembly1.cif.gz_A-2	0.855	8.6	323	Homo sapiens	0.03873	64
-job_A	7zt5-assembly1.cif.gz_A	0.837	6.8	291	Homo sapiens	0.03483	63
-job_A	6pum-assembly2.cif.gz_C	0.837	7.7	284	Homo sapiens	0.0114	63
-job_A	6q3s-assembly1.cif.gz_A	0.837	7.9	291	Homo sapiens	0.08154	63
-job_A	6kwn-assembly1.cif.gz_A	0.837	8	285	Sus scrofa	0.08599	63
-job_A	3ws6-assembly1.cif.gz_A	0.817	8.8	282	Mus musculus	0.08599	62
-job_A	4nqv-assembly3.cif.gz_E	0.817	8.3	287	Homo sapiens	0.1064	62
-job_A	6gb7-assembly4.cif.gz_G	0.772	6.9	287	Mus musculus	0.07331	60
-job_A	7n1a-assembly2.cif.gz_D	0.772	8.3	289	Homo sapiens	0.1543	60
-job_A	7na5-assembly1.cif.gz_A	0.772	7.2	291	Mus musculus	0.07331	60
-job_A	1frt-assembly1.cif.gz_A	0.747	8.2	290	Rattus norvegicus	0.1388	59
-job_A	3ws6-assembly2.cif.gz_B	0.72	8.1	283	Mus musculus	0.2123	58
-job_A	6rpb-assembly2.cif.gz_F	0.72	8.7	286	Homo sapiens	0.1543	58
-job_A	6c98-assembly2.cif.gz_C	0.692	7.2	275	Homo sapiens	0.1388	57
-job_A	1ddh-assembly1.cif.gz_A	0.692	6.6	287	Mus musculus	0.1388	57
-job_A	4hv8-assembly2.cif.gz_C	0.692	9.1	305	Mus musculus	0.08154	57
-job_A	3ch1-assembly3.cif.gz_G	0.663	6.6	286	Mus musculus	0.06952	56
-job_A	6gb6-assembly1.cif.gz_A	0.663	6.5	291	Mus musculus	0.08599	56
-job_A	6ilm-assembly1.cif.gz_E	0.632	14.5	96	Homo sapiens	0.8461	55
-job_A	7zt9-assembly1.cif.gz_A	0.632	6.7	282	Homo sapiens	0.08154	55
-job_A	3ch1-assembly1.cif.gz_D	0.632	6.9	287	Mus musculus	0.08154	55
-job_A	5e8o-assembly2.cif.gz_D	0.632	8.4	297	Mus musculus	0.07732	55
-job_A	2cii-assembly1.cif.gz_A	0.632	7.9	289	Mus musculus	0.1463	55
-job_A	5u1r-assembly1.cif.gz_C	0.601	7.3	284	Homo sapiens	0.04543	54
-job_A	6gb7-assembly1.cif.gz_A	0.601	7	285	Mus musculus	0.09069	54
-job_A	6gb7-assembly2.cif.gz_C	0.569	6.9	288	Mus musculus	0.09564	53
-job_A	3ch1-assembly2.cif.gz_A	0.569	8.7	285	Mus musculus	0.1183	53
-job_A	6pud-assembly1.cif.gz_A	0.537	8	285	Homo sapiens	0.1122	52
-job_A	3ch1-assembly4.cif.gz_J	0.537	6.9	286	Mus musculus	0.1316	52
-job_A	3arg-assembly1.cif.gz_A	0.537	8.6	288	Mus musculus	0.07331	52
-job_A	5u16-assembly1.cif.gz_A	0.505	6.9	287	Homo sapiens	0.2362	51
-job_A	5trz-assembly1.cif.gz_C	0.473	7.1	295	Mus musculus	0.277	50
-job_A	6w9v-assembly1.cif.gz_A	0.442	8	285	Homo sapiens	0.1628	49
-job_A	3qul-assembly3.cif.gz_G	0.442	7.1	293	Mus musculus	0.2239	49
-job_A	6h6d-assembly2.cif.gz_D	0.442	6.9	288	Mus musculus	0.1628	49
-job_A	7umg-assembly1.cif.gz_A	0.411	6.8	279	Homo sapiens	0.277	48
-job_A	5e8p-assembly1.cif.gz_A	0.411	7.9	290	Mus musculus	0.615	48
-job_A	1yn6-assembly1.cif.gz_A	0.353	6.4	293	Mus musculus	0.3081	46
-job_A	5vge-assembly1.cif.gz_A	0.301	8.1	296	Homo sapiens	0.6486	44
-job_A	3roo-assembly2.cif.gz_C	0.214	7.5	290	Mus musculus	0.5831	40
-job_A	4iho-assembly2.cif.gz_D	0.196	7.6	288	Mus musculus	0.7213	39
-job_A	3tbt-assembly4.cif.gz_J	0.179	7.2	289	Mus musculus	0.615	38
+job_A	3oai-assembly2.cif.gz_B	1	15.1	119	Escherichia coli	3.524e-06	246
+job_A	3o3u-assembly1.cif.gz_N	1	16.8	238	Escherichia coli	1.923e-08	229
+job_A	3tyf-assembly2.cif.gz_D	1	13.9	258	Escherichia coli	1.112e-07	189
+job_A	8kgz-assembly1.cif.gz_B	1	14.5	247	Escherichia coli K-12	3.396e-07	177
+job_A	3tyf-assembly1.cif.gz_A	1	11.3	194	Escherichia coli	7.952e-07	170
+job_A	3tyf-assembly1.cif.gz_B	1	13.6	257	Escherichia coli	5.78e-07	169
+job_A	7t3m-assembly1.cif.gz_J	1	21.4	121	Escherichia coli	0.0002351	166
+job_A	3tyf-assembly2.cif.gz_C	1	13.4	194	Escherichia coli	1.674e-06	165
+job_A	4h1l-assembly2.cif.gz_G	1	16.1	124	Escherichia coli	0.0007182	149
+job_A	4edq-assembly2.cif.gz_B	1	23.8	113	Escherichia coli K-12	0.0002758	148
+job_A	7dm0-assembly1.cif.gz_B	1	13.8	216	Staphylococcus aureus	6.921e-05	136
+job_A	8jd5-assembly1.cif.gz_H	1	12.6	252	Escherichia coli	6.325e-06	134
+job_A	7y9u-assembly1.cif.gz_C	1	17.6	119	Escherichia coli	0.001434	133
+job_A	8cni-assembly1.cif.gz_C	1	13.2	128	Escherichia coli	0.002573	132
+job_A	6ysq-assembly2.cif.gz_H	1	12.4	129	Escherichia coli	0.001099	131
+job_A	4h1l-assembly2.cif.gz_H	1	13.7	124	Escherichia coli	0.006024	116
+job_A	8iw7-assembly1.cif.gz_S	1	12.3	260	Escherichia coli BL21(DE3)	4.77e-05	116
+job_A	7t3m-assembly1.cif.gz_D	1	17.7	124	Escherichia coli	0.006024	111
+job_A	6qx4-assembly1.cif.gz_A	1	15.3	241	Bacillus anthracis	1.481e-05	107
+job_A	5ag9-assembly2.cif.gz_B	1	9.5	209	Porphyromonas gingivalis W83	0.0001242	105
+job_A	3uc2-assembly4.cif.gz_D	1	7.6	105	Pseudomonas aeruginosa PAO1	0.003183	101
+job_A	4uj7-assembly1.cif.gz_A	1	10.5	238	Geobacillus stearothermophilus	5.031e-05	101
+job_A	5ftx-assembly1.cif.gz_A	1	9.8	233	Geobacillus stearothermophilus	4.77e-05	101
+job_A	6qd6-assembly7.cif.gz_G	0.998	14.6	116	Helicobacter pylori	0.02969	95
+job_A	7q1u-assembly1.cif.gz_B	0.998	14.5	110	Escherichia coli K-12	0.07331	94
+job_A	3uc2-assembly3.cif.gz_C	0.998	7.8	115	Pseudomonas aeruginosa PAO1	0.005416	93
+job_A	6qd6-assembly9.cif.gz_I	0.998	15.7	114	Helicobacter pylori	0.024	93
+job_A	3pdd-assembly1.cif.gz_A	0.997	12.6	237	Acetivibrio thermocellus ATCC 27405	0.0003067	92
+job_A	7c7u-assembly2.cif.gz_B	0.997	11.4	228	Staphylococcus aureus	0.0007574	92
+job_A	7q6z-assembly1.cif.gz_B	0.997	14.5	110	Escherichia coli K-12	0.06952	91
+job_A	5wtb-assembly2.cif.gz_A	0.996	8.8	304	Staphylococcus aureus subsp. aureus Mu50	0.0003411	89
+job_A	7c7u-assembly1.cif.gz_A	0.996	11.7	230	Staphylococcus aureus	0.001099	89
+job_A	8cxj-assembly4.cif.gz_H	0.995	15.9	119	Streptococcus pyogenes	0.02531	88
+job_A	6qd6-assembly2.cif.gz_B	0.995	15.7	114	Helicobacter pylori	0.1064	88
+job_A	5wtb-assembly4.cif.gz_C	0.991	8.4	318	Staphylococcus aureus subsp. aureus Mu50	0.0003411	84
+job_A	6qd6-assembly6.cif.gz_F	0.99	15.9	113	Helicobacter pylori	0.06251	83
+job_A	6hhu-assembly1.cif.gz_A	0.99	12.2	245	Bacillus anthracis	0.000445	83
+job_A	2wza-assembly1.cif.gz_A	0.988	10.5	331	Streptococcus gordonii	0.0001901	82
+job_A	6dlh-assembly1.cif.gz_A	0.988	13.1	235	Mariniflexile fucanivorans	0.0005806	82
+job_A	6qd6-assembly5.cif.gz_E	0.986	15	113	Helicobacter pylori	0.09069	81
+job_A	7qha-assembly1.cif.gz_C	0.984	17.1	111	Helicobacter pylori	0.06251	80
+job_A	6qd6-assembly3.cif.gz_C	0.984	15.6	115	Helicobacter pylori	0.1122	80
+job_A	6qd6-assembly1.cif.gz_A	0.984	15.5	116	Helicobacter pylori	0.1122	80
+job_A	4uj6-assembly1.cif.gz_A	0.978	11.7	230	Geobacillus stearothermophilus	0.001681	78
+job_A	6v3p-assembly2.cif.gz_C	0.975	12.9	116	Streptococcus agalactiae	0.1183	77
+job_A	6dms-assembly1.cif.gz_A	0.975	11.4	236	Mariniflexile fucanivorans	0.0005806	77
+job_A	6d7j-assembly3.cif.gz_D	0.971	12.5	240	Parabacteroides merdae CL03T12C32	0.007452	76
+job_A	6dxu-assembly1.cif.gz_C	0.971	11.8	237	Parabacteroides merdae ATCC 43184	0.007859	76
+job_A	6d7j-assembly1.cif.gz_A	0.967	12.5	240	Parabacteroides merdae CL03T12C32	0.007452	75
+job_A	2yn3-assembly1.cif.gz_A	0.961	10.6	225	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.008288	74
+job_A	6d7j-assembly1.cif.gz_C	0.956	12.5	240	Parabacteroides merdae CL03T12C32	0.01268	73
+job_A	6qd6-assembly10.cif.gz_J	0.949	15.6	115	Helicobacter pylori	0.1388	72
+job_A	6qd6-assembly4.cif.gz_D	0.949	16.2	111	Helicobacter pylori	0.3081	72
+job_A	6dxu-assembly1.cif.gz_A	0.949	12.5	240	Parabacteroides merdae ATCC 43184	0.0114	72
+job_A	6xvi-assembly2.cif.gz_B	0.941	14	114	Helicobacter pylori G27	0.2123	71
+job_A	5z0u-assembly1.cif.gz_A	0.941	10.5	123	Thermoactinomyces vulgaris	0.08154	71
+job_A	3pdg-assembly1.cif.gz_A	0.933	13	115	Acetivibrio thermocellus ATCC 27405	0.1543	70
+job_A	2nnc-assembly1.cif.gz_B	0.933	9.9	101	Chlorobium limicola	0.4714	70
+job_A	1cvr-assembly1.cif.gz_A	0.933	12.6	111	Porphyromonas gingivalis	0.1388	70
+job_A	7quz-assembly2.cif.gz_DDD	0.923	14.5	220	Paenibacillus illinoisensis	0.004618	69
+job_A	6xux-assembly1.cif.gz_A	0.923	15.7	114	Escherichia coli K-12	0.3081	69
+job_A	6xvi-assembly1.cif.gz_A	0.912	14.7	115	Helicobacter pylori G27	0.2491	68
+job_A	4u59-assembly1.cif.gz_A	0.912	9	255	Salmonella enterica subsp. enterica serovar Typhimurium	0.003183	68
+job_A	4u48-assembly1.cif.gz_A	0.912	9.4	254	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.00354	68
+job_A	5a42-assembly1.cif.gz_A	0.912	9.4	254	Escherichia coli K-12	0.002313	68
+job_A	5vg1-assembly2.cif.gz_B	0.9	9.9	111	Jonesia denitrificans DSM 20603	0.181	67
+job_A	6xvi-assembly3.cif.gz_C	0.9	16.6	114	Helicobacter pylori G27	0.2123	67
+job_A	3qzl-assembly1.cif.gz_A	0.887	9.8	122	Staphylococcus aureus subsp. aureus N315	0.08154	66
+job_A	4b60-assembly1.cif.gz_A	0.887	8.9	325	Staphylococcus aureus subsp. aureus NCTC 8325	0.00874	66
+job_A	2yhg-assembly1.cif.gz_A	0.887	14.1	120	Saccharophagus degradans 2-40	0.1388	66
+job_A	7biz-assembly1.cif.gz_A	0.887	10.6	243	Bacteroides thetaiotaomicron	0.008288	66
+job_A	2d0f-assembly1.cif.gz_A	0.887	10.9	91	Thermoactinomyces vulgaris	0.1248	66
+job_A	4u4j-assembly1.cif.gz_A	0.887	9.6	249	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.009218	66
+job_A	3qzo-assembly4.cif.gz_D	0.872	9.7	123	Staphylococcus aureus subsp. aureus N315	0.09564	65
+job_A	6xvi-assembly4.cif.gz_D	0.872	15.7	114	Helicobacter pylori G27	0.2239	65
+job_A	5z0t-assembly1.cif.gz_A	0.872	11.5	104	Thermoactinomyces vulgaris	0.09564	65
+job_A	4uic-assembly1.cif.gz_A	0.872	11.2	232	Geobacillus stearothermophilus	0.006024	65
+job_A	4ief-assembly4.cif.gz_H	0.837	12.1	115	Porphyromonas gingivalis W83	0.2239	63
+job_A	6e3f-assembly1.cif.gz_A	0.837	7.1	337	Streptococcus intermedius	0.007066	63
+job_A	4n0r-assembly1.cif.gz_B	0.837	14	121	Phocaeicola vulgatus ATCC 8482	0.05927	63
+job_A	2yn3-assembly1.cif.gz_C	0.817	10.2	234	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.0267	62
+job_A	2nnc-assembly1.cif.gz_A	0.772	9.9	101	Chlorobium limicola	0.5243	60
+job_A	8cka-assembly1.cif.gz_A	0.772	9.5	262	Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539	0.03483	60
+job_A	4zfq-assembly1.cif.gz_A	0.747	10.7	233	Mycobacterium tuberculosis CDC1551	0.03302	59
+job_A	5t99-assembly1.cif.gz_A	0.747	6.2	240	Bacteroides uniformis	0.1122	59
+job_A	7bk7-assembly2.cif.gz_BBB	0.72	10	120	Pseudomonas fluorescens SBW25	0.08599	58
+job_A	1izk-assembly1.cif.gz_A	0.72	11.9	109	Thermoactinomyces vulgaris	0.1543	58
+job_A	6d1p-assembly1.cif.gz_A	0.72	9.5	242	Bacteroides uniformis str. 3978 T3 ii	0.04543	58
+job_A	2c9r-assembly1.cif.gz_A	0.692	7.6	104	Pseudomonas syringae pv. tomato	0.1717	57
+job_A	2mw1-assembly1.cif.gz_A	0.692	8.8	125	Bacteroides thetaiotaomicron VPI-5482	0.2491	57
+job_A	2yn5-assembly1.cif.gz_B	0.692	10.5	238	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.03302	57
+job_A	4ogz-assembly2.cif.gz_B	0.692	10.2	127	Bacteroides fragilis NCTC 9343	0.3081	57
+job_A	6byi-assembly1.cif.gz_B	0.692	9.6	125	Xanthomonas citri pv. citri str. 306	0.8923	57
+job_A	6efa-assembly1.cif.gz_A	0.663	11.3	141	Streptococcus gordonii	0.2123	56
+job_A	5uwv-assembly5.cif.gz_C	0.663	8.9	235	Mycobacteroides abscessus ATCC 19977	0.03302	56
+job_A	4z7a-assembly1.cif.gz_A	0.663	10.7	232	Mycobacterium tuberculosis H37Ra	0.05053	56
+job_A	6vs7-assembly1.cif.gz_A	0.663	8.3	335	Streptococcus sanguinis SK1 = NCTC 7863	0.024	56
+job_A	4r5o-assembly2.cif.gz_B	0.663	10.8	239	Bacteroides thetaiotaomicron VPI-5482	0.07331	56
+job_A	1cwv-assembly1.cif.gz_A	0.663	11.8	228	Yersinia pseudotuberculosis	0.181	56
+job_A	1izj-assembly1.cif.gz_A	0.663	9.8	91	Thermoactinomyces vulgaris	0.3811	56
+job_A	1uh3-assembly1.cif.gz_A	0.663	11.3	106	Thermoactinomyces vulgaris	0.3081	56
+job_A	1uh4-assembly1.cif.gz_A	0.663	10.9	91	Thermoactinomyces vulgaris	0.3811	56
+job_A	4az8-assembly1.cif.gz_A	0.632	7.5	239	Yersinia pestis	0.03873	55
+job_A	3bcf-assembly1.cif.gz_A	0.632	9	111	Halothermothrix orenii H 168	0.2239	55
+job_A	8bz8-assembly1.cif.gz_B	0.632	6	299	Listeria monocytogenes	0.024	55
+job_A	4guc-assembly2.cif.gz_B	0.601	12	124	Bacillus anthracis	0.06592	54
+job_A	1tza-assembly1.cif.gz_A	0.601	12.5	127	Shewanella oneidensis MR-1	0.1248	54
+job_A	6eff-assembly2.cif.gz_B	0.601	11.6	137	Streptococcus mitis	0.277	54
+job_A	4m00-assembly1.cif.gz_A	0.601	9.1	230	Staphylococcus aureus subsp. aureus NCTC 8325	0.1009	54
+job_A	6oe6-assembly2.cif.gz_B	0.569	11.9	117	Leptospira interrogans serovar Copenhageni str. Fiocruz L1-130	0.3081	53
+job_A	7dre-assembly1.cif.gz_B	0.569	7.2	137	[Eubacterium] cellulosolvens 6	0.06592	53
+job_A	2ca4-assembly1.cif.gz_A	0.569	8.6	127	Ancylobacter novellus	0.7213	53
+job_A	3zmr-assembly2.cif.gz_B	0.569	12	116	Bacteroides ovatus	0.3614	53
+job_A	3qe5-assembly2.cif.gz_B	0.569	9.7	340	Streptococcus mutans	0.02969	53
+job_A	2ber-assembly1.cif.gz_A	0.569	8.8	271	Micromonospora viridifaciens	0.03873	53
+job_A	3qzm-assembly2.cif.gz_B	0.537	7.6	143	Staphylococcus aureus subsp. aureus N315	0.181	52
+job_A	8jnx-assembly1.cif.gz_A	0.537	11	127	Alkalihalophilus pseudofirmus OF4	0.3249	52
+job_A	3pe9-assembly2.cif.gz_B	0.505	12.1	115	Acetivibrio thermocellus	0.277	51
+job_A	3pe9-assembly3.cif.gz_C	0.505	11	118	Acetivibrio thermocellus	0.3249	51
+job_A	5h3v-assembly2.cif.gz_B	0.505	7.8	102	Helicobacter pylori	0.2123	51
+job_A	6lem-assembly1.cif.gz_A-2	0.505	8.8	236	Escherichia coli	0.03873	51
+job_A	7vt9-assembly1.cif.gz_B	0.505	9.6	104	Escherichia coli K-12	0.1909	51
+job_A	6oe6-assembly1.cif.gz_A	0.473	14.8	121	Leptospira interrogans serovar Copenhageni str. Fiocruz L1-130	0.2921	50
+job_A	6efi-assembly1.cif.gz_A	0.473	12.5	136	Streptococcus sanguinis SK678	0.615	50
+job_A	7pr6-assembly1.cif.gz_BBB	0.473	9.1	230	Escherichia coli K-12	0.09564	50
+job_A	1w8n-assembly1.cif.gz_A	0.473	10	268	Micromonospora viridifaciens	0.06952	50
+job_A	6efb-assembly1.cif.gz_A	0.442	9.3	150	Streptococcus gordonii	0.3426	49
+job_A	6eff-assembly1.cif.gz_A	0.442	11.1	135	Streptococcus mitis	0.5243	49
+job_A	2xts-assembly1.cif.gz_C	0.442	7.2	96	Paracoccus pantotrophus	1.44	49
+job_A	4nzj-assembly1.cif.gz_A	0.442	7	127	Bacteroides fragilis NCTC 9343	0.8461	49
+job_A	1lyq-assembly1.cif.gz_A	0.411	11	127	Escherichia coli	0.4019	48
+job_A	3k4d-assembly1.cif.gz_A	0.411	8.5	247	Escherichia coli K-12	0.09069	48
+job_A	8bz7-assembly3.cif.gz_F-2	0.411	5.5	308	Listeria monocytogenes	0.09564	48
+job_A	8bz5-assembly2.cif.gz_B-3	0.411	6.6	300	Listeria monocytogenes	0.05927	48
+job_A	4f8n-assembly1.cif.gz_A	0.382	7.8	140	Yersinia pestis	0.2362	47
+job_A	4m02-assembly1.cif.gz_A	0.382	8.6	116	Staphylococcus aureus subsp. aureus NCTC 8325	1.689	47
+job_A	1h3g-assembly2.cif.gz_B	0.382	6.1	114	Flavobacterium sp. 92	1.295	47
+job_A	7pr6-assembly1.cif.gz_AAA-2	0.382	8	247	Escherichia coli K-12	0.1717	47
+job_A	8bz7-assembly2.cif.gz_C-2	0.382	6.5	307	Listeria monocytogenes	0.06952	47
+job_A	5z1b-assembly1.cif.gz_D	0.382	7.9	278	Bifidobacterium dentium ATCC 27679	0.3426	47
+job_A	5uj6-assembly1.cif.gz_A	0.382	11.6	249	Bacteroides uniformis str. 3978 T3 ii	0.2013	47
+job_A	1vrs-assembly3.cif.gz_C	0.353	9.1	109	Escherichia coli str. K-12 substr. W3110	0.8461	46
+job_A	7cg1-assembly1.cif.gz_A	0.353	7.1	112	Pseudobacteroides cellulosolvens ATCC 35603 = DSM 2933	0.4019	46
+job_A	5wa0-assembly2.cif.gz_D	0.353	7.7	116	Sinorhizobium meliloti 1021	1.601	46
+job_A	3fn9-assembly2.cif.gz_C	0.353	11.3	246	Bacteroides fragilis NCTC 9343	0.4972	46
+job_A	5ln4-assembly3.cif.gz_C	0.326	8.1	135	Yersinia pestis	0.2491	45
+job_A	6tct-assembly2.cif.gz_C	0.301	10.5	114	Vibrio cholerae O1 biovar El Tor str. N16961	1.295	44
+job_A	2lhs-assembly1.cif.gz_A	0.301	9.7	123	Serratia marcescens	1.047	44
+job_A	5ftz-assembly1.cif.gz_A-2	0.301	11	127	Streptomyces lividans 1326	0.3249	44
+job_A	6tn6-assembly1.cif.gz_A	0.301	13.4	119	Thermotoga petrophila RKU-1	0.7607	44
+job_A	3edf-assembly1.cif.gz_B	0.301	6.4	109	Flavobacterium sp. 92	1.601	44
+job_A	8bz6-assembly1.cif.gz_B	0.301	6.2	302	Listeria monocytogenes	0.1183	44
+job_A	2cov-assembly1.cif.gz_I	0.277	12.5	96	Alcaligenes sp. XY-234	2.874	43
+job_A	4lba-assembly1.cif.gz_A	0.277	13.3	120	Bacteroides eggerthii DSM 20697	1.047	43
+job_A	5mkd-assembly4.cif.gz_D	0.277	7.5	119	Bacillus subtilis	1.295	43
+job_A	4uj8-assembly2.cif.gz_B	0.277	11.3	115	Geobacillus stearothermophilus	0.3081	43
+job_A	6nzg-assembly1.cif.gz_B	0.277	11.2	250	Bacteroides uniformis	0.3426	43
+job_A	4ymp-assembly1.cif.gz_A	0.254	7.2	110	Bacillus anthracis	1.228	42
+job_A	1vfm-assembly2.cif.gz_B	0.254	6.6	120	Thermoactinomyces vulgaris	2.584	42
+job_A	8bz8-assembly3.cif.gz_F	0.254	6.8	308	Listeria monocytogenes	0.1909	42
+job_A	7cg8-assembly1.cif.gz_C	0.233	7.8	102	Pseudobacteroides cellulosolvens ATCC 35603 = DSM 2933	0.5529	41
+job_A	1a4c-assembly1.cif.gz_A	0.233	12.9	147	Achromobacter denitrificans	0.941	41
+job_A	6oeg-assembly1.cif.gz_N	0.233	9.6	114	Helicobacter pylori	0.8023	41
+job_A	2z4t-assembly1.cif.gz_A	0.233	10.4	115	Photobacterium sp. JT-ISH-224	0.3811	41
+job_A	8bz4-assembly1.cif.gz_B	0.233	6.3	284	Listeria monocytogenes	0.2491	41
+job_A	3ede-assembly1.cif.gz_B	0.233	6.4	109	Flavobacterium sp. 92	2.324	41
+job_A	5b68-assembly1.cif.gz_A	0.233	13	115	Corynebacterium glutamicum	0.941	41
+job_A	4myp-assembly1.cif.gz_B	0.214	7.5	93	Listeria monocytogenes	1.365	40
+job_A	5vmm-assembly1.cif.gz_H	0.214	10.1	108	Staphylococcus aureus	1.601	40
+job_A	5l2v-assembly2.cif.gz_B	0.214	15.1	112	Listeria monocytogenes 10403S	0.5529	40
+job_A	5k3x-assembly1.cif.gz_A	0.214	7.7	116	Sinorhizobium meliloti 1021	2.584	40
+job_A	4h8q-assembly1.cif.gz_A	0.196	7.6	92	Bacillus anthracis	2.324	39
+job_A	2yn3-assembly3.cif.gz_D	0.196	7.2	222	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.8923	39
+job_A	5fr0-assembly1.cif.gz_A	0.196	9	121	Clostridium perfringens	1.228	39
+job_A	1ea9-assembly2.cif.gz_D-2	0.196	10.9	91	Bacillus sp. (in: firmicutes)	2.324	39
+job_A	6d8g-assembly1.cif.gz_A	0.196	11.5	242	Bacteroides uniformis str. 3978 T3 ii	0.5529	39
+job_A	5d1z-assembly1.cif.gz_J	0.179	10.1	99	Staphylococcus aureus subsp. aureus MSSA476	2.324	38
+job_A	7wwn-assembly1.cif.gz_A-2	0.179	9	165	Thermus thermophilus HB8	2.203	38
+job_A	7mue-assembly1.cif.gz_XH	0.179	10.6	113	Legionella pneumophila	1.518	38
+job_A	3v77-assembly1.cif.gz_A	0.179	10.5	104	Oleispira antarctica	1.689	38
+job_A	5fqe-assembly2.cif.gz_B	0.179	9	121	Clostridium perfringens	1.295	38
+job_A	6d8g-assembly1.cif.gz_B	0.179	10.8	248	Bacteroides uniformis str. 3978 T3 ii	0.447	38
+job_A	6d50-assembly1.cif.gz_B	0.179	10.6	244	Bacteroides uniformis str. 3978 T3 ii	0.5529	38
+job_A	6byg-assembly1.cif.gz_A	0.179	7.5	280	Xanthomonas citri pv. citri str. 306	0.7213	38
+job_A	3s48-assembly2.cif.gz_B	0.164	10.4	96	Staphylococcus aureus subsp. aureus MSSA476	2.203	37
+job_A	1eut-assembly1.cif.gz_A	0.164	8.8	271	Micromonospora viridifaciens	0.6486	37
+job_A	6byg-assembly1.cif.gz_B	0.164	7.5	277	Xanthomonas citri pv. citri str. 306	1.601	37
+job_A	4g5a-assembly1.cif.gz_B	0.15	8.5	94	Bacteroides thetaiotaomicron VPI-5482	2.324	36
+job_A	6p1g-assembly2.cif.gz_B	0.15	9	122	Methylosinus trichosporium OB3b	2.584	36
+job_A	3nji-assembly1.cif.gz_A	0.15	11.4	114	Shewanella oneidensis	1.295	36
+job_A	2lr4-assembly1.cif.gz_A	0.15	8.9	89	Bacillus subtilis	4.398	36
+job_A	1x9l-assembly1.cif.gz_A	0.15	9.3	128	Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539	0.9924	36
+job_A	1amx-assembly1.cif.gz_A	0.15	7.4	148	Staphylococcus aureus	0.7213	36
+job_A	4v4c-assembly3.cif.gz_F	0.15	8.7	114	Pelobacter acidigallici	2.45	36
+job_A	3b9e-assembly1.cif.gz_A	0.15	4.5	88	Vibrio harveyi	3.371	36
+job_A	1wzl-assembly1.cif.gz_A	0.15	8.8	102	Thermoactinomyces vulgaris	3.197	36
+job_A	3bga-assembly1.cif.gz_B	0.15	7.2	233	Bacteroides thetaiotaomicron VPI-5482	1.601	36
+job_A	2oxg-assembly3.cif.gz_C	0.138	6.8	116	Paracoccus denitrificans	5.158	35
+job_A	4nla-assembly1.cif.gz_A	0.138	3.7	79	Listeria monocytogenes	2.203	35
+job_A	5mkd-assembly3.cif.gz_C	0.138	8.1	123	Bacillus subtilis	3.371	35
+job_A	6t5z-assembly3.cif.gz_C	0.138	5.3	131	Photorhabdus laumondii subsp. laumondii TTO1	1.295	35
+job_A	5opf-assembly1.cif.gz_A	0.138	10.8	120	Micromonospora aurantiaca ATCC 27029	0.7607	35
+job_A	4lk4-assembly1.cif.gz_A	0.138	8.1	123	Vibrio cholerae 569B	1.689	35
+job_A	2bpb-assembly1.cif.gz_A	0.138	8.2	254	Ancylobacter novellus	0.9924	35
+job_A	6bye-assembly1.cif.gz_B	0.138	9.3	277	Xanthomonas citri pv. citri str. 306	1.781	35
+job_A	1jzd-assembly1.cif.gz_C	0.126	11.8	118	Escherichia coli	0.8923	34
+job_A	2l3b-assembly1.cif.gz_A	0.126	12	125	Bacteroides thetaiotaomicron	0.8461	34
+job_A	7kv5-assembly1.cif.gz_AAA	0.126	6	99	Bacteroides fluxus YIT 12057	2.089	34
+job_A	2ca3-assembly1.cif.gz_A	0.126	8.9	247	Ancylobacter novellus	0.9924	34
+job_A	8dnc-assembly1.cif.gz_C	0.126	10.7	121	Aquifex aeolicus VF5	4.638	34
+job_A	4exk-assembly1.cif.gz_A-2	0.126	10.4	105	Escherichia coli K-12	1.047	34
+job_A	3edd-assembly1.cif.gz_A	0.126	11.7	85	Flavobacterium sp. 92	3.031	34
+job_A	1wzo-assembly1.cif.gz_D	0.116	12.2	98	Thermus thermophilus HB8	2.45	33
+job_A	7k2t-assembly1.cif.gz_A	0.116	8.4	119	Aquifex aeolicus VF5	1.981	33
+job_A	3ars-assembly1.cif.gz_A	0.116	5.9	84	Vibrio harveyi	6.729	33
+job_A	3dec-assembly1.cif.gz_A	0.116	7.7	233	Bacteroides thetaiotaomicron VPI-5482	1.295	33
+job_A	4bhu-assembly1.cif.gz_J	0.106	12.9	131	Bacillus subtilis subsp. subtilis NCIB 3610 = ATCC 6051 = DSM 10	3.749	32
+job_A	6dnv-assembly2.cif.gz_B	0.106	5.8	119	Neisseria meningitidis alpha14	4.638	32
+job_A	7bvs-assembly1.cif.gz_B	0.106	7.9	139	[Eubacterium] cellulosolvens 6	1.164	32
+job_A	4alc-assembly1.cif.gz_A	0.106	9.8	122	Enterococcus faecalis	2.324	32
+job_A	6ndq-assembly2.cif.gz_B	0.106	7	127	[Kitasatospora] papulosa	2.203	32
+job_A	2yn3-assembly2.cif.gz_B	0.106	7.8	230	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	3.031	32
+job_A	2c9x-assembly1.cif.gz_A	0.106	7	256	Ancylobacter novellus	1.44	32
+job_A	8dl0-assembly1.cif.gz_A	0.106	10.5	133	Aquifex aeolicus VF5	2.45	32
+job_A	3k4a-assembly1.cif.gz_B-2	0.106	9.2	250	Escherichia coli K-12	0.9924	32
+job_A	7xsy-assembly1.cif.gz_B	0.106	10.6	103	Crocosphaera subtropica ATCC 51142	0.8023	32
+job_A	3rur-assembly2.cif.gz_B	0.098	6.2	80	Staphylococcus aureus subsp. aureus N315	3.555	31
+job_A	3njh-assembly1.cif.gz_A	0.098	10.7	112	Shewanella oneidensis	1.44	31
+job_A	2ben-assembly2.cif.gz_B	0.098	7.8	114	Serratia marcescens	1.365	31
+job_A	6rw7-assembly1.cif.gz_A	0.098	9.4	127	Teredinibacter turnerae T7901	1.781	31
+job_A	7jqe-assembly1.cif.gz_A-2	0.098	9.8	102	Streptococcus gallolyticus subsp. gallolyticus ATCC 43143	0.6486	31
+job_A	5x1i-assembly1.cif.gz_A-2	0.098	12.5	120	Sphingobium sp. SYK-6	2.089	31
+job_A	6byc-assembly1.cif.gz_A	0.098	8.1	282	Xanthomonas citri pv. citri str. 306	1.878	31
+job_A	5gzt-assembly1.cif.gz_B	0.098	12.3	105	Paenibacillus sp. FPU-7	4.17	31
+job_A	2x3b-assembly1.cif.gz_A	0.09	7.1	126	Aeromonas salmonicida subsp. achromogenes	1.689	30
+job_A	5x1i-assembly2.cif.gz_B	0.09	12.6	119	Sphingobium sp. SYK-6	3.197	30
+job_A	6yxz-assembly1.cif.gz_JJJ	0.09	5.5	126	Bifidobacterium bifidum	2.324	30
+job_A	5n1t-assembly1.cif.gz_M	0.082	11.2	133	Thioalkalivibrio paradoxus ARh 1	1.878	29
+job_A	5n1t-assembly1.cif.gz_W	0.082	11.6	129	Thioalkalivibrio paradoxus ARh 1	1.781	29
+job_A	1ils-assembly2.cif.gz_D	0.082	6.6	136	Pseudomonas aeruginosa	2.45	29
+job_A	5uiz-assembly2.cif.gz_B	0.082	9.7	123	Thermobifida fusca	1.689	29
+job_A	5x1k-assembly2.cif.gz_B	0.082	12.5	120	Sphingobium sp. SYK-6	3.555	29
+job_A	4b4p-assembly1.cif.gz_B	0.076	5.8	136	Escherichia coli K-12	1.689	28
+job_A	3s52-assembly2.cif.gz_C	0.076	13.9	93	Yersinia pestis CO92	3.555	28
+job_A	6jvv-assembly1.cif.gz_B	0.076	12.7	102	Sphingobium sp. SYK-6	2.725	28
+job_A	5tl4-assembly2.cif.gz_B	0.076	12.5	72	Sphingomonas paucimobilis	4.638	28
+job_A	5x1n-assembly1.cif.gz_B	0.076	12.5	72	Sphingobium sp. SYK-6	4.638	28
+job_A	5l7u-assembly1.cif.gz_A	0.076	8.4	154	Phocaeicola vulgatus ATCC 8482	2.584	28
+job_A	2z6f-assembly1.cif.gz_A-2	0.069	6.3	79	Staphylococcus aureus subsp. aureus Mu50	4.891	27
+job_A	6az5-assembly1.cif.gz_A	0.069	10.1	118	Agathobacter rectalis DSM 17629	7.097	27
+job_A	4hvq-assembly1.cif.gz_A	0.069	3.3	120	Cupriavidus metallidurans CH34	3.555	27
+job_A	6bvr-assembly1.cif.gz_A	0.069	6.1	131	Cupriavidus metallidurans	2.725	27
+job_A	2f1m-assembly2.cif.gz_D	0.069	14.2	63	Escherichia coli	5.44	27
+job_A	5vmm-assembly1.cif.gz_E	0.069	6	100	Staphylococcus aureus	9.764	27
+job_A	7k2t-assembly1.cif.gz_C	0.069	9.9	121	Aquifex aeolicus VF5	4.398	27
+job_A	5x1k-assembly1.cif.gz_A	0.069	14.2	77	Sphingobium sp. SYK-6	7.484	27
+job_A	2r39-assembly1.cif.gz_A	0.063	9	111	Vibrio parahaemolyticus RIMD 2210633	6.729	26
+job_A	5d1q-assembly1.cif.gz_E	0.063	5.1	78	Staphylococcus aureus RF122	5.158	26
+job_A	2o6p-assembly1.cif.gz_A	0.063	6.5	123	Staphylococcus aureus subsp. aureus N315	3.749	26
+job_A	2lv4-assembly1.cif.gz_A	0.063	10.4	105	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	2.874	26
+job_A	5wsz-assembly4.cif.gz_D	0.063	12.3	130	Bacillus thuringiensis serovar kurstaki	1.878	26
+job_A	1woo-assembly1.cif.gz_A	0.063	8.3	84	Thermotoga maritima	7.893	26
+job_A	3a8i-assembly3.cif.gz_C	0.063	7.3	95	Escherichia coli K-12	5.737	26
+job_A	7xli-assembly1.cif.gz_A	0.057	4.9	81	Staphylococcus aureus	7.893	25
+job_A	5nhi-assembly1.cif.gz_A	0.057	14.4	97	Escherichia coli	5.737	25
+job_A	3ghp-assembly2.cif.gz_B	0.057	7.6	143	Acetivibrio cellulolyticus	3.197	25
+job_A	2f1m-assembly1.cif.gz_B	0.057	12.9	54	Escherichia coli	7.097	25
+job_A	5x1l-assembly2.cif.gz_C	0.057	12.6	71	Sphingobium sp. SYK-6	6.729	25
+job_A	3uiz-assembly9.cif.gz_C	0.051	5.9	134	Salmonella enterica subsp. enterica serovar Enteritidis	6.729	24
+job_A	6ezt-assembly2.cif.gz_B	0.051	7	127	Vibrio harveyi	5.737	24
+job_A	2joq-assembly1.cif.gz_A	0.045	11.1	54	Helicobacter pylori	5.737	23
+job_A	2moq-assembly1.cif.gz_A	0.045	8.4	118	Staphylococcus aureus subsp. aureus MW2	7.097	23
+job_A	5x1k-assembly2.cif.gz_C	0.045	12.6	71	Sphingobium sp. SYK-6	9.764	23
+job_A	4fgm-assembly1.cif.gz_A	0.045	8.8	113	Idiomarina loihiensis L2TR	7.097	23
+job_A	3njg-assembly1.cif.gz_A	0.04	12.2	98	Shewanella oneidensis	9.764	22
+job_A	2k9f-assembly1.cif.gz_B	0.04	7.6	118	Neisseria meningitidis serogroup B	4.398	22
+job_A	4gqz-assembly2.cif.gz_C	0.04	10	120	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	4.638	22
+job_A	4hsl-assembly1.cif.gz_A-2	0.04	6.7	134	Cupriavidus metallidurans CH34	6.051	22
+job_A	4ij2-assembly1.cif.gz_H	0.04	5.1	116	Staphylococcus aureus subsp. aureus USA300	9.258	22
+job_A	6u4z-assembly1.cif.gz_A	0.034	9.5	94	Bacteroides thetaiotaomicron	9.764	21
+job_A	6ezs-assembly2.cif.gz_B	0.034	6.9	130	Vibrio harveyi	9.258	21
+job_A	4he6-assembly1.cif.gz_A	0.029	11.8	76	Geobacillus thermoleovorans CCB_US3_UF5	9.764	20
+job_A	2mqc-assembly1.cif.gz_A	0.029	3.9	126	Phocaeicola vulgatus ATCC 8482	9.258	20
+job_A	2k78-assembly1.cif.gz_A	0.029	9.6	135	Staphylococcus aureus subsp. aureus MW2	7.484	20
+job_A	7m1b-assembly1.cif.gz_AAA	0.029	7.9	188	Bacteroides thetaiotaomicron VPI-5482	6.729	20
+job_A	3ik2-assembly1.cif.gz_A	0.029	8.1	122	Clostridium acetobutylicum ATCC 824	4.638	20
+job_A	3d6l-assembly1.cif.gz_A	0.016	12.3	81	Campylobacter jejuni	7.893	17

@@ -1,1001 +1,1001 @@
 target_id	raw_tm_score	seq_identity	aln_length	organism	source_db	hit_rank
-AF-A0A2K5JDP4-F1-model_v6	1	96.3	109	Colobus angolensis palliatus	AFDB	1
-AF-A0A2K5P1L3-F1-model_v6	1	95.4	109	Cercocebus atys	AFDB	2
-AF-A0A096P1K9-F1-model_v6	1	95.4	109	Papio anubis	AFDB	3
-AF-A0A8B7A983-F1-model_v6	1	85.3	109	Orycteropus afer afer	AFDB	4
-AF-A0A8D0WCH4-F1-model_v6	1	80.7	109	Sus scrofa	AFDB	5
-AF-L9KKR1-F1-model_v6	1	83.4	109	Tupaia chinensis	AFDB	6
-AF-A8WEV0-F1-model_v6	1	78.7	108	Felis catus	AFDB	7
-AF-A0A6G1B4G8-F1-model_v6	1	75.2	109	Crocuta crocuta	AFDB	8
-AF-S7PAH5-F1-model_v6	1	78.8	109	Myotis brandtii	AFDB	9
-AF-A0A6P6EZD6-F1-model_v6	1	77.9	109	Octodon degus	AFDB	10
-AF-A0AAU9ZY65-F1-model_v6	1	72.4	109	Phodopus roborovskii	AFDB	11
-AF-A0A8C4UXE4-F1-model_v6	1	54.0	111	Falco tinnunculus	AFDB	12
-AF-A0ABC9Y2E5-F1-model_v6	1	52.7	110	Grus japonensis	AFDB	13
-AF-A0A674JNL5-F1-model_v6	1	55.6	115	Terrapene triunguis	AFDB	14
-AF-A0A674GFR3-F1-model_v6	1	55.4	110	Taeniopygia guttata	AFDB	15
-AF-A0A8C3UWT6-F1-model_v6	1	49.5	111	Catharus ustulatus	AFDB	16
-AF-A0A0Q3SBJ4-F1-model_v6	1	51.8	110	Amazona aestiva	AFDB	17
-AF-A0A674HN65-F1-model_v6	1	55.4	110	Taeniopygia guttata	AFDB	18
-AF-A0A669QJ37-F1-model_v6	1	48.1	110	Phasianus colchicus	AFDB	19
-AF-A0A2P4T1F3-F1-model_v6	1	49.0	110	Bambusicola thoracicus	AFDB	20
-AF-A0A8K1LHL5-F1-model_v6	1	55.4	110	Zosterops borbonicus	AFDB	21
-AF-A0A094L6D3-F1-model_v6	1	49.5	115	Podiceps cristatus	AFDB	22
-AF-A0A401SV77-F1-model_v6	1	41.4	111	Chiloscyllium punctatum	AFDB	23
-AF-A0AAV7DG70-F1-model_v6	1	40.7	113	Engystomops pustulosus	AFDB	24
-AF-A0A8C5RF54-F1-model_v6	1	38.3	112	Laticauda laticaudata	AFDB	25
-AF-A0A974BR35-F1-model_v6	1	39.6	111	Xenopus laevis	AFDB	26
-AF-A0AA97PZ41-F1-model_v6	1	41.7	115	Xenopus laevis	AFDB	27
-AF-H3ABM5-F1-model_v6	1	46.4	112	Latimeria chalumnae	AFDB	28
-AF-A0A8T2KI27-F1-model_v6	1	35.4	110	Hymenochirus boettgeri	AFDB	29
-AF-A0AAD8GL00-F1-model_v6	1	38.3	112	Acipenser oxyrinchus oxyrinchus	AFDB	30
-AF-A0A8J4WUE7-F1-model_v6	1	35.7	112	Clarias magur	AFDB	31
-AF-A0A3N0YU30-F1-model_v6	1	32.7	110	Anabarilius grahami	AFDB	32
-AF-A0AAD1W9F3-F1-model_v6	1	35.7	112	Pelobates cultripes	AFDB	33
-AF-A0AA88N719-F1-model_v6	1	27.5	109	Tachysurus vachellii	AFDB	34
-AF-A0A0P7UGH3-F1-model_v6	1	27.5	109	Scleropages formosus	AFDB	35
-AF-A0A444TWI1-F1-model_v6	1	39.8	108	Acipenser ruthenus	AFDB	36
-AF-A0A9D3P8S8-F1-model_v6	1	29.3	109	Hemibagrus wyckioides	AFDB	37
-AF-A0A6J2UXJ6-F1-model_v6	1	31.8	113	Chanos chanos	AFDB	38
-AF-A0A4W4EZL0-F1-model_v6	1	30.2	109	Electrophorus electricus	AFDB	39
-AF-A0A9F7RDZ0-F1-model_v6	1	30.2	109	Ictalurus punctatus	AFDB	40
-AF-A0A8C9V9R4-F1-model_v6	1	38.3	112	Scleropages formosus	AFDB	41
-AF-A0AAN8LIZ0-F1-model_v6	1	32.4	111	Coregonus suidteri	AFDB	42
-AF-A0A8K9WQ66-F1-model_v6	1	27.8	115	Oncorhynchus mykiss	AFDB	43
-AF-A0AA88PQM3-F1-model_v6	1	30.2	109	Cirrhinus molitorella	AFDB	44
-AF-A0A8C7J5V2-F1-model_v6	1	27.4	113	Oncorhynchus kisutch	AFDB	45
-AF-A0A2D0QL57-F1-model_v6	1	28.4	109	Ictalurus punctatus	AFDB	46
-AF-A0AAD8CQS3-F1-model_v6	1	30.0	110	Acipenser oxyrinchus oxyrinchus	AFDB	47
-AF-A0A6P8TY79-F1-model_v6	1	21.4	112	Gymnodraco acuticeps	AFDB	48
-AF-A0A979ERY3-F1-model_v6	1	32.1	109	Ictalurus punctatus	AFDB	49
-AF-A0A3P8ZGC9-F1-model_v6	1	28.8	111	Esox lucius	AFDB	50
-AF-A0A3B3SIW2-F1-model_v6	1	35.7	112	Paramormyrops kingsleyae	AFDB	51
-AF-A0A3P9DT38-F1-model_v6	1	23.4	111	Maylandia zebra	AFDB	52
-AF-A0A8C1JPT5-F1-model_v6	1	28.8	111	Cyprinus carpio	AFDB	53
-AF-A0A3B4BZ44-F1-model_v6	1	32.1	112	Pygocentrus nattereri	AFDB	54
-AF-A0A315VU27-F1-model_v6	1	28.5	112	Gambusia affinis	AFDB	55
-AF-A0AAY5F283-F1-model_v6	1	29.3	109	Electrophorus electricus	AFDB	56
-AF-A0A8U0TPY2-F1-model_v6	1	32.4	111	Salvelinus namaycush	AFDB	57
-AF-A0A8C1ZGM3-F1-model_v6	1	25.4	114	Cyprinus carpio	AFDB	58
-AF-A0A6P6L461-F1-model_v6	1	28.1	110	Carassius auratus	AFDB	59
-AF-A0A8C1EJM9-F1-model_v6	1	24.7	113	Cyprinus carpio carpio	AFDB	60
-AF-A0A9W7TH12-F1-model_v6	1	28.2	117	Triplophysa rosa	AFDB	61
-AF-A0A6P8GAM0-F1-model_v6	1	27.7	108	Clupea harengus	AFDB	62
-AF-A0A669DGV5-F1-model_v6	1	26.1	111	Oreochromis niloticus	AFDB	63
-AF-A0A444V5X7-F1-model_v6	1	27.5	109	Acipenser ruthenus	AFDB	64
-AF-A0A8J4X644-F1-model_v6	1	26.7	112	Clarias magur	AFDB	65
-AF-A0A8C9FKT0-F1-model_v6	1	29.0	110	Pavo cristatus	AFDB	66
-AF-A0A671K3K3-F1-model_v6	1	27.5	109	Sinocyclocheilus anshuiensis	AFDB	67
-AF-A0A3Q2QS48-F1-model_v6	1	29.3	109	Fundulus heteroclitus	AFDB	68
-AF-A0A1S3KQR7-F1-model_v6	1	30.9	113	Salmo salar	AFDB	69
-AF-A0AAD5A9T2-F1-model_v6	1	27.5	109	Silurus asotus	AFDB	70
-AF-A0A9D3P1Q2-F1-model_v6	1	25.0	112	Hemibagrus wyckioides	AFDB	71
-AF-A0A9Q1E607-F1-model_v6	1	33.6	107	Synaphobranchus kaupii	AFDB	72
-AF-A0A9D3M4D9-F1-model_v6	1	29.7	111	Anguilla anguilla	AFDB	73
-AF-A0A8T2L346-F1-model_v6	1	31.2	112	Astyanax mexicanus	AFDB	74
-AF-A0A674D9T4-F1-model_v6	1	28.6	115	Salmo trutta	AFDB	75
-AF-A0A671K4S6-F1-model_v6	1	27.5	109	Sinocyclocheilus anshuiensis	AFDB	76
-AF-A0A218V9R8-F1-model_v6	1	56.0	91	Lonchura striata	AFDB	77
-AF-A0A662YNI7-F1-model_v6	1	27.5	109	Acipenser ruthenus	AFDB	78
-AF-A0A803SXM2-F1-model_v6	1	28.1	110	Anolis carolinensis	AFDB	79
-AF-A0A8C3LST2-F1-model_v6	1	29.0	110	Chrysolophus pictus	AFDB	80
-AF-A0A9W7WVR2-F1-model_v6	1	26.3	110	Triplophysa rosa	AFDB	81
-AF-A0A2P4TCI4-F1-model_v6	1	28.8	111	Bambusicola thoracicus	AFDB	82
-AF-A0A5F9CSQ0-F1-model_v6	1	28.1	110	Oryctolagus cuniculus	AFDB	83
-AF-A0A9Q1E0I7-F1-model_v6	1	32.3	105	Conger conger	AFDB	84
-AF-A0A8C8ZSJ9-F1-model_v6	1	29.0	110	Prolemur simus	AFDB	85
-AF-A0AAD8CQ83-F1-model_v6	1	30.0	110	Acipenser oxyrinchus oxyrinchus	AFDB	86
-AF-A0A9D3T234-F1-model_v6	1	30.6	111	Megalops atlanticus	AFDB	87
-AF-A0A493SWG2-F1-model_v6	1	27.0	111	Anas platyrhynchos platyrhynchos	AFDB	88
-AF-A0AA88SD40-F1-model_v6	1	24.5	110	Tachysurus vachellii	AFDB	89
-AF-A0A4W4HJE1-F1-model_v6	1	28.5	112	Electrophorus electricus	AFDB	90
-AF-A0A3B1JZC2-F1-model_v6	1	26.6	105	Astyanax mexicanus	AFDB	91
-AF-A0A3B4BEI1-F1-model_v6	1	26.6	109	Periophthalmus magnuspinnatus	AFDB	92
-AF-A0A9D3S584-F1-model_v6	1	28.1	110	Anguilla anguilla	AFDB	93
-AF-A0AAN8MBG0-F1-model_v6	1	30.4	105	Coregonus suidteri	AFDB	94
-AF-A0A4W4DW41-F1-model_v6	1	26.3	110	Electrophorus electricus	AFDB	95
-AF-A0A8C9UYD7-F1-model_v6	1	26.6	109	Scleropages formosus	AFDB	96
-AF-A0A4X2KFT6-F1-model_v6	1	27.2	110	Vombatus ursinus	AFDB	97
-AF-A0A4W5PYZ8-F1-model_v6	1	30.5	95	Hucho hucho	AFDB	98
-AF-A0AAV6FS05-F1-model_v6	1	26.8	108	Alosa alosa	AFDB	99
-AF-A0A5F9CA33-F1-model_v6	1	28.1	110	Oryctolagus cuniculus	AFDB	100
-AF-A0A7J7E557-F1-model_v6	1	28.1	110	Diceros bicornis minor	AFDB	101
-AF-M3XR77-F1-model_v6	1	28.1	110	Mustela putorius furo	AFDB	102
-AF-A0A498MNU8-F1-model_v6	1	26.8	108	Labeo rohita	AFDB	103
-AF-A0AAY4DVV2-F1-model_v6	1	29.4	112	Denticeps clupeoides	AFDB	104
-AF-A0AAN8NFS0-F1-model_v6	1	30.4	105	Coregonus suidteri	AFDB	105
-AF-A0A6G1P9M7-F1-model_v6	1	25.4	110	Channa argus	AFDB	106
-AF-A0A1A8L6U8-F1-model_v6	1	25.6	109	Nothobranchius pienaari	AFDB	107
-AF-A0A674H5M7-F1-model_v6	1	29.0	110	Taeniopygia guttata	AFDB	108
-AF-A0A8S4A5Z5-F1-model_v6	1	22.9	109	Menidia menidia	AFDB	109
-AF-A0A4U1F476-F1-model_v6	1	29.0	110	Monodon monoceros	AFDB	110
-AF-A0A2K5W724-F1-model_v6	1	27.2	110	Macaca fascicularis	AFDB	111
-AF-A0AAV1NJD1-F1-model_v6	1	26.6	109	Scomber scombrus	AFDB	112
-AF-A0A8C7Z0B6-F1-model_v6	1	25.4	114	Oryzias sinensis	AFDB	113
-AF-G5BFJ0-F1-model_v6	1	27.2	110	Heterocephalus glaber	AFDB	114
-AF-A0AAN8MJE0-F1-model_v6	1	29.5	105	Coregonus suidteri	AFDB	115
-AF-A0A8D3A6C6-F1-model_v6	1	25.2	111	Scophthalmus maximus	AFDB	116
-AF-G1TQE8-F1-model_v6	1	28.1	110	Oryctolagus cuniculus	AFDB	117
-AF-A0A673JFN6-F1-model_v6	1	30.0	110	Sinocyclocheilus rhinocerous	AFDB	118
-AF-A0AAY5EX64-F1-model_v6	1	30.2	109	Electrophorus electricus	AFDB	119
-AF-A0A8I3WZ96-F1-model_v6	1	27.2	110	Callithrix jacchus	AFDB	120
-AF-A0A8C6Y3I4-F1-model_v6	1	25.4	110	Naja naja	AFDB	121
-AF-A0A836ALW8-F1-model_v6	1	27.2	110	Ovis aries	AFDB	122
-AF-A0A401TAA5-F1-model_v6	1	18.7	112	Chiloscyllium punctatum	AFDB	123
-AF-A0A8J6AFZ8-F1-model_v6	1	27.2	110	Galemys pyrenaicus	AFDB	124
-AF-A0A9Q1IA89-F1-model_v6	1	27.5	109	Synaphobranchus kaupii	AFDB	125
-AF-A0A8C1RXX9-F1-model_v6	1	27.0	111	Cyprinus carpio	AFDB	126
-AF-A0AAD1RMF8-F1-model_v6	1	25.4	110	Pelobates cultripes	AFDB	127
-AF-A0A9D3PVB5-F1-model_v6	1	25.4	110	Megalops atlanticus	AFDB	128
-AF-A0A8B8TKT3-F1-model_v6	1	28.1	110	Camelus ferus	AFDB	129
-AF-A0A9Q9YRZ4-F1-model_v6	1	30.0	110	Cyprinus carpio	AFDB	130
-AF-A0A9Y3S621-F1-model_v6	1	22.8	114	Pundamilia nyererei	AFDB	131
-AF-A0A8B9K9Y2-F1-model_v6	1	28.7	108	Astyanax mexicanus	AFDB	132
-AF-A0A212CGP0-F1-model_v6	1	29.0	110	Cervus elaphus hippelaphus	AFDB	133
-AF-A0A8C1IYL7-F1-model_v6	1	32.1	109	Cyprinus carpio	AFDB	134
-AF-A0A9B0X1G4-F1-model_v6	1	29.0	110	Chrysochloris asiatica	AFDB	135
-AF-A0A0P7UMS1-F1-model_v6	1	26.6	109	Scleropages formosus	AFDB	136
-AF-A0A315V7T0-F1-model_v6	1	25.2	111	Gambusia affinis	AFDB	137
-AF-A0AAD8CJE5-F1-model_v6	1	30.2	109	Acipenser oxyrinchus oxyrinchus	AFDB	138
-AF-A0A8C7UYJ0-F1-model_v6	1	25.2	111	Oncorhynchus mykiss	AFDB	139
-AF-A0A8B7IFM7-F1-model_v6	1	25.0	112	Apteryx mantelli mantelli	AFDB	140
-AF-A0A8C1N547-F1-model_v6	1	29.7	111	Cyprinus carpio	AFDB	141
-AF-A0A673W9D9-F1-model_v6	1	21.9	114	Salmo trutta	AFDB	142
-AF-A0A8C7WHA9-F1-model_v6	1	25.2	111	Oncorhynchus mykiss	AFDB	143
-AF-A0AAY4DE04-F1-model_v6	1	26.1	111	Denticeps clupeoides	AFDB	144
-AF-A0A7K5LCB7-F1-model_v6	1	27.0	111	Vireo altiloquus	AFDB	145
-AF-A0A8T2N5Z8-F1-model_v6	1	30.4	105	Albula glossodonta	AFDB	146
-AF-A0A8T3CS86-F1-model_v6	1	27.2	110	Albula goreensis	AFDB	147
-AF-A0A8C6PVM4-F1-model_v6	1	26.1	111	Nothobranchius furzeri	AFDB	148
-AF-A0A9Q1D8N5-F1-model_v6	1	27.0	111	Conger conger	AFDB	149
-AF-A0A5A9N156-F1-model_v6	1	31.1	106	Triplophysa tibetana	AFDB	150
-AF-A0AAZ3PY94-F1-model_v6	1	25.2	111	Oncorhynchus tshawytscha	AFDB	151
-AF-A0A9Q1IKZ5-F1-model_v6	1	23.0	113	Synaphobranchus kaupii	AFDB	152
-AF-A0A7R5KQN2-F1-model_v6	1	28.1	110	Pipra filicauda	AFDB	153
-AF-A0A2Y9FCD3-F1-model_v6	1	26.3	110	Physeter macrocephalus	AFDB	154
-AF-A0A6G0HDQ9-F1-model_v6	1	26.3	110	Larimichthys crocea	AFDB	155
-AF-A0AAV6G4H7-F1-model_v6	1	29.3	109	Alosa alosa	AFDB	156
-AF-A0A9W7WM98-F1-model_v6	1	28.8	111	Triplophysa rosa	AFDB	157
-AF-A0A7R5KWB3-F1-model_v6	1	27.9	111	Pipra filicauda	AFDB	158
-AF-A0A3Q1JVV0-F1-model_v6	1	25.0	108	Anabas testudineus	AFDB	159
-AF-A0A218VDB8-F1-model_v6	1	25.8	112	Lonchura striata	AFDB	160
-AF-A0A672Q1C2-F1-model_v6	1	22.4	107	Sinocyclocheilus grahami	AFDB	161
-AF-A0A7J6BS93-F1-model_v6	1	18.8	106	Onychostoma macrolepis	AFDB	162
-AF-A0A7K5BEL0-F1-model_v6	1	27.2	110	Furnarius figulus	AFDB	163
-AF-H3A7M5-F1-model_v6	1	21.6	111	Latimeria chalumnae	AFDB	164
-AF-W5NES8-F1-model_v6	1	19.2	114	Lepisosteus oculatus	AFDB	165
-AF-A0A401NH99-F1-model_v6	1	23.0	100	Scyliorhinus torazame	AFDB	166
-AF-A0A7J5XK01-F1-model_v6	1	21.2	108	Dissostichus mawsoni	AFDB	167
-AF-A0A8C4XEA5-F1-model_v6	1	24.5	110	Erpetoichthys calabaricus	AFDB	168
-AF-A0A8D0HHQ0-F1-model_v6	1	23.6	110	Sphenodon punctatus	AFDB	169
-AF-A0AAD8CKL2-F1-model_v6	1	26.1	111	Acipenser oxyrinchus oxyrinchus	AFDB	170
-AF-A0A8C1I1Z8-F1-model_v6	1	27.2	110	Cyprinus carpio carpio	AFDB	171
-AF-A0A7R5KYJ2-F1-model_v6	1	27.9	111	Pipra filicauda	AFDB	172
-AF-A0A4W3GFK4-F1-model_v6	1	28.1	110	Callorhinchus milii	AFDB	173
-AF-A0A9D3LYK9-F1-model_v6	1	27.6	112	Anguilla anguilla	AFDB	174
-AF-A0A9Q1HU81-F1-model_v6	1	27.2	110	Conger conger	AFDB	175
-AF-W5LWG1-F1-model_v6	1	28.1	110	Lepisosteus oculatus	AFDB	176
-AF-A0A9Q1HTR8-F1-model_v6	1	25.2	111	Conger conger	AFDB	177
-AF-A0A2I0ML72-F1-model_v6	1	25.4	110	Columba livia	AFDB	178
-AF-A0AAD7TCJ7-F1-model_v6	1	27.4	113	Aldrovandia affinis	AFDB	179
-AF-A0A4W5KRM3-F1-model_v6	1	27.5	109	Hucho hucho	AFDB	180
-AF-Q4RTR7-F1-model_v6	1	22.9	109	Tetraodon nigroviridis	AFDB	181
-AF-A0A8C4SSS1-F1-model_v6	1	24.3	111	Erpetoichthys calabaricus	AFDB	182
-AF-W5N406-F1-model_v6	1	26.1	111	Lepisosteus oculatus	AFDB	183
-AF-A0ABD0RPN1-F1-model_v6	1	23.3	107	Cirrhinus mrigala	AFDB	184
-AF-A0A668TCW3-F1-model_v6	1	28.7	108	Oreochromis aureus	AFDB	185
-AF-A0AAD8CKM3-F1-model_v6	1	28.5	105	Acipenser oxyrinchus oxyrinchus	AFDB	186
-AF-M7BVI5-F1-model_v6	1	23.0	104	Chelonia mydas	AFDB	187
-AF-S4RAD2-F1-model_v6	1	22.8	114	Petromyzon marinus	AFDB	188
-AF-A0A9D3PQE0-F1-model_v6	1	26.7	112	Megalops atlanticus	AFDB	189
-AF-A0A9Y3SBC0-F1-model_v6	1	23.6	114	Pundamilia nyererei	AFDB	190
-AF-A0A9W7WPU0-F1-model_v6	1	32.3	105	Triplophysa rosa	AFDB	191
-AF-A0A0P7VCX9-F1-model_v6	1	27.2	110	Scleropages formosus	AFDB	192
-AF-A0A8M1KQF0-F1-model_v6	1	24.5	110	Clupea harengus	AFDB	193
-AF-A0A9J7H0A9-F1-model_v6	1	23.0	104	Cricetulus griseus	AFDB	194
-AF-A0A3N0YVZ4-F1-model_v6	1	28.5	112	Anabarilius grahami	AFDB	195
-AF-A0AAE0RCW4-F1-model_v6	1	25.9	108	Hemibagrus guttatus	AFDB	196
-AF-A0A8U0VAN3-F1-model_v6	1	21.1	104	Mustela putorius furo	AFDB	197
-AF-A0A9W7TUV6-F1-model_v6	1	26.7	112	Triplophysa rosa	AFDB	198
-AF-A0A3P9MPU3-F1-model_v6	1	25.2	111	Oryzias latipes	AFDB	199
-AF-A0A9Q9VVN6-F1-model_v6	1	26.1	111	Cyprinus carpio	AFDB	200
-AF-A0A7N4Q156-F1-model_v6	1	26.3	110	Sarcophilus harrisii	AFDB	201
-AF-A0A6P3H485-F1-model_v6	1	21.4	107	Bison bison bison	AFDB	202
-AF-A0AA97JTC7-F1-model_v6	1	39.0	100	Eublepharis macularius	AFDB	203
-AF-A0AAD9DSL4-F1-model_v6	1	28.4	109	Electrophorus voltai	AFDB	204
-AF-A0A8C1LKM9-F1-model_v6	1	30.9	113	Cyprinus carpio	AFDB	205
-AF-A0A553R2M1-F1-model_v6	1	23.6	110	Danionella translucida	AFDB	206
-AF-A0A8C8DQ32-F1-model_v6	1	17.7	107	Oryzias sinensis	AFDB	207
-AF-A0A9Q1CU73-F1-model_v6	1	25.4	110	Conger conger	AFDB	208
-AF-A0AAD1RP14-F1-model_v6	1	24.7	109	Pelobates cultripes	AFDB	209
-AF-A0A096LSZ7-F1-model_v6	1	28.1	110	Poecilia formosa	AFDB	210
-AF-A0A9Q1HM77-F1-model_v6	1	32.6	104	Conger conger	AFDB	211
-AF-A0A9Q1HUD9-F1-model_v6	1	22.7	110	Conger conger	AFDB	212
-AF-A0A8D2QKD0-F1-model_v6	1	27.0	111	Zonotrichia albicollis	AFDB	213
-AF-A0AAY4DHJ2-F1-model_v6	1	27.2	110	Denticeps clupeoides	AFDB	214
-AF-A0A3Q1GIK6-F1-model_v6	1	29.6	108	Acanthochromis polyacanthus	AFDB	215
-AF-A0A8C4UQB2-F1-model_v6	1	25.2	111	Falco tinnunculus	AFDB	216
-AF-I3JNH1-F1-model_v6	1	26.8	108	Oreochromis niloticus	AFDB	217
-AF-A0A7L0STH1-F1-model_v6	1	24.5	110	Podilymbus podiceps	AFDB	218
-AF-A0A9Y3RLK3-F1-model_v6	1	25.4	110	Pundamilia nyererei	AFDB	219
-AF-A0A3N0Z337-F1-model_v6	1	23.7	97	Anabarilius grahami	AFDB	220
-AF-A0A3N0XJB7-F1-model_v6	1	26.6	109	Anabarilius grahami	AFDB	221
-AF-A0A8C1SVJ9-F1-model_v6	1	29.7	111	Cyprinus carpio	AFDB	222
-AF-A0A3Q0GIA8-F1-model_v6	1	24.0	104	Alligator sinensis	AFDB	223
-AF-A0A2I0LGE7-F1-model_v6	1	26.3	110	Columba livia	AFDB	224
-AF-D2HVA4-F1-model_v6	1	21.1	104	Ailuropoda melanoleuca	AFDB	225
-AF-A0A6P5LC93-F1-model_v6	1	23.0	104	Phascolarctos cinereus	AFDB	226
-AF-A0A836D6F0-F1-model_v6	1	22.1	113	Ovis aries	AFDB	227
-AF-A0A8C1SWJ5-F1-model_v6	1	29.7	111	Cyprinus carpio	AFDB	228
-AF-A0ABD0MI81-F1-model_v6	1	21.1	104	Cirrhinus mrigala	AFDB	229
-AF-A0A673HP10-F1-model_v6	1	20.7	106	Sinocyclocheilus rhinocerous	AFDB	230
-AF-A0A6P5IN90-F1-model_v6	1	24.7	109	Phascolarctos cinereus	AFDB	231
-AF-A0A3B3WDR1-F1-model_v6	1	25.8	112	Poecilia mexicana	AFDB	232
-AF-A0A6P6C6C5-F1-model_v6	1	18.8	106	Pteropus vampyrus	AFDB	233
-AF-A0A6P6MSC1-F1-model_v6	1	23.6	110	Carassius auratus	AFDB	234
-AF-F7G214-F1-model_v6	1	26.6	109	Monodelphis domestica	AFDB	235
-AF-A0A8C4TBT3-F1-model_v6	1	24.7	113	Erpetoichthys calabaricus	AFDB	236
-AF-A0A5F8GUB7-F1-model_v6	1	22.2	108	Monodelphis domestica	AFDB	237
-AF-A0A1V4J6W5-F1-model_v6	1	25.0	112	Patagioenas fasciata monilis	AFDB	238
-AF-A0A6P6K329-F1-model_v6	1	28.8	111	Carassius auratus	AFDB	239
-AF-A0A8T2P581-F1-model_v6	1	22.2	108	Albula glossodonta	AFDB	240
-AF-A0AAN9HFU6-F1-model_v6	1	28.5	112	Phoxinus phoxinus	AFDB	241
-AF-A0A8T0BD24-F1-model_v6	1	27.5	109	Silurus meridionalis	AFDB	242
-AF-A0A3B3SDR8-F1-model_v6	1	21.4	112	Paramormyrops kingsleyae	AFDB	243
-AF-A0A3B3TD78-F1-model_v6	1	20.5	112	Paramormyrops kingsleyae	AFDB	244
-AF-A0A3B4YSC0-F1-model_v6	1	29.5	105	Seriola lalandi dorsalis	AFDB	245
-AF-H3BAY2-F1-model_v6	1	27.6	112	Latimeria chalumnae	AFDB	246
-AF-A0A4W4DZ49-F1-model_v6	1	24.5	110	Electrophorus electricus	AFDB	247
-AF-A0A8C3RQK4-F1-model_v6	1	21.1	104	Chelydra serpentina	AFDB	248
-AF-A0A803YLR8-F1-model_v6	1	29.0	110	Meleagris gallopavo	AFDB	249
-AF-A0ABD1JNU9-F1-model_v6	1	22.0	109	Coilia grayii	AFDB	250
-AF-A0A8C8S526-F1-model_v6	1	23.4	111	Pelusios castaneus	AFDB	251
-AF-G3W0C4-F1-model_v6	1	26.3	110	Sarcophilus harrisii	AFDB	252
-AF-A0A8T2P9N2-F1-model_v6	1	24.5	110	Albula glossodonta	AFDB	253
-AF-A0A5F8G2Z9-F1-model_v6	1	22.2	108	Monodelphis domestica	AFDB	254
-AF-A0AAV6ZKH4-F1-model_v6	1	24.5	110	Engystomops pustulosus	AFDB	255
-AF-A0A5A9NAU8-F1-model_v6	1	27.6	112	Triplophysa tibetana	AFDB	256
-AF-A0A093PB74-F1-model_v6	1	24.5	106	Manacus vitellinus	AFDB	257
-AF-A0A7K4LUJ5-F1-model_v6	1	20.9	110	Crypturellus undulatus	AFDB	258
-AF-A0A8T2PN75-F1-model_v6	1	22.8	105	Albula glossodonta	AFDB	259
-AF-H2ZUP4-F1-model_v6	1	20.7	111	Latimeria chalumnae	AFDB	260
-AF-A0AAD5A9D4-F1-model_v6	1	25.0	112	Silurus asotus	AFDB	261
-AF-A0A498M1X9-F1-model_v6	1	25.4	110	Labeo rohita	AFDB	262
-AF-Q4SX01-F1-model_v6	1	16.8	113	Tetraodon nigroviridis	AFDB	263
-AF-A0A3Q0HFL2-F1-model_v6	1	16.9	106	Alligator sinensis	AFDB	264
-AF-H3AD98-F1-model_v6	1	22.1	113	Latimeria chalumnae	AFDB	265
-AF-A0A5F8GQQ6-F1-model_v6	1	25.0	112	Monodelphis domestica	AFDB	266
-AF-A0A9W3FBC3-F1-model_v6	1	19.6	107	Camelus bactrianus	AFDB	267
-AF-A0A401TAR3-F1-model_v6	1	24.5	110	Chiloscyllium punctatum	AFDB	268
-AF-A0A6P5L2L7-F1-model_v6	1	23.2	112	Phascolarctos cinereus	AFDB	269
-AF-A0A3B3DB65-F1-model_v6	1	22.9	109	Oryzias melastigma	AFDB	270
-AF-A0A437C9T9-F1-model_v6	1	25.9	108	Oryzias javanicus	AFDB	271
-AF-A0AAD8CJ29-F1-model_v6	1	22.8	114	Acipenser oxyrinchus oxyrinchus	AFDB	272
-AF-A0A9D3PA08-F1-model_v6	1	26.1	111	Megalops atlanticus	AFDB	273
-AF-A0A9J8DLP3-F1-model_v6	1	25.4	110	Cyprinus carpio carpio	AFDB	274
-AF-H3ACH1-F1-model_v6	1	21.6	111	Latimeria chalumnae	AFDB	275
-AF-G3VXG7-F1-model_v6	1	22.9	109	Sarcophilus harrisii	AFDB	276
-AF-A0A8C5X680-F1-model_v6	1	27.9	111	Malurus cyaneus samueli	AFDB	277
-AF-A0A8V0XQE4-F1-model_v6	1	23.3	107	Gallus gallus	AFDB	278
-AF-A0A4W3JR18-F1-model_v6	1	27.2	110	Callorhinchus milii	AFDB	279
-AF-A0A8C4SVN1-F1-model_v6	1	24.3	111	Erpetoichthys calabaricus	AFDB	280
-AF-A0A498NUQ4-F1-model_v6	1	25.6	113	Labeo rohita	AFDB	281
-AF-A0AAD5AMS5-F1-model_v6	1	28.4	109	Silurus asotus	AFDB	282
-AF-A0A3B3SY18-F1-model_v6	1	23.2	112	Paramormyrops kingsleyae	AFDB	283
-AF-A0AAY4DDU8-F1-model_v6	1	27.9	111	Denticeps clupeoides	AFDB	284
-AF-A0A673NL06-F1-model_v6	1	25.8	112	Sinocyclocheilus rhinocerous	AFDB	285
-AF-A0A8D0F5F0-F1-model_v6	1	20.7	106	Strix occidentalis caurina	AFDB	286
-AF-A0A8C4TBA9-F1-model_v6	1	25.0	112	Erpetoichthys calabaricus	AFDB	287
-AF-A0ABD1JNF2-F1-model_v6	1	24.7	109	Coilia grayii	AFDB	288
-AF-A0A4W6BS61-F1-model_v6	1	25.9	108	Lates calcarifer	AFDB	289
-AF-A0A8T0B569-F1-model_v6	1	21.1	104	Silurus meridionalis	AFDB	290
-AF-A0AAW0MM62-F1-model_v6	1	26.1	107	Mugilogobius chulae	AFDB	291
-AF-A0A8D2CVG9-F1-model_v6	1	20.5	112	Sciurus vulgaris	AFDB	292
-AF-A0A8C1KKJ2-F1-model_v6	1	26.1	111	Cyprinus carpio	AFDB	293
-AF-A0A8C4SY75-F1-model_v6	1	23.8	105	Erpetoichthys calabaricus	AFDB	294
-AF-A0A4W3HLZ6-F1-model_v6	1	25.2	111	Callorhinchus milii	AFDB	295
-AF-A0A3Q2Z178-F1-model_v6	1	22.4	107	Hippocampus comes	AFDB	296
-AF-A0A8C9IUC8-F1-model_v6	1	27.4	113	Piliocolobus tephrosceles	AFDB	297
-AF-A0A673HIV4-F1-model_v6	1	20.7	106	Sinocyclocheilus rhinocerous	AFDB	298
-AF-A0A7J7X8B1-F1-model_v6	1	19.6	112	Rhinolophus ferrumequinum	AFDB	299
-AF-A0A8V0ZP01-F1-model_v6	1	23.8	113	Gallus gallus	AFDB	300
-AF-A0A4W3IV52-F1-model_v6	1	26.3	110	Callorhinchus milii	AFDB	301
-AF-A0A9W7TNF8-F1-model_v6	1	25.0	112	Triplophysa rosa	AFDB	302
-AF-A0A4W3GK16-F1-model_v6	1	23.9	96	Callorhinchus milii	AFDB	303
-AF-A0A8M1REL1-F1-model_v6	1	26.3	110	Danio rerio	AFDB	304
-AF-A0A8T2IHK5-F1-model_v6	1	20.3	113	Hymenochirus boettgeri	AFDB	305
-AF-A0A672M868-F1-model_v6	1	22.2	108	Sinocyclocheilus grahami	AFDB	306
-AF-A0A674JP41-F1-model_v6	1	24.3	111	Terrapene triunguis	AFDB	307
-AF-A0A556VVD8-F1-model_v6	1	25.6	109	Bagarius yarrelli	AFDB	308
-AF-A0AAV6SD91-F1-model_v6	1	19.8	106	Solea senegalensis	AFDB	309
-AF-A0AAW2AS49-F1-model_v6	1	27.5	109	Culter alburnus	AFDB	310
-AF-W5LW22-F1-model_v6	1	27.0	111	Lepisosteus oculatus	AFDB	311
-AF-R7VY42-F1-model_v6	1	24.1	112	Columba livia	AFDB	312
-AF-A0A8J7TB07-F1-model_v6	1	29.2	113	Atractosteus spatula	AFDB	313
-AF-A0A9J8DCZ3-F1-model_v6	1	20.5	107	Cyprinus carpio carpio	AFDB	314
-AF-A0A974H9C4-F1-model_v6	1	23.4	111	Xenopus laevis	AFDB	315
-AF-A0AAV7D9P0-F1-model_v6	1	22.7	110	Engystomops pustulosus	AFDB	316
-AF-A0A672GYW5-F1-model_v6	1	18.2	104	Salarias fasciatus	AFDB	317
-AF-A0A8D0CFE3-F1-model_v6	1	26.6	105	Scleropages formosus	AFDB	318
-AF-A0AAV6H713-F1-model_v6	1	22.4	107	Alosa alosa	AFDB	319
-AF-A0A5F8HA97-F1-model_v6	1	21.1	109	Monodelphis domestica	AFDB	320
-AF-A0A9D3RLS9-F1-model_v6	1	26.4	106	Anguilla anguilla	AFDB	321
-AF-F6VGW4-F1-model_v6	1	26.3	110	Xenopus tropicalis	AFDB	322
-AF-A0A6P5KK12-F1-model_v6	1	25.0	108	Phascolarctos cinereus	AFDB	323
-AF-A0A3N0Z8L9-F1-model_v6	1	26.1	111	Anabarilius grahami	AFDB	324
-AF-A0A8X8BLV0-F1-model_v6	1	22.1	113	Polypterus senegalus	AFDB	325
-AF-A0AAV1PG52-F1-model_v6	1	26.8	108	Scomber scombrus	AFDB	326
-AF-A0A3B3Z7V4-F1-model_v6	1	20.1	109	Periophthalmus magnuspinnatus	AFDB	327
-AF-A0A9J8DML7-F1-model_v6	1	21.1	104	Cyprinus carpio carpio	AFDB	328
-AF-A0A8C0NF09-F1-model_v6	1	23.6	110	Canis lupus familiaris	AFDB	329
-AF-A0A7J8ERM5-F1-model_v6	1	19.4	113	Molossus molossus	AFDB	330
-AF-A0A6I8P8X9-F1-model_v6	1	24.5	110	Ornithorhynchus anatinus	AFDB	331
-AF-A0A7J6BW31-F1-model_v6	1	21.4	107	Onychostoma macrolepis	AFDB	332
-AF-A0A7L2PLV3-F1-model_v6	1	18.2	104	Hypocryptadius cinnamomeus	AFDB	333
-AF-A0A4W3J016-F1-model_v6	1	27.7	101	Callorhinchus milii	AFDB	334
-AF-A0AAV7CT87-F1-model_v6	1	26.6	105	Engystomops pustulosus	AFDB	335
-AF-A0A4W3JR02-F1-model_v6	1	26.3	110	Callorhinchus milii	AFDB	336
-AF-A0A8X7WVA0-F1-model_v6	1	23.4	115	Polypterus senegalus	AFDB	337
-AF-A0A5F5XPX5-F1-model_v6	1	25.2	111	Felis catus	AFDB	338
-AF-A0A667ZN19-F1-model_v6	1	22.8	114	Myripristis murdjan	AFDB	339
-AF-A0A1B8Y7G5-F1-model_v6	1	20.7	111	Xenopus tropicalis	AFDB	340
-AF-A0A9D3SZI0-F1-model_v6	1	25.2	115	Megalops atlanticus	AFDB	341
-AF-A0A9D3T022-F1-model_v6	1	27.6	112	Megalops atlanticus	AFDB	342
-AF-A0A4D9DNL8-F1-model_v6	1	22.9	109	Platysternon megacephalum	AFDB	343
-AF-A0AAJ8DMB0-F1-model_v6	1	29.3	109	Lates calcarifer	AFDB	344
-AF-A0A2I0M5N9-F1-model_v6	1	26.3	114	Columba livia	AFDB	345
-AF-M3Y7C8-F1-model_v6	1	25.2	111	Mustela putorius furo	AFDB	346
-AF-A0A151MLB1-F1-model_v6	1	20.3	113	Alligator mississippiensis	AFDB	347
-AF-A0A8C4T7W7-F1-model_v6	1	24.7	113	Erpetoichthys calabaricus	AFDB	348
-AF-A0A226MJQ1-F1-model_v6	1	28.8	111	Callipepla squamata	AFDB	349
-AF-A0A444UKF5-F1-model_v6	1	27.2	110	Acipenser ruthenus	AFDB	350
-AF-A0A8C3MDG3-F1-model_v6	1	20.1	104	Camarhynchus parvulus	AFDB	351
-AF-W5LYL1-F1-model_v6	1	25.4	110	Lepisosteus oculatus	AFDB	352
-AF-A0A315VJF3-F1-model_v6	1	19.0	105	Gambusia affinis	AFDB	353
-AF-A0A8C1Q578-F1-model_v6	1	23.6	110	Cyprinus carpio	AFDB	354
-AF-A0A096MID7-F1-model_v6	1	25.6	109	Poecilia formosa	AFDB	355
-AF-A0A674K3I8-F1-model_v6	1	23.6	110	Terrapene triunguis	AFDB	356
-AF-A0A6P5L2P6-F1-model_v6	1	22.2	108	Phascolarctos cinereus	AFDB	357
-AF-A0AAW0ME11-F1-model_v6	1	22.2	108	Mugilogobius chulae	AFDB	358
-AF-A0A6P5KK02-F1-model_v6	1	25.6	109	Phascolarctos cinereus	AFDB	359
-AF-V9L202-F1-model_v6	1	22.9	109	Callorhinchus milii	AFDB	360
-AF-A0A8C6PX07-F1-model_v6	1	19.4	108	Nothobranchius furzeri	AFDB	361
-AF-A0A8T2MZC0-F1-model_v6	1	22.7	110	Albula glossodonta	AFDB	362
-AF-A0A8C0H321-F1-model_v6	1	23.6	110	Chelonoidis abingdonii	AFDB	363
-AF-A0A444UXN6-F1-model_v6	1	25.4	110	Acipenser ruthenus	AFDB	364
-AF-A0A8C1W692-F1-model_v6	1	19.6	112	Cyprinus carpio	AFDB	365
-AF-A0AAV7SG51-F1-model_v6	1	21.6	106	Pleurodeles waltl	AFDB	366
-AF-A0A8C3K3B5-F1-model_v6	1	20.9	110	Calidris pygmaea	AFDB	367
-AF-A0A8C3FCV0-F1-model_v6	1	23.4	111	Chrysemys picta bellii	AFDB	368
-AF-A0A8C3UJP7-F1-model_v6	1	28.4	102	Catharus ustulatus	AFDB	369
-AF-A0A6P5KLH8-F1-model_v6	1	25.2	107	Phascolarctos cinereus	AFDB	370
-AF-A0A8B9R0A0-F1-model_v6	1	22.9	109	Anas platyrhynchos	AFDB	371
-AF-V9L2D7-F1-model_v6	1	26.1	111	Callorhinchus milii	AFDB	372
-AF-A0AAD9BLI8-F1-model_v6	1	26.6	105	Dissostichus eleginoides	AFDB	373
-AF-A0AAW2AXV2-F1-model_v6	1	24.2	107	Culter alburnus	AFDB	374
-AF-A0A452H4R0-F1-model_v6	1	22.5	111	Gopherus agassizii	AFDB	375
-AF-A0A8C3ESS0-F1-model_v6	1	27.7	108	Corvus moneduloides	AFDB	376
-AF-A0A6P3GY93-F1-model_v6	1	23.6	110	Bison bison bison	AFDB	377
-AF-A0AA88NTW6-F1-model_v6	1	24.3	111	Channa striata	AFDB	378
-AF-A0A803JCQ2-F1-model_v6	1	21.6	111	Xenopus tropicalis	AFDB	379
-AF-A0AAD8DJQ8-F1-model_v6	1	23.8	105	Acipenser oxyrinchus oxyrinchus	AFDB	380
-AF-A0A9B0X0Y3-F1-model_v6	1	21.0	114	Chrysochloris asiatica	AFDB	381
-AF-A0AAD8CK65-F1-model_v6	1	23.0	113	Acipenser oxyrinchus oxyrinchus	AFDB	382
-AF-A0A8C3PHQ1-F1-model_v6	1	22.5	111	Calidris pygmaea	AFDB	383
-AF-A0A8T1SFL9-F1-model_v6	1	20.7	111	Chelydra serpentina	AFDB	384
-AF-A0AA40LK53-F1-model_v6	1	21.2	113	Cnephaeus nilssonii	AFDB	385
-AF-A0A6P5KYK0-F1-model_v6	1	22.2	108	Phascolarctos cinereus	AFDB	386
-AF-O73716-F1-model_v6	1	22.5	111	Grus americana	AFDB	387
-AF-A0A8C1LQJ5-F1-model_v6	1	22.7	110	Cyprinus carpio	AFDB	388
-AF-A0A7J6BS72-F1-model_v6	1	18.0	105	Onychostoma macrolepis	AFDB	389
-AF-A0A498LHW7-F1-model_v6	1	19.8	106	Labeo rohita	AFDB	390
-AF-A0AAV7Q3I8-F1-model_v6	1	21.6	111	Pleurodeles waltl	AFDB	391
-AF-A0A8B9CK03-F1-model_v6	1	22.9	109	Anser brachyrhynchus	AFDB	392
-AF-G3UDK1-F1-model_v6	1	25.0	112	Loxodonta africana	AFDB	393
-AF-A0A8B9UHV9-F1-model_v6	1	25.2	111	Anas zonorhyncha	AFDB	394
-AF-A0A3B3UU66-F1-model_v6	1	25.2	107	Poecilia latipinna	AFDB	395
-AF-A0AAY4EF05-F1-model_v6	1	26.1	111	Denticeps clupeoides	AFDB	396
-AF-A0A6J3JKH9-F1-model_v6	1	17.7	107	Sapajus apella	AFDB	397
-AF-A0A151MP50-F1-model_v6	1	23.2	112	Alligator mississippiensis	AFDB	398
-AF-A0A9D3QB00-F1-model_v6	1	22.6	106	Megalops atlanticus	AFDB	399
-AF-A0A8C3FEG5-F1-model_v6	1	24.1	112	Chrysemys picta bellii	AFDB	400
-AF-K7FWA4-F1-model_v6	1	25.6	113	Pelodiscus sinensis	AFDB	401
-AF-A0A8B9C0A9-F1-model_v6	1	23.8	109	Anser brachyrhynchus	AFDB	402
-AF-A0A498MRA5-F1-model_v6	1	20.3	113	Labeo rohita	AFDB	403
-AF-A0AAV7Q3B5-F1-model_v6	1	20.5	112	Pleurodeles waltl	AFDB	404
-AF-A0AAY4EDD5-F1-model_v6	1	25.6	113	Denticeps clupeoides	AFDB	405
-AF-A0A8D0F7H6-F1-model_v6	1	22.0	109	Strix occidentalis caurina	AFDB	406
-AF-A0A8C1TR41-F1-model_v6	1	20.1	104	Cyprinus carpio	AFDB	407
-AF-A0A6G1PCZ1-F1-model_v6	1	29.6	108	Channa argus	AFDB	408
-AF-A0A8B7B8D8-F1-model_v6	1	21.6	111	Orycteropus afer afer	AFDB	409
-AF-A0A151N563-F1-model_v6	1	22.6	106	Alligator mississippiensis	AFDB	410
-AF-A0A226MXZ9-F1-model_v6	1	27.8	104	Callipepla squamata	AFDB	411
-AF-A0AAY5K1J0-F1-model_v6	1	18.0	111	Esox lucius	AFDB	412
-AF-A0A8C3K4H5-F1-model_v6	1	21.4	112	Calidris pygmaea	AFDB	413
-AF-A0A5J5N2Z8-F1-model_v6	1	24.1	112	Muntiacus reevesi	AFDB	414
-AF-A0AAX7UZS6-F1-model_v6	1	27.3	106	Astatotilapia calliptera	AFDB	415
-AF-L9KW87-F1-model_v6	1	23.2	112	Tupaia chinensis	AFDB	416
-AF-A0A8C5LMS2-F1-model_v6	1	23.1	108	Leptobrachium leishanense	AFDB	417
-AF-S7MKB1-F1-model_v6	1	21.8	110	Myotis brandtii	AFDB	418
-AF-A0A401RPE5-F1-model_v6	1	25.2	115	Chiloscyllium punctatum	AFDB	419
-AF-A0A498NM06-F1-model_v6	1	22.3	112	Labeo rohita	AFDB	420
-AF-A0A498NFZ9-F1-model_v6	1	20.5	112	Labeo rohita	AFDB	421
-AF-A0A553QX59-F1-model_v6	1	21.1	104	Danionella translucida	AFDB	422
-AF-A0A8C4Z0R4-F1-model_v6	1	27.0	100	Gadus morhua	AFDB	423
-AF-A0A3Q2X4Y7-F1-model_v6	1	27.3	106	Haplochromis burtoni	AFDB	424
-AF-A0A5F8H358-F1-model_v6	1	25.6	109	Monodelphis domestica	AFDB	425
-AF-A0A671TNP1-F1-model_v6	1	29.1	96	Sparus aurata	AFDB	426
-AF-A0ABC9VZP8-F1-model_v6	1	25.4	106	Grus japonensis	AFDB	427
-AF-A0AAD7S8F1-F1-model_v6	1	24.3	111	Aldrovandia affinis	AFDB	428
-AF-A0AB34HIZ5-F1-model_v6	1	23.4	111	Eschrichtius robustus	AFDB	429
-AF-A0A3B3QPX1-F1-model_v6	1	24.3	111	Paramormyrops kingsleyae	AFDB	430
-AF-A0AAD1R5W7-F1-model_v6	1	21.2	113	Pelobates cultripes	AFDB	431
-AF-A0A1S3F4V7-F1-model_v6	1	20.5	112	Dipodomys ordii	AFDB	432
-AF-A0A8C1P0R8-F1-model_v6	1	23.9	96	Cyprinus carpio	AFDB	433
-AF-A0A9J7WY02-F1-model_v6	1	18.6	107	Cyprinus carpio carpio	AFDB	434
-AF-A0A485NP43-F1-model_v6	1	25.8	112	Lynx pardinus	AFDB	435
-AF-A0A673HS97-F1-model_v6	1	17.4	103	Sinocyclocheilus rhinocerous	AFDB	436
-AF-A0A3B4YE38-F1-model_v6	1	25.2	99	Seriola lalandi dorsalis	AFDB	437
-AF-A0A4W3H3Q1-F1-model_v6	1	26.5	113	Callorhinchus milii	AFDB	438
-AF-A0A3N0XY30-F1-model_v6	1	20.5	112	Anabarilius grahami	AFDB	439
-AF-W5LVM7-F1-model_v6	1	28.4	109	Lepisosteus oculatus	AFDB	440
-AF-A0A8D2E5D2-F1-model_v6	1	27.2	110	Theropithecus gelada	AFDB	441
-AF-G3VAI7-F1-model_v6	1	22.5	111	Sarcophilus harrisii	AFDB	442
-AF-A0A6P6J1L0-F1-model_v6	1	23.8	105	Carassius auratus	AFDB	443
-AF-G3GYS6-F1-model_v6	1	23.6	114	Cricetulus griseus	AFDB	444
-AF-A0A384DSS9-F1-model_v6	1	23.2	112	Ursus maritimus	AFDB	445
-AF-A0ABB5UQT2-F1-model_v6	1	22.7	110	Sus scrofa	AFDB	446
-AF-A0A7J6BS89-F1-model_v6	1	21.6	106	Onychostoma macrolepis	AFDB	447
-AF-A0A673CFR3-F1-model_v6	1	21.4	107	Sphaeramia orbicularis	AFDB	448
-AF-A0A484CMV2-F1-model_v6	1	19.8	106	Perca flavescens	AFDB	449
-AF-A0A8C2ISP7-F1-model_v6	1	26.2	99	Cyprinus carpio	AFDB	450
-AF-W5M5H5-F1-model_v6	1	26.3	114	Lepisosteus oculatus	AFDB	451
-AF-A0A8M1GXT7-F1-model_v6	1	23.4	111	Ursus maritimus	AFDB	452
-AF-A0A498P1W0-F1-model_v6	1	26.6	109	Labeo rohita	AFDB	453
-AF-A0A8C2EM03-F1-model_v6	1	20.1	114	Cyprinus carpio	AFDB	454
-AF-A0AAD3RGR0-F1-model_v6	1	22.8	105	Lates japonicus	AFDB	455
-AF-A0A7J6BS45-F1-model_v6	1	22.3	103	Onychostoma macrolepis	AFDB	456
-AF-A0A8C2PPQ5-F1-model_v6	1	15.8	107	Cyprinus carpio	AFDB	457
-AF-A0A8C3K5V7-F1-model_v6	1	21.4	112	Calidris pygmaea	AFDB	458
-AF-K7FJK9-F1-model_v6	1	22.3	112	Pelodiscus sinensis	AFDB	459
-AF-A0A8C3FB01-F1-model_v6	1	24.3	111	Chrysemys picta bellii	AFDB	460
-AF-A0A8J1LK98-F1-model_v6	1	21.2	113	Xenopus laevis	AFDB	461
-AF-A0A3Q0FQ76-F1-model_v6	1	23.8	109	Alligator sinensis	AFDB	462
-AF-A0A8J7NXF4-F1-model_v6	1	25.4	110	Atractosteus spatula	AFDB	463
-AF-A0A1U7SQ68-F1-model_v6	1	22.7	110	Alligator sinensis	AFDB	464
-AF-A0A803K9D0-F1-model_v6	1	23.2	112	Xenopus tropicalis	AFDB	465
-AF-A0A8J0T6L6-F1-model_v6	1	20.5	112	Xenopus tropicalis	AFDB	466
-AF-A0A9Q1IYT2-F1-model_v6	1	23.2	116	Synaphobranchus kaupii	AFDB	467
-AF-Q9D1U4-F1-model_v6	1	27.0	111	Mus musculus	AFDB	468
-AF-A0A8C5AXQ4-F1-model_v6	1	24.2	107	Gadus morhua	AFDB	469
-AF-A0A3Q0FU52-F1-model_v6	1	22.3	112	Alligator sinensis	AFDB	470
-AF-A0A8C4T3H1-F1-model_v6	1	23.0	104	Erpetoichthys calabaricus	AFDB	471
-AF-A0ABC9XXG3-F1-model_v6	1	23.6	114	Grus japonensis	AFDB	472
-AF-A0A8C3GH57-F1-model_v6	1	23.8	109	Cairina moschata	AFDB	473
-AF-A0A8C0IWD6-F1-model_v6	1	24.5	110	Chelonoidis abingdonii	AFDB	474
-AF-A0A3Q2PCI9-F1-model_v6	1	23.3	107	Fundulus heteroclitus	AFDB	475
-AF-A0A3Q0FVL5-F1-model_v6	1	19.6	112	Alligator sinensis	AFDB	476
-AF-A0A3B5AUI9-F1-model_v6	1	26.6	105	Stegastes partitus	AFDB	477
-AF-A0A8C8VLE9-F1-model_v6	1	21.6	111	Pelusios castaneus	AFDB	478
-AF-A0AA88U7F6-F1-model_v6	1	26.4	106	Cirrhinus molitorella	AFDB	479
-AF-A0A3N0Z7G1-F1-model_v6	1	21.7	101	Anabarilius grahami	AFDB	480
-AF-A0ABD1J319-F1-model_v6	1	24.1	112	Coilia grayii	AFDB	481
-AF-A0A2K6ACA1-F1-model_v6	1	27.6	112	Mandrillus leucophaeus	AFDB	482
-AF-A0A9B0T6F3-F1-model_v6	1	23.0	113	Chrysochloris asiatica	AFDB	483
-AF-A0A8C1TEU8-F1-model_v6	1	23.8	113	Cyprinus carpio	AFDB	484
-AF-A0A8U0RCR0-F1-model_v6	1	24.5	114	Mustela putorius furo	AFDB	485
-AF-A0A5N3US62-F1-model_v6	1	24.3	111	Muntiacus muntjak	AFDB	486
-AF-A0A8C0GQP4-F1-model_v6	1	24.5	110	Chelonoidis abingdonii	AFDB	487
-AF-A0ABD1JMF7-F1-model_v6	1	25.4	114	Coilia grayii	AFDB	488
-AF-A0AAW0MUB2-F1-model_v6	1	23.5	106	Mugilogobius chulae	AFDB	489
-AF-A0AAD1WXK9-F1-model_v6	1	21.9	114	Pelobates cultripes	AFDB	490
-AF-A0A8C2I1F8-F1-model_v6	1	23.5	102	Cyprinus carpio	AFDB	491
-AF-A0A3N0ZAU9-F1-model_v6	1	18.8	106	Anabarilius grahami	AFDB	492
-AF-F6SV30-F1-model_v6	1	17.8	112	Ornithorhynchus anatinus	AFDB	493
-AF-A0A7J8GRH7-F1-model_v6	1	21.8	110	Molossus molossus	AFDB	494
-AF-A0A1B8Y7I0-F1-model_v6	1	22.3	112	Xenopus tropicalis	AFDB	495
-AF-A0A6J2VT22-F1-model_v6	1	21.1	109	Chanos chanos	AFDB	496
-AF-A0A803JD74-F1-model_v6	1	25.6	113	Xenopus tropicalis	AFDB	497
-AF-A0AAW0IJU2-F1-model_v6	1	22.3	112	Myodes glareolus	AFDB	498
-AF-A0A6P8P9J1-F1-model_v6	1	25.6	113	Geotrypetes seraphini	AFDB	499
-AF-A0A8C3SZU9-F1-model_v6	1	23.6	110	Chelydra serpentina	AFDB	500
-AF-A0A7J8F922-F1-model_v6	1	22.1	113	Molossus molossus	AFDB	501
-AF-U3I195-F1-model_v6	1	25.2	111	Anas platyrhynchos platyrhynchos	AFDB	502
-AF-Q5W430-F1-model_v6	1	20.9	110	Canis lupus familiaris	AFDB	503
-AF-A0A4W3GET9-F1-model_v6	1	25.0	112	Callorhinchus milii	AFDB	504
-AF-A0A8B9BPV8-F1-model_v6	1	24.1	112	Anser brachyrhynchus	AFDB	505
-AF-A0A674JWI1-F1-model_v6	1	24.3	111	Terrapene triunguis	AFDB	506
-AF-A0A8B9SVH4-F1-model_v6	1	22.0	109	Anas platyrhynchos	AFDB	507
-AF-A0A6P5JKQ0-F1-model_v6	1	23.2	116	Phascolarctos cinereus	AFDB	508
-AF-A0A6P7PS50-F1-model_v6	1	22.8	105	Betta splendens	AFDB	509
-AF-A0A8C3CMN2-F1-model_v6	1	25.2	111	Cairina moschata	AFDB	510
-AF-A0A671DQC8-F1-model_v6	1	19.4	113	Rhinolophus ferrumequinum	AFDB	511
-AF-A0A8B7S458-F1-model_v6	1	23.0	113	Hipposideros armiger	AFDB	512
-AF-A0A8C1F886-F1-model_v6	1	21.1	104	Cyprinus carpio carpio	AFDB	513
-AF-A0A9J7GRY2-F1-model_v6	1	23.6	114	Cricetulus griseus	AFDB	514
-AF-A0A9Q1D589-F1-model_v6	1	28.6	115	Conger conger	AFDB	515
-AF-A0A4W3GAG0-F1-model_v6	1	26.3	114	Callorhinchus milii	AFDB	516
-AF-A0A803KDA4-F1-model_v6	1	20.5	112	Xenopus tropicalis	AFDB	517
-AF-A0AA97J6R4-F1-model_v6	1	21.0	114	Eublepharis macularius	AFDB	518
-AF-A0A3B3UB87-F1-model_v6	1	26.9	104	Poecilia latipinna	AFDB	519
-AF-A0A803J2L2-F1-model_v6	1	21.6	111	Xenopus tropicalis	AFDB	520
-AF-A0A8C3KB34-F1-model_v6	1	20.1	109	Calidris pygmaea	AFDB	521
-AF-A0A8C3FCC2-F1-model_v6	1	23.6	110	Chrysemys picta bellii	AFDB	522
-AF-A0AAD7R685-F1-model_v6	1	22.6	115	Aldrovandia affinis	AFDB	523
-AF-A0A498MHF4-F1-model_v6	1	17.1	105	Labeo rohita	AFDB	524
-AF-A0A2Y9QQ42-F1-model_v6	1	22.0	109	Trichechus manatus latirostris	AFDB	525
-AF-A0A6P6NXH9-F1-model_v6	1	23.8	113	Carassius auratus	AFDB	526
-AF-A0ABD1JV34-F1-model_v6	1	22.1	113	Coilia grayii	AFDB	527
-AF-A0A3P8SKL7-F1-model_v6	1	21.5	102	Amphiprion percula	AFDB	528
-AF-A0A8P4GGC3-F1-model_v6	1	21.6	111	Dicentrarchus labrax	AFDB	529
-AF-F6TXV1-F1-model_v6	1	22.6	115	Xenopus tropicalis	AFDB	530
-AF-A0AAQ6IUC7-F1-model_v6	1	19.6	112	Anabas testudineus	AFDB	531
-AF-A0A6P5KZA8-F1-model_v6	1	23.0	113	Phascolarctos cinereus	AFDB	532
-AF-F6RHH8-F1-model_v6	1	18.7	112	Ornithorhynchus anatinus	AFDB	533
-AF-A0A4X2M8G8-F1-model_v6	1	23.0	113	Vombatus ursinus	AFDB	534
-AF-A0A6B0QVB3-F1-model_v6	1	23.6	114	Bos mutus	AFDB	535
-AF-A0ABC9XUY8-F1-model_v6	1	22.5	111	Grus japonensis	AFDB	536
-AF-A0A8J1IM85-F1-model_v6	1	21.4	112	Xenopus tropicalis	AFDB	537
-AF-A0A8C3FCI0-F1-model_v6	1	23.6	110	Chrysemys picta bellii	AFDB	538
-AF-A0AAX6TB33-F1-model_v6	1	25.6	113	Heterocephalus glaber	AFDB	539
-AF-A0A8C3CLB0-F1-model_v6	1	21.6	111	Cairina moschata	AFDB	540
-AF-A0A8C4SY47-F1-model_v6	1	21.4	112	Erpetoichthys calabaricus	AFDB	541
-AF-E9PJE9-F1-model_v6	1	24.7	113	Homo sapiens	AFDB	542
-AF-A0A061IE84-F1-model_v6	1	22.5	111	Cricetulus griseus	AFDB	543
-AF-A0A8C5C8C1-F1-model_v6	1	28.0	100	Gadus morhua	AFDB	544
-AF-A0AAD8CM72-F1-model_v6	1	20.9	110	Acipenser oxyrinchus oxyrinchus	AFDB	545
-AF-A0A9B0U8X9-F1-model_v6	1	25.2	111	Chrysochloris asiatica	AFDB	546
-AF-A0A8C0GR67-F1-model_v6	1	24.5	110	Chelonoidis abingdonii	AFDB	547
-AF-A0A9D3XKV0-F1-model_v6	1	22.7	110	Mauremys mutica	AFDB	548
-AF-A0AAD8D6U5-F1-model_v6	1	18.1	110	Acipenser oxyrinchus oxyrinchus	AFDB	549
-AF-A0A8J7NYI2-F1-model_v6	1	23.5	106	Atractosteus spatula	AFDB	550
-AF-A0A7J7FAU6-F1-model_v6	1	22.6	115	Diceros bicornis minor	AFDB	551
-AF-A0A6I8QGC0-F1-model_v6	1	15.3	111	Xenopus tropicalis	AFDB	552
-AF-A0A8J6AJ52-F1-model_v6	1	20.7	111	Galemys pyrenaicus	AFDB	553
-AF-A0A2I0SZN5-F1-model_v6	1	22.5	111	Limosa lapponica baueri	AFDB	554
-AF-A0A671SE02-F1-model_v6	1	23.5	102	Sinocyclocheilus anshuiensis	AFDB	555
-AF-A0A9Y4KI10-F1-model_v6	1	26.4	106	Stegastes partitus	AFDB	556
-AF-A0AB32TP95-F1-model_v6	1	20.9	105	Danio rerio	AFDB	557
-AF-A0A8T1RVT5-F1-model_v6	1	23.6	114	Chelydra serpentina	AFDB	558
-AF-A0AAD8CFR4-F1-model_v6	1	20.7	111	Acipenser oxyrinchus oxyrinchus	AFDB	559
-AF-A0A498LRX6-F1-model_v6	1	16.0	106	Labeo rohita	AFDB	560
-AF-A0A8C1TYJ5-F1-model_v6	1	21.4	112	Cyprinus carpio	AFDB	561
-AF-A0A493TNH0-F1-model_v6	1	22.9	109	Anas platyrhynchos platyrhynchos	AFDB	562
-AF-A0A8D2CVK5-F1-model_v6	1	21.4	112	Sciurus vulgaris	AFDB	563
-AF-A0A493U479-F1-model_v6	1	24.7	109	Anas platyrhynchos platyrhynchos	AFDB	564
-AF-A0A091DS16-F1-model_v6	1	22.8	114	Fukomys damarensis	AFDB	565
-AF-A0A6P9C270-F1-model_v6	1	18.7	112	Pantherophis guttatus	AFDB	566
-AF-A0AAD7R6E0-F1-model_v6	1	25.2	99	Aldrovandia affinis	AFDB	567
-AF-A0AAX6TCC8-F1-model_v6	1	24.1	112	Heterocephalus glaber	AFDB	568
-AF-A0A8C2N187-F1-model_v6	1	22.5	111	Cricetulus griseus	AFDB	569
-AF-A0A8C1XKV4-F1-model_v6	1	18.1	110	Cyprinus carpio	AFDB	570
-AF-A0A3B4T6Z9-F1-model_v6	1	25.2	111	Seriola dumerili	AFDB	571
-AF-A0A9W7T5Z4-F1-model_v6	1	23.7	97	Triplophysa rosa	AFDB	572
-AF-A0A3B3VIU2-F1-model_v6	1	27.5	98	Poecilia latipinna	AFDB	573
-AF-A0A485PNQ9-F1-model_v6	1	21.8	110	Lynx pardinus	AFDB	574
-AF-A0A6I8P4Z8-F1-model_v6	1	20.5	112	Ornithorhynchus anatinus	AFDB	575
-AF-L5K345-F1-model_v6	1	22.1	113	Pteropus alecto	AFDB	576
-AF-A0A8C0H031-F1-model_v6	1	23.8	109	Chelonoidis abingdonii	AFDB	577
-AF-A0A8C4SZY7-F1-model_v6	1	21.7	115	Erpetoichthys calabaricus	AFDB	578
-AF-A0A6P6MSZ3-F1-model_v6	1	19.8	106	Carassius auratus	AFDB	579
-AF-A0A667XWH5-F1-model_v6	1	20.0	105	Myripristis murdjan	AFDB	580
-AF-A0A671TNG9-F1-model_v6	1	25.9	108	Sparus aurata	AFDB	581
-AF-A0A6P8TEP3-F1-model_v6	1	22.0	109	Gymnodraco acuticeps	AFDB	582
-AF-A0A8T1S322-F1-model_v6	1	22.3	112	Chelydra serpentina	AFDB	583
-AF-A0A2K5CB60-F1-model_v6	1	22.6	115	Aotus nancymaae	AFDB	584
-AF-M3XPS8-F1-model_v6	1	19.0	110	Mustela putorius furo	AFDB	585
-AF-A0A8C0GHY0-F1-model_v6	1	21.8	110	Chelonoidis abingdonii	AFDB	586
-AF-A0A9D3XTN3-F1-model_v6	1	20.9	110	Mauremys mutica	AFDB	587
-AF-A0A8C3SP62-F1-model_v6	1	21.8	110	Chelydra serpentina	AFDB	588
-AF-A0A674J2G7-F1-model_v6	1	21.6	111	Terrapene triunguis	AFDB	589
-AF-A0A667Z296-F1-model_v6	1	28.1	110	Myripristis murdjan	AFDB	590
-AF-A0A9B0TDV2-F1-model_v6	1	19.6	112	Chrysochloris asiatica	AFDB	591
-AF-A0A8D2E2Z4-F1-model_v6	1	23.4	111	Theropithecus gelada	AFDB	592
-AF-A0A8C6ZCP1-F1-model_v6	1	25.0	92	Nothoprocta perdicaria	AFDB	593
-AF-A0A9B0HFN4-F1-model_v6	1	25.8	112	Odobenus rosmarus divergens	AFDB	594
-AF-A0A8C4TEU7-F1-model_v6	1	23.4	115	Erpetoichthys calabaricus	AFDB	595
-AF-A0A2K5J621-F1-model_v6	1	26.7	112	Colobus angolensis palliatus	AFDB	596
-AF-A0A8C8XXK5-F1-model_v6	1	25.2	111	Panthera leo	AFDB	597
-AF-A0A6J0UEL5-F1-model_v6	1	23.5	119	Pogona vitticeps	AFDB	598
-AF-A0A673HL68-F1-model_v6	1	22.7	88	Sinocyclocheilus rhinocerous	AFDB	599
-AF-A0A8J1LJ47-F1-model_v6	1	21.1	109	Xenopus laevis	AFDB	600
-AF-H3A083-F1-model_v6	1	22.0	109	Latimeria chalumnae	AFDB	601
-AF-A0A3P9AR65-F1-model_v6	1	22.6	106	Maylandia zebra	AFDB	602
-AF-A0A9D4B7D5-F1-model_v6	1	26.1	111	Mauremys mutica	AFDB	603
-AF-A0A8J6B5C6-F1-model_v6	1	24.5	110	Galemys pyrenaicus	AFDB	604
-AF-A0A6P7YPP9-F1-model_v6	1	23.4	111	Microcaecilia unicolor	AFDB	605
-AF-A0A8B9SJF0-F1-model_v6	1	22.9	109	Anas platyrhynchos	AFDB	606
-AF-A0A3B4YZZ1-F1-model_v6	1	26.1	107	Stegastes partitus	AFDB	607
-AF-A0A9W2XI15-F1-model_v6	1	27.1	114	Betta splendens	AFDB	608
-AF-A0A7N6AID3-F1-model_v6	1	22.9	109	Anabas testudineus	AFDB	609
-AF-A0A8C3K5U5-F1-model_v6	1	20.0	110	Calidris pygmaea	AFDB	610
-AF-A0A8B9BPU1-F1-model_v6	1	24.1	112	Anser brachyrhynchus	AFDB	611
-AF-A0A8B9ZED0-F1-model_v6	1	25.4	110	Anas platyrhynchos	AFDB	612
-AF-A0A8C5ZY72-F1-model_v6	1	22.1	113	Marmota marmota marmota	AFDB	613
-AF-A0A6F9D0E2-F1-model_v6	1	17.6	113	Coregonus sp. 'balchen'	AFDB	614
-AF-A0A151NL56-F1-model_v6	1	20.7	111	Alligator mississippiensis	AFDB	615
-AF-A0A7E6E4C4-F1-model_v6	1	21.1	109	Phyllostomus discolor	AFDB	616
-AF-A0A8B9SNI6-F1-model_v6	1	24.3	111	Anas platyrhynchos	AFDB	617
-AF-A0A8D0LM17-F1-model_v6	1	19.6	112	Sus scrofa	AFDB	618
-AF-A0AAW1G0L1-F1-model_v6	1	25.9	108	Zoarces viviparus	AFDB	619
-AF-V9KQI3-F1-model_v6	1	20.0	110	Callorhinchus milii	AFDB	620
-AF-A0A6I8QRU2-F1-model_v6	1	20.5	112	Xenopus tropicalis	AFDB	621
-AF-A0A493U1F8-F1-model_v6	1	23.4	111	Anas platyrhynchos platyrhynchos	AFDB	622
-AF-A0A8C4T071-F1-model_v6	1	18.4	114	Erpetoichthys calabaricus	AFDB	623
-AF-G1Q6G2-F1-model_v6	1	21.2	113	Myotis lucifugus	AFDB	624
-AF-A0A9L0TNF4-F1-model_v6	1	20.0	110	Equus caballus	AFDB	625
-AF-A0A6P7XBJ5-F1-model_v6	1	21.2	113	Microcaecilia unicolor	AFDB	626
-AF-A0AAD8CDW5-F1-model_v6	1	22.7	110	Acipenser oxyrinchus oxyrinchus	AFDB	627
-AF-A0A8C1DWT9-F1-model_v6	1	24.2	95	Cyprinus carpio carpio	AFDB	628
-AF-A0A8C3SQ66-F1-model_v6	1	21.6	111	Chelydra serpentina	AFDB	629
-AF-A5D9K3-F1-model_v6	1	23.8	113	Sus scrofa	AFDB	630
-AF-A0A8C4SVE3-F1-model_v6	1	19.1	115	Erpetoichthys calabaricus	AFDB	631
-AF-A0A8B9UQ24-F1-model_v6	1	25.0	112	Anas zonorhyncha	AFDB	632
-AF-A0A835ZTN8-F1-model_v6	1	23.6	114	Ovis aries	AFDB	633
-AF-A0A3L8S751-F1-model_v6	1	20.0	105	Chloebia gouldiae	AFDB	634
-AF-A0A455ATK2-F1-model_v6	1	23.2	112	Physeter macrocephalus	AFDB	635
-AF-A0A9D4AT50-F1-model_v6	1	22.0	109	Mauremys mutica	AFDB	636
-AF-A0A2U3X4T6-F1-model_v6	1	22.6	115	Odobenus rosmarus divergens	AFDB	637
-AF-A0A667YDI2-F1-model_v6	1	20.7	106	Myripristis murdjan	AFDB	638
-AF-A0A8C7BLJ3-F1-model_v6	1	23.0	113	Neogale vison	AFDB	639
-AF-V9L799-F1-model_v6	1	26.0	100	Callorhinchus milii	AFDB	640
-AF-A0A8C3HAL1-F1-model_v6	1	22.7	110	Chrysemys picta bellii	AFDB	641
-AF-H2PHN4-F1-model_v6	1	21.9	114	Pongo abelii	AFDB	642
-AF-A0A8D2K4T8-F1-model_v6	1	21.9	114	Theropithecus gelada	AFDB	643
-AF-A0A8P4GMY2-F1-model_v6	1	21.6	111	Dicentrarchus labrax	AFDB	644
-AF-A0A7J6BSX5-F1-model_v6	1	20.9	105	Onychostoma macrolepis	AFDB	645
-AF-A0A383ZIF0-F1-model_v6	1	23.8	113	Balaenoptera acutorostrata scammoni	AFDB	646
-AF-A0A6J3RYY7-F1-model_v6	1	24.3	111	Tursiops truncatus	AFDB	647
-AF-A0A7J5ZYL4-F1-model_v6	1	21.6	106	Ameiurus melas	AFDB	648
-AF-A0ABB5UQK5-F1-model_v6	1	23.8	113	Sus scrofa	AFDB	649
-AF-A0A2D4G299-F1-model_v6	1	19.1	115	Micrurus corallinus	AFDB	650
-AF-A0A6I8PF68-F1-model_v6	1	22.1	113	Ornithorhynchus anatinus	AFDB	651
-AF-L9L1U2-F1-model_v6	1	20.9	110	Tupaia chinensis	AFDB	652
-AF-A0A4W5RNV6-F1-model_v6	1	25.2	99	Hucho hucho	AFDB	653
-AF-A0A3B3SWP0-F1-model_v6	1	24.7	105	Paramormyrops kingsleyae	AFDB	654
-AF-A0A6P6C183-F1-model_v6	1	20.5	112	Pteropus vampyrus	AFDB	655
-AF-A0A6J2DQD8-F1-model_v6	1	23.4	111	Zalophus californianus	AFDB	656
-AF-A0A671TRA3-F1-model_v6	1	25.2	107	Sparus aurata	AFDB	657
-AF-A0A8C3F5X7-F1-model_v6	1	20.3	113	Chrysemys picta bellii	AFDB	658
-AF-A0A8D2LCJ7-F1-model_v6	1	19.6	112	Varanus komodoensis	AFDB	659
-AF-A0A498MF83-F1-model_v6	1	21.3	103	Labeo rohita	AFDB	660
-AF-A0A7J6BQN4-F1-model_v6	1	25.7	105	Onychostoma macrolepis	AFDB	661
-AF-A0A665TR49-F1-model_v6	1	22.6	106	Echeneis naucrates	AFDB	662
-AF-B3DHJ8-F1-model_v6	1	21.6	106	Danio rerio	AFDB	663
-AF-A0AAQ5WX58-F1-model_v6	1	22.3	112	Amphiprion ocellaris	AFDB	664
-AF-A0A8C4TEK6-F1-model_v6	1	19.4	113	Erpetoichthys calabaricus	AFDB	665
-AF-A0A5C6N9Z3-F1-model_v6	1	25.2	115	Takifugu flavidus	AFDB	666
-AF-A0A452SYQ4-F1-model_v6	1	21.2	113	Ursus maritimus	AFDB	667
-AF-A0A5F9CK39-F1-model_v6	1	19.6	112	Oryctolagus cuniculus	AFDB	668
-AF-A0A8C4YBH7-F1-model_v6	1	21.4	112	Gopherus evgoodei	AFDB	669
-AF-A0A8C0SC57-F1-model_v6	1	19.6	112	Canis lupus familiaris	AFDB	670
-AF-F6WIH6-F1-model_v6	1	24.5	114	Ornithorhynchus anatinus	AFDB	671
-AF-A0A974C940-F1-model_v6	1	19.4	113	Xenopus laevis	AFDB	672
-AF-A0A8C2D0Y9-F1-model_v6	1	22.8	105	Cyprinus carpio	AFDB	673
-AF-A0A8P4KSG4-F1-model_v6	1	21.6	111	Dicentrarchus labrax	AFDB	674
-AF-A0AAY4ECW3-F1-model_v6	1	24.5	102	Denticeps clupeoides	AFDB	675
-AF-A0A5F9D579-F1-model_v6	1	21.6	111	Oryctolagus cuniculus	AFDB	676
-AF-A0A3P9ICY0-F1-model_v6	1	18.5	113	Oryzias latipes	AFDB	677
-AF-A0A803TI75-F1-model_v6	1	20.1	114	Anolis carolinensis	AFDB	678
-AF-A0A3B3R032-F1-model_v6	1	27.1	107	Paramormyrops kingsleyae	AFDB	679
-AF-A0A498M7B4-F1-model_v6	1	19.4	103	Labeo rohita	AFDB	680
-AF-A0A8C0H6Z5-F1-model_v6	1	19.8	111	Chelonoidis abingdonii	AFDB	681
-AF-A0A452HDW3-F1-model_v6	1	21.6	111	Gopherus agassizii	AFDB	682
-AF-A0A8B7K186-F1-model_v6	1	24.1	112	Apteryx mantelli mantelli	AFDB	683
-AF-A0A8D1NA68-F1-model_v6	1	20.5	112	Sus scrofa	AFDB	684
-AF-A0A3P9HRX0-F1-model_v6	1	18.8	106	Oryzias latipes	AFDB	685
-AF-A0A671WMI7-F1-model_v6	1	26.7	112	Sparus aurata	AFDB	686
-AF-A0A6P6C1G4-F1-model_v6	1	20.5	112	Pteropus vampyrus	AFDB	687
-AF-A0A9D3XLM8-F1-model_v6	1	21.1	109	Mauremys mutica	AFDB	688
-AF-A0A2K6A5R2-F1-model_v6	1	21.9	114	Mandrillus leucophaeus	AFDB	689
-AF-A0A5F5PPP9-F1-model_v6	1	25.4	110	Equus caballus	AFDB	690
-AF-A0A6A4S666-F1-model_v6	1	26.3	114	Scophthalmus maximus	AFDB	691
-AF-A0A671RLA0-F1-model_v6	1	17.5	97	Sinocyclocheilus anshuiensis	AFDB	692
-AF-A0A6G1PCV2-F1-model_v6	1	24.7	97	Channa argus	AFDB	693
-AF-A0A6P6M756-F1-model_v6	1	22.3	103	Carassius auratus	AFDB	694
-AF-A0A8D2E625-F1-model_v6	1	24.7	113	Theropithecus gelada	AFDB	695
-AF-A0A5E4BCB2-F1-model_v6	1	23.6	114	Marmota monax	AFDB	696
-AF-A0A8X7WVZ7-F1-model_v6	1	21.3	103	Polypterus senegalus	AFDB	697
-AF-A0A3Q2I8B5-F1-model_v6	1	25.4	110	Equus caballus	AFDB	698
-AF-A0A498L4I9-F1-model_v6	1	21.1	104	Labeo rohita	AFDB	699
-AF-A0A8C9PJ65-F1-model_v6	1	20.1	114	Spermophilus dauricus	AFDB	700
-AF-A0A6J0CI35-F1-model_v6	1	22.7	110	Peromyscus maniculatus bairdii	AFDB	701
-AF-A0A672TBD4-F1-model_v6	1	20.9	110	Sinocyclocheilus grahami	AFDB	702
-AF-A0A8C0H2T1-F1-model_v6	1	19.2	109	Chelonoidis abingdonii	AFDB	703
-AF-A0A8C3HQA6-F1-model_v6	1	21.3	117	Chrysemys picta bellii	AFDB	704
-AF-A0A2J8S4Z1-F1-model_v6	1	26.5	113	Pongo abelii	AFDB	705
-AF-A0A8P4G5Z8-F1-model_v6	1	22.5	111	Dicentrarchus labrax	AFDB	706
-AF-A0A8C4XG14-F1-model_v6	1	18.2	115	Erpetoichthys calabaricus	AFDB	707
-AF-A0A7J7VL39-F1-model_v6	1	18.9	111	Myotis myotis	AFDB	708
-AF-A0AA40HRM0-F1-model_v6	1	19.4	113	Cnephaeus nilssonii	AFDB	709
-AF-A0A5F4WH75-F1-model_v6	1	20.5	112	Callithrix jacchus	AFDB	710
-AF-A0A8D1SHK2-F1-model_v6	1	19.6	112	Sus scrofa	AFDB	711
-AF-L7N344-F1-model_v6	1	19.1	115	Xenopus tropicalis	AFDB	712
-AF-L5K3J7-F1-model_v6	1	21.4	112	Pteropus alecto	AFDB	713
-AF-A0A8C9UIT3-F1-model_v6	1	20.3	113	Spermophilus dauricus	AFDB	714
-AF-A0AA41MWJ5-F1-model_v6	1	15.9	113	Sciurus carolinensis	AFDB	715
-AF-L5JV44-F1-model_v6	1	20.9	110	Pteropus alecto	AFDB	716
-AF-A0A3P9LIA6-F1-model_v6	1	18.9	111	Oryzias latipes	AFDB	717
-AF-A0A3Q4I052-F1-model_v6	1	21.3	103	Neolamprologus brichardi	AFDB	718
-AF-K7FFM4-F1-model_v6	1	22.7	110	Pelodiscus sinensis	AFDB	719
-AF-A0A7J8ERF7-F1-model_v6	1	20.3	113	Molossus molossus	AFDB	720
-AF-A0A2J8SCJ4-F1-model_v6	1	22.1	113	Pongo abelii	AFDB	721
-AF-A0A671KIJ2-F1-model_v6	1	18.0	105	Sinocyclocheilus anshuiensis	AFDB	722
-AF-A0A8C4EWB7-F1-model_v6	1	22.0	109	Dicentrarchus labrax	AFDB	723
-AF-A0AAQ5ZDG6-F1-model_v6	1	21.8	110	Amphiprion ocellaris	AFDB	724
-AF-A0A452IHN5-F1-model_v6	1	22.8	114	Gopherus agassizii	AFDB	725
-AF-L5LW38-F1-model_v6	1	19.8	111	Myotis davidii	AFDB	726
-AF-A0A401RUD7-F1-model_v6	1	22.3	112	Chiloscyllium punctatum	AFDB	727
-AF-A0A9W2VRG0-F1-model_v6	1	26.1	111	Panthera pardus	AFDB	728
-AF-A0A061IHW0-F1-model_v6	1	21.9	114	Cricetulus griseus	AFDB	729
-AF-A0AAW0MP58-F1-model_v6	1	25.7	105	Mugilogobius chulae	AFDB	730
-AF-A0A1A6GJ40-F1-model_v6	1	23.6	110	Neotoma lepida	AFDB	731
-AF-K7F3B8-F1-model_v6	1	21.9	114	Pelodiscus sinensis	AFDB	732
-AF-A0AAD8FUY5-F1-model_v6	1	21.6	111	Acipenser oxyrinchus oxyrinchus	AFDB	733
-AF-A0A6J3ERD6-F1-model_v6	1	23.6	114	Sapajus apella	AFDB	734
-AF-A0AAD8CH47-F1-model_v6	1	20.7	111	Acipenser oxyrinchus oxyrinchus	AFDB	735
-AF-A0A091DF34-F1-model_v6	1	17.9	117	Fukomys damarensis	AFDB	736
-AF-A0A8C5QXZ3-F1-model_v6	1	21.1	109	Leptobrachium leishanense	AFDB	737
-AF-A0A6I8N2K7-F1-model_v6	1	21.2	113	Ornithorhynchus anatinus	AFDB	738
-AF-A0A674J4Y6-F1-model_v6	1	22.7	110	Terrapene triunguis	AFDB	739
-AF-A0A061IIW0-F1-model_v6	1	22.4	116	Cricetulus griseus	AFDB	740
-AF-A0A2Y9QJA4-F1-model_v6	1	23.6	114	Trichechus manatus latirostris	AFDB	741
-AF-A0A9D4B8I7-F1-model_v6	1	22.7	110	Mauremys mutica	AFDB	742
-AF-A0A9Q9ZND7-F1-model_v6	1	16.0	106	Cyprinus carpio	AFDB	743
-AF-A0A8C2FRQ3-F1-model_v6	1	15.3	104	Cyprinus carpio	AFDB	744
-AF-A0A3P8Q6N2-F1-model_v6	1	20.7	111	Astatotilapia calliptera	AFDB	745
-AF-A0A8C3XPX7-F1-model_v6	1	25.4	110	Chelydra serpentina	AFDB	746
-AF-L5M123-F1-model_v6	1	21.8	110	Myotis davidii	AFDB	747
-AF-A0A452CES0-F1-model_v6	1	20.1	114	Balaenoptera acutorostrata scammoni	AFDB	748
-AF-A0AA88TW09-F1-model_v6	1	19.6	107	Cirrhinus molitorella	AFDB	749
-AF-A0A8C0SCR2-F1-model_v6	1	19.6	112	Canis lupus familiaris	AFDB	750
-AF-A0AAV1PV40-F1-model_v6	1	24.7	117	Scomber scombrus	AFDB	751
-AF-A0A8C4S0L6-F1-model_v6	1	18.1	110	Erpetoichthys calabaricus	AFDB	752
-AF-A0A8C1ZX20-F1-model_v6	1	22.4	107	Cyprinus carpio	AFDB	753
-AF-A0A8B9Y0N0-F1-model_v6	1	20.8	115	Bos grunniens	AFDB	754
-AF-A0A2Y9FQH6-F1-model_v6	1	24.1	112	Physeter macrocephalus	AFDB	755
-AF-L8YB81-F1-model_v6	1	30.0	113	Tupaia chinensis	AFDB	756
-AF-A0A8C7WT94-F1-model_v6	1	25.0	96	Oryzias sinensis	AFDB	757
-AF-A0A6B0SEV4-F1-model_v6	1	19.6	112	Bos mutus	AFDB	758
-AF-A0A8C8XYI7-F1-model_v6	1	23.8	113	Panthera leo	AFDB	759
-AF-A0A6G0JA33-F1-model_v6	1	24.0	108	Larimichthys crocea	AFDB	760
-AF-A0AAV1QBA4-F1-model_v6	1	22.6	106	Scomber scombrus	AFDB	761
-AF-A0A8B7TXY1-F1-model_v6	1	18.5	113	Castor canadensis	AFDB	762
-AF-A0A7E6CVM5-F1-model_v6	1	23.2	112	Phyllostomus discolor	AFDB	763
-AF-M7B420-F1-model_v6	1	21.0	114	Chelonia mydas	AFDB	764
-AF-A0AAD8FMT9-F1-model_v6	1	27.9	111	Acipenser oxyrinchus oxyrinchus	AFDB	765
-AF-K7FDB7-F1-model_v6	1	22.7	110	Pelodiscus sinensis	AFDB	766
-AF-A0A5J5N5V8-F1-model_v6	1	20.5	117	Muntiacus reevesi	AFDB	767
-AF-A0A8B9W653-F1-model_v6	1	19.6	112	Bos grunniens	AFDB	768
-AF-A0A8J1IU72-F1-model_v6	1	20.7	111	Xenopus tropicalis	AFDB	769
-AF-A0A8B9SJG1-F1-model_v6	1	23.6	110	Anas platyrhynchos	AFDB	770
-AF-A0A498MG48-F1-model_v6	1	19.8	106	Labeo rohita	AFDB	771
-AF-A0A8C9PMQ0-F1-model_v6	1	21.0	114	Spermophilus dauricus	AFDB	772
-AF-A0A8I6AJR2-F1-model_v6	1	23.4	115	Rattus norvegicus	AFDB	773
-AF-A0A444UXE5-F1-model_v6	1	25.4	110	Acipenser ruthenus	AFDB	774
-AF-A0A212CJN8-F1-model_v6	1	20.2	99	Cervus elaphus hippelaphus	AFDB	775
-AF-A0A3B3IJS4-F1-model_v6	1	19.8	111	Oryzias latipes	AFDB	776
-AF-A0A9Q9ZND8-F1-model_v6	1	18.0	105	Cyprinus carpio	AFDB	777
-AF-A0A315W8N4-F1-model_v6	1	23.6	110	Gambusia affinis	AFDB	778
-AF-A0A674ITA4-F1-model_v6	1	18.9	111	Terrapene triunguis	AFDB	779
-AF-A0A4W3GPU9-F1-model_v6	1	21.4	107	Callorhinchus milii	AFDB	780
-AF-A0A8C0GD00-F1-model_v6	1	25.0	100	Chelonoidis abingdonii	AFDB	781
-AF-A0A3Q2GMF1-F1-model_v6	1	20.1	109	Cyprinodon variegatus	AFDB	782
-AF-A0A384DSN4-F1-model_v6	1	24.1	112	Ursus maritimus	AFDB	783
-AF-A0A1S3WK00-F1-model_v6	1	23.2	112	Erinaceus europaeus	AFDB	784
-AF-A0A7N4PQP0-F1-model_v6	1	23.8	113	Sarcophilus harrisii	AFDB	785
-AF-A0A9W7WA08-F1-model_v6	1	21.4	107	Triplophysa rosa	AFDB	786
-AF-A0A8C7X583-F1-model_v6	1	20.1	109	Oryzias sinensis	AFDB	787
-AF-A0A3Q0S3E4-F1-model_v6	1	21.1	109	Amphilophus citrinellus	AFDB	788
-AF-A7TZE6-2-F1-model_v6	1	21.2	113	Mus musculus	AFDB	789
-AF-A0A2I2Y794-F1-model_v6	1	19.8	116	Gorilla gorilla gorilla	AFDB	790
-AF-A0A8P0N401-F1-model_v6	1	23.6	110	Canis lupus familiaris	AFDB	791
-AF-A0A803J9G9-F1-model_v6	1	20.3	113	Xenopus tropicalis	AFDB	792
-AF-A0A3B4TEJ4-F1-model_v6	1	23.8	105	Seriola dumerili	AFDB	793
-AF-A0A401RGN6-F1-model_v6	1	23.0	113	Chiloscyllium punctatum	AFDB	794
-AF-A0A8C6TAM1-F1-model_v6	1	23.9	96	Neogobius melanostomus	AFDB	795
-AF-A0A8T1RY79-F1-model_v6	1	20.3	113	Chelydra serpentina	AFDB	796
-AF-A0A8C8VQ60-F1-model_v6	1	24.4	98	Pelusios castaneus	AFDB	797
-AF-A0A6P5KI33-F1-model_v6	1	21.0	114	Phascolarctos cinereus	AFDB	798
-AF-A0A2K5M985-F1-model_v6	1	24.7	113	Cercocebus atys	AFDB	799
-AF-A0A8C9NTL4-F1-model_v6	1	20.3	113	Spermophilus dauricus	AFDB	800
-AF-A0A8J7NHP9-F1-model_v6	1	23.6	110	Atractosteus spatula	AFDB	801
-AF-A0A6I9PSN4-F1-model_v6	1	20.1	109	Notothenia coriiceps	AFDB	802
-AF-A0A3P9KW40-F1-model_v6	1	31.1	90	Oryzias latipes	AFDB	803
-AF-A0A6I8QGF2-F1-model_v6	1	16.2	111	Xenopus tropicalis	AFDB	804
-AF-A0A3B3I390-F1-model_v6	1	20.5	112	Oryzias latipes	AFDB	805
-AF-H3A506-F1-model_v6	1	26.5	98	Latimeria chalumnae	AFDB	806
-AF-A0A4W6CP10-F1-model_v6	1	22.2	99	Lates calcarifer	AFDB	807
-AF-A0A8C5F5I3-F1-model_v6	1	27.1	107	Gadus morhua	AFDB	808
-AF-A0A6I8PES9-F1-model_v6	1	23.4	115	Ornithorhynchus anatinus	AFDB	809
-AF-A0A1U8C3H8-F1-model_v6	1	20.8	115	Mesocricetus auratus	AFDB	810
-AF-A0AAY5KM26-F1-model_v6	1	22.1	122	Esox lucius	AFDB	811
-AF-G1Q303-F1-model_v6	1	19.4	113	Myotis lucifugus	AFDB	812
-AF-A0A2K5M979-F1-model_v6	1	23.4	111	Cercocebus atys	AFDB	813
-AF-A0AAX6SGC5-F1-model_v6	1	18.7	112	Heterocephalus glaber	AFDB	814
-AF-A0A3Q2GSI5-F1-model_v6	1	18.1	110	Equus caballus	AFDB	815
-AF-A0A9W2Y6R3-F1-model_v6	1	27.2	110	Betta splendens	AFDB	816
-AF-A0A9J8C3B7-F1-model_v6	1	18.2	104	Cyprinus carpio carpio	AFDB	817
-AF-A0A8B9SNR9-F1-model_v6	1	23.4	111	Anas platyrhynchos	AFDB	818
-AF-A0A9W2Y6N5-F1-model_v6	1	26.7	112	Betta splendens	AFDB	819
-AF-A0A3B4G1P3-F1-model_v6	1	21.2	99	Pundamilia nyererei	AFDB	820
-AF-A0A3B3UUH6-F1-model_v6	1	23.2	99	Poecilia latipinna	AFDB	821
-AF-A0AAY5L730-F1-model_v6	1	22.1	122	Esox lucius	AFDB	822
-AF-K4DID5-F1-model_v6	1	21.5	116	Mus musculus	AFDB	823
-AF-A0A7J8KCK7-F1-model_v6	1	18.1	116	Rousettus aegyptiacus	AFDB	824
-AF-A0A643CEW5-F1-model_v6	1	17.9	117	Balaenoptera physalus	AFDB	825
-AF-A0A3B3WJW4-F1-model_v6	1	15.4	123	Poecilia mexicana	AFDB	826
-AF-A0AAJ8AY85-F1-model_v6	1	21.6	106	Lates calcarifer	AFDB	827
-AF-A0A8C8SHZ3-F1-model_v6	1	20.1	114	Pelusios castaneus	AFDB	828
-AF-A0AA40HRY9-F1-model_v6	1	21.6	111	Cnephaeus nilssonii	AFDB	829
-AF-A0A8C4GYJ2-F1-model_v6	1	23.6	114	Dicentrarchus labrax	AFDB	830
-AF-A0A8C4SVF9-F1-model_v6	1	21.9	114	Erpetoichthys calabaricus	AFDB	831
-AF-A0A6I9MFI8-F1-model_v6	1	24.3	111	Peromyscus maniculatus bairdii	AFDB	832
-AF-A0A8T2PJR0-F1-model_v6	1	23.1	108	Albula glossodonta	AFDB	833
-AF-A0A671KXA2-F1-model_v6	1	19.6	122	Sinocyclocheilus anshuiensis	AFDB	834
-AF-A0A3B4Y8R0-F1-model_v6	1	25.2	107	Seriola lalandi dorsalis	AFDB	835
-AF-A0A673MUX1-F1-model_v6	1	26.4	102	Sinocyclocheilus rhinocerous	AFDB	836
-AF-A0A9J7YP54-F1-model_v6	1	21.4	107	Cyprinus carpio carpio	AFDB	837
-AF-A0A674K3B5-F1-model_v6	1	18.9	111	Terrapene triunguis	AFDB	838
-AF-A0A4X2K7B7-F1-model_v6	1	20.7	111	Vombatus ursinus	AFDB	839
-AF-A0A6A1QK89-F1-model_v6	1	16.8	113	Balaenoptera physalus	AFDB	840
-AF-M3XHN8-F1-model_v6	1	26.5	98	Latimeria chalumnae	AFDB	841
-AF-A0A6J2VSP2-F1-model_v6	1	23.4	115	Chanos chanos	AFDB	842
-AF-L5LVB0-F1-model_v6	1	20.3	113	Myotis davidii	AFDB	843
-AF-A0A2J8S523-F1-model_v6	1	24.0	100	Pongo abelii	AFDB	844
-AF-A0A8C3H764-F1-model_v6	1	21.4	112	Chrysemys picta bellii	AFDB	845
-AF-U6DV61-F1-model_v6	1	19.6	112	Neogale vison	AFDB	846
-AF-A0A8C1EBJ1-F1-model_v6	1	19.0	110	Cyprinus carpio carpio	AFDB	847
-AF-A6HEV9-F1-model_v6	1	18.9	111	Rattus norvegicus	AFDB	848
-AF-A0A974CA68-F1-model_v6	1	18.9	116	Xenopus laevis	AFDB	849
-AF-A0AAD8ZMZ3-F1-model_v6	1	21.9	105	Electrophorus voltai	AFDB	850
-AF-A0A6J3ECS3-F1-model_v6	1	27.8	97	Aythya fuligula	AFDB	851
-AF-A0A8C7EK72-F1-model_v6	1	24.7	113	Neogale vison	AFDB	852
-AF-A0A8B9UQG2-F1-model_v6	1	22.5	111	Anas zonorhyncha	AFDB	853
-AF-A0A5N4CT21-F1-model_v6	1	22.0	118	Camelus dromedarius	AFDB	854
-AF-A0A8C7X0U1-F1-model_v6	1	22.2	99	Oryzias sinensis	AFDB	855
-AF-A0A3B3X0I9-F1-model_v6	1	26.9	104	Poecilia mexicana	AFDB	856
-AF-A0A3Q2DNE3-F1-model_v6	1	19.8	106	Cyprinodon variegatus	AFDB	857
-AF-A0A7N5KFV5-F1-model_v6	1	20.5	117	Ailuropoda melanoleuca	AFDB	858
-AF-A0A8C6QF69-F1-model_v6	1	22.3	112	Nannospalax galili	AFDB	859
-AF-A0A9Q0DJR9-F1-model_v6	1	15.7	114	Muraenolepis orangiensis	AFDB	860
-AF-A0A9D3T874-F1-model_v6	1	21.7	115	Megalops atlanticus	AFDB	861
-AF-A0A674K2H5-F1-model_v6	1	21.2	113	Terrapene triunguis	AFDB	862
-AF-A0A8J6GE50-F1-model_v6	1	21.0	114	Microtus ochrogaster	AFDB	863
-AF-A0A3P8QRQ7-F1-model_v6	1	22.2	99	Astatotilapia calliptera	AFDB	864
-AF-A0A8C1Q7K7-F1-model_v6	1	21.2	108	Cyprinus carpio	AFDB	865
-AF-A0AAZ1X498-F1-model_v6	1	17.7	107	Oreochromis aureus	AFDB	866
-AF-A0A493TXL3-F1-model_v6	1	22.5	111	Anas platyrhynchos platyrhynchos	AFDB	867
-AF-A0A8P4G0V7-F1-model_v6	1	25.8	93	Dicentrarchus labrax	AFDB	868
-AF-A0A674JMV0-F1-model_v6	1	22.3	112	Terrapene triunguis	AFDB	869
-AF-A0A671TQ41-F1-model_v6	1	24.5	114	Sparus aurata	AFDB	870
-AF-A0A4X2LWR4-F1-model_v6	1	22.6	115	Vombatus ursinus	AFDB	871
-AF-H2V2G2-F1-model_v6	1	16.6	108	Takifugu rubripes	AFDB	872
-AF-A0A8P4KEC1-F1-model_v6	1	23.6	110	Dicentrarchus labrax	AFDB	873
-AF-A0A3B4TVL0-F1-model_v6	1	25.0	104	Seriola dumerili	AFDB	874
-AF-A0A8C8VGS0-F1-model_v6	1	24.3	111	Pelusios castaneus	AFDB	875
-AF-A0AAZ1WZQ4-F1-model_v6	1	21.9	105	Oreochromis aureus	AFDB	876
-AF-A0AAV2KSF6-F1-model_v6	1	22.6	97	Knipowitschia caucasica	AFDB	877
-AF-A0A3B3HXK0-F1-model_v6	1	27.8	97	Oryzias latipes	AFDB	878
-AF-A0A8B9JJV2-F1-model_v6	1	24.0	100	Astyanax mexicanus	AFDB	879
-AF-A0AAN9CHP7-F1-model_v6	1	20.3	108	Phoxinus phoxinus	AFDB	880
-AF-A0A8C3IC59-F1-model_v6	1	17.7	118	Chrysemys picta bellii	AFDB	881
-AF-A0A8C1UWX1-F1-model_v6	1	18.5	97	Cyprinus carpio	AFDB	882
-AF-A0A3B4GT18-F1-model_v6	1	21.2	113	Pundamilia nyererei	AFDB	883
-AF-A0A667Z6K5-F1-model_v6	1	28.5	105	Myripristis murdjan	AFDB	884
-AF-A0A6I9IRN6-F1-model_v6	1	19.6	117	Vicugna pacos	AFDB	885
-AF-A0A2K5XC47-F1-model_v6	1	20.3	118	Mandrillus leucophaeus	AFDB	886
-AF-A0A6I8NS80-F1-model_v6	1	20.9	110	Ornithorhynchus anatinus	AFDB	887
-AF-A0A5F4W3C7-F1-model_v6	1	20.3	113	Callithrix jacchus	AFDB	888
-AF-A0A3P9D168-F1-model_v6	1	24.0	104	Maylandia zebra	AFDB	889
-AF-A0A3B4URN1-F1-model_v6	1	26.0	96	Seriola dumerili	AFDB	890
-AF-A0A9Y3S5A2-F1-model_v6	1	20.5	112	Pundamilia nyererei	AFDB	891
-AF-A0A9B0H669-F1-model_v6	1	23.6	114	Odobenus rosmarus divergens	AFDB	892
-AF-A0A6J0CGZ4-F1-model_v6	1	23.8	113	Peromyscus maniculatus bairdii	AFDB	893
-AF-A0AAW2A5E0-F1-model_v6	1	21.9	91	Culter alburnus	AFDB	894
-AF-A0A3P9ILA2-F1-model_v6	1	21.5	116	Oryzias latipes	AFDB	895
-AF-G3IF51-F1-model_v6	1	24.1	112	Cricetulus griseus	AFDB	896
-AF-A0AAJ7PXJ9-F1-model_v6	1	24.7	113	Lates calcarifer	AFDB	897
-AF-L5JV88-F1-model_v6	1	16.1	99	Pteropus alecto	AFDB	898
-AF-A0AAW0NQN3-F1-model_v6	1	24.3	111	Mugilogobius chulae	AFDB	899
-AF-A0A9B0WZF9-F1-model_v6	1	22.1	113	Chrysochloris asiatica	AFDB	900
-AF-A0A8B9UVF3-F1-model_v6	1	22.5	111	Anas zonorhyncha	AFDB	901
-AF-A0A5E4CAP3-F1-model_v6	1	19.6	117	Marmota monax	AFDB	902
-AF-A0A673HPQ9-F1-model_v6	1	19.4	103	Sinocyclocheilus rhinocerous	AFDB	903
-AF-A0A3B3V2Z8-F1-model_v6	1	21.1	109	Poecilia latipinna	AFDB	904
-AF-A0A834KY38-F1-model_v6	1	18.5	113	Oryzias melastigma	AFDB	905
-AF-A0A7J5YTB6-F1-model_v6	1	16.9	106	Dissostichus mawsoni	AFDB	906
-AF-A0AAV1QL15-F1-model_v6	1	22.7	110	Scomber scombrus	AFDB	907
-AF-A0A6J0CPZ8-F1-model_v6	1	19.2	109	Peromyscus maniculatus bairdii	AFDB	908
-AF-A0A8C0IW92-F1-model_v6	1	19.4	113	Chelonoidis abingdonii	AFDB	909
-AF-G7MF85-F1-model_v6	1	17.0	117	Macaca mulatta	AFDB	910
-AF-A0A8C3F7C2-F1-model_v6	1	18.7	112	Chrysemys picta bellii	AFDB	911
-AF-A0A3Q4I313-F1-model_v6	1	22.9	109	Neolamprologus brichardi	AFDB	912
-AF-A0A6J0ZC92-F1-model_v6	1	20.5	112	Odocoileus virginianus texanus	AFDB	913
-AF-A0A671UAZ5-F1-model_v6	1	23.0	104	Sparus aurata	AFDB	914
-AF-A0A8C0ISS4-F1-model_v6	1	20.0	115	Chelonoidis abingdonii	AFDB	915
-AF-A0AA40HSF8-F1-model_v6	1	20.0	110	Cnephaeus nilssonii	AFDB	916
-AF-D2I0B3-F1-model_v6	1	24.7	113	Ailuropoda melanoleuca	AFDB	917
-AF-A0A671KML4-F1-model_v6	1	19.2	104	Sinocyclocheilus anshuiensis	AFDB	918
-AF-A0A3Q2PS91-F1-model_v6	1	19.8	106	Fundulus heteroclitus	AFDB	919
-AF-F6W5Z6-F1-model_v6	1	24.0	100	Xenopus tropicalis	AFDB	920
-AF-A0A671TCT5-F1-model_v6	1	21.4	107	Sinocyclocheilus anshuiensis	AFDB	921
-AF-A0A8C3I6Q8-F1-model_v6	1	22.9	96	Chrysemys picta bellii	AFDB	922
-AF-A0A3B4TEB6-F1-model_v6	1	25.2	107	Seriola dumerili	AFDB	923
-AF-K7GBW6-F1-model_v6	1	16.6	114	Pelodiscus sinensis	AFDB	924
-AF-A0A493T1Y3-F1-model_v6	1	26.5	98	Anas platyrhynchos platyrhynchos	AFDB	925
-AF-A0A5A9N214-F1-model_v6	1	19.4	108	Triplophysa tibetana	AFDB	926
-AF-A0A8C6FKL9-F1-model_v6	1	23.0	113	Moschus moschiferus	AFDB	927
-AF-A0A3Q4I0G2-F1-model_v6	1	17.6	102	Neolamprologus brichardi	AFDB	928
-AF-A0A498MDQ2-F1-model_v6	1	21.0	119	Labeo rohita	AFDB	929
-AF-A0A0U2GQN6-F1-model_v6	1	24.2	107	Neophocaena asiaeorientalis asiaeorientalis	AFDB	930
-AF-A0A8C8UH17-F1-model_v6	1	20.3	113	Peromyscus maniculatus bairdii	AFDB	931
-AF-A7TZF3-2-F1-model_v6	1	20.8	115	Mus musculus	AFDB	932
-AF-A0AAX7SFH7-F1-model_v6	1	20.0	110	Astatotilapia calliptera	AFDB	933
-AF-A0A6P7I410-F1-model_v6	1	22.5	111	Parambassis ranga	AFDB	934
-AF-A0A6P7I1G3-F1-model_v6	1	21.3	103	Parambassis ranga	AFDB	935
-AF-A0AAW0PET4-F1-model_v6	1	22.4	98	Mugilogobius chulae	AFDB	936
-AF-A0A2J8S525-F1-model_v6	1	24.0	100	Pongo abelii	AFDB	937
-AF-A0A3B3HZG4-F1-model_v6	1	23.5	106	Oryzias latipes	AFDB	938
-AF-A0A096MIE8-F1-model_v6	1	23.9	117	Poecilia formosa	AFDB	939
-AF-A0A4D9DMU6-F1-model_v6	1	20.1	114	Platysternon megacephalum	AFDB	940
-AF-A0A3Q1EXJ9-F1-model_v6	1	23.6	110	Acanthochromis polyacanthus	AFDB	941
-AF-A0A7N6BHM4-F1-model_v6	1	19.3	98	Anabas testudineus	AFDB	942
-AF-A0A8C1Q149-F1-model_v6	1	20.5	107	Cyprinus carpio	AFDB	943
-AF-A0A3B3HVX3-F1-model_v6	1	22.2	108	Oryzias latipes	AFDB	944
-AF-A0AAV1Q752-F1-model_v6	1	23.6	110	Scomber scombrus	AFDB	945
-AF-A0A9D3XL50-F1-model_v6	1	17.9	117	Mauremys mutica	AFDB	946
-AF-A7XUX6-F1-model_v6	1	21.0	114	Mus musculus	AFDB	947
-AF-A0AAJ8DRW5-F1-model_v6	1	17.8	112	Lates calcarifer	AFDB	948
-AF-A0AAJ7PSW7-F1-model_v6	1	20.0	120	Lates calcarifer	AFDB	949
-AF-A0A3Q0CN73-F1-model_v6	1	17.8	112	Mesocricetus auratus	AFDB	950
-AF-A0A4W6F669-F1-model_v6	1	18.6	107	Lates calcarifer	AFDB	951
-AF-A0A9D3XJL1-F1-model_v6	1	17.3	115	Mauremys mutica	AFDB	952
-AF-A0A1A6GKN4-F1-model_v6	1	18.0	111	Neotoma lepida	AFDB	953
-AF-A0A6P7HU83-F1-model_v6	1	18.8	106	Parambassis ranga	AFDB	954
-AF-A0A3Q3S1L9-F1-model_v6	1	21.2	108	Mastacembelus armatus	AFDB	955
-AF-E9PRR1-F1-model_v6	1	24.0	100	Homo sapiens	AFDB	956
-AF-A0A5N3WWF3-F1-model_v6	1	16.9	118	Muntiacus muntjak	AFDB	957
-AF-A0A6P7KZT2-F1-model_v6	1	21.4	98	Betta splendens	AFDB	958
-AF-A0A8C6TBZ9-F1-model_v6	1	14.7	95	Neogobius melanostomus	AFDB	959
-AF-A0A8D0B6R5-F1-model_v6	1	20.3	113	Sander lucioperca	AFDB	960
-AF-A0A3P9AUD9-F1-model_v6	1	18.5	108	Maylandia zebra	AFDB	961
-AF-A0A668UKK1-F1-model_v6	1	18.3	109	Oreochromis aureus	AFDB	962
-AF-A0A668RYE5-F1-model_v6	1	20.3	108	Oreochromis aureus	AFDB	963
-AF-A0A671UAL5-F1-model_v6	1	18.5	113	Sparus aurata	AFDB	964
-AF-A0AAV1QH68-F1-model_v6	1	22.0	109	Scomber scombrus	AFDB	965
-AF-A0A8C4L5Q5-F1-model_v6	1	21.2	99	Equus asinus asinus	AFDB	966
-AF-A0A3Q2VZ43-F1-model_v6	1	26.3	91	Haplochromis burtoni	AFDB	967
-AF-A0A8T3DT83-F1-model_v6	1	20.7	111	Albula goreensis	AFDB	968
-AF-A0A8C1ZX60-F1-model_v6	1	19.6	107	Cyprinus carpio	AFDB	969
-AF-A0A3B3BQF6-F1-model_v6	1	21.3	103	Oryzias melastigma	AFDB	970
-AF-A0A8C3T3H5-F1-model_v6	1	18.3	109	Chelydra serpentina	AFDB	971
-AF-A0AA88NRE2-F1-model_v6	1	17.6	119	Channa striata	AFDB	972
-AF-A0A4W3H2G1-F1-model_v6	1	22.2	90	Callorhinchus milii	AFDB	973
-AF-A0A3Q2CUT7-F1-model_v6	1	18.0	111	Cyprinodon variegatus	AFDB	974
-AF-A0A5N3W245-F1-model_v6	1	19.3	88	Muntiacus reevesi	AFDB	975
-AF-A0A3Q4M9D3-F1-model_v6	1	21.9	114	Neolamprologus brichardi	AFDB	976
-AF-A0A674J3N4-F1-model_v6	1	24.2	99	Terrapene triunguis	AFDB	977
-AF-A0A8C6ZS58-F1-model_v6	1	20.1	109	Nothoprocta perdicaria	AFDB	978
-AF-A0A669EDW1-F1-model_v6	1	14.4	104	Oreochromis niloticus	AFDB	979
-AF-A0A6B0RE84-F1-model_v6	1	19.4	118	Bos mutus	AFDB	980
-AF-A0A3Q4N9K7-F1-model_v6	1	19.4	113	Neolamprologus brichardi	AFDB	981
-AF-A0A087X6F9-F1-model_v6	1	23.1	95	Poecilia formosa	AFDB	982
-AF-A0A669F3L9-F1-model_v6	1	20.5	107	Oreochromis niloticus	AFDB	983
-AF-A0AA88NQL9-F1-model_v6	1	21.6	111	Channa striata	AFDB	984
-AF-A0A669EQ44-F1-model_v6	1	21.1	109	Oreochromis niloticus	AFDB	985
-AF-A0A8C3G1X0-F1-model_v6	1	13.3	112	Cyclopterus lumpus	AFDB	986
-AF-A0A674K0A8-F1-model_v6	1	20.7	101	Terrapene triunguis	AFDB	987
-AF-A0A669CKE8-F1-model_v6	1	16.0	112	Oreochromis niloticus	AFDB	988
-AF-A0A6P7JFQ9-F1-model_v6	1	19.6	107	Parambassis ranga	AFDB	989
-AF-A0A7N8YNL8-F1-model_v6	1	16.8	113	Mastacembelus armatus	AFDB	990
-AF-A0AA88NSV4-F1-model_v6	1	23.1	108	Channa striata	AFDB	991
-AF-A0A087XQ27-F1-model_v6	1	23.4	115	Poecilia formosa	AFDB	992
-AF-A0A668UT85-F1-model_v6	1	21.0	114	Oreochromis aureus	AFDB	993
-AF-A0A6G1Q6X7-F1-model_v6	1	20.3	113	Channa argus	AFDB	994
-AF-A0A8T3CMQ7-F1-model_v6	1	16.3	110	Albula goreensis	AFDB	995
-AF-A0A9W2XMZ5-F1-model_v6	1	16.9	106	Betta splendens	AFDB	996
-AF-A0A7M4FXN6-F1-model_v6	1	21.6	106	Crocodylus porosus	AFDB	997
-AF-A0A6P8TZ58-F1-model_v6	1	21.4	107	Gymnodraco acuticeps	AFDB	998
-AF-A0A7J5XKS7-F1-model_v6	1	19.4	103	Dissostichus mawsoni	AFDB	999
-AF-A0A6P6MQL3-F1-model_v6	1	18.1	99	Carassius auratus	AFDB	1000
+AF-A0A7W6MYC4-F1-model_v6	1.0	11.0	109	Butyricimonas faecihominis	AFDB	1
+AF-A0A318D6C2-F1-model_v6	1.0	15.5	109	Kangiella spongicola	AFDB	2
+AF-A0A2V5PM71-F1-model_v6	1.0	14.1	120	Verrucomicrobiota bacterium	AFDB	3
+AF-A0A7W6HUA9-F1-model_v6	1.0	14.4	111	Butyricimonas faecihominis	AFDB	4
+AF-A0AB34R2X7-F1-model_v6	1.0	11.2	116	Sanguibacteroides justesenii	AFDB	5
+AF-A0A7W1VRK7-F1-model_v6	1.0	11.7	111	Verrucomicrobiota bacterium	AFDB	6
+AF-A0A971JNG8-F1-model_v6	1.0	15.2	105	Candidatus Hydrogenedentota bacterium	AFDB	7
+AF-A0A9D7UGN1-F1-model_v6	1.0	15.3	111	Phycisphaerales bacterium	AFDB	8
+AF-A0A2E2NBX2-F1-model_v6	1.0	13.1	114	Phycisphaerae bacterium	AFDB	9
+AF-A0A2N2XNF2-F1-model_v6	1.0	14.9	114	Bacteroidetes bacterium HGW-Bacteroidetes-22	AFDB	10
+AF-A0A935Q7K1-F1-model_v6	1.0	13.7	109	Chitinophagaceae bacterium	AFDB	11
+AF-A0A932DAE1-F1-model_v6	1.0	15.1	112	Verrucomicrobiota bacterium	AFDB	12
+AF-A0A350MRJ7-F1-model_v6	1.0	14.7	115	Bacteroidales bacterium	AFDB	13
+AF-A0A7V4MVL9-F1-model_v6	1.0	16.8	113	Anaerolineae bacterium	AFDB	14
+AF-A0A7X6SQK8-F1-model_v6	1.0	21.2	108	Bacteroidales bacterium	AFDB	15
+AF-A0A971FF76-F1-model_v6	1.0	15.2	105	Candidatus Hydrogenedentota bacterium	AFDB	16
+AF-A0A7Y4QMA0-F1-model_v6	1.0	15.4	110	Verrucomicrobiota bacterium	AFDB	17
+AF-A0A3D4M8P2-F1-model_v6	1.0	16.2	117	Bacteroidota bacterium	AFDB	18
+AF-A0A385SUJ4-F1-model_v6	1.0	17.6	113	Chryseolinea soli	AFDB	19
+AF-A0A3M1YHC5-F1-model_v6	1.0	14.2	112	Bacteroidota bacterium	AFDB	20
+AF-A0A3B8Q298-F1-model_v6	1.0	13.9	115	Verrucomicrobiales bacterium	AFDB	21
+AF-A0A7V2X7D6-F1-model_v6	1.0	15.3	111	Candidatus Hydrogenedentota bacterium	AFDB	22
+AF-A0A7Y5S951-F1-model_v6	1.0	15.0	113	Phycisphaerales bacterium	AFDB	23
+AF-A0A1U9NMA7-F1-model_v6	1.0	12.8	109	Anaerohalosphaera lusitana	AFDB	24
+AF-A0A2V5MVS1-F1-model_v6	1.0	13.7	109	Verrucomicrobiota bacterium	AFDB	25
+AF-A0A924BRR7-F1-model_v6	1.0	15.0	113	Cytophagaceae bacterium	AFDB	26
+AF-A0A954YYM8-F1-model_v6	1.0	13.7	109	Phycisphaerales bacterium	AFDB	27
+AF-A0A931ZA74-F1-model_v6	1.0	15.1	112	Opitutia bacterium	AFDB	28
+AF-A0A512TNH9-F1-model_v6	1.0	15.7	114	Clostridium butyricum	AFDB	29
+AF-W0JC77-F1-model_v6	1.0	10.8	111	Opitutaceae bacterium TAV5	AFDB	30
+AF-A0A952WDS8-F1-model_v6	1.0	17.0	117	Phycisphaeraceae bacterium	AFDB	31
+AF-A0A3M1LS21-F1-model_v6	1.0	15.5	116	Chlorobiota bacterium	AFDB	32
+AF-A0A2V6FMT9-F1-model_v6	1.0	12.6	111	Verrucomicrobiota bacterium	AFDB	33
+AF-A0A6A2FS84-F1-model_v6	1.0	9.0	110	Bacteroidota bacterium	AFDB	34
+AF-A0A256ACF0-F1-model_v6	1.0	11.6	120	Flavobacterium aurantiibacter	AFDB	35
+AF-A0A936XFF3-F1-model_v6	1.0	9.8	112	Chitinophagaceae bacterium	AFDB	36
+AF-A0A9E6W637-F1-model_v6	1.0	11.6	112	Bacteroidota bacterium	AFDB	37
+AF-A0A2V7YY38-F1-model_v6	1.0	16.8	113	Acidobacteriota bacterium	AFDB	38
+AF-A0A2V5PLP9-F1-model_v6	1.0	13.6	110	Verrucomicrobiota bacterium	AFDB	39
+AF-A0A2N9NI35-F1-model_v6	1.0	16.2	111	Verrucomicrobiota bacterium	AFDB	40
+AF-A0A954YU99-F1-model_v6	1.0	13.2	113	Phycisphaerales bacterium	AFDB	41
+AF-A0A136M0T1-F1-model_v6	1.0	14.4	104	Bacteroidetes bacterium OLB12	AFDB	42
+AF-A0A971JN85-F1-model_v6	1.0	18.9	111	Candidatus Hydrogenedentota bacterium	AFDB	43
+AF-A0A2V2S4W8-F1-model_v6	1.0	13.2	113	Verrucomicrobiota bacterium	AFDB	44
+AF-A0A2V6PJ89-F1-model_v6	1.0	11.1	117	Verrucomicrobiota bacterium	AFDB	45
+AF-A0A936JNN5-F1-model_v6	1.0	15.9	113	Ignavibacteria bacterium	AFDB	46
+AF-A0A351ZZK8-F1-model_v6	1.0	14.6	109	Bacteroidota bacterium	AFDB	47
+AF-A0A9W4TQK2-F1-model_v6	1.0	9.3	107	Commensalibacter communis	AFDB	48
+AF-A0A1V5GDG5-F1-model_v6	1.0	13.3	112	Bacteroidetes bacterium ADurb.BinA245	AFDB	49
+AF-A0A927P1A0-F1-model_v6	1.0	13.3	135	Clostridiales bacterium	AFDB	50
+AF-A0A4Q6AKX0-F1-model_v6	1.0	15.7	108	Sphingobacteriales bacterium	AFDB	51
+AF-A0A976IVB5-F1-model_v6	1.0	13.3	112	Alcanivorax sp.	AFDB	52
+AF-A0A8J7QFN4-F1-model_v6	1.0	15.6	115	Acanthopleuribacter pedis	AFDB	53
+AF-A0A651H2J0-F1-model_v6	1.0	16.9	118	Puniceicoccaceae bacterium	AFDB	54
+AF-A0A7C4YMW9-F1-model_v6	1.0	11.2	107	Candidatus Hydrogenedentota bacterium	AFDB	55
+AF-A0A2V5PQS2-F1-model_v6	1.0	12.3	113	Verrucomicrobiota bacterium	AFDB	56
+AF-A0A1V6EGA3-F1-model_v6	1.0	15.9	113	Candidatus Hydrogenedentes bacterium ADurb.Bin101	AFDB	57
+AF-A0A954YV97-F1-model_v6	1.0	12.5	112	Phycisphaerales bacterium	AFDB	58
+AF-A0A971JI86-F1-model_v6	1.0	15.1	112	Candidatus Hydrogenedentota bacterium	AFDB	59
+AF-A0A922XQ58-F1-model_v6	1.0	13.1	114	Cytophaga sp.	AFDB	60
+AF-A0A7C1EAM4-F1-model_v6	1.0	16.3	110	Phycisphaerales bacterium	AFDB	61
+AF-A0A7X8IE37-F1-model_v6	1.0	13.6	110	Planctomycetota bacterium	AFDB	62
+AF-J2JFF6-F1-model_v6	1.0	14.0	114	Flavobacterium sp. CF136	AFDB	63
+AF-A0A2U8E1H2-F1-model_v6	1.0	13.1	122	Ereboglobus luteus	AFDB	64
+AF-A0A7X8EWR5-F1-model_v6	0.999	15.6	115	Planctomycetota bacterium	AFDB	65
+AF-A0A7X0R3R4-F1-model_v6	0.999	21.5	116	Pontibacter sp. Tf4	AFDB	66
+AF-A0AA97G858-F1-model_v6	0.999	11.4	131	Endozoicomonas sp. 8E	AFDB	67
+AF-A0A1W6LL88-F1-model_v6	0.999	14.6	109	Sedimentisphaera salicampi	AFDB	68
+AF-A0A4Q3EZN2-F1-model_v6	0.999	14.4	111	Sphingobacteriales bacterium	AFDB	69
+AF-A0A3N0CNN0-F1-model_v6	0.998	9.5	115	Nocardioides marmoriginsengisoli	AFDB	70
+AF-A0A7X8EWG9-F1-model_v6	0.998	16.8	113	Planctomycetota bacterium	AFDB	71
+AF-A0A933UCU8-F1-model_v6	0.998	15.4	110	Verrucomicrobiota bacterium	AFDB	72
+AF-A0A7C2W9C5-F1-model_v6	0.997	16.9	112	Candidatus Hydrogenedentota bacterium	AFDB	73
+AF-A0A351HQV3-F1-model_v6	0.997	14.0	114	Marinilabiliales bacterium	AFDB	74
+AF-A0A9D7MC90-F1-model_v6	0.997	17.5	114	Ignavibacteria bacterium	AFDB	75
+AF-A0A1U9NLJ4-F1-model_v6	0.997	17.4	109	Anaerohalosphaera lusitana	AFDB	76
+AF-A0A7C1DUW5-F1-model_v6	0.996	9.2	119	Bacteroidaceae bacterium	AFDB	77
+AF-A0A542DWY0-F1-model_v6	0.995	9.3	107	Lapillicoccus jejuensis	AFDB	78
+AF-A0A7C3TA17-F1-model_v6	0.995	21.4	112	Phycisphaerales bacterium	AFDB	79
+AF-A0A3D3JHB9-F1-model_v6	0.995	14.9	107	Bacteroidota bacterium	AFDB	80
+AF-A0A3D4F819-F1-model_v6	0.995	12.9	108	Verrucomicrobiales bacterium	AFDB	81
+AF-A0A942QWW3-F1-model_v6	0.995	11.9	109	Desulfobulbaceae bacterium	AFDB	82
+AF-A0A7Y5RV67-F1-model_v6	0.995	14.6	116	Phycisphaerae bacterium	AFDB	83
+AF-A0AAU9CPS1-F1-model_v6	0.995	11.3	115	Fulvitalea axinellae	AFDB	84
+AF-A0A1M5MC87-F1-model_v6	0.995	12.6	111	Flavobacterium fluvii	AFDB	85
+AF-A0A964EUZ3-F1-model_v6	0.994	12.5	112	Alphaproteobacteria bacterium	AFDB	86
+AF-A0A3N0ZQW4-F1-model_v6	0.994	15.4	110	Bacteroidetes/Chlorobi group bacterium MS-B_bin-24	AFDB	87
+AF-A0A7Y2EGH5-F1-model_v6	0.994	11.6	112	Flavobacteriaceae bacterium	AFDB	88
+AF-A0A7V8YG98-F1-model_v6	0.993	13.0	115	Deltaproteobacteria bacterium	AFDB	89
+AF-A0AAW3JTI9-F1-model_v6	0.993	14.9	127	Butyribacter intestini	AFDB	90
+AF-A0A925WE84-F1-model_v6	0.992	13.2	113	Verrucomicrobiales bacterium	AFDB	91
+AF-A0A1F5QP37-F1-model_v6	0.992	12.5	112	Candidatus Eisenbacteria bacterium RBG_16_71_46	AFDB	92
+AF-A0A7V0YDE3-F1-model_v6	0.991	7.2	111	Anaerolineae bacterium	AFDB	93
+AF-Q1PVN9-F1-model_v6	0.991	15.5	116	Candidatus Kuenenia stuttgartensis	AFDB	94
+AF-A0A971Z7Y8-F1-model_v6	0.991	8.7	114	Clostridiales bacterium	AFDB	95
+AF-A0A9E1IE90-F1-model_v6	0.991	12.5	112	Pseudomonadota bacterium	AFDB	96
+AF-A0A161M6G4-F1-model_v6	0.991	12.9	108	Paludibacter jiangxiensis	AFDB	97
+AF-A0A4P5ZB47-F1-model_v6	0.991	14.6	109	Verrucomicrobiota bacterium	AFDB	98
+AF-A0A5C5X3Q9-F1-model_v6	0.99	9.0	111	Thalassoglobus neptunius	AFDB	99
+AF-A0A7D5MNE9-F1-model_v6	0.99	13.6	110	Cyclobacteriaceae bacterium	AFDB	100
+AF-A0A928BSG5-F1-model_v6	0.988	11.5	113	Xylanibacter ruminicola	AFDB	101
+AF-A0A7V2U8A6-F1-model_v6	0.988	13.0	123	Planctomycetota bacterium	AFDB	102
+AF-A0A1M3L3H2-F1-model_v6	0.986	8.1	110	Candidatus Kapaibacterium thiocyanatum	AFDB	103
+AF-A0A1Y3TPE6-F1-model_v6	0.984	10.8	111	Faecalibacterium sp. An77	AFDB	104
+AF-A0A969B323-F1-model_v6	0.984	9.0	110	Cyclobacteriaceae bacterium	AFDB	105
+AF-A0A0Q7QGB6-F1-model_v6	0.984	7.6	117	Aeromicrobium sp. Root495	AFDB	106
+AF-A0A831XQC3-F1-model_v6	0.984	12.6	111	Candidatus Hydrogenedentota bacterium	AFDB	107
+AF-A0A1M5W1X6-F1-model_v6	0.984	10.6	113	Chryseolinea serpens	AFDB	108
+AF-A0A955CB17-F1-model_v6	0.981	12.9	108	Phycisphaerales bacterium	AFDB	109
+AF-A0A1B8ZZR3-F1-model_v6	0.981	7.4	108	Chryseobacterium artocarpi	AFDB	110
+AF-A0A933X4X3-F1-model_v6	0.981	9.4	117	Planctomycetota bacterium	AFDB	111
+AF-A0A2E7ZVL2-F1-model_v6	0.978	11.7	119	Myxococcales bacterium	AFDB	112
+AF-A0A7V2JZ81-F1-model_v6	0.978	13.0	115	Candidatus Cloacimonadota bacterium	AFDB	113
+AF-A0A2D4SNC3-F1-model_v6	0.978	14.2	112	Deltaproteobacteria bacterium	AFDB	114
+AF-A0A090KHR7-F1-model_v6	0.978	15.3	111	uncultured bacterium	AFDB	115
+AF-A0A4R8AXG5-F1-model_v6	0.978	11.6	112	Flavobacterium sp. 270	AFDB	116
+AF-A0A7C3SBY7-F1-model_v6	0.975	14.9	107	Armatimonadota bacterium	AFDB	117
+AF-A0A6I3LJY2-F1-model_v6	0.975	8.9	112	Myroides albus	AFDB	118
+AF-A0A923XRG5-F1-model_v6	0.975	12.9	124	Candidatus Sericytochromatia bacterium	AFDB	119
+AF-A0A7X7QK52-F1-model_v6	0.975	9.2	119	Lentisphaerota bacterium	AFDB	120
+AF-A0A962WGN5-F1-model_v6	0.975	11.3	123	Gammaproteobacteria bacterium	AFDB	121
+AF-A0A937AGE6-F1-model_v6	0.975	12.9	116	Phycisphaerales bacterium	AFDB	122
+AF-A0A3D0UT62-F1-model_v6	0.971	9.6	114	Candidatus Altimarinota bacterium	AFDB	123
+AF-A0A9C8AN37-F1-model_v6	0.971	8.8	124	Chloroflexota bacterium	AFDB	124
+AF-A0A841TGE5-F1-model_v6	0.971	9.5	126	Cohnella lubricantis	AFDB	125
+AF-A0A9E2R721-F1-model_v6	0.971	11.9	109	Verrucomicrobiota bacterium	AFDB	126
+AF-A0A4P7U909-F1-model_v6	0.971	6.8	116	Nocardioides daphniae	AFDB	127
+AF-A0A379MS70-F1-model_v6	0.971	15.3	124	Rikenella microfusus	AFDB	128
+AF-A0A925XZR6-F1-model_v6	0.971	7.9	113	Candidatus Kapaibacterium sp.	AFDB	129
+AF-A0A534W9R5-F1-model_v6	0.967	11.7	153	Deltaproteobacteria bacterium	AFDB	130
+AF-A0A349MAH1-F1-model_v6	0.967	7.2	110	Flavobacteriales bacterium	AFDB	131
+AF-A0A255GC93-F1-model_v6	0.967	8.6	116	Enemella evansiae	AFDB	132
+AF-A0A661L9J8-F1-model_v6	0.967	11.4	122	Deltaproteobacteria bacterium	AFDB	133
+AF-A0AAU7U4B1-F1-model_v6	0.967	6.5	91	Pantoea sp. BJ2	AFDB	134
+AF-A0A4V1SZM4-F1-model_v6	0.967	10.8	111	Sphingobacteriales bacterium	AFDB	135
+AF-A0A3D4JX95-F1-model_v6	0.961	5.5	109	Chryseobacterium sp.	AFDB	136
+AF-A0A538TAH1-F1-model_v6	0.961	12.7	110	Candidatus Eiseniibacteriota bacterium	AFDB	137
+AF-A0A534ZT23-F1-model_v6	0.961	12.3	113	Deltaproteobacteria bacterium	AFDB	138
+AF-A0A1U9NLL9-F1-model_v6	0.956	12.0	116	Anaerohalosphaera lusitana	AFDB	139
+AF-A0A9D8IBR6-F1-model_v6	0.949	10.1	118	Planctomycetota bacterium	AFDB	140
+AF-A0A845TY78-F1-model_v6	0.949	11.9	117	Acidipila sp.	AFDB	141
+AF-A0A2E7UVI0-F1-model_v6	0.949	11.9	117	Deltaproteobacteria bacterium	AFDB	142
+AF-A0A7K1USC9-F1-model_v6	0.941	10.0	110	Nocardia terrae	AFDB	143
+AF-A0A261EZB0-F1-model_v6	0.941	12.2	131	Pseudoscardovia radai	AFDB	144
+AF-A0A7W1U854-F1-model_v6	0.941	9.4	117	Chthoniobacterales bacterium	AFDB	145
+AF-A0A0R1JPV9-F1-model_v6	0.941	6.0	116	Levilactobacillus namurensis DSM 19117	AFDB	146
+AF-A0A923D128-F1-model_v6	0.941	11.2	116	Gemmatimonas sp.	AFDB	147
+AF-A0AAE4D063-F1-model_v6	0.941	9.5	115	Conexibacter sp. JD483	AFDB	148
+AF-A0A142L373-F1-model_v6	0.933	13.2	113	Bacteroidetes bacterium UKL13-3	AFDB	149
+AF-A0A832C0G9-F1-model_v6	0.933	11.9	109	Pseudomonadota bacterium	AFDB	150
+AF-A0A949S050-F1-model_v6	0.933	9.5	115	Anaerolineales bacterium	AFDB	151
+AF-A0A2E0WD11-F1-model_v6	0.933	9.0	110	Micrococcales bacterium	AFDB	152
+AF-A0A9D8AMS0-F1-model_v6	0.933	15.0	113	Candidatus Zhuqueibacterota bacterium	AFDB	153
+AF-A0A3D4ZRC6-F1-model_v6	0.933	13.1	114	Armatimonadota bacterium	AFDB	154
+AF-A0A1Q2TZN2-F1-model_v6	0.933	10.0	119	[Synechococcus] sp. NIES-970	AFDB	155
+AF-A0A6C2UH85-F1-model_v6	0.933	13.9	122	Pontiella sulfatireligans	AFDB	156
+AF-A0AAP2UXA1-F1-model_v6	0.933	15.3	117	Microbacterium sp. zg.Y1084	AFDB	157
+AF-A0A539ED72-F1-model_v6	0.933	11.9	126	bacterium	AFDB	158
+AF-A0A661B2K1-F1-model_v6	0.923	15.0	120	bacterium	AFDB	159
+AF-A0A933WAH5-F1-model_v6	0.923	11.1	117	Candidatus Eiseniibacteriota bacterium	AFDB	160
+AF-A0A946WQ28-F1-model_v6	0.923	14.9	127	Calditrichota bacterium	AFDB	161
+AF-A0A9D5YGR6-F1-model_v6	0.923	12.0	108	Oscillospiraceae bacterium	AFDB	162
+AF-A0A1H9UPC4-F1-model_v6	0.923	12.5	127	Corynebacterium cystitidis DSM 20524	AFDB	163
+AF-A0A959ND16-F1-model_v6	0.923	11.5	121	Ignavibacteriota bacterium	AFDB	164
+AF-A0A6M0CML2-F1-model_v6	0.923	12.2	114	Spongiivirga citrea	AFDB	165
+AF-A0A3D6D3W2-F1-model_v6	0.923	8.4	107	Verrucomicrobiales bacterium	AFDB	166
+AF-A0A534QDQ7-F1-model_v6	0.923	12.3	113	Deltaproteobacteria bacterium	AFDB	167
+AF-A0A520PT59-F1-model_v6	0.923	6.7	118	Pseudomonadota bacterium	AFDB	168
+AF-A0A949RUB5-F1-model_v6	0.923	9.3	118	Anaerolineales bacterium	AFDB	169
+AF-A0A939R1F3-F1-model_v6	0.912	11.9	117	Bacteroidales bacterium	AFDB	170
+AF-A0A497A5G1-F1-model_v6	0.912	5.1	117	Chloroflexota bacterium	AFDB	171
+AF-A0A661AV19-F1-model_v6	0.912	7.8	127	bacterium	AFDB	172
+AF-A0A4P5TM06-F1-model_v6	0.912	11.2	116	Armatimonadota bacterium	AFDB	173
+AF-A0A7V0XHF1-F1-model_v6	0.912	8.6	116	Fidelibacterota bacterium	AFDB	174
+AF-A0A7Y2B1Z2-F1-model_v6	0.912	11.9	126	Gemmatimonadota bacterium	AFDB	175
+AF-A0A957FIQ4-F1-model_v6	0.912	8.3	120	Anaerolineales bacterium	AFDB	176
+AF-A0A180F4E1-F1-model_v6	0.912	15.2	118	Bacteroidales bacterium Barb4	AFDB	177
+AF-A0A2E2N8J1-F1-model_v6	0.912	11.8	110	Phycisphaerae bacterium	AFDB	178
+AF-A0A520VZT9-F1-model_v6	0.912	18.4	114	Candidatus Actinomarinales bacterium	AFDB	179
+AF-B3E8D9-F1-model_v6	0.912	10.3	116	Trichlorobacter lovleyi SZ	AFDB	180
+AF-A0A942ARQ5-F1-model_v6	0.9	13.3	112	Odoribacter sp.	AFDB	181
+AF-A0A949CI92-F1-model_v6	0.9	10.0	109	Planctomycetota bacterium	AFDB	182
+AF-A0A3D4B2P5-F1-model_v6	0.9	12.7	118	Candidatus Latescibacterota bacterium	AFDB	183
+AF-A0A945AHH7-F1-model_v6	0.9	11.2	116	Candidatus Latescibacterota bacterium	AFDB	184
+AF-A0A7C6TEA2-F1-model_v6	0.9	13.7	109	Armatimonadota bacterium	AFDB	185
+AF-A0A2D6AK89-F1-model_v6	0.9	10.0	109	Flammeovirgaceae bacterium	AFDB	186
+AF-A0A960UGW9-F1-model_v6	0.9	11.3	115	bacterium	AFDB	187
+AF-A0A1F4Y7D6-F1-model_v6	0.9	10.1	118	candidate division Zixibacteria bacterium RBG_16_53_22	AFDB	188
+AF-A0A1W9RYW9-F1-model_v6	0.887	8.1	111	candidate division Zixibacteria bacterium 4484_93	AFDB	189
+AF-A0A395YSM6-F1-model_v6	0.887	12.5	135	Clostridium sp. AM58-1XD	AFDB	190
+AF-D1W382-F1-model_v6	0.887	9.7	113	Hoylesella buccalis ATCC 35310	AFDB	191
+AF-A0A534ZTJ1-F1-model_v6	0.887	10.4	105	Deltaproteobacteria bacterium	AFDB	192
+AF-F3ZS71-F1-model_v6	0.887	10.9	110	Bacteroides coprosuis DSM 18011	AFDB	193
+AF-A0A953Y103-F1-model_v6	0.887	12.7	118	Planctomycetota bacterium	AFDB	194
+AF-A0A2V8XN42-F1-model_v6	0.887	11.7	119	Acidobacteriota bacterium	AFDB	195
+AF-A0A2E7D2A7-F1-model_v6	0.887	7.5	120	Planctomycetaceae bacterium	AFDB	196
+AF-A0A1T3NM43-F1-model_v6	0.887	11.9	117	Embleya scabrispora	AFDB	197
+AF-A0A3G8JHX9-F1-model_v6	0.872	5.9	118	Gordonia insulae	AFDB	198
+AF-A0A9X3NPX8-F1-model_v6	0.872	10.0	110	Solirubrobacter phytolaccae	AFDB	199
+AF-A0A522M6I5-F1-model_v6	0.872	10.1	128	Acidobacteriota bacterium	AFDB	200
+AF-A0A7X9L1B0-F1-model_v6	0.872	14.1	113	Christensenellaceae bacterium	AFDB	201
+AF-A0A928GQC4-F1-model_v6	0.872	12.5	112	Lentimicrobiaceae bacterium	AFDB	202
+AF-A0A938FG67-F1-model_v6	0.872	11.2	116	Actinomycetota bacterium	AFDB	203
+AF-A0A924RCX6-F1-model_v6	0.872	9.4	116	Aeromicrobium sp.	AFDB	204
+AF-A0A947G0J6-F1-model_v6	0.872	8.5	117	Gemmatimonadota bacterium	AFDB	205
+AF-A0A7C3KBM3-F1-model_v6	0.872	8.5	128	Oscillatoriales cyanobacterium SpSt-418	AFDB	206
+AF-A0A3E1EEJ9-F1-model_v6	0.872	11.9	109	Verrucomicrobiota bacterium	AFDB	207
+AF-A0A1H4GA84-F1-model_v6	0.872	11.1	108	Rubrimonas cliftonensis	AFDB	208
+AF-A0A1Q3WDB5-F1-model_v6	0.872	14.0	114	Candidatus Amoebophilus sp. 36-38	AFDB	209
+AF-A0A3D4B2S4-F1-model_v6	0.855	11.6	112	Candidatus Latescibacterota bacterium	AFDB	210
+AF-A0A955WLL0-F1-model_v6	0.855	12.8	109	Myxococcales bacterium	AFDB	211
+AF-A0A970ZVU6-F1-model_v6	0.855	7.8	114	Chloroflexota bacterium	AFDB	212
+AF-A0A1Q7K233-F1-model_v6	0.855	7.2	111	Acidobacteria bacterium 13_1_40CM_4_65_8	AFDB	213
+AF-A0A3N5W352-F1-model_v6	0.855	9.4	117	Candidatus Latescibacterota bacterium	AFDB	214
+AF-A0A552V883-F1-model_v6	0.855	13.7	116	Flavobacterium zepuense	AFDB	215
+AF-A0AAU6WW10-F1-model_v6	0.855	6.0	133	Chryseobacterium endophyticum	AFDB	216
+AF-A0A1I0M873-F1-model_v6	0.855	7.6	130	Ruminococcaceae bacterium KH2T8	AFDB	217
+AF-A0AAC9Y0I3-F1-model_v6	0.855	9.4	106	Latilactobacillus curvatus	AFDB	218
+AF-A0A7X8XKJ6-F1-model_v6	0.855	6.0	116	Lentisphaerota bacterium	AFDB	219
+AF-A0A523TSG1-F1-model_v6	0.855	9.8	112	Planctomycetota bacterium	AFDB	220
+AF-A0A933YNY3-F1-model_v6	0.855	9.7	113	Ignavibacteriota bacterium	AFDB	221
+AF-A0A831UR88-F1-model_v6	0.855	18.5	113	Candidatus Hydrogenedentota bacterium	AFDB	222
+AF-A0A1D8P4L6-F1-model_v6	0.855	13.2	113	Urechidicola croceus	AFDB	223
+AF-A0A925JT72-F1-model_v6	0.837	14.2	119	Bryobacteraceae bacterium	AFDB	224
+AF-A0A538J7F9-F1-model_v6	0.837	6.6	120	Actinomycetes bacterium	AFDB	225
+AF-A0A831UJE9-F1-model_v6	0.837	10.8	111	Candidatus Hydrogenedentota bacterium	AFDB	226
+AF-A0A1T4Q443-F1-model_v6	0.837	13.2	121	Fibrobacter intestinalis	AFDB	227
+AF-B1Y6D7-F1-model_v6	0.837	11.0	118	Leptothrix cholodnii SP-6	AFDB	228
+AF-F3ZSV1-F1-model_v6	0.837	6.3	111	Bacteroides coprosuis DSM 18011	AFDB	229
+AF-A0A7C5UMN3-F1-model_v6	0.837	10.1	108	Deltaproteobacteria bacterium	AFDB	230
+AF-A0A661BIH5-F1-model_v6	0.837	8.1	111	bacterium	AFDB	231
+AF-A0A132H4Y2-F1-model_v6	0.837	9.0	111	Candidatus Alcium sp. P201	AFDB	232
+AF-A0A2H6EST4-F1-model_v6	0.837	9.4	117	bacterium BMS3Abin05	AFDB	233
+AF-A0A7R7TGC0-F1-model_v6	0.817	12.6	126	Thermus thermophilus	AFDB	234
+AF-A0A933RUM8-F1-model_v6	0.817	12.6	119	Candidatus Poribacteria bacterium	AFDB	235
+AF-A0A5M9ZSC9-F1-model_v6	0.817	11.5	138	Bifidobacterium tissieri	AFDB	236
+AF-A0A3E1YDT5-F1-model_v6	0.817	11.9	117	Chitinophaga silvatica	AFDB	237
+AF-A0A2E5DYV9-F1-model_v6	0.817	10.0	109	Phycisphaerae bacterium	AFDB	238
+AF-A0A661F2V6-F1-model_v6	0.817	11.2	133	Gammaproteobacteria bacterium	AFDB	239
+AF-A0A3B7BXF6-F1-model_v6	0.817	5.2	115	Aquimarina sp. AD1	AFDB	240
+AF-A0A3D0NXC0-F1-model_v6	0.817	10.6	113	Oscillospiraceae bacterium	AFDB	241
+AF-W9EIK9-F1-model_v6	0.795	7.7	103	Thermoanaerobacterium aotearoense SCUT27	AFDB	242
+AF-A0A7C5Z2G4-F1-model_v6	0.795	7.9	113	Candidatus Wolfebacteria bacterium	AFDB	243
+AF-K2GKB1-F1-model_v6	0.795	10.4	105	Oceaniovalibus guishaninsula JLT2003	AFDB	244
+AF-A0A2N5M1D5-F1-model_v6	0.795	13.2	113	Peribacillus deserti	AFDB	245
+AF-A0A927PE92-F1-model_v6	0.795	11.2	116	Clostridiales bacterium	AFDB	246
+AF-A0A559JBU6-F1-model_v6	0.795	11.4	114	Cohnella terricola	AFDB	247
+AF-A0A350I1V1-F1-model_v6	0.795	10.1	108	Verrucomicrobiales bacterium	AFDB	248
+AF-A0A1H1LXA1-F1-model_v6	0.795	10.4	115	Microterricola viridarii	AFDB	249
+AF-A0A952AK55-F1-model_v6	0.795	6.0	115	Candidatus Altimarinota bacterium	AFDB	250
+AF-A0A1I1UZH3-F1-model_v6	0.795	11.2	116	Pseudoalteromonas denitrificans DSM 6059	AFDB	251
+AF-A0A421CNE0-F1-model_v6	0.795	11.5	113	Mesotoga sp. H07pep.5.4	AFDB	252
+AF-A0A6N6KV27-F1-model_v6	0.772	8.9	123	Chloroflexota bacterium	AFDB	253
+AF-A0A162RHB9-F1-model_v6	0.772	9.3	118	Flavihumibacter sp. CACIAM 22H1	AFDB	254
+AF-A0A969JN34-F1-model_v6	0.772	5.3	112	Flammeovirgaceae bacterium	AFDB	255
+AF-A0A660E3R7-F1-model_v6	0.772	10.0	119	Lactiplantibacillus mudanjiangensis	AFDB	256
+AF-A0A524JMY1-F1-model_v6	0.772	10.6	122	Chrysiogenales bacterium	AFDB	257
+AF-A0A964MWL1-F1-model_v6	0.772	10.5	114	Acidobacteriota bacterium	AFDB	258
+AF-A0A7C3HW52-F1-model_v6	0.772	9.2	108	Bryobacterales bacterium	AFDB	259
+AF-A0A3L7VN31-F1-model_v6	0.772	15.5	109	Planctomycetota bacterium	AFDB	260
+AF-A0A538UCH9-F1-model_v6	0.772	11.7	111	Candidatus Eiseniibacteriota bacterium	AFDB	261
+AF-A0A193QGS0-F1-model_v6	0.772	7.5	93	Sodalis glossinidius str. 'morsitans'	AFDB	262
+AF-A0A849SK55-F1-model_v6	0.772	12.7	118	Candidatus Eiseniibacteriota bacterium	AFDB	263
+AF-A0A2G6P1J9-F1-model_v6	0.772	7.9	113	Candidatus Delongbacteria bacterium	AFDB	264
+AF-A0A7X8A538-F1-model_v6	0.772	6.6	121	Candidatus Zixiibacteriota bacterium	AFDB	265
+AF-D3FCM6-F1-model_v6	0.772	7.6	118	Conexibacter woesei DSM 14684	AFDB	266
+AF-A0A918XNY2-F1-model_v6	0.772	10.7	112	Thalassobaculum fulvum	AFDB	267
+AF-A0A5S9MGB5-F1-model_v6	0.747	9.6	114	Bacillus safensis	AFDB	268
+AF-A0A847DE24-F1-model_v6	0.747	12.2	114	Desulfatiglans sp.	AFDB	269
+AF-A0AAU7AZ20-F1-model_v6	0.747	10.0	120	Paraconexibacter sp. AEG42_29	AFDB	270
+AF-A0A847ALB9-F1-model_v6	0.747	16.2	123	Bacteroidales bacterium	AFDB	271
+AF-A0A8J7DKR0-F1-model_v6	0.747	7.6	118	Nodosilinea sp. LEGE 07298	AFDB	272
+AF-A0A3M2DYD6-F1-model_v6	0.747	15.1	119	Gammaproteobacteria bacterium	AFDB	273
+AF-A0A7U4QM46-F1-model_v6	0.747	6.2	129	Candidatus Desulfofervidus auxilii	AFDB	274
+AF-A0A938FEJ3-F1-model_v6	0.747	14.5	117	Actinomycetota bacterium	AFDB	275
+AF-A0A2P8G2B0-F1-model_v6	0.747	7.3	122	Chitinophaga ginsengisoli	AFDB	276
+AF-A0A1Q6QHR3-F1-model_v6	0.747	11.2	116	Firmicutes bacterium CAG:137_57_8	AFDB	277
+AF-A0A938WLQ5-F1-model_v6	0.747	8.2	109	Marseilla massiliensis	AFDB	278
+AF-A0A831UCM8-F1-model_v6	0.747	8.7	114	Candidatus Hydrogenedentota bacterium	AFDB	279
+AF-A0A2E3R1S2-F1-model_v6	0.747	11.8	110	Rhodothermaceae bacterium	AFDB	280
+AF-A0A2E6TRM7-F1-model_v6	0.747	9.3	118	Verrucomicrobiales bacterium	AFDB	281
+AF-A0A7V4A918-F1-model_v6	0.747	11.2	116	Candidatus Calescamantes bacterium	AFDB	282
+AF-A0A0G1UNF0-F1-model_v6	0.747	9.3	118	Candidatus Amesbacteria bacterium GW2011_GWB1_48_13	AFDB	283
+AF-A0A6I4ZGM9-F1-model_v6	0.747	7.4	108	Dehalococcoidia bacterium	AFDB	284
+AF-A0A8J3D367-F1-model_v6	0.72	9.4	116	Persicitalea jodogahamensis	AFDB	285
+AF-A0A0Q5WCY2-F1-model_v6	0.72	10.3	116	Modestobacter sp. Leaf380	AFDB	286
+AF-A0A2D8XG47-F1-model_v6	0.72	15.8	107	Parvibaculum sp.	AFDB	287
+AF-A0A6J4Y6W1-F1-model_v6	0.72	9.0	111	Olavius algarvensis Delta 1 endosymbiont	AFDB	288
+AF-A0AA41Q7W6-F1-model_v6	0.72	13.2	98	Yinghuangia soli	AFDB	289
+AF-A0A933VRW9-F1-model_v6	0.72	14.5	117	Candidatus Poribacteria bacterium	AFDB	290
+AF-A0A7V6E0W7-F1-model_v6	0.72	13.5	118	Candidatus Zixiibacteriota bacterium	AFDB	291
+AF-A0A660VM92-F1-model_v6	0.72	8.9	112	Planctomycetota bacterium	AFDB	292
+AF-A0A969EKP8-F1-model_v6	0.72	7.4	107	Flammeovirgaceae bacterium	AFDB	293
+AF-A0A7Y5C9P3-F1-model_v6	0.72	8.6	115	Candidatus Hydrogenedentota bacterium	AFDB	294
+AF-A0A1I2VLG1-F1-model_v6	0.72	9.8	102	Pedobacter insulae	AFDB	295
+AF-A0A454D4P3-F1-model_v6	0.72	7.5	120	Vibrio harveyi	AFDB	296
+AF-A0AAU9CCW7-F1-model_v6	0.72	9.8	112	Fulvitalea axinellae	AFDB	297
+AF-A0A3D1NT08-F1-model_v6	0.72	8.4	118	Alistipes sp.	AFDB	298
+AF-A0A7X6BLL1-F1-model_v6	0.72	9.0	110	Butyricimonas paravirosa	AFDB	299
+AF-A0A7V9TJH9-F1-model_v6	0.72	10.6	122	Gemmatimonadaceae bacterium	AFDB	300
+AF-A0A806XCF5-F1-model_v6	0.72	5.7	122	[Enterobacter] lignolyticus	AFDB	301
+AF-A0A972DLT2-F1-model_v6	0.72	12.9	116	Pirellulaceae bacterium	AFDB	302
+AF-A0A9D8BQE1-F1-model_v6	0.72	11.8	110	Candidatus Sumerlaeota bacterium	AFDB	303
+AF-A0A950RL65-F1-model_v6	0.72	9.7	113	Planctomycetota bacterium	AFDB	304
+AF-A0A916ZCS8-F1-model_v6	0.72	12.9	124	Paenibacillus nasutitermitis	AFDB	305
+AF-A0A958IT85-F1-model_v6	0.692	14.6	116	Calditrichota bacterium	AFDB	306
+AF-A0A954V4X7-F1-model_v6	0.692	8.6	116	Planctomycetales bacterium	AFDB	307
+AF-A0A250KHT4-F1-model_v6	0.692	5.9	117	Prevotella melaninogenica	AFDB	308
+AF-A0AAE2A728-F1-model_v6	0.692	6.4	139	Pseudomonas fluorescens	AFDB	309
+AF-A0A9D7E8V7-F1-model_v6	0.692	4.2	118	Flavobacteriales bacterium	AFDB	310
+AF-A0A9D8WT86-F1-model_v6	0.692	10.3	116	Treponema sp.	AFDB	311
+AF-A0A933MIF4-F1-model_v6	0.692	11.5	113	Nitrospirota bacterium	AFDB	312
+AF-A0A3M1Q7I3-F1-model_v6	0.692	9.3	118	Alphaproteobacteria bacterium	AFDB	313
+AF-A0A1W1YH39-F1-model_v6	0.692	7.6	131	Oscillospiraceae bacterium	AFDB	314
+AF-A0A947ZF70-F1-model_v6	0.692	9.4	117	Myxococcota bacterium	AFDB	315
+AF-A0A2G6PHR3-F1-model_v6	0.692	13.6	125	Bacteroidia bacterium	AFDB	316
+AF-A0A2V8HPY2-F1-model_v6	0.692	8.1	111	Acidobacteriota bacterium	AFDB	317
+AF-A0A7W1FI84-F1-model_v6	0.692	13.0	115	Planctomycetota bacterium	AFDB	318
+AF-A0A3E4ZYQ2-F1-model_v6	0.692	7.0	114	Parabacteroides merdae	AFDB	319
+AF-A0A9E3WTJ2-F1-model_v6	0.692	7.0	113	Planctomycetales bacterium	AFDB	320
+AF-A0A517YIJ4-F1-model_v6	0.692	11.4	140	Anatilimnocola aggregata	AFDB	321
+AF-A0A959U5F2-F1-model_v6	0.692	12.0	108	Chitinophagales bacterium	AFDB	322
+AF-A0A356NHX2-F1-model_v6	0.692	10.1	108	Verrucomicrobiales bacterium	AFDB	323
+AF-A0A9E1UR48-F1-model_v6	0.692	10.7	121	Victivallales bacterium	AFDB	324
+AF-A0A9E2M284-F1-model_v6	0.692	11.7	111	Candidatus Zixiibacteriota bacterium	AFDB	325
+AF-A0A381KLZ8-F1-model_v6	0.663	10.6	141	Clostridioides difficile	AFDB	326
+AF-A0A3N5J0D6-F1-model_v6	0.663	7.7	116	Calditrichota bacterium	AFDB	327
+AF-A0A1V6CCR5-F1-model_v6	0.663	11.2	116	Deltaproteobacteria bacterium ADurb.Bin135	AFDB	328
+AF-A0A1V4RCU4-F1-model_v6	0.663	12.9	116	Candidatus Omnitrophica bacterium 4484_171	AFDB	329
+AF-A0A847AY69-F1-model_v6	0.663	16.9	124	Elusimicrobiota bacterium	AFDB	330
+AF-A0A947YSW2-F1-model_v6	0.663	15.3	124	Myxococcota bacterium	AFDB	331
+AF-A0A496SII8-F1-model_v6	0.663	9.9	121	Candidatus Latescibacterota bacterium	AFDB	332
+AF-A0A954TBV7-F1-model_v6	0.663	10.6	122	Planctomycetaceae bacterium	AFDB	333
+AF-A0A948F3H6-F1-model_v6	0.663	10.1	118	Verrucomicrobiota bacterium	AFDB	334
+AF-A0A3D3L095-F1-model_v6	0.663	7.8	114	Fidelibacterota bacterium	AFDB	335
+AF-A0A4Q5AJJ1-F1-model_v6	0.663	10.9	137	Bifidobacterium pseudolongum subsp. globosum	AFDB	336
+AF-A0A2W7HZ10-F1-model_v6	0.663	5.1	116	Mesonia algae	AFDB	337
+AF-A0A7K0TL15-F1-model_v6	0.663	11.0	118	Actinomycetes bacterium	AFDB	338
+AF-A0A2N6A7P3-F1-model_v6	0.663	11.2	151	Candidatus Parcubacteria bacterium	AFDB	339
+AF-A0A935FMT0-F1-model_v6	0.663	7.5	119	Pseudomonadota bacterium	AFDB	340
+AF-A0A946WCK8-F1-model_v6	0.663	13.4	134	Flavobacteriales bacterium	AFDB	341
+AF-A0A972HJB2-F1-model_v6	0.663	9.6	114	Calditrichota bacterium	AFDB	342
+AF-U9W693-F1-model_v6	0.663	8.3	120	Leptolyngbya sp. Heron Island J	AFDB	343
+AF-A0A956PXC8-F1-model_v6	0.663	6.3	110	Candidatus Cloacimonadota bacterium	AFDB	344
+AF-A0A0G1IR88-F1-model_v6	0.663	14.2	126	Candidatus Giovannonibacteria bacterium GW2011_GWA2_44_26	AFDB	345
+AF-A0A1G0LP93-F1-model_v6	0.663	8.3	120	Gemmatimonadetes bacterium RBG_16_66_8	AFDB	346
+AF-A0A6H9LLS0-F1-model_v6	0.663	9.1	109	Calditrichota bacterium	AFDB	347
+AF-S7XAS7-F1-model_v6	0.663	15.3	117	Winogradskyella psychrotolerans RS-3	AFDB	348
+AF-A0A948AYG5-F1-model_v6	0.663	13.8	108	Verrucomicrobiota bacterium	AFDB	349
+AF-A0A3D3XKM0-F1-model_v6	0.663	10.1	108	Verrucomicrobiales bacterium	AFDB	350
+AF-A0A925LSN4-F1-model_v6	0.663	11.5	121	Fuerstiella sp.	AFDB	351
+AF-A0A2D7H858-F1-model_v6	0.663	9.1	109	Rhodopirellula sp.	AFDB	352
+AF-A0A350M0Y7-F1-model_v6	0.663	10.4	115	bacterium	AFDB	353
+AF-A0A248JWR6-F1-model_v6	0.632	9.8	112	Nitrospirillum viridazoti CBAmc	AFDB	354
+AF-N6XU86-F1-model_v6	0.632	9.2	108	Thauera aminoaromatica S2	AFDB	355
+AF-A0A962PBG8-F1-model_v6	0.632	12.5	136	Pseudomonadales bacterium	AFDB	356
+AF-A0A1V4MLX3-F1-model_v6	0.632	14.7	136	delta proteobacterium MLS_D	AFDB	357
+AF-A0A849AD72-F1-model_v6	0.632	15.0	113	Nakamurella aerolata	AFDB	358
+AF-A0A1W1Y7P0-F1-model_v6	0.632	11.0	109	Oscillospiraceae bacterium	AFDB	359
+AF-A0A938BRU8-F1-model_v6	0.632	9.6	114	Candidatus Eiseniibacteriota bacterium	AFDB	360
+AF-A0A496TIX6-F1-model_v6	0.632	3.5	113	Candidatus Zhuqueibacterota bacterium	AFDB	361
+AF-A0A2R3JN45-F1-model_v6	0.632	9.0	111	Lactobacillus sp. CBA3605	AFDB	362
+AF-A0A7C1JX10-F1-model_v6	0.632	10.0	119	Chlorobiota bacterium	AFDB	363
+AF-A0A3N2IJK2-F1-model_v6	0.632	10.3	116	Frigoribacterium sp. PhB160	AFDB	364
+AF-A0A7X9FD66-F1-model_v6	0.632	7.6	105	Candidatus Zixiibacteriota bacterium	AFDB	365
+AF-A0A1B9F8M7-F1-model_v6	0.632	13.6	132	Dissulfuribacter thermophilus	AFDB	366
+AF-A0A1R3TR87-F1-model_v6	0.632	8.4	118	Agrobacterium sp. DSM 25558	AFDB	367
+AF-A0A7C4XTN1-F1-model_v6	0.632	11.3	115	Caldisericum exile	AFDB	368
+AF-A0A0S8FR44-F1-model_v6	0.632	9.6	114	candidate division WOR_3 bacterium SM23_42	AFDB	369
+AF-A0A3B9AMU8-F1-model_v6	0.632	11.1	126	Saprospirales bacterium	AFDB	370
+AF-A0A7C5LMM6-F1-model_v6	0.632	9.1	109	Verrucomicrobiota bacterium	AFDB	371
+AF-A0AB36TDE9-F1-model_v6	0.632	12.1	123	Acetivibrio thermocellus AD2	AFDB	372
+AF-A0A936NMG3-F1-model_v6	0.632	13.0	107	Acidobacteriota bacterium	AFDB	373
+AF-A0A919JMV3-F1-model_v6	0.601	11.6	120	Actinoplanes nipponensis	AFDB	374
+AF-A0A3R5ZHL4-F1-model_v6	0.601	9.1	120	Parabacteroides sp. AM58-2XD	AFDB	375
+AF-A0A0A5GCU3-F1-model_v6	0.601	13.6	110	Pontibacillus marinus BH030004 = DSM 16465	AFDB	376
+AF-A0A2K4ZMX2-F1-model_v6	0.601	10.7	130	Acetatifactor muris	AFDB	377
+AF-A0A1V4VV46-F1-model_v6	0.601	9.0	121	Pelotomaculum sp. PtaB.Bin117	AFDB	378
+AF-A0A3A1XS85-F1-model_v6	0.601	10.9	137	Bifidobacteriaceae bacterium NR016	AFDB	379
+AF-A0A955EFV6-F1-model_v6	0.601	8.1	122	Phycisphaerales bacterium	AFDB	380
+AF-A0A0G0FN77-F1-model_v6	0.601	8.0	125	Candidatus Levybacteria bacterium GW2011_GWB1_35_5	AFDB	381
+AF-A0A061M0U3-F1-model_v6	0.601	13.2	98	Leucobacter sp. UCD-THU	AFDB	382
+AF-A0A3N5XHJ5-F1-model_v6	0.601	11.6	120	Candidatus Latescibacterota bacterium	AFDB	383
+AF-A0A7X7VGI6-F1-model_v6	0.601	11.8	127	Acidobacteriota bacterium	AFDB	384
+AF-A0A5B1BCK6-F1-model_v6	0.601	16.6	120	Aquimarina sp. RZ0	AFDB	385
+AF-A0A2V9FYW8-F1-model_v6	0.601	13.0	115	Acidobacteriota bacterium	AFDB	386
+AF-A0A2D6PY75-F1-model_v6	0.601	8.2	109	Planctomycetota bacterium	AFDB	387
+AF-A0A0K1PGY1-F1-model_v6	0.601	10.0	119	Vulgatibacter incomptus	AFDB	388
+AF-A0A9D6MZ72-F1-model_v6	0.601	9.1	109	Nitrospinota bacterium	AFDB	389
+AF-A0A2E5EFV0-F1-model_v6	0.601	13.1	114	Verrucomicrobiales bacterium	AFDB	390
+AF-A0A2D6Q2X6-F1-model_v6	0.601	9.0	133	Candidatus Woesebacteria bacterium	AFDB	391
+AF-A0A925GVF4-F1-model_v6	0.601	3.9	128	Bryobacteraceae bacterium	AFDB	392
+AF-A0A1W9VXT9-F1-model_v6	0.601	6.7	119	Spirochaetaceae bacterium 4572_7	AFDB	393
+AF-A0A7J5JRE6-F1-model_v6	0.569	6.7	119	Bacteroides thetaiotaomicron	AFDB	394
+AF-A0A652K701-F1-model_v6	0.569	9.3	107	Streptomyces sp. adm13(2018)	AFDB	395
+AF-A0A9E1F302-F1-model_v6	0.569	7.9	113	Campylobacter concisus	AFDB	396
+AF-A0A523QU40-F1-model_v6	0.569	11.1	126	Dehalococcoidia bacterium	AFDB	397
+AF-A0A969FUL1-F1-model_v6	0.569	11.2	125	Chloroflexaceae bacterium	AFDB	398
+AF-W9GHF3-F1-model_v6	0.569	8.6	127	Intrasporangium chromatireducens Q5-1	AFDB	399
+AF-A0A1M4UTJ3-F1-model_v6	0.569	13.5	118	Chryseobacterium takakiae	AFDB	400
+AF-A0A1W2A673-F1-model_v6	0.569	10.4	115	Oscillospiraceae bacterium	AFDB	401
+AF-A0A956XRE6-F1-model_v6	0.569	8.6	116	Anaerolineae bacterium	AFDB	402
+AF-A0A535DIU1-F1-model_v6	0.569	7.7	116	Chloroflexota bacterium	AFDB	403
+AF-A0A838RSD6-F1-model_v6	0.569	6.7	119	Patescibacteria group bacterium	AFDB	404
+AF-A0A3B9UBC8-F1-model_v6	0.569	10.4	124	Cryomorphaceae bacterium	AFDB	405
+AF-A0A7C7T121-F1-model_v6	0.569	10.4	115	Planctomycetaceae bacterium	AFDB	406
+AF-A0A2H5XC03-F1-model_v6	0.569	10.6	122	Candidatus Fervidibacter japonicus	AFDB	407
+AF-A0A2V7PJM2-F1-model_v6	0.569	7.8	127	Gemmatimonadota bacterium	AFDB	408
+AF-A0A1W9SCV8-F1-model_v6	0.569	5.3	112	Candidatus Zhuqueibacterota bacterium 4572_119	AFDB	409
+AF-A0A7Y5N511-F1-model_v6	0.569	9.6	114	bacterium	AFDB	410
+AF-A0A956A590-F1-model_v6	0.569	13.1	114	Myxococcales bacterium	AFDB	411
+AF-A0A401FTA4-F1-model_v6	0.569	11.0	127	Desulfonema ishimotonii	AFDB	412
+AF-L2F6H1-F1-model_v6	0.569	14.5	117	Moraxella macacae 0408225	AFDB	413
+AF-A0A940I5L4-F1-model_v6	0.569	11.2	116	Fidelibacterota bacterium	AFDB	414
+AF-A0A518C0Y5-F1-model_v6	0.569	13.1	122	Mucisphaera calidilacus	AFDB	415
+AF-A0A6N2X664-F1-model_v6	0.569	8.4	119	Bacteroides faecis	AFDB	416
+AF-A0A5Q4GND6-F1-model_v6	0.569	10.0	119	Wenzhouxiangella sp.	AFDB	417
+AF-A0A2D9CL05-F1-model_v6	0.537	8.4	119	Phycisphaerae bacterium	AFDB	418
+AF-A0A7V7E580-F1-model_v6	0.537	11.4	131	Rhodospirillaceae bacterium	AFDB	419
+AF-A0A661V0Q9-F1-model_v6	0.537	7.4	134	Chloroflexota bacterium	AFDB	420
+AF-A0A928BBR0-F1-model_v6	0.537	9.6	124	Bacteroidales bacterium	AFDB	421
+AF-A0AAJ0UIF3-F1-model_v6	0.537	6.3	110	Halochromatium salexigens	AFDB	422
+AF-A0A9X1N6P1-F1-model_v6	0.537	7.9	113	Kineosporia babensis	AFDB	423
+AF-A0A357EG72-F1-model_v6	0.537	8.3	131	Nitrospira sp.	AFDB	424
+AF-A0A956LYL3-F1-model_v6	0.537	11.8	135	Candidatus Eiseniibacteriota bacterium	AFDB	425
+AF-A0A525VXR3-F1-model_v6	0.537	9.1	131	Nitrospira sp. CG24B	AFDB	426
+AF-A0A2T4X719-F1-model_v6	0.537	11.5	104	Bacteroidota bacterium	AFDB	427
+AF-A0A9D7HZU1-F1-model_v6	0.537	11.5	121	bacterium	AFDB	428
+AF-A0A354BPQ2-F1-model_v6	0.537	12.5	127	Nitrospira sp.	AFDB	429
+AF-A0A957HDJ3-F1-model_v6	0.537	11.6	103	Anaerolineae bacterium	AFDB	430
+AF-A0A4Q5Y5V4-F1-model_v6	0.537	12.9	116	Sphingobacteriales bacterium	AFDB	431
+AF-A0A961CAQ3-F1-model_v6	0.537	8.6	116	Acidimicrobiales bacterium	AFDB	432
+AF-A0A9E5FHG4-F1-model_v6	0.537	9.4	116	Planctomycetota bacterium	AFDB	433
+AF-A0A7V9CIX6-F1-model_v6	0.537	11.5	113	Acidobacteriota bacterium	AFDB	434
+AF-B0CJ11-F1-model_v6	0.537	11.0	127	Brucella suis ATCC 23445	AFDB	435
+AF-A0A972IGN3-F1-model_v6	0.537	11.8	143	Pirellulaceae bacterium	AFDB	436
+AF-A0A7K0S1F1-F1-model_v6	0.537	5.0	119	Actinomycetota bacterium	AFDB	437
+AF-A0A934S9L5-F1-model_v6	0.537	10.3	126	Luteolibacter pohnpeiensis	AFDB	438
+AF-A0A7V4P3F4-F1-model_v6	0.537	11.1	126	Phycisphaerae bacterium	AFDB	439
+AF-A0A7C4QEN6-F1-model_v6	0.537	10.0	120	Chloroflexota bacterium	AFDB	440
+AF-A0A959TCV1-F1-model_v6	0.537	7.0	142	Flavobacteriales bacterium	AFDB	441
+AF-A0A964LEB8-F1-model_v6	0.537	18.1	127	Gemmataceae bacterium	AFDB	442
+AF-A0A9D8XBQ2-F1-model_v6	0.537	12.3	146	Thermoguttaceae bacterium	AFDB	443
+AF-A0A7Y1ULA0-F1-model_v6	0.537	9.3	107	Akkermansiaceae bacterium	AFDB	444
+AF-A0A0R1JFY8-F1-model_v6	0.537	7.7	129	Lacticaseibacillus nasuensis JCM 17158	AFDB	445
+AF-A0A496UXP2-F1-model_v6	0.537	8.8	113	bacterium	AFDB	446
+AF-A0A1K1QFN6-F1-model_v6	0.537	11.2	116	Paenibacillus sp. UNCCL117	AFDB	447
+AF-A0A1E7IN72-F1-model_v6	0.537	11.2	116	Desulfuromonadales bacterium C00003093	AFDB	448
+AF-A0A7X4BL49-F1-model_v6	0.537	10.1	128	Synechococcus sp. SB0662_bin_14	AFDB	449
+AF-A0A411DH01-F1-model_v6	0.537	11.5	113	Lysinibacillus sp.	AFDB	450
+AF-A0A9D8FR61-F1-model_v6	0.537	7.1	112	Candidatus Zhuqueibacterota bacterium	AFDB	451
+AF-A0A921AZZ5-F1-model_v6	0.505	10.8	120	Tidjanibacter sp.	AFDB	452
+AF-A1S349-F1-model_v6	0.505	5.7	104	Shewanella amazonensis SB2B	AFDB	453
+AF-A0A3C0I6P4-F1-model_v6	0.505	11.1	134	Gammaproteobacteria bacterium	AFDB	454
+AF-A0A2A2IX76-F1-model_v6	0.505	6.6	136	Pseudomonas sp. HAR-UPW-AIA-41	AFDB	455
+AF-A0A496VXB2-F1-model_v6	0.505	10.2	136	Gammaproteobacteria bacterium	AFDB	456
+AF-A0A176RT20-F1-model_v6	0.505	9.1	131	Candidatus Thiomargarita nelsonii	AFDB	457
+AF-A0A127SHJ7-F1-model_v6	0.505	10.1	138	uncultured bacterium	AFDB	458
+AF-A0A7X0R1T3-F1-model_v6	0.505	8.0	99	Pontibacter sp. Tf4	AFDB	459
+AF-A0A0G0EU86-F1-model_v6	0.505	12.4	145	Candidatus Moranbacteria bacterium GW2011_GWE2_35_2-	AFDB	460
+AF-A0A2A5M473-F1-model_v6	0.505	10.5	114	Campylobacter sp. BCW_8712	AFDB	461
+AF-A0A937WS15-F1-model_v6	0.505	6.3	111	Candidatus Kaiserbacteria bacterium	AFDB	462
+AF-A0A242KV53-F1-model_v6	0.505	5.6	107	Enterococcus mundtii	AFDB	463
+AF-A0A089LPM2-F1-model_v6	0.505	13.7	116	Paenibacillus stellifer	AFDB	464
+AF-A0A928CVU6-F1-model_v6	0.505	10.8	101	Lentisphaerota bacterium	AFDB	465
+AF-A0A1G2SEZ0-F1-model_v6	0.505	10.8	111	Candidatus Yonathbacteria bacterium RIFCSPLOWO2_01_FULL_43_27	AFDB	466
+AF-A0A1F2TXU3-F1-model_v6	0.505	9.6	114	Acidobacteria bacterium RIFCSPLOWO2_12_FULL_66_21	AFDB	467
+AF-R5M653-F1-model_v6	0.505	5.9	118	Prevotella sp. CAG:1185	AFDB	468
+AF-A0A2N1VJW7-F1-model_v6	0.505	10.9	128	Ignavibacteriae bacterium HGW-Ignavibacteriae-1	AFDB	469
+AF-A0A4R2P967-F1-model_v6	0.505	5.8	119	Rhodothalassium salexigens DSM 2132	AFDB	470
+AF-A0A954T6N3-F1-model_v6	0.505	9.1	109	Planctomycetaceae bacterium	AFDB	471
+AF-A0A925D506-F1-model_v6	0.505	3.5	113	Pirellulaceae bacterium	AFDB	472
+AF-A0A930Y6B6-F1-model_v6	0.505	13.7	131	Ectothiorhodospiraceae bacterium AqS1	AFDB	473
+AF-A0A395M150-F1-model_v6	0.505	7.7	116	Candidatus Thermochlorobacter aerophilus	AFDB	474
+AF-A0A3D3W5M8-F1-model_v6	0.505	14.8	121	Planctomycetaceae bacterium	AFDB	475
+AF-A0A955X9S9-F1-model_v6	0.505	8.7	114	Myxococcales bacterium	AFDB	476
+AF-A0A1G3AGG2-F1-model_v6	0.505	12.5	128	Planctomycetes bacterium RBG_16_64_12	AFDB	477
+AF-A0A1E4R2T5-F1-model_v6	0.505	11.0	118	Lysinibacillus fusiformis	AFDB	478
+AF-A0A0A3I033-F1-model_v6	0.505	7.9	113	Ureibacillus sinduriensis BLB-1 = JCM 15800	AFDB	479
+AF-A0A1H4P5Z0-F1-model_v6	0.505	5.5	179	Terriglobus roseus	AFDB	480
+AF-A0A9D9QJH2-F1-model_v6	0.505	13.6	117	Crocinitomicaceae bacterium	AFDB	481
+AF-A0A7Z9ZFV2-F1-model_v6	0.473	9.6	104	Anaerolineae bacterium	AFDB	482
+AF-A0A6S6UBM4-F1-model_v6	0.473	8.6	127	uncultured Thiotrichaceae bacterium	AFDB	483
+AF-A0A1Q7FM27-F1-model_v6	0.473	10.9	110	Acidobacteria bacterium 13_1_40CM_56_16	AFDB	484
+AF-A0A2M8FI81-F1-model_v6	0.473	13.2	113	Ignavibacteria bacterium CG_4_9_14_0_2_um_filter_37_13	AFDB	485
+AF-A0A3A9CAI6-F1-model_v6	0.473	10.4	124	bacterium C-53	AFDB	486
+AF-A0A7X8MA51-F1-model_v6	0.473	7.2	125	bacterium	AFDB	487
+AF-A0A8T3MVU1-F1-model_v6	0.473	11.2	124	Chloroflexota bacterium	AFDB	488
+AF-A0A503PBG5-F1-model_v6	0.473	11.9	117	Mesorhizobium sp. B2-4-6	AFDB	489
+AF-A0A354U618-F1-model_v6	0.473	9.5	115	Lentisphaeria bacterium	AFDB	490
+AF-A0A934DJ24-F1-model_v6	0.473	9.5	115	Deltaproteobacteria bacterium	AFDB	491
+AF-A0A0Q4N2S2-F1-model_v6	0.473	13.3	120	Erwinia sp. Leaf53	AFDB	492
+AF-A0A2V5Q9H7-F1-model_v6	0.473	8.4	106	Verrucomicrobiota bacterium	AFDB	493
+AF-A0A3C1ACU0-F1-model_v6	0.473	10.4	115	Bacteroidales bacterium	AFDB	494
+AF-A0A525CVM1-F1-model_v6	0.473	10.1	108	Desulfobulbaceae bacterium	AFDB	495
+AF-S7VN62-F1-model_v6	0.473	11.9	109	Cyclobacterium qasimii M12-11B	AFDB	496
+AF-A0A2N2GL52-F1-model_v6	0.473	16.1	118	Deltaproteobacteria bacterium HGW-Deltaproteobacteria-22	AFDB	497
+AF-A0A964YQ00-F1-model_v6	0.473	8.7	114	Flavobacteriia bacterium	AFDB	498
+AF-A0A061QBW9-F1-model_v6	0.473	5.0	119	alpha proteobacterium Q-1	AFDB	499
+AF-A0A661B8G0-F1-model_v6	0.473	9.1	120	bacterium	AFDB	500
+AF-A0A0Q6W2X6-F1-model_v6	0.473	9.1	120	Massilia sp. Root351	AFDB	501
+AF-A0AAE3UEP3-F1-model_v6	0.473	12.0	124	Xanthocytophaga agilis	AFDB	502
+AF-A0A117NV02-F1-model_v6	0.473	7.7	129	Streptomyces curacoi	AFDB	503
+AF-G0IYW4-F1-model_v6	0.473	11.0	118	Cyclobacterium marinum DSM 745	AFDB	504
+AF-C4LE62-F1-model_v6	0.473	6.1	97	Tolumonas auensis DSM 9187	AFDB	505
+AF-A0A7V2RPQ8-F1-model_v6	0.473	11.0	118	Bacteroidota bacterium	AFDB	506
+AF-A0A845XK15-F1-model_v6	0.442	11.6	112	Moorena sp. SIO3B2	AFDB	507
+AF-A0A5C9CY50-F1-model_v6	0.442	10.7	112	Spirochaetota bacterium	AFDB	508
+AF-A0A1T5I681-F1-model_v6	0.442	9.3	118	Bacteroidales bacterium WCE2008	AFDB	509
+AF-A0A414FNI8-F1-model_v6	0.442	9.3	118	Bacteroides caccae	AFDB	510
+AF-A0A396MJR2-F1-model_v6	0.442	8.6	115	Alistipes sp. AF17-16	AFDB	511
+AF-A0A959Z4F6-F1-model_v6	0.442	7.2	96	Flavobacteriales bacterium	AFDB	512
+AF-A0A963C180-F1-model_v6	0.442	12.5	128	Rhodocyclaceae bacterium	AFDB	513
+AF-A0A929IA04-F1-model_v6	0.442	9.6	135	Pseudomonadota bacterium	AFDB	514
+AF-K6Z6P8-F1-model_v6	0.442	6.6	135	Paraglaciecola polaris LMG 21857	AFDB	515
+AF-A0A2M9ZXY7-F1-model_v6	0.442	6.7	133	Leptospira neocaledonica	AFDB	516
+AF-A0A150RN49-F1-model_v6	0.442	8.4	118	Sorangium cellulosum	AFDB	517
+AF-A0A2G9Z118-F1-model_v6	0.442	8.3	120	Candidatus Nealsonbacteria bacterium CG23_combo_of_CG06-09_8_20_14_all_36_12	AFDB	518
+AF-A0A5M4B5H1-F1-model_v6	0.442	12.5	127	Capnocytophaga felis	AFDB	519
+AF-A0A4Q9GMM5-F1-model_v6	0.442	9.7	103	Glaciihabitans arcticus	AFDB	520
+AF-A0A377TRV4-F1-model_v6	0.442	10.3	126	Klebsiella pneumoniae	AFDB	521
+AF-A0A831UMT9-F1-model_v6	0.442	8.4	119	Candidatus Hydrogenedentota bacterium	AFDB	522
+AF-A0A9E7CX19-F1-model_v6	0.442	9.0	100	Alicyclobacillus acidoterrestris ATCC 49025	AFDB	523
+AF-A0A1V1NVU8-F1-model_v6	0.442	3.4	115	Candidatus Magnetoglobus multicellularis str. Araruama	AFDB	524
+AF-Q062Y9-F1-model_v6	0.442	9.0	111	Synechococcus sp. BL107	AFDB	525
+AF-A0A4Q1C1U3-F1-model_v6	0.442	9.9	111	Aquirufa rosea	AFDB	526
+AF-A0A2V6F442-F1-model_v6	0.442	9.8	122	Verrucomicrobiota bacterium	AFDB	527
+AF-A0A849NBX9-F1-model_v6	0.442	7.2	110	Ignavibacteriota bacterium	AFDB	528
+AF-A0A1V8YBS1-F1-model_v6	0.442	11.9	109	Enterococcus villorum	AFDB	529
+AF-A0A2E8SSF8-F1-model_v6	0.442	10.0	119	Verrucomicrobiales bacterium	AFDB	530
+AF-A0A3D5HBJ7-F1-model_v6	0.442	10.1	108	Bacteroidota bacterium	AFDB	531
+AF-A0A960NJ11-F1-model_v6	0.442	6.3	110	Kiritimatiellia bacterium	AFDB	532
+AF-A0A6I6JVA5-F1-model_v6	0.442	9.8	112	Maribellus comscasis	AFDB	533
+AF-A0A1Q8FUQ7-F1-model_v6	0.442	10.8	111	Maricaulis sp. W15	AFDB	534
+AF-A0A661Y9R6-F1-model_v6	0.442	7.9	139	Bacteroidota bacterium	AFDB	535
+AF-A0A2S0K4V1-F1-model_v6	0.442	8.8	113	Lysinibacillus sphaericus	AFDB	536
+AF-A0A4P5ZBH1-F1-model_v6	0.442	11.0	109	Verrucomicrobiota bacterium	AFDB	537
+AF-A0A2W4TTN0-F1-model_v6	0.442	9.6	125	Lysobacteraceae bacterium	AFDB	538
+AF-A0A8T4FCW8-F1-model_v6	0.442	7.4	121	Streptosporangiaceae bacterium NEAU-GS5	AFDB	539
+AF-M4N8T6-F1-model_v6	0.442	10.6	113	Lysinibacillus sphaericus	AFDB	540
+AF-A0A923QZ41-F1-model_v6	0.442	8.3	108	Cytophagales bacterium	AFDB	541
+AF-A0A7T5RYC6-F1-model_v6	0.442	9.9	111	Candidatus Falkowbacteria bacterium	AFDB	542
+AF-A0A496T5W1-F1-model_v6	0.442	3.5	112	Candidatus Zhuqueibacterota bacterium	AFDB	543
+AF-A0A524QYY4-F1-model_v6	0.442	14.4	111	Candidatus Zixiibacteriota bacterium	AFDB	544
+AF-A0AAU7EXP6-F1-model_v6	0.411	10.8	101	Pseudomonas iranensis	AFDB	545
+AF-A0A3C7W001-F1-model_v6	0.411	12.3	138	Halieaceae bacterium	AFDB	546
+AF-A0A925P1H5-F1-model_v6	0.411	10.4	125	Burkholderiales bacterium	AFDB	547
+AF-A0A831RQ24-F1-model_v6	0.411	10.4	134	Sedimenticola thiotaurini	AFDB	548
+AF-A0A955C7S6-F1-model_v6	0.411	10.0	120	Phycisphaerales bacterium	AFDB	549
+AF-A0A831UKH7-F1-model_v6	0.411	12.8	125	Candidatus Hydrogenedentota bacterium	AFDB	550
+AF-A0A2N6BQZ2-F1-model_v6	0.411	9.3	96	Hyphomicrobiales bacterium	AFDB	551
+AF-A0A348XIQ9-F1-model_v6	0.411	5.9	118	Lentisphaeria bacterium	AFDB	552
+AF-A0A7V2SWC7-F1-model_v6	0.411	12.2	131	Dissulfuribacter thermophilus	AFDB	553
+AF-A0A520Y415-F1-model_v6	0.411	8.5	117	Acidimicrobiales bacterium	AFDB	554
+AF-A0A916TD08-F1-model_v6	0.411	11.3	115	Flexivirga endophytica	AFDB	555
+AF-A0A3D9ISD1-F1-model_v6	0.411	7.6	118	Cohnella lupini	AFDB	556
+AF-A0A932U351-F1-model_v6	0.411	10.8	166	Chloroflexota bacterium	AFDB	557
+AF-B4D505-F1-model_v6	0.411	9.9	121	Chthoniobacter flavus Ellin428	AFDB	558
+AF-A0A960VJN4-F1-model_v6	0.411	5.9	117	bacterium	AFDB	559
+AF-S7VQK9-F1-model_v6	0.411	8.9	112	Cyclobacterium qasimii M12-11B	AFDB	560
+AF-A0A2E0TEH0-F1-model_v6	0.411	12.0	124	Sandaracinus sp.	AFDB	561
+AF-A0A3A9VS61-F1-model_v6	0.411	11.2	125	Aquimarina sp. BL5	AFDB	562
+AF-A0A258MWX4-F1-model_v6	0.411	11.1	126	Sphingobacteriia bacterium 35-40-8	AFDB	563
+AF-A0A934LFY3-F1-model_v6	0.411	11.1	108	Chloroflexota bacterium	AFDB	564
+AF-A0A3D0DGX2-F1-model_v6	0.411	10.0	120	Candidatus Zixiibacteriota bacterium	AFDB	565
+AF-A0A661UA78-F1-model_v6	0.411	8.6	115	Candidatus Coatesbacteria bacterium	AFDB	566
+AF-A0A7V3X5P3-F1-model_v6	0.411	8.1	110	Candidatus Parcubacteria bacterium	AFDB	567
+AF-A0A4T0US23-F1-model_v6	0.411	7.3	122	Nocardioides sp. GY 10127	AFDB	568
+AF-A0A4S3B6Q2-F1-model_v6	0.411	9.7	113	Vagococcus silagei	AFDB	569
+AF-A0A2M7VRI6-F1-model_v6	0.411	10.7	140	Flavobacteriales bacterium CG_4_10_14_0_2_um_filter_32_8	AFDB	570
+AF-A0A4Q0Y239-F1-model_v6	0.411	6.5	123	Halarcobacter anaerophilus	AFDB	571
+AF-A0A4Q7PC81-F1-model_v6	0.411	6.6	121	Cecembia calidifontis	AFDB	572
+AF-A0A352N3N5-F1-model_v6	0.411	14.1	113	Lentisphaeria bacterium	AFDB	573
+AF-A0A9E5AXV6-F1-model_v6	0.411	11.7	111	Pedosphaera sp.	AFDB	574
+AF-A0A964QQV6-F1-model_v6	0.411	13.0	115	Pedosphaera sp.	AFDB	575
+AF-A0A2M7WKE2-F1-model_v6	0.411	7.4	108	candidate division Zixibacteria bacterium CG_4_9_14_3_um_filter_46_8	AFDB	576
+AF-A0A316TD91-F1-model_v6	0.411	11.4	114	Nocardioides silvaticus	AFDB	577
+AF-A0A836RXH3-F1-model_v6	0.382	12.1	132	Thiotrichales bacterium	AFDB	578
+AF-A0A525VKJ8-F1-model_v6	0.382	6.0	133	Nitrospira sp. CG24A	AFDB	579
+AF-A0A0S8Z646-F1-model_v6	0.382	8.8	136	Pseudomonas sp. Leaf48	AFDB	580
+AF-A0A4V1NX01-F1-model_v6	0.382	9.4	106	Ammoniphilus sp. CFH 90114	AFDB	581
+AF-A0A3D1U0V5-F1-model_v6	0.382	8.3	120	Chloroflexota bacterium	AFDB	582
+AF-A0A955VS26-F1-model_v6	0.382	6.0	115	Myxococcales bacterium	AFDB	583
+AF-A0A401UF39-F1-model_v6	0.382	7.9	113	Chryseotalea sanaruensis	AFDB	584
+AF-A0A953BKS0-F1-model_v6	0.382	9.3	118	Phycisphaeraceae bacterium	AFDB	585
+AF-A0A0M9AFL5-F1-model_v6	0.382	11.1	117	Thermus aquaticus	AFDB	586
+AF-A0A1G2NCU1-F1-model_v6	0.382	7.9	113	Candidatus Taylorbacteria bacterium RIFCSPLOWO2_01_FULL_48_100	AFDB	587
+AF-A0A976D0C3-F1-model_v6	0.382	10.8	120	Sphingobacteriia bacterium	AFDB	588
+AF-A0A2E3DV50-F1-model_v6	0.382	7.9	113	Fidelibacterota bacterium	AFDB	589
+AF-A0A919VI75-F1-model_v6	0.382	5.2	115	Actinoplanes auranticolor	AFDB	590
+AF-A0A938JRD0-F1-model_v6	0.382	9.4	117	Actinomycetota bacterium	AFDB	591
+AF-A0A955LK43-F1-model_v6	0.382	12.0	108	candidate division WWE3 bacterium	AFDB	592
+AF-A0A377UZL8-F1-model_v6	0.382	10.4	125	Klebsiella pneumoniae	AFDB	593
+AF-A0A1B7UGU4-F1-model_v6	0.382	13.0	123	Rheinheimera sp. SA_1	AFDB	594
+AF-A0A661B1I9-F1-model_v6	0.382	16.3	116	bacterium	AFDB	595
+AF-A0A933RPC6-F1-model_v6	0.382	12.2	114	Candidatus Poribacteria bacterium	AFDB	596
+AF-D3EZA2-F1-model_v6	0.382	8.2	109	Conexibacter woesei DSM 14684	AFDB	597
+AF-A0A660L0U1-F1-model_v6	0.382	4.6	108	Solirubrobacter pauli	AFDB	598
+AF-A0A7V1HY45-F1-model_v6	0.382	15.3	111	Bacteroidota bacterium	AFDB	599
+AF-A0A7V4DBT3-F1-model_v6	0.382	6.8	117	bacterium	AFDB	600
+AF-A0A416XG46-F1-model_v6	0.382	10.1	108	Parabacteroides sp. AF14-59	AFDB	601
+AF-A0A9E5NAT5-F1-model_v6	0.382	9.3	118	Armatimonadota bacterium	AFDB	602
+AF-A0A955KKG8-F1-model_v6	0.382	11.5	121	Candidatus Kaiserbacteria bacterium	AFDB	603
+AF-A0A936LSS1-F1-model_v6	0.382	9.8	122	Phycisphaerales bacterium	AFDB	604
+AF-A0A963JQQ9-F1-model_v6	0.382	6.8	116	Nitrosomonas sp.	AFDB	605
+AF-A0A922XN50-F1-model_v6	0.382	6.5	138	Cytophaga sp.	AFDB	606
+AF-A0A7C2PHE2-F1-model_v6	0.382	7.7	129	Schlesneria paludicola	AFDB	607
+AF-A0A258ZDR1-F1-model_v6	0.382	8.9	178	Gallionellales bacterium 24-53-125	AFDB	608
+AF-A0A1F5WCI6-F1-model_v6	0.382	12.2	122	Candidatus Giovannonibacteria bacterium RIFCSPHIGHO2_02_43_16	AFDB	609
+AF-A0A940BNP9-F1-model_v6	0.382	10.8	120	Paludibacteraceae bacterium	AFDB	610
+AF-A0A1F4U6N4-F1-model_v6	0.382	9.0	121	candidate division WOR-1 bacterium RIFOXYC2_FULL_46_14	AFDB	611
+AF-A0A2E9WKY3-F1-model_v6	0.353	15.7	95	Planctomycetaceae bacterium	AFDB	612
+AF-A0A7G1IQT5-F1-model_v6	0.353	10.1	108	Mycobacterium kansasii	AFDB	613
+AF-A0A951XLT7-F1-model_v6	0.353	9.6	125	Opitutaceae bacterium	AFDB	614
+AF-A0A1I4UT18-F1-model_v6	0.353	11.5	130	Nitrosomonas nitrosa	AFDB	615
+AF-A0A971TYR5-F1-model_v6	0.353	5.9	117	Deltaproteobacteria bacterium	AFDB	616
+AF-A0A3N5WT22-F1-model_v6	0.353	13.0	107	Candidatus Latescibacterota bacterium	AFDB	617
+AF-A0A838HAT5-F1-model_v6	0.353	11.0	100	Gemmatimonadota bacterium	AFDB	618
+AF-A0A2V5R280-F1-model_v6	0.353	9.2	108	Verrucomicrobiota bacterium	AFDB	619
+AF-A0A9X4GXW2-F1-model_v6	0.353	10.7	121	Pelotomaculum isophthalicicum JI	AFDB	620
+AF-A0A0G0G840-F1-model_v6	0.353	10.8	129	Candidatus Roizmanbacteria bacterium GW2011_GWC2_37_13	AFDB	621
+AF-A0A7W6MZE6-F1-model_v6	0.353	9.9	131	Butyricimonas faecihominis	AFDB	622
+AF-A0A442UQI0-F1-model_v6	0.353	13.0	123	Mesorhizobium sp.	AFDB	623
+AF-A0A7X5YEW2-F1-model_v6	0.353	11.6	112	Butyricimonas paravirosa	AFDB	624
+AF-A0A7X9F8C7-F1-model_v6	0.353	11.3	123	Bacteroidales bacterium	AFDB	625
+AF-A0ABC8EQ11-F1-model_v6	0.353	11.7	128	Olavius algarvensis associated proteobacterium Delta 3	AFDB	626
+AF-A0AA35CMB6-F1-model_v6	0.353	12.6	95	Caldinitratiruptor microaerophilus	AFDB	627
+AF-A0A7C4ZIN3-F1-model_v6	0.353	5.0	120	Gemmataceae bacterium	AFDB	628
+AF-A0A2G6J776-F1-model_v6	0.353	9.4	117	Pseudomonadota bacterium	AFDB	629
+AF-A0A957ZMY3-F1-model_v6	0.353	9.8	91	Caldilineaceae bacterium	AFDB	630
+AF-A0A9X5TZT8-F1-model_v6	0.353	11.9	126	Actinomyces sp. HMSC035G02	AFDB	631
+AF-A0A925YBF3-F1-model_v6	0.353	7.7	116	Deltaproteobacteria bacterium	AFDB	632
+AF-A0AA43LAX1-F1-model_v6	0.353	7.9	113	Paenibacillus sp. PastF-3	AFDB	633
+AF-A0A849M6N6-F1-model_v6	0.353	13.0	107	Calditrichota bacterium	AFDB	634
+AF-A0A6J4XSY2-F1-model_v6	0.353	11.7	111	Olavius algarvensis Delta 1 endosymbiont	AFDB	635
+AF-A0A5N0TFQ3-F1-model_v6	0.353	8.3	131	Marinihelvus fidelis	AFDB	636
+AF-A0A940A4J0-F1-model_v6	0.353	10.2	127	Bacteroidales bacterium	AFDB	637
+AF-A0A1G7PNL6-F1-model_v6	0.353	6.9	115	Terriglobus roseus	AFDB	638
+AF-A0A971B1G9-F1-model_v6	0.353	11.0	118	Planctomycetaceae bacterium	AFDB	639
+AF-A0A542ZDR7-F1-model_v6	0.353	10.3	116	Rarobacter faecitabidus	AFDB	640
+AF-A0A1F7FG97-F1-model_v6	0.353	13.6	117	Candidatus Raymondbacteria bacterium RIFOXYD12_FULL_49_13	AFDB	641
+AF-A0A7X7E4G5-F1-model_v6	0.353	10.3	116	Fibrobacter sp.	AFDB	642
+AF-A0A243Q4A1-F1-model_v6	0.326	10.6	122	Gordonia lacunae	AFDB	643
+AF-A0AA96U9M3-F1-model_v6	0.326	8.9	134	Pseudomonas sp. DTU_2021_1001937_2_SI_NGA_ILE_001	AFDB	644
+AF-A0A941WGV7-F1-model_v6	0.326	8.6	115	Parabacteroides sp.	AFDB	645
+AF-A0A4R1HDD7-F1-model_v6	0.326	10.6	131	Thiogranum longum	AFDB	646
+AF-H8MGT7-F1-model_v6	0.326	12.0	108	Corallococcus coralloides DSM 2259	AFDB	647
+AF-A0A1V5N3H9-F1-model_v6	0.326	11.5	164	Planctomycetes bacterium ADurb.Bin412	AFDB	648
+AF-A0A7C5WFM2-F1-model_v6	0.326	7.4	107	Thermopetrobacter sp.	AFDB	649
+AF-A0A0G1U1J5-F1-model_v6	0.326	8.8	113	Parcubacteria group bacterium GW2011_GWA2_47_12	AFDB	650
+AF-A0A7Y8IAM4-F1-model_v6	0.326	10.3	116	Ignavibacteriaceae bacterium	AFDB	651
+AF-A0A4Q7L5I2-F1-model_v6	0.326	10.1	108	Herbihabitans rhizosphaerae	AFDB	652
+AF-A0A0S7WEQ1-F1-model_v6	0.326	12.1	115	candidate division Zixibacteria bacterium DG_27	AFDB	653
+AF-A0A7V2IN22-F1-model_v6	0.326	8.1	123	Phycisphaerales bacterium	AFDB	654
+AF-A0A5A7MXF4-F1-model_v6	0.326	6.5	122	Iodidimonas gelatinilytica	AFDB	655
+AF-A0AAW7QR23-F1-model_v6	0.326	10.6	141	Chloroflexus sp. MS-CIW-1	AFDB	656
+AF-A0AAJ5RL16-F1-model_v6	0.326	9.0	99	Latilactobacillus curvatus	AFDB	657
+AF-A0A2W4NRU9-F1-model_v6	0.326	12.6	103	Chloroflexota bacterium	AFDB	658
+AF-A0A935VT21-F1-model_v6	0.326	4.3	115	Chitinophagaceae bacterium	AFDB	659
+AF-A0A934AQR6-F1-model_v6	0.326	4.8	124	Nitrosomonadales bacterium	AFDB	660
+AF-A0A970GLA5-F1-model_v6	0.326	9.4	116	Bacteroidales bacterium	AFDB	661
+AF-M7XCV9-F1-model_v6	0.326	16.2	111	Mariniradius saccharolyticus AK6	AFDB	662
+AF-A0A2S2DUV7-F1-model_v6	0.326	5.2	115	Aquirufa nivalisilvae	AFDB	663
+AF-A0A3B9SUQ9-F1-model_v6	0.326	9.8	112	Desulfotomaculum sp.	AFDB	664
+AF-A0A7Y3EEJ3-F1-model_v6	0.326	7.3	123	Gemmatimonadota bacterium	AFDB	665
+AF-A0A661AXW2-F1-model_v6	0.326	8.7	126	bacterium	AFDB	666
+AF-A0A960LY59-F1-model_v6	0.326	10.4	143	Kiritimatiellia bacterium	AFDB	667
+AF-A0A3D3XDT0-F1-model_v6	0.326	8.5	117	Verrucomicrobiales bacterium	AFDB	668
+AF-A0A848AQ71-F1-model_v6	0.326	10.3	116	Victivallis vadensis	AFDB	669
+AF-A0A7Y2B4L6-F1-model_v6	0.326	6.5	123	Gemmatimonadota bacterium	AFDB	670
+AF-A0A946DU46-F1-model_v6	0.326	8.5	129	Planctomycetaceae bacterium	AFDB	671
+AF-A0A7X9EEU8-F1-model_v6	0.326	8.8	102	Clostridiaceae bacterium	AFDB	672
+AF-A0A923ZNF1-F1-model_v6	0.326	9.0	132	Ferruginibacter sp.	AFDB	673
+AF-A0A8J3QSG5-F1-model_v6	0.326	11.5	121	Rugosimonospora africana	AFDB	674
+AF-A0A1W9RTY0-F1-model_v6	0.326	11.5	113	Candidatus Zhuqueibacterota bacterium 4484_87	AFDB	675
+AF-A0A968LNT5-F1-model_v6	0.301	11.0	109	Pleurocapsa sp. SU_196_0	AFDB	676
+AF-A0A349U0L5-F1-model_v6	0.301	11.1	117	Rhodospirillaceae bacterium	AFDB	677
+AF-A0A4R6X2B6-F1-model_v6	0.301	6.6	105	Marinomonas communis	AFDB	678
+AF-A0A952M0Q6-F1-model_v6	0.301	11.3	132	Granulosicoccus sp.	AFDB	679
+AF-A0A5P3AXQ3-F1-model_v6	0.301	8.5	117	Phocaeicola vulgatus	AFDB	680
+AF-A0A1F8DW46-F1-model_v6	0.301	8.6	116	Candidatus Wolfebacteria bacterium RIFOXYB1_FULL_54_12	AFDB	681
+AF-A0A970QYJ8-F1-model_v6	0.301	10.4	115	Clostridiales bacterium	AFDB	682
+AF-A0A2L2XRT6-F1-model_v6	0.301	1.9	101	Microcystis sp. 0824	AFDB	683
+AF-A0A5C5W139-F1-model_v6	0.301	13.3	120	Phycisphaerae bacterium RAS1	AFDB	684
+AF-A0A1F8CSE4-F1-model_v6	0.301	14.0	114	Candidatus Woesebacteria bacterium RIFOXYB1_FULL_38_16	AFDB	685
+AF-A0AAE5V5M8-F1-model_v6	0.301	10.7	158	Staphylococcus epidermidis	AFDB	686
+AF-A0A832DCS2-F1-model_v6	0.301	10.3	154	Candidatus Gottesmanbacteria bacterium	AFDB	687
+AF-A0A8B5WQB6-F1-model_v6	0.301	11.0	118	Spirochaetaceae bacterium	AFDB	688
+AF-A0A3N5QSZ3-F1-model_v6	0.301	9.3	118	Desulfobacteraceae bacterium	AFDB	689
+AF-A0A524HVB9-F1-model_v6	0.301	6.5	123	Hyphomicrobiales bacterium	AFDB	690
+AF-A0A2M7WGH2-F1-model_v6	0.301	9.4	117	candidate division Zixibacteria bacterium CG_4_9_14_3_um_filter_46_8	AFDB	691
+AF-A0A1G0HXZ8-F1-model_v6	0.301	9.9	121	Gammaproteobacteria bacterium RIFCSPHIGHO2_12_FULL_63_22	AFDB	692
+AF-A0A7X7RIB1-F1-model_v6	0.301	9.4	127	Oligosphaeraceae bacterium	AFDB	693
+AF-A0A117SIQ1-F1-model_v6	0.301	11.5	113	Desulfosporosinus sp. BRH_c37	AFDB	694
+AF-A0A1W9QV45-F1-model_v6	0.301	9.5	105	Bacteroidetes bacterium 4484_249	AFDB	695
+AF-A0A520BG48-F1-model_v6	0.301	8.8	136	Pedobacter sp.	AFDB	696
+AF-E8R0T5-F1-model_v6	0.301	6.4	109	Isosphaera pallida ATCC 43644	AFDB	697
+AF-A0A7Y7NXU8-F1-model_v6	0.301	4.4	136	Bacteroidota bacterium	AFDB	698
+AF-A0A2W4URJ6-F1-model_v6	0.301	11.1	126	Leptolyngbya foveolarum	AFDB	699
+AF-A0A9E3FE19-F1-model_v6	0.301	10.0	109	Frankiaceae bacterium	AFDB	700
+AF-A0A2N6A5R5-F1-model_v6	0.301	18.0	111	Ignavibacteria bacterium	AFDB	701
+AF-A0A1Z8U6A3-F1-model_v6	0.301	8.1	110	Verrucomicrobia bacterium TMED56	AFDB	702
+AF-A0AAW6H5Q4-F1-model_v6	0.301	9.3	129	Bacteroides uniformis	AFDB	703
+AF-A0A2T5NGJ8-F1-model_v6	0.301	9.3	118	Chromobacterium sp. Panama	AFDB	704
+AF-A0A1T3P1P3-F1-model_v6	0.277	15.6	102	Embleya scabrispora	AFDB	705
+AF-A0A940A556-F1-model_v6	0.277	10.7	121	Bacteroidales bacterium	AFDB	706
+AF-A0A4Y8WME2-F1-model_v6	0.277	7.9	126	Porphyromonas levii	AFDB	707
+AF-A0A512B975-F1-model_v6	0.277	10.4	134	Segetibacter aerophilus	AFDB	708
+AF-A0A2N9YG17-F1-model_v6	0.277	11.7	136	Beggiatoa leptomitoformis	AFDB	709
+AF-A0A8F9TWI5-F1-model_v6	0.277	7.4	135	Horticoccus luteus	AFDB	710
+AF-A0A0S8GFP7-F1-model_v6	0.277	10.7	130	Acidithiobacillales bacterium SM23_46	AFDB	711
+AF-A0A7C3IQ56-F1-model_v6	0.277	6.4	125	Gracilinema caldarium	AFDB	712
+AF-A0A352M8E0-F1-model_v6	0.277	5.0	99	Candidatus Wallbacteria bacterium	AFDB	713
+AF-A0A946YLW2-F1-model_v6	0.277	10.0	119	Gammaproteobacteria bacterium	AFDB	714
+AF-A0A3B0C7S8-F1-model_v6	0.277	8.5	117	Ulvibacterium marinum	AFDB	715
+AF-A0A937TV21-F1-model_v6	0.277	11.4	105	Phycisphaerae bacterium	AFDB	716
+AF-A0A944W479-F1-model_v6	0.277	7.4	121	Fidelibacterota bacterium	AFDB	717
+AF-A0A2N6A8V5-F1-model_v6	0.277	6.3	111	Candidatus Parcubacteria bacterium	AFDB	718
+AF-A0AB36P5B8-F1-model_v6	0.277	11.2	116	Flavobacterium pectinovorum	AFDB	719
+AF-A0A954QPX6-F1-model_v6	0.277	11.0	127	Planctomycetales bacterium	AFDB	720
+AF-A0A7W4DFM3-F1-model_v6	0.277	9.7	113	Candidatus Saccharimonadota bacterium	AFDB	721
+AF-A0A1G1WA64-F1-model_v6	0.277	9.0	111	Candidatus Woykebacteria bacterium RBG_13_40_15	AFDB	722
+AF-A0A8E2W843-F1-model_v6	0.277	9.4	117	Mesorhizobium loti	AFDB	723
+AF-A0A9X3NHL3-F1-model_v6	0.277	7.3	109	Solirubrobacter phytolaccae	AFDB	724
+AF-A0A928EVH2-F1-model_v6	0.277	8.8	125	Oscillospiraceae bacterium	AFDB	725
+AF-A0A9E0CFG8-F1-model_v6	0.277	6.7	119	Alphaproteobacteria bacterium	AFDB	726
+AF-A0A502WPI9-F1-model_v6	0.277	10.8	120	Mesorhizobium sp. B2-8-4	AFDB	727
+AF-Q8YII7-F1-model_v6	0.277	13.3	120	Brucella melitensis bv. 1 str. 16M	AFDB	728
+AF-A0A538HP60-F1-model_v6	0.277	12.3	130	Actinomycetes bacterium	AFDB	729
+AF-A0A831UCY5-F1-model_v6	0.277	13.0	115	Candidatus Hydrogenedentota bacterium	AFDB	730
+AF-A0A3N5V395-F1-model_v6	0.277	14.5	117	Verrucomicrobiaceae bacterium	AFDB	731
+AF-A0A0A2DFY1-F1-model_v6	0.277	11.9	126	Corynebacterium auriscanis	AFDB	732
+AF-A0A1F3IGY2-F1-model_v6	0.277	10.0	110	Bacteroidetes bacterium GWF2_33_16	AFDB	733
+AF-A0A9E3ZAU9-F1-model_v6	0.277	13.6	117	Gammaproteobacteria bacterium	AFDB	734
+AF-A0A3N5TG04-F1-model_v6	0.277	9.6	114	Deltaproteobacteria bacterium	AFDB	735
+AF-A0A852Y7Q1-F1-model_v6	0.277	9.5	115	Schumannella luteola	AFDB	736
+AF-A0A970R9Y2-F1-model_v6	0.277	10.2	137	Bacteroidales bacterium	AFDB	737
+AF-A0A932WT72-F1-model_v6	0.277	7.5	120	Planctomycetia bacterium	AFDB	738
+AF-H1Q556-F1-model_v6	0.277	9.6	114	Prevotella micans F0438	AFDB	739
+AF-A0A7C0WL64-F1-model_v6	0.277	9.7	113	Bacteroidota bacterium	AFDB	740
+AF-A0A519RMX2-F1-model_v6	0.254	8.2	109	Flavobacterium sp.	AFDB	741
+AF-A0A3M1A184-F1-model_v6	0.254	5.0	120	Alphaproteobacteria bacterium	AFDB	742
+AF-A0A6N7G876-F1-model_v6	0.254	15.7	95	Actinophytocola sp.	AFDB	743
+AF-A0A855N373-F1-model_v6	0.254	9.7	113	Campylobacter hyointestinalis subsp. hyointestinalis	AFDB	744
+AF-A0A355XYH9-F1-model_v6	0.254	4.8	124	Prevotella sp.	AFDB	745
+AF-A0A654DRR9-F1-model_v6	0.254	9.1	109	Sphingobacterium multivorum	AFDB	746
+AF-A0A0A2LXU4-F1-model_v6	0.254	6.6	120	Flavobacterium rivuli WB 3.3-2 = DSM 21788	AFDB	747
+AF-A0A419F2J2-F1-model_v6	0.254	13.7	102	Candidatus Abyssobacteria bacterium SURF_17	AFDB	748
+AF-A0A1E5NF82-F1-model_v6	0.254	13.6	117	Brachyspira hampsonii	AFDB	749
+AF-A0A2E5X6Q8-F1-model_v6	0.254	7.4	175	Planctomycetota bacterium	AFDB	750
+AF-A0A972VG86-F1-model_v6	0.254	8.7	114	Phycisphaeraceae bacterium	AFDB	751
+AF-A0A956A6W6-F1-model_v6	0.254	14.0	107	Myxococcales bacterium	AFDB	752
+AF-A0A9E4DGL0-F1-model_v6	0.254	10.5	123	Geminicoccaceae bacterium	AFDB	753
+AF-A0A9E5XWI0-F1-model_v6	0.254	13.0	115	Chlorobiota bacterium	AFDB	754
+AF-F3ZR22-F1-model_v6	0.254	6.7	119	Bacteroides coprosuis DSM 18011	AFDB	755
+AF-A0A7K1UEE3-F1-model_v6	0.254	8.8	102	Chitinophaga tropicalis	AFDB	756
+AF-A0A353BJH8-F1-model_v6	0.254	7.3	109	Candidatus Zixiibacteriota bacterium	AFDB	757
+AF-A0A0K0XTH5-F1-model_v6	0.254	8.6	115	Wenzhouxiangella marina	AFDB	758
+AF-A0A6M8W132-F1-model_v6	0.254	5.2	114	Planctomycetota bacterium	AFDB	759
+AF-A0A939VTB2-F1-model_v6	0.254	5.1	117	Lentisphaeria bacterium	AFDB	760
+AF-A0A5C6D3Q0-F1-model_v6	0.254	7.8	127	Bythopirellula polymerisocia	AFDB	761
+AF-D2R556-F1-model_v6	0.254	8.6	115	Pirellula staleyi DSM 6068	AFDB	762
+AF-A0A4Q7LQW4-F1-model_v6	0.254	12.9	116	Sphaerotilus mobilis	AFDB	763
+AF-A0A3A6U1I6-F1-model_v6	0.254	11.1	117	Parashewanella spongiae	AFDB	764
+AF-A0A3D1R2U3-F1-model_v6	0.254	14.1	127	Myxococcales bacterium	AFDB	765
+AF-A0A660PI70-F1-model_v6	0.254	9.5	115	Candidatus Zixiibacteriota bacterium	AFDB	766
+AF-A0A956SEM7-F1-model_v6	0.254	10.8	111	Candidatus Eiseniibacteriota bacterium	AFDB	767
+AF-A0A1H9XGT8-F1-model_v6	0.254	15.8	126	Streptomyces sp. yr375	AFDB	768
+AF-A0A969JLP7-F1-model_v6	0.233	9.4	127	Gammaproteobacteria bacterium	AFDB	769
+AF-A0A7V9HRM1-F1-model_v6	0.233	10.0	119	Solirubrobacterales bacterium	AFDB	770
+AF-A0A359F7X1-F1-model_v6	0.233	13.1	122	Acidimicrobiaceae bacterium	AFDB	771
+AF-A0A2P8HM26-F1-model_v6	0.233	12.2	122	Chitinophaga niastensis	AFDB	772
+AF-A0A350VZY7-F1-model_v6	0.233	12.9	116	Eubacterium sp.	AFDB	773
+AF-A0A847M3V3-F1-model_v6	0.233	9.0	122	Treponema sp.	AFDB	774
+AF-A0A4R4QRL2-F1-model_v6	0.233	13.0	115	Micromonospora sp. KC213	AFDB	775
+AF-A0A286EI43-F1-model_v6	0.233	14.7	129	Jatrophihabitans sp. GAS493	AFDB	776
+AF-A0A7X4EVQ4-F1-model_v6	0.233	8.1	111	Pseudomonadota bacterium	AFDB	777
+AF-G2I1Y3-F1-model_v6	0.233	14.6	109	Komagataeibacter medellinensis NBRC 3288	AFDB	778
+AF-A0A1Y3W0G3-F1-model_v6	0.233	10.8	120	Butyricimonas sp. An62	AFDB	779
+AF-A0A960ZGI5-F1-model_v6	0.233	10.3	135	Deltaproteobacteria bacterium	AFDB	780
+AF-A0A0S8H4Q3-F1-model_v6	0.233	8.8	125	Bacteroides sp. SM23_62_1	AFDB	781
+AF-A0A7Y4WEB7-F1-model_v6	0.233	9.5	115	Acidobacteriota bacterium	AFDB	782
+AF-A0A7Y2BJI7-F1-model_v6	0.233	10.6	122	Myxococcales bacterium	AFDB	783
+AF-A0A497DJ90-F1-model_v6	0.233	13.9	115	Bacteroidota bacterium	AFDB	784
+AF-A0A0D6MK40-F1-model_v6	0.233	7.5	120	Tanticharoenia sakaeratensis NBRC 103193	AFDB	785
+AF-A0A537XP61-F1-model_v6	0.233	10.9	119	Actinomycetes bacterium	AFDB	786
+AF-A0A2G2HB78-F1-model_v6	0.233	10.3	116	Lutibacter sp.	AFDB	787
+AF-A0A7X8GV28-F1-model_v6	0.233	14.0	121	Sphingobacteriales bacterium	AFDB	788
+AF-A0A7K1UC66-F1-model_v6	0.233	18.1	110	Chitinophaga tropicalis	AFDB	789
+AF-A0A350IXB5-F1-model_v6	0.233	8.6	115	Erysipelotrichaceae bacterium	AFDB	790
+AF-A0A932LKS0-F1-model_v6	0.233	9.3	118	Acidobacteriota bacterium	AFDB	791
+AF-A0A9D8FCL9-F1-model_v6	0.233	10.8	111	Verrucomicrobiota bacterium	AFDB	792
+AF-A0A970K3U1-F1-model_v6	0.233	8.6	115	Oscillospiraceae bacterium	AFDB	793
+AF-A0A0S4KUD8-F1-model_v6	0.233	11.1	117	Candidatus Nitrospira inopinata	AFDB	794
+AF-A0A926HYJ2-F1-model_v6	0.233	6.3	110	Congzhengia minquanensis	AFDB	795
+AF-A0A9E2FN05-F1-model_v6	0.233	11.1	117	bacterium	AFDB	796
+AF-A0A7W1CR91-F1-model_v6	0.233	8.3	131	Chthoniobacterales bacterium	AFDB	797
+AF-A0A937DK53-F1-model_v6	0.214	6.5	107	Marivirga atlantica	AFDB	798
+AF-A0A9N8P3T6-F1-model_v6	0.214	6.9	115	Flavobacterium panici	AFDB	799
+AF-A0A954NBG8-F1-model_v6	0.214	11.2	133	Planctomycetales bacterium	AFDB	800
+AF-A0A524JL40-F1-model_v6	0.214	9.0	121	Chrysiogenales bacterium	AFDB	801
+AF-A0A9D5K6G2-F1-model_v6	0.214	7.8	115	Chitinivibrionales bacterium	AFDB	802
+AF-A0A085L9N4-F1-model_v6	0.214	10.9	110	Peptococcaceae bacterium SCADC1_2_3	AFDB	803
+AF-A0A955R1J4-F1-model_v6	0.214	4.6	107	Nitrospina sp.	AFDB	804
+AF-A0A2A5E1S4-F1-model_v6	0.214	9.0	143	Planctomycetota bacterium	AFDB	805
+AF-A0A847F6J3-F1-model_v6	0.214	9.0	110	Sandaracinaceae bacterium	AFDB	806
+AF-A0A1B6BK52-F1-model_v6	0.214	12.1	115	Fusibacter sp. 3D3	AFDB	807
+AF-A0A832HUL4-F1-model_v6	0.214	10.1	118	Limisphaerales bacterium	AFDB	808
+AF-A0A926F2U2-F1-model_v6	0.214	11.3	115	Jilunia laotingensis	AFDB	809
+AF-A0A235BW60-F1-model_v6	0.214	8.9	112	candidate division WOR-3 bacterium JGI_Cruoil_03_44_89	AFDB	810
+AF-A0A9D0AW10-F1-model_v6	0.214	5.6	124	Thioploca sp.	AFDB	811
+AF-A0A917II46-F1-model_v6	0.214	6.8	117	Microbacterium album	AFDB	812
+AF-A0A1R4HL65-F1-model_v6	0.214	9.0	110	Leucobacter sp. 7(1)	AFDB	813
+AF-A0A2W1MW21-F1-model_v6	0.214	5.0	139	Putridiphycobacter roseus	AFDB	814
+AF-A0A6C1QLG4-F1-model_v6	0.214	5.3	112	Bacteroidota bacterium	AFDB	815
+AF-A0A4Q5LYA4-F1-model_v6	0.214	8.9	123	Emticicia agri	AFDB	816
+AF-A0A3B9N6P4-F1-model_v6	0.214	6.3	111	Bacteroidales bacterium	AFDB	817
+AF-A0A7C4EDC0-F1-model_v6	0.214	9.4	127	Phycisphaerae bacterium	AFDB	818
+AF-A0A944AYS6-F1-model_v6	0.214	7.5	119	Bacteroidales bacterium	AFDB	819
+AF-A0A7V8E8T5-F1-model_v6	0.214	10.5	114	Planctomycetota bacterium	AFDB	820
+AF-A0A351DTI1-F1-model_v6	0.214	7.0	114	Flavobacteriales bacterium	AFDB	821
+AF-A0A962QZW8-F1-model_v6	0.196	9.7	103	Halieaceae bacterium	AFDB	822
+AF-A0A1Z4JRD1-F1-model_v6	0.196	12.5	40	Leptolyngbya boryana NIES-2135	AFDB	823
+AF-A0A060C3I2-F1-model_v6	0.196	9.2	119	uncultured Clostridium sp.	AFDB	824
+AF-Q121G6-F1-model_v6	0.196	11.2	98	Polaromonas sp. JS666	AFDB	825
+AF-A0A1F6I535-F1-model_v6	0.196	9.4	137	Candidatus Levybacteria bacterium RIFCSPHIGHO2_01_FULL_40_15b	AFDB	826
+AF-F4L5M0-F1-model_v6	0.196	7.6	131	Haliscomenobacter hydrossis DSM 1100	AFDB	827
+AF-A0A1F6LIF6-F1-model_v6	0.196	8.3	96	Candidatus Lindowbacteria bacterium RIFCSPLOWO2_12_FULL_62_27	AFDB	828
+AF-A0A955VUA4-F1-model_v6	0.196	13.2	128	Myxococcales bacterium	AFDB	829
+AF-A0AAD1NWG3-F1-model_v6	0.196	9.3	118	Cutibacterium modestum	AFDB	830
+AF-A0A957VC41-F1-model_v6	0.196	10.7	112	Anaerolineae bacterium	AFDB	831
+AF-A0A1F9LYF8-F1-model_v6	0.196	7.0	113	Deltaproteobacteria bacterium RIFOXYA12_FULL_61_11	AFDB	832
+AF-A0A7C1H2Q7-F1-model_v6	0.196	7.8	115	bacterium	AFDB	833
+AF-A0A7C5V828-F1-model_v6	0.196	3.0	98	bacterium	AFDB	834
+AF-A0A7X9JJF1-F1-model_v6	0.196	6.1	113	Bacteroidales bacterium	AFDB	835
+AF-A0A081NWR4-F1-model_v6	0.196	11.4	122	Paenibacillus tyrfis	AFDB	836
+AF-A0A7J5BKX7-F1-model_v6	0.196	18.5	113	Pseudoclavibacter sp. CFCC 14310	AFDB	837
+AF-A0A2T4WLK0-F1-model_v6	0.196	11.3	123	Bacteroidota bacterium	AFDB	838
+AF-A0A948UDA1-F1-model_v6	0.196	13.6	125	Patescibacteria group bacterium	AFDB	839
+AF-A0A2V5UA32-F1-model_v6	0.196	10.1	108	Verrucomicrobiota bacterium	AFDB	840
+AF-A0A359MX03-F1-model_v6	0.196	13.5	111	Candidatus Kerfeldbacteria bacterium	AFDB	841
+AF-A0A7V3CT63-F1-model_v6	0.196	5.6	142	Bacteroidota bacterium	AFDB	842
+AF-A0A2T0MJJ9-F1-model_v6	0.196	7.3	123	Flagellimonas meridianipacifica	AFDB	843
+AF-A0A7V5ZG56-F1-model_v6	0.196	11.4	131	Armatimonadota bacterium	AFDB	844
+AF-A0A9D7EJ34-F1-model_v6	0.196	10.4	105	bacterium	AFDB	845
+AF-A0A1F5SGR1-F1-model_v6	0.179	8.0	100	Candidatus Falkowbacteria bacterium RIFOXYA2_FULL_47_19	AFDB	846
+AF-A0A947H954-F1-model_v6	0.179	10.6	113	Candidatus Sericytochromatia bacterium	AFDB	847
+AF-A0A1E5L3B3-F1-model_v6	0.179	10.6	103	Desulfuribacillus stibiiarsenatis	AFDB	848
+AF-A0A661VUU6-F1-model_v6	0.179	7.9	101	Chloroflexota bacterium	AFDB	849
+AF-A0A1Q3MXG6-F1-model_v6	0.179	8.5	129	Bacteroidetes bacterium 47-18	AFDB	850
+AF-A0A9X4L0V6-F1-model_v6	0.179	3.9	126	Cohnella rhizosphaerae	AFDB	851
+AF-A0A1V5T842-F1-model_v6	0.179	8.6	127	Spirochaetes bacterium ADurb.Bin269	AFDB	852
+AF-A0A7C5ILW3-F1-model_v6	0.179	10.9	119	Spirochaetota bacterium	AFDB	853
+AF-A0A9X0YNN8-F1-model_v6	0.179	10.4	115	Oceanobacillus polygoni	AFDB	854
+AF-A0A1E7JCG9-F1-model_v6	0.179	9.7	123	Desulfobulbaceae bacterium C00003063	AFDB	855
+AF-A0A3B8ISZ4-F1-model_v6	0.179	8.1	111	Cytophagales bacterium	AFDB	856
+AF-A0A3N1DB06-F1-model_v6	0.179	8.0	124	Actinocorallia herbida	AFDB	857
+AF-A0A7V0NI64-F1-model_v6	0.179	6.6	120	Candidatus Zixiibacteriota bacterium	AFDB	858
+AF-A0A2M8P4W5-F1-model_v6	0.179	9.3	129	Phototrophicales bacterium	AFDB	859
+AF-A0A126NIK6-F1-model_v6	0.179	8.6	127	Stenotrophomonas sp. KCTC 12332	AFDB	860
+AF-A0A944SM53-F1-model_v6	0.179	11.9	134	Candidatus Magasanikiibacteriota bacterium	AFDB	861
+AF-A0A800AZL7-F1-model_v6	0.179	10.9	137	Flavobacteriaceae bacterium	AFDB	862
+AF-A0A0X8G280-F1-model_v6	0.179	10.8	101	Turicibacter sp. H121	AFDB	863
+AF-A0A6C2YMH8-F1-model_v6	0.179	4.8	125	Tuwongella immobilis	AFDB	864
+AF-R5QFZ3-F1-model_v6	0.179	8.0	100	Firmicutes bacterium CAG:194	AFDB	865
+AF-A0A7J9YQH0-F1-model_v6	0.179	7.7	129	Solirubrobacterales bacterium	AFDB	866
+AF-A0A2G2A0S0-F1-model_v6	0.179	8.8	113	Coxiella sp. (in: g-proteobacteria)	AFDB	867
+AF-A0A2H6FSY7-F1-model_v6	0.179	9.4	169	bacterium BMS3Abin10	AFDB	868
+AF-A0A2G6JMK1-F1-model_v6	0.179	8.9	123	Planctomycetota bacterium	AFDB	869
+AF-A0A9D5MK87-F1-model_v6	0.179	9.0	122	Lachnospiraceae bacterium	AFDB	870
+AF-Q1IPH2-F1-model_v6	0.164	10.3	126	Candidatus Koribacter versatilis Ellin345	AFDB	871
+AF-A0A2T6BT67-F1-model_v6	0.164	3.1	128	Kordia periserrulae	AFDB	872
+AF-A0A925LUQ9-F1-model_v6	0.164	6.9	130	Fuerstiella sp.	AFDB	873
+AF-A0A959VU52-F1-model_v6	0.164	7.9	126	Solirubrobacterales bacterium	AFDB	874
+AF-A0A2M8LTC7-F1-model_v6	0.164	8.6	116	Streptomyces carminius	AFDB	875
+AF-A0A1F7F7U3-F1-model_v6	0.164	9.6	114	Candidatus Raymondbacteria bacterium RIFOXYD12_FULL_49_13	AFDB	876
+AF-A0A6J4YAG7-F1-model_v6	0.164	11.7	119	Olavius algarvensis Delta 1 endosymbiont	AFDB	877
+AF-A0A7L7L8H0-F1-model_v6	0.164	11.8	135	Adhaeribacter radiodurans	AFDB	878
+AF-A0A3M1JW68-F1-model_v6	0.164	10.4	115	Fidelibacterota bacterium	AFDB	879
+AF-A0A2M7UEH0-F1-model_v6	0.164	8.7	114	Fidelibacterota bacterium CG_4_10_14_0_2_um_filter_48_9	AFDB	880
+AF-A0A956E9B4-F1-model_v6	0.164	7.1	126	Myxococcales bacterium	AFDB	881
+AF-A0A1B1U477-F1-model_v6	0.164	9.3	118	Helicobacter enhydrae	AFDB	882
+AF-A0A554M9S4-F1-model_v6	0.164	6.7	148	Parcubacteria group bacterium Athens0714_25	AFDB	883
+AF-A0A2S9YEV4-F1-model_v6	0.164	9.8	102	Enhygromyxa salina	AFDB	884
+AF-A0A2M7RT32-F1-model_v6	0.164	5.7	140	Flavobacteriales bacterium CG_4_10_14_0_8_um_filter_32_5	AFDB	885
+AF-A0A1G8U7Q9-F1-model_v6	0.164	10.7	121	Salimicrobium halophilum	AFDB	886
+AF-A0A933Z854-F1-model_v6	0.164	13.3	90	Deltaproteobacteria bacterium	AFDB	887
+AF-A0A7C3IEF5-F1-model_v6	0.164	5.9	118	Limisphaerales bacterium	AFDB	888
+AF-K6ASE5-F1-model_v6	0.164	10.7	112	Parabacteroides sp. D25	AFDB	889
+AF-A0A4Q4KHU2-F1-model_v6	0.164	11.6	129	Brumimicrobium glaciale	AFDB	890
+AF-A0A948B6N0-F1-model_v6	0.164	6.2	128	Patescibacteria group bacterium	AFDB	891
+AF-A0A2U1ZSC1-F1-model_v6	0.164	11.9	109	Serinibacter arcticus	AFDB	892
+AF-A0A7X4FQK8-F1-model_v6	0.164	13.7	116	Acidobacteriota bacterium	AFDB	893
+AF-A0A2A8CTV3-F1-model_v6	0.164	14.4	111	Longibacter salinarum	AFDB	894
+AF-A0A4Q7MWY9-F1-model_v6	0.164	8.1	123	Pseudobacter ginsenosidimutans	AFDB	895
+AF-A0A9D7EFT5-F1-model_v6	0.164	8.8	113	bacterium	AFDB	896
+AF-A0A6N7V3Z5-F1-model_v6	0.15	10.0	100	Suipraeoptans intestinalis	AFDB	897
+AF-A0A966QYA6-F1-model_v6	0.15	8.4	107	bacterium	AFDB	898
+AF-A0A832D2D0-F1-model_v6	0.15	8.7	114	Limisphaerales bacterium	AFDB	899
+AF-A0A542YLW7-F1-model_v6	0.15	9.8	122	Ornithinicoccus hortensis	AFDB	900
+AF-A0A3A9URU0-F1-model_v6	0.15	6.9	129	Flavobacteriaceae bacterium	AFDB	901
+AF-A0A416VW52-F1-model_v6	0.15	14.2	98	Bacteroides sp. AF16-49	AFDB	902
+AF-A0A7H0GZM9-F1-model_v6	0.15	5.8	119	Hymenobacter qilianensis	AFDB	903
+AF-A0A848TQC6-F1-model_v6	0.15	5.0	119	Maribacter sp.	AFDB	904
+AF-A0A971IVE8-F1-model_v6	0.15	10.8	120	Bacteroidales bacterium	AFDB	905
+AF-A0A3D0NRP0-F1-model_v6	0.15	10.9	119	Oscillospiraceae bacterium	AFDB	906
+AF-A0A4R9KB84-F1-model_v6	0.15	8.1	111	Leptospira sarikeiensis	AFDB	907
+AF-A0A1G2ZFI7-F1-model_v6	0.15	11.1	117	Planctomycetes bacterium RBG_16_41_13	AFDB	908
+AF-A0A419FKT0-F1-model_v6	0.15	6.7	133	Dehalococcoidia bacterium	AFDB	909
+AF-A0A958PHD6-F1-model_v6	0.15	9.4	117	Bdellovibrionales bacterium	AFDB	910
+AF-A0A847XP31-F1-model_v6	0.15	7.7	116	Bacteroidales bacterium	AFDB	911
+AF-W6K6T3-F1-model_v6	0.15	7.5	119	Magnetospira sp. QH-2	AFDB	912
+AF-A0A936A6Q9-F1-model_v6	0.15	14.4	118	Saprospiraceae bacterium	AFDB	913
+AF-A0A1G2BEQ2-F1-model_v6	0.15	8.0	125	Candidatus Kerfeldbacteria bacterium RIFOXYB2_FULL_38_14	AFDB	914
+AF-A0A1G3J7P5-F1-model_v6	0.15	8.9	123	Sphingobacteriia bacterium RIFOXYD2_FULL_35_12	AFDB	915
+AF-A0A1G6LDX2-F1-model_v6	0.15	17.1	128	Actinokineospora iranica	AFDB	916
+AF-A0A661X8I4-F1-model_v6	0.15	9.3	118	Caldisericota bacterium	AFDB	917
+AF-A0A2G9ZAT7-F1-model_v6	0.15	12.0	108	bacterium (Candidatus Howlettbacteria) CG23_combo_of_CG06-09_8_20_14_all_37_9	AFDB	918
+AF-A0A061P1J9-F1-model_v6	0.138	10.7	102	Geomicrobium sp. JCM 19038	AFDB	919
+AF-A0A540V310-F1-model_v6	0.138	8.7	103	Litorilinea aerophila	AFDB	920
+AF-A0A2T2TQ21-F1-model_v6	0.138	11.4	105	Bacteroidetes bacterium QS_1_65_9	AFDB	921
+AF-D8K601-F1-model_v6	0.138	10.4	115	Nitrosococcus watsonii C-113	AFDB	922
+AF-A0A954IWI2-F1-model_v6	0.138	9.6	135	Planctomycetota bacterium	AFDB	923
+AF-A0A3D1HAC1-F1-model_v6	0.138	10.2	117	Oscillospiraceae bacterium	AFDB	924
+AF-A0A929WQL8-F1-model_v6	0.138	13.1	114	Actinomyces sp.	AFDB	925
+AF-A0A947MR62-F1-model_v6	0.138	9.1	109	Myxococcales bacterium	AFDB	926
+AF-A0A3B8QSG4-F1-model_v6	0.138	7.5	132	Cryomorphaceae bacterium	AFDB	927
+AF-A0A7C7NLH7-F1-model_v6	0.138	10.2	117	Campylobacterales bacterium	AFDB	928
+AF-Q7VI25-F1-model_v6	0.138	6.0	116	Helicobacter hepaticus ATCC 51449	AFDB	929
+AF-A0A542DZ64-F1-model_v6	0.138	7.7	116	Lapillicoccus jejuensis	AFDB	930
+AF-A0A957WY39-F1-model_v6	0.138	13.5	111	Anaerolineae bacterium	AFDB	931
+AF-A0A6V8LWW2-F1-model_v6	0.138	14.4	111	Fundidesulfovibrio magnetotacticus	AFDB	932
+AF-A0A956FLB1-F1-model_v6	0.138	6.9	101	Myxococcales bacterium	AFDB	933
+AF-A0A1Z5SGP7-F1-model_v6	0.138	7.8	102	Chitinophagaceae bacterium IBVUCB1	AFDB	934
+AF-A0A9E2RF37-F1-model_v6	0.138	8.6	116	Planctomycetota bacterium	AFDB	935
+AF-A0A6N6LMA3-F1-model_v6	0.126	10.2	137	Campylobacter sp. LR185c	AFDB	936
+AF-A0A258NQ20-F1-model_v6	0.126	9.4	95	Polaromonas sp. 35-63-35	AFDB	937
+AF-A0A2V9NIM2-F1-model_v6	0.126	13.6	95	Acidobacteriota bacterium	AFDB	938
+AF-A0A6I0EPM0-F1-model_v6	0.126	11.8	93	Hyphomicrobium sp.	AFDB	939
+AF-A0A7W0UFJ9-F1-model_v6	0.126	7.4	108	Actinomycetes bacterium	AFDB	940
+AF-A0A9E0NTZ0-F1-model_v6	0.126	12.0	116	Sulfurospirillum sp.	AFDB	941
+AF-H9UFV1-F1-model_v6	0.126	5.6	124	Spirochaeta africana DSM 8902	AFDB	942
+AF-A0A523K9U4-F1-model_v6	0.126	10.6	113	Deltaproteobacteria bacterium	AFDB	943
+AF-A0A6L8F067-F1-model_v6	0.126	12.7	118	Candidatus Poribacteria bacterium	AFDB	944
+AF-A0A7C4CCI1-F1-model_v6	0.126	8.5	128	candidate division WOR-3 bacterium	AFDB	945
+AF-A0A934FTR5-F1-model_v6	0.126	10.5	123	Planctomycetota bacterium	AFDB	946
+AF-A0A971TU62-F1-model_v6	0.126	12.3	113	Bacteroidales bacterium	AFDB	947
+AF-A0A9D5K7I3-F1-model_v6	0.126	12.5	104	Chitinivibrionales bacterium	AFDB	948
+AF-A0A2T2SZP5-F1-model_v6	0.126	9.0	133	Bacteroidetes bacterium QH_9_64_21	AFDB	949
+AF-A0A317FBZ9-F1-model_v6	0.126	12.5	135	Falsiroseomonas bella	AFDB	950
+AF-A0A5Q4E4M8-F1-model_v6	0.126	11.1	117	Bacteroidota bacterium	AFDB	951
+AF-A0A5C9D4F0-F1-model_v6	0.116	12.2	98	Spirochaetota bacterium	AFDB	952
+AF-A0A536W438-F1-model_v6	0.116	11.2	116	Betaproteobacteria bacterium	AFDB	953
+AF-A0A7V9P348-F1-model_v6	0.116	11.1	108	Actinomycetota bacterium	AFDB	954
+AF-A0A8J7E4R4-F1-model_v6	0.116	18.4	65	Nodosilinea sp. LEGE 07088	AFDB	955
+AF-A0A373ZWE6-F1-model_v6	0.116	6.5	122	Alistipes sp. AF14-19	AFDB	956
+AF-A0A529PCG9-F1-model_v6	0.116	13.1	122	Mesorhizobium sp.	AFDB	957
+AF-A0A2D5ZI34-F1-model_v6	0.116	5.6	176	Gemmatimonadota bacterium	AFDB	958
+AF-A0A1V1P9E1-F1-model_v6	0.116	11.8	127	Candidatus Magnetoglobus multicellularis str. Araruama	AFDB	959
+AF-A0A285T7V0-F1-model_v6	0.116	14.0	121	Ureibacillus xyleni	AFDB	960
+AF-A0A7U4DN85-F1-model_v6	0.116	8.1	148	Desulfobulbus propionicus DSM 2032	AFDB	961
+AF-A0A7V3L528-F1-model_v6	0.116	9.0	111	Armatimonadota bacterium	AFDB	962
+AF-A0A1G2LE43-F1-model_v6	0.116	13.6	125	Candidatus Sungbacteria bacterium RIFCSPLOWO2_01_FULL_60_25	AFDB	963
+AF-A0A429RUV9-F1-model_v6	0.106	10.6	131	Streptomyces sp. WAC05292	AFDB	964
+AF-A0A0V7ZJ72-F1-model_v6	0.106	9.3	128	Mastigocoleus testarum BC008	AFDB	965
+AF-A0A7V1MZB2-F1-model_v6	0.106	5.9	134	Bacteroidota bacterium	AFDB	966
+AF-A0A9D1R9G2-F1-model_v6	0.106	9.4	116	Candidatus Dorea gallistercoris	AFDB	967
+AF-A0A2T2UCP2-F1-model_v6	0.106	13.3	112	Bacteroidetes bacterium QH_2_63_10	AFDB	968
+AF-A0A7C5KC16-F1-model_v6	0.106	9.9	121	Acidobacteriota bacterium	AFDB	969
+AF-A0A7C2G8Y0-F1-model_v6	0.106	8.7	103	Dehalococcoidia bacterium	AFDB	970
+AF-A0A2W6P666-F1-model_v6	0.106	10.2	147	Paenibacillus silvae	AFDB	971
+AF-A0A3C1PGN8-F1-model_v6	0.106	10.9	119	Bacteroidales bacterium	AFDB	972
+AF-A0A929GFR2-F1-model_v6	0.106	11.7	136	Bacteroidota bacterium	AFDB	973
+AF-A0A946S001-F1-model_v6	0.106	9.7	113	Calditrichota bacterium	AFDB	974
+AF-A0A0D8JG28-F1-model_v6	0.106	7.4	108	Draconibacterium sediminis	AFDB	975
+AF-A0A932VL32-F1-model_v6	0.106	7.8	114	Nitrospinota bacterium	AFDB	976
+AF-A0A848YAZ1-F1-model_v6	0.098	11.0	100	Hyphomicrobiales bacterium	AFDB	977
+AF-A0A1L9AY07-F1-model_v6	0.098	7.7	103	Cystobacter ferrugineus	AFDB	978
+AF-A0A954JPD3-F1-model_v6	0.098	9.7	103	Planctomycetota bacterium	AFDB	979
+AF-A0A923E2H5-F1-model_v6	0.098	11.1	135	Pedobacter planticolens	AFDB	980
+AF-A0A538LLT1-F1-model_v6	0.098	6.5	107	Actinomycetota bacterium	AFDB	981
+AF-A0A3E0NTZ8-F1-model_v6	0.098	5.5	126	Acidobacteriota bacterium	AFDB	982
+AF-A0A7C6ZL44-F1-model_v6	0.098	5.2	115	Syntrophaceticus sp.	AFDB	983
+AF-A0A1G1BKE1-F1-model_v6	0.09	11.8	110	Stygiobacter sp. GWF2_38_21	AFDB	984
+AF-A0A968M8D0-F1-model_v6	0.09	14.6	109	Thermales bacterium	AFDB	985
+AF-A0A354GB88-F1-model_v6	0.09	11.8	118	Spirochaetia bacterium	AFDB	986
+AF-A0A354M6T5-F1-model_v6	0.09	9.3	129	Oscillospiraceae bacterium	AFDB	987
+AF-A0A7L9BLW9-F1-model_v6	0.09	8.8	135	Phycisphaeraceae bacterium	AFDB	988
+AF-A0A9D5KZ64-F1-model_v6	0.09	7.8	127	Bacteroidales bacterium	AFDB	989
+AF-E2SS68-F1-model_v6	0.09	7.4	108	Erysipelotrichaceae bacterium 3_1_53	AFDB	990
+AF-A0A7C1XJ45-F1-model_v6	0.09	13.8	137	Dehalococcoidia bacterium	AFDB	991
+AF-A0A924CC46-F1-model_v6	0.09	8.8	136	Ferruginibacter sp.	AFDB	992
+AF-A0A368ZVE4-F1-model_v6	0.09	6.5	123	Schleiferia thermophila	AFDB	993
+AF-A0A1G3LLB8-F1-model_v6	0.082	10.1	128	Spirochaetes bacterium GWB1_27_13	AFDB	994
+AF-A0A258YGN2-F1-model_v6	0.082	8.7	114	Bacteroidetes bacterium 24-39-8	AFDB	995
+AF-A0A0P6XRD2-F1-model_v6	0.082	9.4	138	Herpetosiphon geysericola	AFDB	996
+AF-A0A2V7TYA7-F1-model_v6	0.076	8.4	118	Acidobacteriota bacterium	AFDB	997
+AF-A0A101BFI8-F1-model_v6	0.076	9.1	109	Mycobacterium sp. GA-2829	AFDB	998
+AF-A0A316D9T2-F1-model_v6	0.069	9.6	93	Tumebacillus permanentifrigoris	AFDB	999
+AF-A0A831U951-F1-model_v6	0.069	8.2	121	Candidatus Hydrogenedentota bacterium	AFDB	1000

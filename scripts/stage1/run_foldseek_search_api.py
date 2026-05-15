@@ -33,10 +33,19 @@ DATABASE_CONFIG = {
 }
 
 
-def submit(pdb_path: Path, databases: list[str]) -> str:
+def submit(pdb_path: Path, databases: list[str], taxfilter: str | int | None = None) -> str:
+    """Submit a PDB file to search.foldseek.com.
+
+    `taxfilter` is the NCBI taxonomy ID to restrict hits to a clade. Common
+    values: 2 = Bacteria, 2157 = Archaea, 2759 = Eukaryota. Only applies to
+    databases that have taxonomy metadata (afdb*/pdb100); for taxonomy-less
+    databases like mgnify_esm30, filtering will remove most/all hits.
+    """
     with open(pdb_path, "rb") as f:
         files = {"q": (pdb_path.name, f, "text/plain")}
         data = [("database[]", d) for d in databases] + [("mode", "3diaa")]
+        if taxfilter is not None:
+            data.append(("taxfilter", str(taxfilter)))
         r = requests.post(f"{API_URL}/api/ticket", files=files, data=data, timeout=120)
     r.raise_for_status()
     return r.json()["id"]

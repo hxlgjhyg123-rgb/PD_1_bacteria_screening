@@ -54,11 +54,23 @@ def _save_cache(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, indent=2, sort_keys=True))
 
 
+def _get_with_retry(url: str, timeout: int = 30, retries: int = 5) -> requests.Response:
+    """GET with retry on transient network failures (timeout, connection reset)."""
+    last_exc: Exception | None = None
+    for attempt in range(retries):
+        try:
+            return requests.get(url, timeout=timeout)
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as e:
+            last_exc = e
+            time.sleep(min(2 ** attempt, 30))
+    raise last_exc  # type: ignore[misc]
+
+
 def fetch_uniprot_lineage(accession: str, cache_file: Path) -> dict:
     cache = _load_cache(cache_file)
     if accession in cache:
         return cache[accession]
-    r = requests.get(UNIPROT_URL.format(acc=accession), timeout=30)
+    r = _get_with_retry(UNIPROT_URL.format(acc=accession), timeout=30)
     if r.status_code == 404:
         cache[accession] = {"organism": None, "lineage": [], "missing": True}
         _save_cache(cache_file, cache)
@@ -131,8 +143,17 @@ def fetch_taxonomy_by_name(organism_name: str, cache_file: Path) -> dict:
     cache_key = f"_byname::{organism_name}"
     if cache_key in cache:
         return cache[cache_key]
-    params = {"query": organism_name, "format": "json", "size": 1, "fields": "lineage"}
-    r = requests.get(UNIPROT_TAXONOMY_URL, params=params, timeout=30)
+    last_exc: Exception | None = None
+    for attempt in range(5):
+        try:
+            params = {"query": organism_name, "format": "json", "size": 1, "fields": "lineage"}
+            r = requests.get(UNIPROT_TAXONOMY_URL, params=params, timeout=30)
+            break
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as e:
+            last_exc = e
+            time.sleep(min(2 ** attempt, 30))
+    else:
+        raise last_exc  # type: ignore[misc]
     if r.status_code != 200:
         cache[cache_key] = {"lineage": [], "missing": True}
         _save_cache(cache_file, cache)
