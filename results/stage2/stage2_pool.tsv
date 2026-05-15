@@ -1,0 +1,505 @@
+target_id	source_db	tm_score_full	tm_score_igv	fs_prob_full	fs_prob_igv	fs_prob_interface	seq_identity	aln_length	organism	phylum	gut_confirmed	human_homology	notes
+AF-A0A953MKV8-F1-model_v6	AFDB	0.535	0.4836	0.992	0.747		7.3	231	Melioribacteraceae bacterium	FCB group		none	full/cluster@rank264/tm0.992
+AF-A0A4P7W1V4-F1-model_v6	AFDB	0.5608	0.5261	0.999	0.855		8.4	226	Duncaniella dubosii	Bacteroidota		none	full/cluster@rank124/tm0.999
+MGYP001322495036	MGnify	0.5413	0.5761	0.855	0.988		8.5	233			False	none	full/search@rank621/tm0.855
+MGYP002513590700	MGnify	0.5005	0.557	1.0	0.981		11.5	113			False	none	IgV/search@rank352/tm0.981
+MGYP002778709459	MGnify	0.5421	0.5117	0.975	0.961		12.3	113			False	none	IgV/search@rank376/tm0.961
+MGYP000485960114	MGnify	0.7191	0.7754	1.0	1.0		13.3	127			False	none	IgV/search@rank147/tm1.000
+MGYP001559944857	MGnify	0.5099	0.5111	0.537	0.772		11.5	121			False	none	IgV/search@rank504/tm0.795
+AF-A0A849MF44-F1-model_v6	AFDB	0.5838	0.5455	0.949	0.855		6.8	102	Pseudomonadota bacterium	Pseudomonadota		none	full/cluster@rank466/tm0.949
+MGYP000638151903	MGnify	0.7199	0.6554	1.0	1.0		13.7	109			False	none	IgV/search@rank184/tm1.000
+MGYP003572661737	MGnify	0.5021	0.6594	1.0	0.999		16.2	215			False	soft_hgt	full/search@rank60/tm1.000
+MGYP000739995536	MGnify	0.7233	0.7266	1.0	1.0		13.9	115			False	none	full/search@rank52/tm1.000;IgV/search@rank97/tm1.000
+MGYP001455588017	MGnify	0.5355	0.6385	1.0	0.996		12.7	118			False	none	IgV/search@rank325/tm0.996
+MGYP002853386163	MGnify	0.538	0.4717	1.0	0.837		6.8	248			False	none	full/search@rank164/tm1.000
+MGYP000420003376	MGnify	0.765	0.7491	1.0	1.0		22.6	115			False	none	IgV/search@rank59/tm1.000
+MGYP002650292145	MGnify	0.6518	0.6608	1.0	1.0		15.5	109			False	none	IgV/search@rank117/tm1.000
+MGYP001335347153	MGnify	0.73	0.709	1.0	1.0		17.9	106			False	none	IgV/search@rank234/tm1.000
+MGYP000535429661	MGnify	0.7165	0.6967	1.0	1.0		10.8	120			False	none	full/search@rank91/tm1.000;IgV/search@rank167/tm1.000
+MGYP000225443115	MGnify	0.6083	0.6611	1.0	1.0		11.0	109			False	none	IgV/search@rank297/tm1.000
+AF-A0AAU9CPS1-F1-model_v6	AFDB	0.5794	0.6229	1.0	0.995		11.3	115	Fulvitalea axinellae	Bacteroidota		soft_hgt	IgV/cluster@rank84/tm0.995
+MGYP000005826464	MGnify	0.5549	0.5787	0.998	0.632		8.4	202			False	none	full/search@rank313/tm0.998
+MGYP001765761461	MGnify	0.6229	0.5347	0.941	0.772		9.1	109			False	none	full/search@rank520/tm0.941
+MGYP001545303714	MGnify	0.5139	0.6047	1.0	0.997		14.6	109			False	none	IgV/search@rank322/tm0.997
+MGYP000659691537	MGnify	0.5064	0.4332	0.981	0.663		9.9	111			False	none	full/search@rank431/tm0.981
+MGYP000864661940	MGnify	0.6462	0.5253	0.933	0.72		9.7	103			False	none	full/search@rank532/tm0.933
+AF-A0A068NZ59-F1-model_v6	AFDB	0.5096	0.5004	0.975	0.601		10.1	227	Fimbriimonas ginsengisoli Gsoil 348	Armatimonadota		soft_hgt	full/cluster@rank400/tm0.975
+MGYP002716459010	MGnify	0.6032	0.734	1.0	1.0		16.9	118			False	none	full/search@rank92/tm1.000;IgV/search@rank190/tm1.000
+MGYP001383766877	MGnify	0.7368	0.6756	1.0	1.0		19.0	100			False	none	IgV/search@rank272/tm1.000
+MGYP001207922439	MGnify	0.6185	0.5979	1.0	0.999		12.0	116			False	none	IgV/search@rank300/tm0.999
+MGYP000393603895	MGnify	0.5296	0.4942	0.9	0.971		12.0	116			False	none	IgV/search@rank365/tm0.971
+AF-A0A2E7UVI0-F1-model_v6	AFDB	0.5054	0.5561	1.0	0.949		11.9	117	Deltaproteobacteria bacterium	Unclassified Bacteria		none	IgV/cluster@rank142/tm0.949
+MGYP002640573664	MGnify	0.559	0.6299	0.994	0.975		10.6	113			False	none	IgV/search@rank358/tm0.975
+MGYP000294301359	MGnify	0.7606	0.7294	1.0	1.0		12.7	110			False	none	IgV/search@rank196/tm1.000
+MGYP001044617282	MGnify	0.5612	0.5022	0.855	0.837		9.8	122			False	none	IgV/search@rank478/tm0.837
+AF-A0A831XQC3-F1-model_v6	AFDB	0.5616	0.6157	1.0	0.984		12.6	111	Candidatus Hydrogenedentota bacterium	FCB group		soft_hgt	IgV/cluster@rank107/tm0.984
+AF-A0A7W6MYC4-F1-model_v6	AFDB	0.597	0.671	1.0	1.0		11.0	109	Butyricimonas faecihominis	Bacteroidota		none	IgV/cluster@rank1/tm1.000
+AF-A0A6C1TXN8-F1-model_v6	AFDB	0.7035	0.4806	0.975	0.537		6.3	94	Corynebacterium sanguinis	Actinomycetota		none	full/cluster@rank384/tm0.975
+MGYP001244602388	MGnify	0.5715	0.5146	0.537	0.9		6.7	103			False	none	full/search@rank828/tm0.505
+AF-A0A925VJS4-F1-model_v6	AFDB	0.5366	0.5063	0.988	0.601		9.6	217	Chloroflexales bacterium	Chloroflexota		none	full/cluster@rank307/tm0.988
+AF-A0A1G0FUJ7-F1-model_v6	AFDB	0.562	0.5447	0.941	0.692		6.3	111	Gammaproteobacteria bacterium RBG_16_51_14	Pseudomonadota		none	full/cluster@rank511/tm0.923
+MGYP003579739102	MGnify	0.5375	0.5797	0.981	0.72		11.1	215			False	none	full/search@rank435/tm0.981
+AF-A0A4Q3V7P2-F1-model_v6	AFDB	0.5223	0.5034	0.837	0.505		10.8	231	bacterium	Bacillota		none	full/cluster@rank639/tm0.837
+MGYP001603201940	MGnify	0.5479	0.5711	1.0	0.692		10.4	220			False	none	full/search@rank183/tm1.000
+MGYP001608166799	MGnify	0.589	0.5436	0.9	0.795		5.7	105			False	none	full/search@rank575/tm0.900
+MGYP002789965955	MGnify	0.63	0.5451	0.986	0.967		9.7	113			False	none	IgV/search@rank371/tm0.967
+MGYP002650260734	MGnify	0.5857	0.6697	1.0	1.0		17.4	109			False	none	IgV/search@rank90/tm1.000
+MGYP000443738935	MGnify	0.5333	0.5444	0.992	0.663		9.0	111			False	none	IgV/search@rank584/tm0.663
+MGYP001362389188	MGnify	0.5062	0.5125	0.999	0.772		9.2	108			False	none	IgV/search@rank518/tm0.772
+AF-A0A964EUZ3-F1-model_v6	AFDB	0.5635	0.5766	1.0	0.994		12.5	112	Alphaproteobacteria bacterium	Pseudomonadota		none	IgV/cluster@rank86/tm0.994
+MGYP001919160681	MGnify	0.5749	0.6772	1.0	1.0		21.2	108			False	none	IgV/search@rank160/tm1.000
+MGYP003295572914	MGnify	0.5689	0.5405	0.988	0.961		6.7	119			False	none	IgV/search@rank377/tm0.961
+AF-A0A831UR88-F1-model_v6	AFDB	0.5452	0.5604	1.0	0.855		18.5	113	Candidatus Hydrogenedentota bacterium	FCB group		none	IgV/cluster@rank222/tm0.855
+AF-A0A161M6G4-F1-model_v6	AFDB	0.5189	0.6333	1.0	0.991		12.9	108	Paludibacter jiangxiensis	Bacteroidota		none	IgV/cluster@rank97/tm0.991
+AF-A0A2V5MVS1-F1-model_v6	AFDB	0.5387	0.5762	1.0	1.0		13.7	109	Verrucomicrobiota bacterium	PVC group		none	IgV/cluster@rank25/tm1.000
+MGYP001196797075	MGnify	0.7555	0.6988	1.0	1.0		16.9	112			False	none	IgV/search@rank229/tm1.000
+AF-A0A921AZZ5-F1-model_v6	AFDB	0.532	0.5637	0.569	0.505		10.8	120	Tidjanibacter sp.	FCB group		none	IgV/cluster@rank452/tm0.505
+MGYP002384608082	MGnify	0.5512	0.6713	1.0	1.0		11.7	128			False	none	IgV/search@rank293/tm1.000
+MGYP000311991094	MGnify	0.6908	0.7902	1.0	1.0		16.9	124			False	none	IgV/search@rank33/tm1.000
+MGYP001798510762	MGnify	0.6073	0.6675	1.0	1.0		17.1	111			False	none	IgV/search@rank135/tm1.000
+MGYP000679435061	MGnify	0.7577	0.8123	1.0	1.0		22.8	114			False	none	full/search@rank24/tm1.000;IgV/search@rank14/tm1.000
+MGYP003691581615	MGnify	0.6506	0.7528	1.0	1.0		15.3	111			False	none	IgV/search@rank53/tm1.000
+MGYP001171102964	MGnify	0.6176	0.6443	1.0	1.0		17.8	112			False	none	IgV/search@rank246/tm1.000
+MGYP000658859588	MGnify	0.7499	0.7898	1.0	1.0		19.6	117			False	none	IgV/search@rank29/tm1.000
+MGYP001273941181	MGnify	0.5087	0.5896	0.996	0.992		12.6	111			False	none	IgV/search@rank334/tm0.992
+MGYP003507163039	MGnify	0.5888	0.5301	0.692	0.956		12.9	116			False	none	IgV/search@rank382/tm0.956
+MGYP001494557408	MGnify	0.5031	0.4948	0.569	0.601		11.3	123			False	none	IgV/search@rank617/tm0.601
+MGYP001594606587	MGnify	0.5757	0.5484	0.998	1.0		14.2	119			False	none	IgV/search@rank235/tm1.000
+MGYP001085764813	MGnify	0.5383	0.5811	1.0	0.933		11.4	114			False	none	IgV/search@rank412/tm0.933
+MGYP002559348689	MGnify	0.5884	0.6451	1.0	1.0		20.5	112			False	none	IgV/search@rank222/tm1.000
+MGYP000087222856	MGnify	0.55	0.6704	0.986	0.999		11.0	109			False	none	IgV/search@rank306/tm0.999
+MGYP003692525117	MGnify	0.7356	0.5964	1.0	0.601		17.6	102			False	none	full/search@rank79/tm1.000
+MGYP000393891468	MGnify	0.6452	0.6776	0.992	0.993		8.1	111			False	none	IgV/search@rank331/tm0.993
+MGYP000020166485	MGnify	0.5093	0.6476	0.998	0.956		10.6	113			False	none	IgV/search@rank384/tm0.956
+MGYP003687373607	MGnify	0.6857	0.7752	1.0	1.0		19.0	121			False	none	IgV/search@rank65/tm1.000
+MGYP001944816442	MGnify	0.6859	0.6965	1.0	1.0		20.1	104			False	none	IgV/search@rank80/tm1.000
+MGYP001768598285	MGnify	0.5343	0.5829	0.772	0.855		14.4	125			False	none	full/search@rank649/tm0.817
+MGYP000205897163	MGnify	0.6742	0.6875	1.0	1.0		17.2	116			False	none	IgV/search@rank182/tm1.000
+MGYP000630458494	MGnify	0.7334	0.7607	1.0	1.0		17.0	117			False	none	IgV/search@rank86/tm1.000
+MGYP000508466330	MGnify	0.6391	0.7613	1.0	1.0		12.4	129			False	none	full/search@rank57/tm1.000;IgV/search@rank114/tm1.000
+MGYP000178120150	MGnify	0.5743	0.7159	1.0	1.0		18.0	122			False	none	IgV/search@rank143/tm1.000
+MGYP000483013737	MGnify	0.644	0.6411	0.992	1.0		16.3	110			False	none	IgV/search@rank219/tm1.000
+MGYP002716705955	MGnify	0.7136	0.6699	1.0	1.0		11.6	103			False	none	IgV/search@rank158/tm1.000
+AF-A0A924RCX6-F1-model_v6	AFDB	0.5234	0.5629	1.0	0.872		9.4	116	Aeromicrobium sp.	Actinomycetota		none	IgV/cluster@rank204/tm0.872
+MGYP003542406171	MGnify	0.5381	0.6231	1.0	0.999		13.2	113			False	none	IgV/search@rank303/tm0.999
+MGYP002172868967	MGnify	0.6208	0.7167	1.0	1.0		12.7	110			False	none	IgV/search@rank254/tm1.000
+AF-A0A5B1BCK6-F1-model_v6	AFDB	0.547	0.5774	1.0	0.601		16.6	120	Aquimarina sp. RZ0	FCB group		none	IgV/cluster@rank385/tm0.601
+MGYP001919070027	MGnify	0.597	0.6868	1.0	1.0		18.1	110			False	none	IgV/search@rank183/tm1.000
+MGYP000367699184	MGnify	0.6822	0.6525	1.0	1.0		15.2	118			False	none	IgV/search@rank270/tm1.000
+MGYP001544510910	MGnify	0.5688	0.6498	0.923	0.923		8.8	124			False	none	IgV/search@rank414/tm0.923
+AF-A0A538TAH1-F1-model_v6	AFDB	0.5267	0.6163	1.0	0.961		12.7	110	Eiseniibacteriota bacterium	Candidatus Eiseniibacteriota		none	IgV/cluster@rank137/tm0.961
+MGYP000654304025	MGnify	0.5379	0.6533	1.0	1.0		13.5	118			False	none	full/search@rank150/tm1.000
+MGYP000439312371	MGnify	0.641	0.754	1.0	1.0		13.0	130			False	none	IgV/search@rank123/tm1.000
+MGYP001561559825	MGnify	0.5142	0.5458	1.0	0.837		8.1	111			False	none	IgV/search@rank486/tm0.837
+MGYP000128074359	MGnify	0.7702	0.6786	1.0	1.0		19.4	113			False	none	full/search@rank105/tm1.000
+MGYP003336271154	MGnify	0.7806	0.6826	1.0	1.0		16.3	110			False	none	full/search@rank76/tm1.000
+AF-A0A7V4P3F4-F1-model_v6	AFDB	0.5633	0.5613	0.997	0.537		11.1	126	Phycisphaerae bacterium	PVC group		none	IgV/cluster@rank439/tm0.537
+MGYP001607267956	MGnify	0.6153	0.5221	0.772	0.772		9.9	101			False	none	full/search@rank676/tm0.772
+AF-A0A954YU99-F1-model_v6	AFDB	0.5192	0.6109	1.0	1.0		13.2	113	Phycisphaerales bacterium	PVC group		none	IgV/cluster@rank41/tm1.000
+MGYP000129860075	MGnify	0.5073	0.7317	1.0	1.0		17.2	116			False	soft_hgt	IgV/search@rank200/tm1.000
+MGYP001023033076	MGnify	0.62	0.7729	1.0	1.0		14.8	215			False	none	full/search@rank17/tm1.000
+MGYP002385746665	MGnify	0.581	0.6544	0.981	1.0		10.4	191			False	none	full/search@rank432/tm0.981
+MGYP001109965057	MGnify	0.5454	0.5656	1.0	0.855		10.5	237			False	none	full/search@rank236/tm1.000
+MGYP000119939175	MGnify	0.6683	0.5699	0.632	0.601		14.5	117			False	none	full/search@rank761/tm0.632
+AF-A0A0R1JFY8-F1-model_v6	AFDB	0.5611	0.6072	0.997	0.537		7.7	129	Lacticaseibacillus nasuensis JCM 17158	Bacillota		none	IgV/cluster@rank445/tm0.537
+MGYP003384668710	MGnify	0.5804	0.4893	0.961	0.569		14.4	111			False	none	full/search@rank486/tm0.961
+MGYP003572647217	MGnify	0.558	0.6541	1.0	1.0		14.2	224			False	soft_hgt	full/search@rank45/tm1.000
+MGYP002655393423	MGnify	0.581	0.7241	1.0	1.0		16.2	123			False	none	IgV/search@rank89/tm1.000
+MGYP001764056522	MGnify	0.6371	0.6177	0.663	0.933		9.5	115			False	none	IgV/search@rank401/tm0.933
+AF-A0A928BBR0-F1-model_v6	AFDB	0.5093	0.5524	0.601	0.505		9.6	124	Bacteroidales bacterium	FCB group		none	IgV/cluster@rank421/tm0.537
+MGYP003580885184	MGnify	0.5375	0.5403	1.0	0.72		15.2	223			False	none	full/search@rank107/tm1.000
+AF-A0A535DIU1-F1-model_v6	AFDB	0.5771	0.5701	0.992	0.569		7.7	116	Chloroflexota bacterium	Chloroflexota		none	IgV/cluster@rank403/tm0.569
+MGYP001075465981	MGnify	0.6285	0.5078	0.984	0.999		14.4	111			False	none	IgV/search@rank310/tm0.999
+MGYP002060897830	MGnify	0.5548	0.4905	0.537	0.601		13.4	97			False	none	IgV/search@rank613/tm0.601
+MGYP000385329529	MGnify	0.5341	0.5232	0.933	0.747		12.2	114			False	none	IgV/search@rank527/tm0.747
+MGYP000564356502	MGnify	0.7094	0.6756	1.0	1.0		22.4	107			False	none	IgV/search@rank66/tm1.000
+MGYP000720923027	MGnify	0.5576	0.491	0.663	0.747		12.6	126			False	none	full/search@rank743/tm0.663
+MGYP002637685260	MGnify	0.5046	0.5927	0.887	0.632		10.2	235			False	none	full/search@rank600/tm0.887
+AF-A0A953Y103-F1-model_v6	AFDB	0.5233	0.5674	0.632	0.887		12.7	118	Planctomycetota bacterium	PVC group		none	IgV/cluster@rank194/tm0.887
+MGYP001555997422	MGnify	0.5432	0.6327	1.0	1.0		13.3	112			False	none	IgV/search@rank238/tm1.000
+MGYP000403392562	MGnify	0.68	0.7388	1.0	1.0		18.7	112			False	none	IgV/search@rank39/tm1.000
+AF-A0A7V1AQE6-F1-model_v6	AFDB	0.508	0.5078	0.971	0.663		9.1	230	Bacteroidota bacterium	FCB group		none	full/cluster@rank412/tm0.971
+MGYP002635338198	MGnify	0.6143	0.5858	0.984	1.0		11.5	113			False	none	IgV/search@rank264/tm1.000
+MGYP003573367656	MGnify	0.6806	0.6403	1.0	1.0		14.0	114			False	none	IgV/search@rank241/tm1.000
+MGYP000099677982	MGnify	0.6739	0.6372	1.0	1.0		12.9	116			False	none	IgV/search@rank119/tm1.000
+AF-A0A9E2M284-F1-model_v6	AFDB	0.5436	0.5528	0.998	0.692		11.7	111	Candidatus Zixiibacteriota bacterium	FCB group		none	IgV/cluster@rank325/tm0.692
+MGYP002153691781	MGnify	0.5496	0.6294	0.991	1.0		15.1	119			False	none	full/search@rank381/tm0.991
+MGYP003442352939	MGnify	0.579	0.5808	0.923	0.569		6.8	116			False	none	IgV/search@rank598/tm0.632
+AF-A0A524JMY1-F1-model_v6	AFDB	0.5089	0.5066	1.0	0.772		10.6	122	Chrysiogenales bacterium	Chrysiogenota		none	IgV/cluster@rank257/tm0.772
+AF-A0A2N9NI35-F1-model_v6	AFDB	0.5068	0.6308	1.0	1.0		16.2	111	Verrucomicrobiota bacterium	PVC group		none	IgV/cluster@rank40/tm1.000
+MGYP000010313697	MGnify	0.6905	0.5957	0.817	0.971		8.8	102			False	none	IgV/search@rank363/tm0.971
+MGYP001798116667	MGnify	0.6559	0.7907	1.0	1.0		17.7	118			False	none	IgV/search@rank41/tm1.000
+MGYP000514788212	MGnify	0.6907	0.7311	1.0	1.0		15.8	126			False	none	full/search@rank77/tm1.000;IgV/search@rank138/tm1.000
+MGYP000707830539	MGnify	0.6486	0.6519	1.0	1.0		10.0	110			False	none	IgV/search@rank165/tm1.000
+AF-A0A2V8F2F2-F1-model_v6	AFDB	0.5044	0.5076	0.949	0.632		12.3	227	Acidobacteriota bacterium	Acidobacteriota		none	full/cluster@rank476/tm0.949
+MGYP001007869563	MGnify	0.5601	0.5389	0.692	0.505		11.7	119			False	none	full/search@rank725/tm0.692
+MGYP002523687927	MGnify	0.5067	0.5944	1.0	0.998		14.2	112			False	none	IgV/search@rank320/tm0.998
+MGYP003372191151	MGnify	0.6794	0.6484	0.986	0.99		8.9	112			False	none	IgV/search@rank338/tm0.990
+MGYP000151667214	MGnify	0.7115	0.72	1.0	1.0		20.3	108			False	none	IgV/search@rank120/tm1.000
+MGYP000942814824	MGnify	0.5107	0.5282	0.837	0.569		12.1	148			False	none	full/search@rank630/tm0.837
+MGYP000095834935	MGnify	0.5827	0.5602	0.991	0.817		10.4	115			False	none	IgV/search@rank479/tm0.837
+MGYP003352208054	MGnify	0.5219	0.5714	1.0	0.933		11.4	114			False	none	IgV/search@rank410/tm0.933
+MGYP000704187266	MGnify	0.6787	0.7627	1.0	1.0		15.7	114			False	none	IgV/search@rank153/tm1.000
+MGYP000251976308	MGnify	0.6316	0.6316	0.993	0.998		11.7	102			False	none	full/search@rank364/tm0.993
+MGYP001121987189	MGnify	0.6218	0.591	1.0	0.967		9.2	237			False	none	full/search@rank176/tm1.000
+MGYP000295902232	MGnify	0.7263	0.6932	1.0	1.0		13.2	113			False	none	IgV/search@rank251/tm1.000
+MGYP002712468950	MGnify	0.5091	0.6319	0.997	1.0		15.4	142			False	none	full/search@rank330/tm0.997
+AF-A0A538T4C1-F1-model_v6	AFDB	0.5334	0.5696	1.0	0.692		14.3	230	Eiseniibacteriota bacterium	Candidatus Eiseniibacteriota		none	full/cluster@rank88/tm1.000
+MGYP000049972817	MGnify	0.552	0.633	1.0	1.0		15.1	99			False	none	full/search@rank182/tm1.000
+MGYP000526208951	MGnify	0.6104	0.6587	0.998	1.0		11.2	107			False	none	full/search@rank316/tm0.998
+MGYP001004853850	MGnify	0.5216	0.6351	1.0	1.0		14.2	218			False	soft_hgt	full/search@rank30/tm1.000
+MGYP003333657371	MGnify	0.5295	0.5641	1.0	0.692		11.0	127			False	none	full/search@rank118/tm1.000
+MGYP000490826133	MGnify	0.6616	0.6755	1.0	1.0		19.4	118			False	none	IgV/search@rank195/tm1.000
+MGYP001564240349	MGnify	0.568	0.5795	0.72	0.975		7.7	129			False	none	full/search@rank680/tm0.772
+MGYP001128268662	MGnify	0.5595	0.7295	1.0	1.0		17.8	123			False	none	IgV/search@rank225/tm1.000
+MGYP001097354580	MGnify	0.586	0.4332	0.933	0.569		6.9	101			False	none	full/search@rank533/tm0.933
+MGYP003553270265	MGnify	0.525	0.5343	0.941	0.933		11.7	111			False	none	IgV/search@rank404/tm0.933
+MGYP001440616151	MGnify	0.6355	0.7182	1.0	1.0		20.0	125			False	none	full/search@rank128/tm1.000;IgV/search@rank206/tm1.000
+MGYP000718609485	MGnify	0.6287	0.5806	0.817	0.817		7.2	111			False	none	IgV/search@rank489/tm0.817
+MGYP002714642984	MGnify	0.648	0.7417	1.0	1.0		18.1	116			False	none	IgV/search@rank122/tm1.000
+MGYP001506293999	MGnify	0.6871	0.6669	1.0	1.0		13.6	110			False	none	IgV/search@rank70/tm1.000
+MGYP002517771798	MGnify	0.5665	0.5409	0.505	0.855		10.0	109			False	none	full/search@rank831/tm0.505
+MGYP002716536928	MGnify	0.5916	0.6554	1.0	1.0		11.5	121			False	none	full/search@rank121/tm1.000
+MGYP000382572697	MGnify	0.5034	0.5413	0.505	0.569		13.6	125			False	none	IgV/search@rank641/tm0.569
+MGYP000575131555	MGnify	0.6468	0.6587	1.0	1.0		13.7	109			False	none	IgV/search@rank136/tm1.000
+MGYP003590408300	MGnify	0.5144	0.6282	1.0	1.0		11.9	217			False	none	full/search@rank82/tm1.000
+AF-A0A4P7U909-F1-model_v6	AFDB	0.573	0.5899	1.0	0.971		6.8	116	Nocardioides daphniae	Actinomycetota		none	IgV/cluster@rank127/tm0.971
+MGYP001583034925	MGnify	0.5256	0.5849	0.999	0.772		12.6	230			False	none	full/search@rank291/tm0.999
+MGYP002780117224	MGnify	0.5182	0.49	0.9	0.912		9.9	111			False	none	IgV/search@rank430/tm0.912
+AF-A0A385SUJ4-F1-model_v6	AFDB	0.5114	0.6302	1.0	1.0		17.6	113	Chryseolinea soli	Bacteroidota		soft_hgt	IgV/cluster@rank19/tm1.000
+MGYP000261860715	MGnify	0.6795	0.7471	1.0	1.0		12.5	120			False	none	IgV/search@rank118/tm1.000
+AF-A0A946WCK8-F1-model_v6	AFDB	0.51	0.4972	1.0	0.663		13.4	134	Flavobacteriales bacterium	FCB group		none	IgV/cluster@rank341/tm0.663
+MGYP000503345826	MGnify	0.7857	0.7461	1.0	1.0		16.2	111			False	none	IgV/search@rank71/tm1.000
+MGYP001077246548	MGnify	0.5511	0.4811	0.817	0.632		8.8	236			False	none	full/search@rank659/tm0.817
+MGYP002715609761	MGnify	0.7135	0.7709	1.0	1.0		15.3	124			False	none	IgV/search@rank139/tm1.000
+MGYP001564615785	MGnify	0.6573	0.5592	0.569	0.837		6.6	106			False	none	full/search@rank796/tm0.569
+MGYP001627636299	MGnify	0.5017	0.6072	1.0	0.981		8.1	232			False	none	full/search@rank246/tm1.000
+MGYP002080013784	MGnify	0.6462	0.7422	1.0	1.0		17.5	120			False	none	full/search@rank72/tm1.000;IgV/search@rank170/tm1.000
+AF-A0A0Q7QGB6-F1-model_v6	AFDB	0.5138	0.5308	1.0	0.984		7.6	117	Aeromicrobium sp. Root495	Actinomycetota		none	IgV/cluster@rank106/tm0.984
+AF-A0A2V9FYW8-F1-model_v6	AFDB	0.5106	0.5679	1.0	0.601		13.0	115	Acidobacteriota bacterium	Acidobacteriota		none	IgV/cluster@rank386/tm0.601
+AF-A0AAP2UXA1-F1-model_v6	AFDB	0.5324	0.5558	0.855	0.923		15.3	117	Microbacterium sp. zg.Y1084	Actinomycetota		none	IgV/cluster@rank157/tm0.933
+MGYP000610133985	MGnify	0.572	0.5987	1.0	1.0		14.6	116			False	none	IgV/search@rank263/tm1.000
+MGYP002634075420	MGnify	0.701	0.6315	1.0	1.0		16.5	109			False	none	full/search@rank96/tm1.000
+MGYP001595225578	MGnify	0.5052	0.5608	0.933	0.971		11.4	122			False	none	IgV/search@rank367/tm0.971
+MGYP001571978814	MGnify	0.5463	0.5198	0.9	0.795		15.0	106			False	none	IgV/search@rank502/tm0.795
+MGYP000027754391	MGnify	0.6311	0.6859	1.0	1.0		19.2	109			False	none	IgV/search@rank189/tm1.000
+AF-A0A1H4GA84-F1-model_v6	AFDB	0.5299	0.5507	1.0	0.872		11.1	108	Rubrimonas cliftonensis	Pseudomonadota		soft_hgt	IgV/cluster@rank208/tm0.872
+MGYP000066210565	MGnify	0.6601	0.6161	0.978	0.995		14.6	116			False	none	full/search@rank446/tm0.978
+MGYP000902684582	MGnify	0.5858	0.6326	0.991	0.999		14.7	129			False	none	IgV/search@rank301/tm0.999
+MGYP000208781171	MGnify	0.6885	0.7746	1.0	1.0		18.3	120			False	none	full/search@rank56/tm1.000;IgV/search@rank94/tm1.000
+MGYP002715606129	MGnify	0.6622	0.6251	1.0	1.0		16.0	100			False	none	full/search@rank180/tm1.000
+MGYP001409377306	MGnify	0.7652	0.7908	1.0	1.0		19.6	117			False	none	full/search@rank36/tm1.000;IgV/search@rank81/tm1.000
+MGYP000037749721	MGnify	0.7076	0.7006	1.0	1.0		13.6	110			False	none	IgV/search@rank67/tm1.000
+AF-A0A352JC80-F1-model_v6	AFDB	0.5549	0.5331	0.747	0.632		16.2	117	Pseudanabaena sp.	Cyanobacteriota/Melainabacteria group		none	full/cluster@rank697/tm0.747
+AF-A0A918XNY2-F1-model_v6	AFDB	0.5836	0.5741	1.0	0.772		10.7	112	Thalassobaculum fulvum	Pseudomonadota		none	IgV/cluster@rank267/tm0.772
+MGYP001126476148	MGnify	0.5436	0.5058	0.956	0.72		8.8	238			False	none	full/search@rank504/tm0.956
+MGYP000188133449	MGnify	0.6159	0.7852	1.0	1.0		15.2	118			False	none	IgV/search@rank32/tm1.000
+MGYP000477121203	MGnify	0.6626	0.7872	1.0	1.0		15.6	128			False	none	IgV/search@rank76/tm1.000
+MGYP001574853157	MGnify	0.5535	0.5718	1.0	0.923		11.8	220			False	none	full/search@rank263/tm1.000
+MGYP000696045493	MGnify	0.6174	0.7388	1.0	1.0		12.9	116			False	none	IgV/search@rank193/tm1.000
+AF-A0A126T4A5-F1-model_v6	AFDB	0.5437	0.5633	1.0	0.72		14.8	229	Methylomonas denitrificans	Pseudomonadota		none	full/cluster@rank4/tm1.000
+MGYP001594600347	MGnify	0.6424	0.5829	0.632	0.505		12.7	118			False	none	full/search@rank760/tm0.632
+AF-A0A8J7QFN4-F1-model_v6	AFDB	0.5237	0.5739	1.0	1.0		15.6	115	Acanthopleuribacter pedis	Acidobacteriota		soft_hgt	IgV/cluster@rank53/tm1.000
+AF-A0AA95M1P8-F1-model_v6	AFDB	0.5933	0.5471	1.0	0.995		12.5	231	Neobacillus sp. SuZ13	Bacillota		soft_hgt	full/cluster@rank66/tm1.000
+MGYP003297404704	MGnify	0.5065	0.5	0.632	0.505		10.7	130			False	none	IgV/search@rank669/tm0.505
+AF-A0A7V2X7D6-F1-model_v6	AFDB	0.5206	0.6717	0.999	1.0		15.3	111	Candidatus Hydrogenedentota bacterium	FCB group		soft_hgt	IgV/cluster@rank22/tm1.000
+AF-A0A2P8G2B0-F1-model_v6	AFDB	0.518	0.4844	0.949	0.747		7.3	122	Chitinophaga ginsengisoli	Bacteroidota		none	IgV/cluster@rank276/tm0.747
+AF-A0A945AHH7-F1-model_v6	AFDB	0.5296	0.56	1.0	0.9		11.2	116	Candidatus Latescibacterota bacterium	FCB group		none	IgV/cluster@rank184/tm0.900
+MGYP003623866077	MGnify	0.7516	0.6766	1.0	1.0		13.7	102			False	none	IgV/search@rank267/tm1.000
+AF-A0A1W6LL88-F1-model_v6	AFDB	0.5317	0.4162	1.0	0.999		14.6	109	Sedimentisphaera salicampi	Planctomycetota		none	IgV/cluster@rank68/tm0.999
+MGYP000676602338	MGnify	0.7749	0.7096	1.0	1.0		16.6	108			False	none	IgV/search@rank166/tm1.000
+AF-A0A539ED72-F1-model_v6	AFDB	0.5677	0.5343	0.981	0.933		11.9	126	bacterium	Bacillota		none	IgV/cluster@rank158/tm0.933
+MGYP001610575430	MGnify	0.5151	0.5513	1.0	0.632		10.3	233			False	none	full/search@rank115/tm1.000
+AF-A0A845TY78-F1-model_v6	AFDB	0.5347	0.518	0.971	0.949		11.9	117	Acidipila sp.	Acidobacteriota		none	IgV/cluster@rank141/tm0.949
+MGYP002223785725	MGnify	0.6298	0.6649	1.0	1.0		20.7	111			False	none	IgV/search@rank199/tm1.000
+MGYP001021946672	MGnify	0.5362	0.62	1.0	1.0		11.1	117			False	none	IgV/search@rank289/tm1.000
+MGYP000428841734	MGnify	0.6758	0.6737	0.999	0.999		14.6	130			False	none	IgV/search@rank304/tm0.999
+AF-A0A538TET5-F1-model_v6	AFDB	0.5525	0.5422	1.0	0.795		12.5	224	Eiseniibacteriota bacterium	Candidatus Eiseniibacteriota		none	full/cluster@rank104/tm1.000
+MGYP002785160826	MGnify	0.6112	0.658	0.956	1.0		12.0	133			False	none	full/search@rank496/tm0.956
+MGYP000120476474	MGnify	0.7781	0.7212	1.0	1.0		20.3	103			False	none	IgV/search@rank107/tm1.000
+MGYP003485871869	MGnify	0.6562	0.5698	0.996	0.988		9.7	113			False	none	IgV/search@rank342/tm0.988
+MGYP003596135904	MGnify	0.5316	0.5255	0.817	0.747		9.5	126			False	none	IgV/search@rank533/tm0.747
+AF-A0A2S1R1H5-F1-model_v6	AFDB	0.5646	0.5574	0.998	0.537		11.7	229	Flavobacterium album	Bacteroidota		none	full/cluster@rank163/tm0.998
+MGYP000136928767	MGnify	0.7123	0.6647	1.0	0.999		21.1	118			False	none	full/search@rank145/tm1.000
+MGYP000069880417	MGnify	0.6288	0.7847	1.0	1.0		13.8	123			False	none	IgV/search@rank50/tm1.000
+MGYP000314944008	MGnify	0.6772	0.7628	1.0	1.0		20.0	115			False	none	IgV/search@rank131/tm1.000
+MGYP002632737604	MGnify	0.5421	0.5415	1.0	0.872		10.6	215			False	none	full/search@rank232/tm1.000
+MGYP000688441967	MGnify	0.5342	0.6804	1.0	1.0		12.2	228			False	none	full/search@rank87/tm1.000
+MGYP000464232814	MGnify	0.7189	0.7746	1.0	1.0		12.0	124			False	none	IgV/search@rank137/tm1.000
+MGYP000898959723	MGnify	0.5072	0.5614	1.0	0.692		11.5	216			False	none	full/search@rank94/tm1.000
+MGYP002626592833	MGnify	0.5332	0.5502	1.0	0.72		10.4	221			False	none	full/search@rank152/tm1.000
+MGYP003473891100	MGnify	0.729	0.743	0.692	1.0		15.7	108			False	none	IgV/search@rank214/tm1.000
+AF-A0AB34R2X7-F1-model_v6	AFDB	0.6111	0.759	1.0	1.0		11.2	116	Sanguibacteroides justesenii	Bacteroidota		none	IgV/cluster@rank5/tm1.000
+AF-A0A661A7K9-F1-model_v6	AFDB	0.5197	0.5444	0.956	0.912		8.0	225	bacterium	Bacillota		none	full/cluster@rank456/tm0.956
+MGYP000424289105	MGnify	0.5908	0.6911	1.0	1.0		17.8	112			False	none	full/search@rank40/tm1.000;IgV/search@rank68/tm1.000
+MGYP000639306285	MGnify	0.6625	0.7484	1.0	1.0		15.9	119			False	none	IgV/search@rank49/tm1.000
+MGYP000630078319	MGnify	0.5761	0.5245	0.601	0.9		8.2	97			False	none	IgV/search@rank434/tm0.900
+MGYP000116337219	MGnify	0.6053	0.751	1.0	1.0		15.5	122			False	none	IgV/search@rank79/tm1.000
+AF-A0A841J5B8-F1-model_v6	AFDB	0.5474	0.5069	0.569	0.569		12.7	227	Mucilaginibacter lappiensis	Bacteroidota		none	full/cluster@rank804/tm0.569
+MGYP000307960671	MGnify	0.6378	0.6138	0.978	0.984		17.8	84			False	none	full/search@rank445/tm0.978
+AF-A0A421CNE0-F1-model_v6	AFDB	0.5459	0.5737	0.997	0.795		11.5	113	Mesotoga sp. H07pep.5.4	Thermotogota		none	IgV/cluster@rank252/tm0.795
+MGYP000512332585	MGnify	0.6882	0.7406	1.0	1.0		15.7	114			False	none	full/search@rank74/tm1.000;IgV/search@rank124/tm1.000
+MGYP000574254392	MGnify	0.5005	0.5206	1.0	0.772		13.4	230			False	none	full/search@rank240/tm1.000
+AF-A0A946GUN8-F1-model_v6	AFDB	0.5994	0.5834	1.0	0.9		8.2	231	Gammaproteobacteria bacterium	Pseudomonadota		none	full/cluster@rank65/tm1.000
+MGYP001582292873	MGnify	0.501	0.6555	0.837	0.967		14.9	134			False	none	IgV/search@rank373/tm0.967
+MGYP000220260432	MGnify	0.7006	0.7574	1.0	1.0		13.1	122			False	none	IgV/search@rank44/tm1.000
+MGYP002648951805	MGnify	0.7267	0.8481	1.0	1.0		21.4	140			False	none	full/search@rank13/tm1.000;IgV/search@rank13/tm1.000
+MGYP003687346099	MGnify	0.6947	0.7962	1.0	1.0		16.1	124			False	none	IgV/search@rank60/tm1.000
+MGYP001386691211	MGnify	0.5755	0.5566	0.981	0.632		12.5	184			False	none	full/search@rank434/tm0.981
+MGYP002787119922	MGnify	0.7627	0.7718	1.0	1.0		14.6	109			False	none	IgV/search@rank106/tm1.000
+AF-A0A2V5PLP9-F1-model_v6	AFDB	0.5309	0.6276	1.0	1.0		13.6	110	Verrucomicrobiota bacterium	PVC group		soft_hgt	IgV/cluster@rank39/tm1.000
+MGYP001770350986	MGnify	0.5878	0.6217	1.0	1.0		12.6	111			False	none	IgV/search@rank249/tm1.000
+MGYP003538106677	MGnify	0.5632	0.4676	1.0	0.817		10.9	210			False	none	full/search@rank259/tm1.000
+MGYP000711844516	MGnify	0.7882	0.7819	1.0	1.0		23.4	111			False	none	full/search@rank15/tm1.000;IgV/search@rank7/tm1.000
+AF-A0A925GVF4-F1-model_v6	AFDB	0.5639	0.4978	0.99	0.601		3.9	128	Bryobacteraceae bacterium	Acidobacteriota		none	IgV/cluster@rank392/tm0.601
+MGYP000560203597	MGnify	0.7709	0.6877	1.0	0.999		16.6	102			False	none	IgV/search@rank309/tm0.999
+MGYP003347764527	MGnify	0.5563	0.6444	1.0	1.0		11.6	224			False	soft_hgt	full/search@rank37/tm1.000
+MGYP001570739346	MGnify	0.5042	0.6178	0.967	0.772		9.4	127			False	none	IgV/search@rank519/tm0.772
+MGYP002715453398	MGnify	0.7184	0.7049	1.0	1.0		17.8	101			False	none	IgV/search@rank128/tm1.000
+AF-A0A938F7L6-F1-model_v6	AFDB	0.5472	0.6124	0.998	0.747		7.1	321	Actinomycetota bacterium	Actinomycetota		none	full/cluster@rank175/tm0.998
+MGYP000281334345	MGnify	0.7824	0.746	1.0	1.0		15.9	113			False	none	full/search@rank51/tm1.000;IgV/search@rank78/tm1.000
+AF-A0A1G0J6Z8-F1-model_v6	AFDB	0.5862	0.5551	0.887	0.855		4.8	104	Gammaproteobacteria bacterium RIFCSPLOWO2_02_FULL_56_15	Pseudomonadota		none	full/cluster@rank589/tm0.872
+MGYP000341890852	MGnify	0.538	0.5697	0.999	0.986		9.6	114			False	none	IgV/search@rank344/tm0.986
+AF-A0A523QU40-F1-model_v6	AFDB	0.5423	0.5357	0.537	0.569		11.1	126	Dehalococcoidia bacterium	Chloroflexota		none	IgV/cluster@rank397/tm0.569
+MGYP003307893062	MGnify	0.5213	0.5018	1.0	0.99		8.4	107			False	none	IgV/search@rank340/tm0.990
+MGYP003384927894	MGnify	0.6058	0.5758	1.0	0.663		16.1	142			False	none	full/search@rank61/tm1.000
+MGYP001554885150	MGnify	0.5778	0.6402	1.0	1.0		12.8	109			False	none	IgV/search@rank269/tm1.000
+MGYP000614802118	MGnify	0.5383	0.5078	0.537	0.817		10.8	120			False	none	full/search@rank814/tm0.537
+AF-A0A7C2W9C5-F1-model_v6	AFDB	0.5665	0.5898	1.0	0.997		16.9	112	Candidatus Hydrogenedentota bacterium	FCB group		none	IgV/cluster@rank73/tm0.997
+MGYP003302623134	MGnify	0.5236	0.6604	0.994	1.0		13.4	134			False	none	IgV/search@rank261/tm1.000
+MGYP003349355531	MGnify	0.5184	0.6815	1.0	1.0		12.5	239			False	soft_hgt	full/search@rank50/tm1.000
+MGYP003467804798	MGnify	0.5097	0.5961	1.0	0.978		17.1	111			False	none	IgV/search@rank354/tm0.978
+AF-A0A7X8IE37-F1-model_v6	AFDB	0.5246	0.4361	0.747	1.0		13.6	110	Planctomycetota bacterium	PVC group		none	IgV/cluster@rank62/tm1.000
+MGYP002789225930	MGnify	0.6956	0.698	1.0	1.0		17.2	116			False	none	IgV/search@rank74/tm1.000
+AF-A0A9E1IE90-F1-model_v6	AFDB	0.5638	0.5749	1.0	0.991		12.5	112	Pseudomonadota bacterium	Pseudomonadota		none	IgV/cluster@rank96/tm0.991
+MGYP001047349769	MGnify	0.5297	0.5464	0.981	0.817		7.7	116			False	none	IgV/search@rank491/tm0.817
+MGYP001021322884	MGnify	0.7678	0.7042	1.0	1.0		17.1	111			False	none	IgV/search@rank133/tm1.000
+MGYP003640172089	MGnify	0.6303	0.7083	1.0	1.0		17.4	109			False	none	IgV/search@rank216/tm1.000
+MGYP000384533980	MGnify	0.601	0.5613	0.569	0.941		10.9	110			False	none	IgV/search@rank391/tm0.949
+MGYP001578313701	MGnify	0.5347	0.5381	0.996	0.747		11.7	222			False	none	full/search@rank342/tm0.996
+MGYP000474870910	MGnify	0.6688	0.6451	1.0	1.0		12.8	109			False	none	IgV/search@rank227/tm1.000
+MGYP000099686589	MGnify	0.6521	0.6672	0.999	1.0		16.2	129			False	none	full/search@rank284/tm0.999
+AF-A0A938BRU8-F1-model_v6	AFDB	0.5064	0.4938	0.933	0.632		9.6	114	Eiseniibacteriota bacterium	Candidatus Eiseniibacteriota		none	IgV/cluster@rank360/tm0.632
+MGYP002718137916	MGnify	0.602	0.6795	1.0	1.0		17.7	118			False	none	IgV/search@rank260/tm1.000
+MGYP000285023581	MGnify	0.6289	0.7617	1.0	1.0		15.9	119			False	none	IgV/search@rank242/tm1.000
+MGYP001794090611	MGnify	0.7688	0.7033	1.0	1.0		19.6	112			False	none	full/search@rank113/tm1.000
+MGYP000527500444	MGnify	0.5319	0.7103	1.0	1.0		18.9	222			False	soft_hgt	full/search@rank26/tm1.000;IgV/search@rank69/tm1.000
+MGYP000481930342	MGnify	0.718	0.6603	1.0	1.0		12.8	109			False	none	IgV/search@rank146/tm1.000
+MGYP003349398104	MGnify	0.5826	0.6568	1.0	1.0		15.6	115			False	none	IgV/search@rank215/tm1.000
+MGYP001223753244	MGnify	0.5549	0.5839	0.996	0.998		13.1	114			False	none	IgV/search@rank311/tm0.998
+MGYP002633581392	MGnify	0.5792	0.6773	0.998	0.988		19.6	117			False	none	IgV/search@rank343/tm0.988
+MGYP000576153638	MGnify	0.5798	0.6922	1.0	1.0		18.7	112			False	none	IgV/search@rank175/tm1.000
+MGYP001560083824	MGnify	0.5713	0.5573	0.601	0.975		10.5	104			False	none	IgV/search@rank356/tm0.975
+AF-A0A1M3L3H2-F1-model_v6	AFDB	0.5062	0.5109	1.0	0.986		8.1	110	Candidatus Kapaibacterium thiocyanatum	Candidatus Kapaibacteriota		soft_hgt	IgV/cluster@rank103/tm0.986
+AF-A0A936JNN5-F1-model_v6	AFDB	0.5088	0.6504	1.0	1.0		15.9	113	Ignavibacteria bacterium	FCB group		soft_hgt	IgV/cluster@rank46/tm1.000
+MGYP000288405346	MGnify	0.6715	0.6958	0.999	1.0		8.7	126			False	none	IgV/search@rank233/tm1.000
+MGYP001916172917	MGnify	0.6888	0.7509	1.0	1.0		18.5	108			False	none	IgV/search@rank52/tm1.000
+AF-A0A1I4ISJ8-F1-model_v6	AFDB	0.5014	0.5508	0.505	0.772		10.6	103	Gracilibacillus orientalis	Bacillota		none	full/cluster@rank836/tm0.505
+AF-S7XAS7-F1-model_v6	AFDB	0.5119	0.5578	0.961	0.663		15.3	117	Winogradskyella psychrotolerans RS-3	Bacteroidota		none	IgV/cluster@rank348/tm0.663
+MGYP002053482443	MGnify	0.7426	0.6704	1.0	1.0		18.0	111			False	none	IgV/search@rank108/tm1.000
+MGYP000084620532	MGnify	0.7006	0.7368	1.0	1.0		19.4	118			False	none	IgV/search@rank161/tm1.000
+MGYP003382788117	MGnify	0.5119	0.5894	0.996	0.887		13.9	115			False	none	IgV/search@rank441/tm0.887
+MGYP000422998817	MGnify	0.6431	0.6128	1.0	1.0		17.3	115			False	none	IgV/search@rank292/tm1.000
+MGYP000568536180	MGnify	0.7028	0.627	0.747	1.0		12.0	116			False	none	full/search@rank697/tm0.747
+MGYP000270397569	MGnify	0.6843	0.7345	1.0	1.0		9.7	113			False	none	IgV/search@rank91/tm1.000
+MGYP002779957592	MGnify	0.7844	0.7347	1.0	1.0		16.4	97			False	none	IgV/search@rank245/tm1.000
+AF-A0A0G0IWC3-F1-model_v6	AFDB	0.564	0.5773	0.72	0.569		6.8	262	Candidatus Woesebacteria bacterium GW2011_GWC1_38_13	Candidatus Woeseibacteriota		none	full/cluster@rank728/tm0.720
+MGYP000572179358	MGnify	0.7566	0.6793	1.0	1.0		15.2	118			False	none	full/search@rank85/tm1.000
+MGYP000092745354	MGnify	0.7217	0.8024	1.0	1.0		20.4	122			False	none	IgV/search@rank23/tm1.000
+MGYP000028904530	MGnify	0.7061	0.6575	1.0	1.0		14.0	114			False	none	IgV/search@rank277/tm1.000
+MGYP001796560044	MGnify	0.7579	0.682	1.0	1.0		14.8	108			False	none	IgV/search@rank174/tm1.000
+AF-A0A7W6HUA9-F1-model_v6	AFDB	0.5531	0.6414	1.0	1.0		14.4	111	Butyricimonas faecihominis	Bacteroidota		none	IgV/cluster@rank4/tm1.000
+MGYP000561547740	MGnify	0.6302	0.5758	0.505	0.961		21.3	103			False	none	IgV/search@rank375/tm0.961
+AF-A0A7K0TL15-F1-model_v6	AFDB	0.5747	0.5687	0.988	0.663		11.0	118	Actinomycetes bacterium	Actinomycetota		none	IgV/cluster@rank338/tm0.663
+MGYP001796198515	MGnify	0.6907	0.7348	1.0	1.0		15.7	108			False	none	IgV/search@rank191/tm1.000
+MGYP001796516090	MGnify	0.714	0.6938	1.0	0.986		17.4	86			False	none	full/search@rank186/tm1.000
+AF-A0A968U807-F1-model_v6	AFDB	0.5199	0.475	1.0	0.569		9.6	249	Leptolyngbyaceae cyanobacterium SM2_5_2	Cyanobacteriota/Melainabacteria group		soft_hgt	full/cluster@rank106/tm1.000
+MGYP000230122740	MGnify	0.7165	0.758	1.0	1.0		18.2	115			False	none	IgV/search@rank73/tm1.000
+MGYP002223775412	MGnify	0.6043	0.7911	1.0	1.0		19.8	121			False	none	IgV/search@rank28/tm1.000
+MGYP000000873825	MGnify	0.5466	0.5343	0.912	0.872		12.4	129			False	none	full/search@rank561/tm0.912
+MGYP001234753689	MGnify	0.6863	0.7748	1.0	1.0		13.7	124			False	none	IgV/search@rank141/tm1.000
+MGYP003581206617	MGnify	0.6008	0.5502	0.872	0.601		7.1	112			False	none	IgV/search@rank615/tm0.601
+MGYP002649546786	MGnify	0.6321	0.6761	1.0	1.0		14.9	114			False	none	IgV/search@rank169/tm1.000
+MGYP000261976167	MGnify	0.5328	0.5648	0.996	0.887		10.5	236			False	none	full/search@rank341/tm0.996
+MGYP002715700666	MGnify	0.6208	0.6924	1.0	1.0		17.8	123			False	none	IgV/search@rank180/tm1.000
+MGYP003476936305	MGnify	0.6919	0.677	1.0	1.0		13.6	125			False	none	full/search@rank102/tm1.000
+MGYP002649292769	MGnify	0.6547	0.6288	0.998	1.0		16.9	118			False	none	IgV/search@rank252/tm1.000
+MGYP003362036509	MGnify	0.5547	0.5855	0.956	0.912		11.6	120			False	none	IgV/search@rank432/tm0.912
+AF-L2F6H1-F1-model_v6	AFDB	0.5113	0.5396	0.795	0.569		14.5	117	Moraxella macacae 0408225	Pseudomonadota		none	IgV/cluster@rank413/tm0.569
+MGYP001619511582	MGnify	0.6334	0.6793	1.0	1.0		12.3	113			False	none	IgV/search@rank237/tm1.000
+AF-A0A350M0Y7-F1-model_v6	AFDB	0.6581	0.5407	1.0	0.663		10.4	115	bacterium	Bacillota		none	IgV/cluster@rank353/tm0.663
+MGYP000453531365	MGnify	0.6531	0.7141	1.0	1.0		13.5	118			False	none	IgV/search@rank223/tm1.000
+MGYP001801006675	MGnify	0.6581	0.6621	0.986	0.998		15.0	126			False	none	IgV/search@rank314/tm0.998
+MGYP000050950128	MGnify	0.5816	0.5147	0.872	0.537		12.3	121			False	none	IgV/search@rank684/tm0.505
+AF-A0A7Y5G943-F1-model_v6	AFDB	0.5591	0.5811	0.993	0.923		7.4	148	bacterium	Bacillota		none	full/cluster@rank252/tm0.993
+AF-A0A7X8EWG9-F1-model_v6	AFDB	0.5898	0.6602	0.994	0.998		16.8	113	Planctomycetota bacterium	PVC group		none	IgV/cluster@rank71/tm0.998
+AF-A0A2V2S4W8-F1-model_v6	AFDB	0.5137	0.6283	1.0	1.0		13.2	113	Verrucomicrobiota bacterium	PVC group		none	IgV/cluster@rank44/tm1.000
+MGYP001795166710	MGnify	0.6962	0.6621	1.0	1.0		16.2	117			False	none	full/search@rank112/tm1.000;IgV/search@rank240/tm1.000
+MGYP001918981425	MGnify	0.681	0.6918	1.0	1.0		16.3	98			False	none	IgV/search@rank64/tm1.000
+MGYP003702815981	MGnify	0.5294	0.5784	1.0	1.0		12.6	221			False	none	full/search@rank100/tm1.000
+MGYP000096728417	MGnify	0.7582	0.6818	1.0	1.0		18.0	100			False	none	full/search@rank116/tm1.000;IgV/search@rank152/tm1.000
+MGYP000668777954	MGnify	0.7226	0.6769	1.0	1.0		13.2	106			False	none	IgV/search@rank212/tm1.000
+MGYP001392305581	MGnify	0.5079	0.5713	0.99	0.817		8.7	114			False	none	IgV/search@rank493/tm0.817
+MGYP002714340710	MGnify	0.7242	0.6485	1.0	1.0		21.9	105			False	none	full/search@rank111/tm1.000
+AF-A0A3D3JHB9-F1-model_v6	AFDB	0.5119	0.5348	1.0	0.995		14.9	107	Bacteroidota bacterium	FCB group		none	IgV/cluster@rank80/tm0.995
+AF-A0A916CXW5-F1-model_v6	AFDB	0.6123	0.6659	1.0	1.0		15.1	231	Phycisphaerales bacterium	PVC group		none	full/cluster@rank1/tm1.000
+AF-A0A2E3R1S2-F1-model_v6	AFDB	0.5197	0.5016	0.978	0.747		11.8	110	Rhodothermaceae bacterium	FCB group		none	IgV/cluster@rank280/tm0.747
+MGYP000232373566	MGnify	0.5714	0.7869	1.0	1.0		16.2	123			False	none	IgV/search@rank58/tm1.000
+MGYP002213401395	MGnify	0.7016	0.7183	1.0	1.0		15.2	118			False	none	full/search@rank64/tm1.000;IgV/search@rank181/tm1.000
+MGYP002685464197	MGnify	0.6085	0.5708	0.601	0.971		9.5	115			False	none	IgV/search@rank364/tm0.971
+MGYP000270783178	MGnify	0.5318	0.5585	1.0	0.956		11.1	117			False	none	IgV/search@rank385/tm0.956
+MGYP000514686676	MGnify	0.5501	0.5863	1.0	1.0		13.6	110			False	none	IgV/search@rank248/tm1.000
+MGYP001798097098	MGnify	0.6418	0.7078	1.0	1.0		11.8	118			False	none	IgV/search@rank210/tm1.000
+MGYP001017961676	MGnify	0.5818	0.5558	0.999	0.569		10.0	120			False	none	IgV/search@rank648/tm0.569
+MGYP001574668919	MGnify	0.5696	0.5695	1.0	0.961		6.5	246			False	none	full/search@rank154/tm1.000
+AF-A0A2D4SNC3-F1-model_v6	AFDB	0.5823	0.556	1.0	0.978		14.2	112	Deltaproteobacteria bacterium	Unclassified Bacteria		none	IgV/cluster@rank114/tm0.978
+MGYP000753409852	MGnify	0.508	0.5613	0.872	0.949		8.0	112			False	none	IgV/search@rank393/tm0.949
+MGYP001585184370	MGnify	0.5127	0.6232	1.0	1.0		14.0	114			False	none	IgV/search@rank273/tm1.000
+MGYP003689777953	MGnify	0.6825	0.6741	1.0	1.0		18.3	109			False	none	IgV/search@rank188/tm1.000
+MGYP000665527288	MGnify	0.6612	0.767	1.0	1.0		13.9	122			False	none	IgV/search@rank42/tm1.000
+MGYP001803288168	MGnify	0.5609	0.5656	0.988	0.663		10.1	118			False	none	IgV/search@rank588/tm0.663
+MGYP003300312860	MGnify	0.6936	0.6476	0.998	0.996		12.1	115			False	none	IgV/search@rank324/tm0.996
+AF-A0A1U9NMA7-F1-model_v6	AFDB	0.5804	0.4267	0.991	1.0		12.8	109	Anaerohalosphaera lusitana	Planctomycetota		none	IgV/cluster@rank24/tm1.000
+MGYP003572519545	MGnify	0.5946	0.5565	0.505	0.817		8.1	110			False	none	full/search@rank842/tm0.473
+MGYP001600416681	MGnify	0.5172	0.545	0.998	0.537		10.6	253			False	none	full/search@rank307/tm0.998
+MGYP002655136053	MGnify	0.6192	0.6361	1.0	1.0		14.4	104			False	none	full/search@rank203/tm1.000
+AF-A0A8J3D367-F1-model_v6	AFDB	0.6219	0.5545	0.537	0.72		9.4	116	Persicitalea jodogahamensis	Bacteroidota		none	IgV/cluster@rank285/tm0.720
+MGYP000373729763	MGnify	0.546	0.5515	0.855	0.663		9.1	120			False	none	full/search@rank611/tm0.855
+AF-A0A3N2KU43-F1-model_v6	AFDB	0.543	0.5347	0.997	0.747		8.3	216	Muribaculaceae bacterium Isolate-080 (Janvier)	FCB group		none	full/cluster@rank196/tm0.997
+MGYP000474607614	MGnify	0.6558	0.6342	1.0	1.0		14.8	108			False	none	full/search@rank146/tm1.000
+MGYP002653058068	MGnify	0.5475	0.4812	0.961	0.817		8.1	111			False	none	IgV/search@rank497/tm0.817
+MGYP003581458424	MGnify	0.5559	0.5776	1.0	0.967		9.2	216			False	none	full/search@rank229/tm1.000
+MGYP002714446886	MGnify	0.5873	0.7181	1.0	1.0		17.7	118			False	none	full/search@rank80/tm1.000;IgV/search@rank163/tm1.000
+AF-A0A849AD72-F1-model_v6	AFDB	0.5603	0.5648	1.0	0.632		15.0	113	Nakamurella aerolata	Actinomycetota		none	IgV/cluster@rank358/tm0.632
+AF-A0A2V9AUG2-F1-model_v6	AFDB	0.5159	0.518	0.988	0.923		13.3	233	Acidobacteriota bacterium	Acidobacteriota		none	full/cluster@rank316/tm0.988
+AF-A0A1W9VXT9-F1-model_v6	AFDB	0.5916	0.5925	0.998	0.601		6.7	119	Spirochaetaceae bacterium 4572_7	Spirochaetota		none	IgV/cluster@rank393/tm0.601
+MGYP001604541174	MGnify	0.5389	0.4981	0.632	0.663		8.6	115			False	none	IgV/search@rank577/tm0.663
+MGYP000233072797	MGnify	0.7787	0.757	1.0	1.0		18.9	111			False	none	full/search@rank97/tm1.000
+MGYP000196319395	MGnify	0.6957	0.6878	1.0	1.0		9.0	111			False	none	IgV/search@rank198/tm1.000
+MGYP000401143365	MGnify	0.7162	0.65	0.941	1.0		17.0	88			False	none	full/search@rank518/tm0.941
+AF-A0A2D6AK89-F1-model_v6	AFDB	0.5357	0.51	0.991	0.9		10.0	109	Flammeovirgaceae bacterium	FCB group		none	IgV/cluster@rank186/tm0.900
+MGYP001108088293	MGnify	0.5374	0.5609	0.505	0.569		12.2	114			False	none	IgV/search@rank638/tm0.569
+MGYP000901976356	MGnify	0.7003	0.7042	1.0	1.0		18.1	110			False	none	IgV/search@rank112/tm1.000
+MGYP000735692062	MGnify	0.5017	0.5541	0.999	0.505		11.3	115			False	none	IgV/search@rank659/tm0.537
+MGYP000538720644	MGnify	0.548	0.6816	1.0	1.0		16.9	112			False	none	IgV/search@rank192/tm1.000
+MGYP001349843758	MGnify	0.5996	0.7222	1.0	1.0		16.5	115			False	none	full/search@rank149/tm1.000
+MGYP003701709247	MGnify	0.5157	0.4837	0.772	0.537		7.9	213			False	none	full/search@rank685/tm0.772
+MGYP001587359139	MGnify	0.5835	0.5774	0.632	0.975		10.3	116			False	none	IgV/search@rank357/tm0.975
+AF-A0A351HQV3-F1-model_v6	AFDB	0.5396	0.6321	1.0	0.997		14.0	114	Marinilabiliales bacterium	FCB group		none	IgV/cluster@rank74/tm0.997
+MGYP002655040464	MGnify	0.8036	0.7421	1.0	1.0		18.7	96			False	none	IgV/search@rank149/tm1.000
+AF-A0A2V7YY38-F1-model_v6	AFDB	0.5095	0.6234	1.0	1.0		12.6	230	Acidobacteriota bacterium	Acidobacteriota		none	full/cluster@rank5/tm1.000;IgV/cluster@rank38/tm1.000
+AF-A0A534W9R5-F1-model_v6	AFDB	0.5032	0.6196	0.632	0.967		11.7	153	Deltaproteobacteria bacterium	Unclassified Bacteria		none	IgV/cluster@rank130/tm0.967
+MGYP001034775289	MGnify	0.526	0.5168	0.978	0.949		12.2	122			False	none	IgV/search@rank392/tm0.949
+MGYP001795335269	MGnify	0.5602	0.5427	1.0	0.537		14.0	221			False	none	full/search@rank156/tm1.000
+MGYP000125287879	MGnify	0.5876	0.5645	1.0	0.747		12.0	116			False	none	IgV/search@rank544/tm0.747
+MGYP002591629277	MGnify	0.6275	0.7634	1.0	1.0		13.5	111			False	none	IgV/search@rank162/tm1.000
+AF-A0A9D7EN55-F1-model_v6	AFDB	0.5878	0.5875	1.0	0.9		11.8	237	bacterium	Bacillota		none	full/cluster@rank121/tm1.000
+MGYP001257798347	MGnify	0.6265	0.668	0.998	1.0		12.6	103			False	none	full/search@rank303/tm0.998
+AF-A0A7X4BL49-F1-model_v6	AFDB	0.5601	0.52	0.632	0.537		10.1	128	Synechococcus sp. SB0662_bin_14	Cyanobacteriota/Melainabacteria group		none	IgV/cluster@rank449/tm0.537
+MGYP000745140976	MGnify	0.7871	0.7157	1.0	1.0		14.4	104			False	none	IgV/search@rank164/tm1.000
+AF-A0A1H1LXA1-F1-model_v6	AFDB	0.5352	0.537	1.0	0.795		10.4	115	Microterricola viridarii	Actinomycetota		none	IgV/cluster@rank249/tm0.795
+AF-A0A6I4ZGM9-F1-model_v6	AFDB	0.5115	0.5498	0.993	0.747		7.4	108	Dehalococcoidia bacterium	Chloroflexota		soft_hgt	IgV/cluster@rank284/tm0.747
+MGYP001623559280	MGnify	0.7161	0.7398	1.0	1.0		20.6	116			False	none	IgV/search@rank113/tm1.000
+MGYP001355490593	MGnify	0.5821	0.5154	0.941	0.855		14.1	120			False	none	full/search@rank519/tm0.941
+MGYP000070510224	MGnify	0.5585	0.5286	0.837	0.837		9.9	121			False	none	full/search@rank648/tm0.817
+MGYP002713295410	MGnify	0.7808	0.7936	0.998	1.0		18.0	100			False	none	IgV/search@rank171/tm1.000
+MGYP002260141027	MGnify	0.6171	0.7494	1.0	1.0		15.5	122			False	none	IgV/search@rank194/tm1.000
+AF-A0A2H6HCB0-F1-model_v6	AFDB	0.5012	0.4918	0.986	0.632		6.5	215	bacterium BMS3Bbin02	Unclassified Bacteria		none	full/cluster@rank324/tm0.986
+AF-A0A2U8E1H2-F1-model_v6	AFDB	0.5101	0.6289	1.0	1.0		13.1	122	Ereboglobus luteus	Verrucomicrobiota		soft_hgt	IgV/cluster@rank64/tm1.000
+MGYP000709883225	MGnify	0.5205	0.5534	1.0	0.569		9.8	224			False	none	full/search@rank103/tm1.000
+AF-A0A401FTA4-F1-model_v6	AFDB	0.589	0.5021	0.995	0.569		11.0	127	Desulfonema ishimotonii	Thermodesulfobacteriota		none	IgV/cluster@rank412/tm0.569
+MGYP003420182029	MGnify	0.7581	0.7301	1.0	1.0		19.2	109			False	none	full/search@rank39/tm1.000;IgV/search@rank72/tm1.000
+MGYP000741272372	MGnify	0.7003	0.6667	1.0	1.0		16.6	108			False	none	IgV/search@rank156/tm1.000
+MGYP003150439813	MGnify	0.5418	0.5548	0.996	0.993		9.0	111			False	none	IgV/search@rank333/tm0.993
+AF-A0A2V8Y1I5-F1-model_v6	AFDB	0.5345	0.5187	0.997	0.601		9.0	233	Acidobacteriota bacterium	Acidobacteriota		none	full/cluster@rank198/tm0.997
+MGYP003981769155	MGnify	0.5574	0.5853	0.912	0.984		7.8	115			False	none	IgV/search@rank346/tm0.984
+MGYP000426991559	MGnify	0.7296	0.71	1.0	1.0		13.7	109			False	none	IgV/search@rank155/tm1.000
+MGYP001770659187	MGnify	0.5278	0.528	1.0	0.923		11.7	119			False	none	IgV/search@rank419/tm0.923
+MGYP000251977755	MGnify	0.6688	0.6747	1.0	1.0		19.4	113			False	none	full/search@rank95/tm1.000
+MGYP000188136740	MGnify	0.7013	0.7228	1.0	1.0		14.7	115			False	none	IgV/search@rank185/tm1.000
+MGYP000544272792	MGnify	0.7346	0.7119	1.0	1.0		14.1	113			False	none	IgV/search@rank213/tm1.000
+MGYP001796783435	MGnify	0.6688	0.658	1.0	1.0		17.2	116			False	none	IgV/search@rank221/tm1.000
+MGYP002423982667	MGnify	0.602	0.713	1.0	1.0		20.5	112			False	none	IgV/search@rank88/tm1.000
+MGYP000459420342	MGnify	0.6997	0.7421	1.0	1.0		18.4	119			False	none	IgV/search@rank43/tm1.000
+MGYP001610327688	MGnify	0.5281	0.5407	0.692	0.505		9.3	118			False	none	full/search@rank728/tm0.692
+MGYP001612610788	MGnify	0.5299	0.5502	1.0	0.747		10.3	145			False	none	IgV/search@rank545/tm0.747
+MGYP000307873395	MGnify	0.7975	0.7564	1.0	1.0		18.9	95			False	none	IgV/search@rank36/tm1.000
+MGYP002786498586	MGnify	0.7326	0.7479	0.998	1.0		13.3	112			False	none	IgV/search@rank226/tm1.000
+MGYP001913092130	MGnify	0.6159	0.7694	1.0	1.0		22.0	118			False	none	full/search@rank29/tm1.000;IgV/search@rank37/tm1.000
+MGYP002636530783	MGnify	0.5219	0.4561	1.0	0.569		8.7	216			False	none	full/search@rank135/tm1.000
+MGYP000101842936	MGnify	0.5562	0.5487	0.887	0.971		11.0	118			False	none	IgV/search@rank366/tm0.971
+MGYP001393551922	MGnify	0.5328	0.5667	1.0	0.601		11.3	220			False	none	full/search@rank70/tm1.000
+MGYP001099123410	MGnify	0.5181	0.5162	0.999	0.692		11.6	112			False	none	IgV/search@rank571/tm0.692
+MGYP001791422595	MGnify	0.6814	0.6717	1.0	1.0		18.5	108			False	none	IgV/search@rank157/tm1.000
+MGYP000517160970	MGnify	0.7058	0.7201	1.0	1.0		15.7	108			False	none	IgV/search@rank236/tm1.000
+MGYP002715580912	MGnify	0.5534	0.6169	1.0	0.998		18.2	104			False	none	IgV/search@rank315/tm0.998
+MGYP001242649482	MGnify	0.5295	0.5071	1.0	0.747		14.5	110			False	none	IgV/search@rank536/tm0.747
+MGYP000663410442	MGnify	0.7388	0.6705	1.0	1.0		14.1	120			False	none	full/search@rank251/tm1.000
+MGYP000004281818	MGnify	0.6931	0.6276	0.994	0.949		13.2	106			False	none	full/search@rank357/tm0.994
+AF-A0A971JI86-F1-model_v6	AFDB	0.6508	0.6365	1.0	1.0		15.1	112	Candidatus Hydrogenedentota bacterium	FCB group		soft_hgt	IgV/cluster@rank59/tm1.000
+AF-A0A3D4PIY7-F1-model_v6	AFDB	0.5575	0.5217	0.967	0.505		8.4	249	Planctomycetaceae bacterium	PVC group		none	full/cluster@rank426/tm0.967
+AF-A0A7X7VGI6-F1-model_v6	AFDB	0.5984	0.5272	0.998	0.601		11.8	127	Acidobacteriota bacterium	Acidobacteriota		none	IgV/cluster@rank384/tm0.601
+MGYP000272582082	MGnify	0.5699	0.5464	1.0	0.923		9.2	119			False	none	IgV/search@rank423/tm0.923
+MGYP000577180046	MGnify	0.5844	0.5427	0.747	0.569		4.6	108			False	none	full/search@rank707/tm0.720
+AF-A0A661L9J8-F1-model_v6	AFDB	0.5172	0.6405	1.0	0.967		11.4	122	Deltaproteobacteria bacterium	Unclassified Bacteria		none	IgV/cluster@rank133/tm0.967
+MGYP001828078445	MGnify	0.6323	0.5709	0.663	0.537		9.6	104			False	none	full/search@rank744/tm0.663
+MGYP002715631904	MGnify	0.7715	0.7125	1.0	1.0		17.3	104			False	none	IgV/search@rank95/tm1.000
+AF-A0A952AK55-F1-model_v6	AFDB	0.5329	0.5772	0.995	0.795		6.0	115	Candidatus Altimarinota bacterium	Bacteria incertae sedis		none	IgV/cluster@rank250/tm0.795
+MGYP000487739063	MGnify	0.65	0.8095	1.0	1.0		20.7	135			False	none	IgV/search@rank30/tm1.000
+MGYP002788244542	MGnify	0.7114	0.6585	1.0	1.0		14.6	109			False	none	IgV/search@rank253/tm1.000
+AF-A0A7Y2EGH5-F1-model_v6	AFDB	0.5067	0.6068	0.984	0.994		11.6	112	Flavobacteriaceae bacterium	FCB group		none	IgV/cluster@rank88/tm0.994
+MGYP001400017210	MGnify	0.7359	0.6846	0.997	1.0		18.8	101			False	none	IgV/search@rank287/tm1.000
+MGYP001619640649	MGnify	0.5386	0.5818	0.795	0.663		11.9	192			False	none	full/search@rank665/tm0.795
+MGYP000216475082	MGnify	0.7709	0.764	1.0	1.0		15.5	109			False	none	IgV/search@rank38/tm1.000
+AF-A0A2V5PM71-F1-model_v6	AFDB	0.5322	0.6729	1.0	1.0		14.1	120	Verrucomicrobiota bacterium	PVC group		none	IgV/cluster@rank3/tm1.000
+MGYP000063983271	MGnify	0.5202	0.7533	1.0	1.0		12.2	131			False	none	IgV/search@rank186/tm1.000
+AF-A0A6N6KV27-F1-model_v6	AFDB	0.5308	0.5503	0.941	0.772		8.9	123	Chloroflexota bacterium	Chloroflexota		none	IgV/cluster@rank253/tm0.772
+MGYP000341481371	MGnify	0.764	0.7158	1.0	1.0		14.9	107			False	none	IgV/search@rank173/tm1.000
+MGYP000334548624	MGnify	0.6201	0.6666	1.0	1.0		19.2	104			False	none	IgV/search@rank258/tm1.000
+MGYP000485048578	MGnify	0.5455	0.5488	0.99	0.923		14.4	118			False	none	IgV/search@rank417/tm0.923
+MGYP000474170118	MGnify	0.5918	0.7622	1.0	1.0		16.5	121			False	none	IgV/search@rank211/tm1.000
+MGYP000033569044	MGnify	0.6828	0.6117	1.0	1.0		15.3	124			False	none	full/search@rank123/tm1.000
+AF-A0A5Q4GND6-F1-model_v6	AFDB	0.5841	0.5841	0.984	0.569		10.0	119	Wenzhouxiangella sp.	Pseudomonadota		none	IgV/cluster@rank417/tm0.569
+MGYP001812480074	MGnify	0.5663	0.5726	1.0	0.995		10.4	220			False	none	full/search@rank171/tm1.000
+MGYP001792530915	MGnify	0.5432	0.5551	0.971	0.941		11.6	120			False	none	full/search@rank466/tm0.971
+MGYP003312581180	MGnify	0.5243	0.5495	0.992	0.601		8.2	229			False	none	full/search@rank378/tm0.992
+MGYP001404468419	MGnify	0.5601	0.5667	1.0	0.795		9.7	226			False	none	full/search@rank195/tm1.000
+MGYP001506788339	MGnify	0.7889	0.7662	1.0	1.0		15.5	109			False	none	IgV/search@rank47/tm1.000
+MGYP001435454686	MGnify	0.5586	0.624	1.0	1.0		13.7	109			False	none	IgV/search@rank285/tm1.000
+AF-A0A7V8VG05-F1-model_v6	AFDB	0.5653	0.5669	0.956	0.817		9.4	265	Thermogemmata fonticola	Planctomycetota		none	full/cluster@rank462/tm0.956
+MGYP001800877511	MGnify	0.7564	0.7621	1.0	1.0		12.5	120			False	none	IgV/search@rank129/tm1.000
+AF-A0A956Y4K2-F1-model_v6	AFDB	0.5944	0.5399	1.0	0.632		12.7	227	Anaerolineae bacterium	Chloroflexota		none	full/cluster@rank63/tm1.000
+AF-A0A9E1KCA2-F1-model_v6	AFDB	0.5616	0.5756	0.999	0.956		8.6	230	Gammaproteobacteria bacterium	Pseudomonadota		none	full/cluster@rank131/tm0.999
+MGYP002602963710	MGnify	0.6338	0.6505	1.0	1.0		11.5	113			False	none	IgV/search@rank232/tm1.000
+MGYP001793650001	MGnify	0.7505	0.7554	1.0	1.0		13.7	116			False	none	IgV/search@rank75/tm1.000
+MGYP003686707635	MGnify	0.7157	0.629	1.0	1.0		16.8	113			False	none	full/search@rank187/tm1.000
+MGYP000744550183	MGnify	0.5339	0.5583	0.569	0.887		10.3	116			False	none	IgV/search@rank443/tm0.887
+MGYP001068840240	MGnify	0.5615	0.5448	0.912	0.772		13.3	120			False	none	full/search@rank562/tm0.912
+AF-A0A961CAQ3-F1-model_v6	AFDB	0.5007	0.5492	0.993	0.537		8.6	116	Acidimicrobiales bacterium	Actinomycetota		none	IgV/cluster@rank432/tm0.537
+AF-A0A2V8Y1B3-F1-model_v6	AFDB	0.5429	0.5155	0.997	0.601		7.9	226	Acidobacteriota bacterium	Acidobacteriota		none	full/cluster@rank187/tm0.997
+MGYP001298328721	MGnify	0.7413	0.7626	1.0	1.0		21.6	106			False	none	IgV/search@rank31/tm1.000
+AF-A0A964LEB8-F1-model_v6	AFDB	0.5164	0.5309	0.998	0.537		18.1	127	Gemmataceae bacterium	PVC group		none	IgV/cluster@rank442/tm0.537
+AF-A0A1Q3WDB5-F1-model_v6	AFDB	0.5124	0.5305	0.967	0.872		14.0	114	Candidatus Amoebophilus sp. 36-38	FCB group		none	IgV/cluster@rank209/tm0.872
+MGYP000126085973	MGnify	0.709	0.778	1.0	1.0		10.7	112			False	none	IgV/search@rank130/tm1.000
+MGYP002802081721	MGnify	0.5863	0.4595	1.0	1.0		12.9	232			False	none	full/search@rank49/tm1.000
+MGYP000416956067	MGnify	0.7709	0.8313	1.0	1.0		22.1	113			False	none	full/search@rank11/tm1.000;IgV/search@rank15/tm1.000
+AF-A0A7C3TA17-F1-model_v6	AFDB	0.5315	0.6719	0.991	0.995		21.4	112	Phycisphaerales bacterium	PVC group		none	IgV/cluster@rank79/tm0.995
+MGYP003414659840	MGnify	0.5747	0.5044	0.505	0.692		11.0	118			False	none	IgV/search@rank561/tm0.692
+MGYP003571887710	MGnify	0.5479	0.7473	1.0	1.0		12.3	226			False	none	full/search@rank28/tm1.000;IgV/search@rank100/tm1.000
+MGYP004008158569	MGnify	0.5049	0.565	0.933	0.984		11.1	108			False	none	IgV/search@rank348/tm0.984
+MGYP000333056652	MGnify	0.7175	0.6644	1.0	1.0		15.9	119			False	none	full/search@rank141/tm1.000
+MGYP001087815390	MGnify	0.5104	0.6252	1.0	1.0		15.1	112			False	soft_hgt	IgV/search@rank280/tm1.000
+MGYP001668471779	MGnify	0.5447	0.5274	0.923	0.747		10.5	104			False	none	full/search@rank545/tm0.923
+MGYP001305434807	MGnify	0.5536	0.5609	1.0	0.887		11.8	220			False	none	full/search@rank194/tm1.000
+AF-A0A7W1FI84-F1-model_v6	AFDB	0.5766	0.5594	0.912	0.692		13.0	115	Planctomycetota bacterium	PVC group		none	IgV/cluster@rank318/tm0.692
+MGYP002480450278	MGnify	0.6974	0.6442	1.0	0.505		11.3	88			False	none	full/search@rank175/tm1.000
+AF-A0A2N5M1D5-F1-model_v6	AFDB	0.5059	0.4757	1.0	0.795		13.2	113	Peribacillus deserti	Bacillota		none	IgV/cluster@rank245/tm0.795
+AF-A0A7C3SBY7-F1-model_v6	AFDB	0.5365	0.5226	0.505	0.975		14.9	107	Armatimonadota bacterium	Armatimonadota		none	IgV/cluster@rank117/tm0.975
+MGYP001792881848	MGnify	0.5917	0.5492	0.887	0.772		12.3	121			False	none	IgV/search@rank516/tm0.772
+MGYP000945541418	MGnify	0.6728	0.6081	1.0	1.0		14.2	112			False	none	IgV/search@rank296/tm1.000
+MGYP000703992191	MGnify	0.58	0.532	0.994	0.991		7.8	115			False	none	IgV/search@rank336/tm0.991
+MGYP001363423830	MGnify	0.6116	0.7517	1.0	1.0		15.6	223			False	none	full/search@rank18/tm1.000
+AF-A0A4R8AXG5-F1-model_v6	AFDB	0.5117	0.5008	1.0	0.978		11.6	112	Flavobacterium sp. 270	FCB group		none	IgV/cluster@rank116/tm0.978
+MGYP000715975762	MGnify	0.7373	0.6986	1.0	1.0		14.2	119			False	none	IgV/search@rank145/tm1.000
+AF-A0A2V5MW78-F1-model_v6	AFDB	0.5061	0.611	1.0	1.0		10.9	219	Verrucomicrobiota bacterium	PVC group		none	full/cluster@rank3/tm1.000
+MGYP001800384032	MGnify	0.6688	0.6446	1.0	0.997		25.0	84			False	none	full/search@rank84/tm1.000

@@ -32,7 +32,7 @@ stage1:
 stage2:
   foldseek_prob_min: 0.5
   tmalign_min: 0.5
-  intersection_mode: "3of3"
+  intersection_mode: "2of3"  # relaxed from 3of3: interface query yields prob=0 (22 discontinuous res too short for Foldseek 3Di model), see 2026-05-15 decision log
   uhgg_identity_min: 90.0
   uhgg_coverage_min: 80.0
   structures_dir: "data/structures"

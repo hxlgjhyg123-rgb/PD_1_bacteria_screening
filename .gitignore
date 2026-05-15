@@ -11,3 +11,11 @@ results/stage1_online/search_foldseek/raw_*.tsv
 *.pdb.gz
 .vscode/
 .idea/
+
+# Stage 2: large binaries and rebuildable artifacts
+data/structures/
+data/dbs/
+results/stage2/foldseek_db/
+results/stage2/**/tmp_*/
+results/stage2/**/candidates_all.fasta
+results/stage2/**/mgnify_candidates.fasta

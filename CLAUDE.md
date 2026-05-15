@@ -98,3 +98,15 @@
   3. **分类多样性**：AFDB 条目覆盖 75 个不同门/纲，含 Bacillota/Bacteroidota/Pseudomonadota/FCB group/PVC group 等主要肠菌相关门。
   4. **网络重试**：taxonomy.py 加入 `_get_with_retry(retries=5, 指数退避≤30s)`，解决从中国访问 UniProt HTTPS 时频发的 WinError 10054（连接被对端重置）。
   5. **输出文件**：`results/stage1_online/candidate_pool.tsv`（3940行，列：target_id, source_db, query_type, tool, tm_score, seq_identity, aln_length, organism, phylum, hit_rank, notes）。
+- [2026-05-15] Stage 2 完成。最终 pool：504 candidates（123 AFDB + 381 MGnify），21 个菌门，116 hard-excluded 人源旁系物移除，23 soft_hgt 保留。`results/stage2/stage2_pool.tsv`。
+  1. **项目迁出 Windows，进入 WSL 原生路径**（`/home/brook/projects/PD_1_bacteria_screening`）。`scripts/utils/wsl_utils.py` 改为平台自适应：Linux 直接 subprocess，Windows 保留 `wsl -e` 与 `D:\` → `/mnt/d/` 路径转换。
+  2. **conda env**：`pdl1`（bioconda + conda-forge），含 foldseek/TMalign/mmseqs2 + pandas/biopython/requests/pyyaml/pytest。运行 pipeline 必须 `PATH=$CONDA_ENV/bin:$PATH`，否则 `shutil.which` 在子进程中找不到工具。
+  3. **interface 策略 0 hits → 切到 2-of-3**：PDL1_interface.pdb 是 22 残基不连续 patch（res 18,19,20,23,26,54,56,…），Foldseek 3Di 概率模型无法对不连续片段评分（prob 全部 0.000）。`config.yaml::intersection_mode` 3of3 → **2of3**（spec §7 预留的弹性选项）。`compute_intersection` 加 2of3 分支：至少在 3 个集合中的 2 个里。下游 effective filter = full ∩ IgV。
+  4. **ESM Atlas PDB 列错位**：~66% MGnify PDB 把单字符元素原子名贴到 col 13（应在 col 14，col 13 为前导空格）。TM-align 列严格，整文件 0 chain 解析，~50% MGnify 候选被静默丢弃。修复：`download_structures.py::_normalize_atom_name_columns` 在写盘前规范化新下载；已下载 1281 个文件用一次性脚本 `scripts/stage2/_normalize_mgnify_pdb.py` 就地修正。修后 TM-align 通过率正常，TM-align 幸存 620。
+  5. **ESM Atlas PDB 无 SEQRES**：原 `build_candidate_fasta` 仅读 SEQRES，导致 495/620 MGnify 候选无序列、漏过人源同源过滤。加 `extract_sequence_from_atom`（按 CA 重建序列）作为 SEQRES 后备。修后效果：hard_excluded 2 → **116**（许多 MGnify Ig-fold 蛋白实为细菌侧的人 Ig 旁系物，按设计应被硬排除），soft_hgt 15 → **23**。
+  6. **并发下载**：原 sequential + 50ms sleep 在国内访问 EBI/ESM Atlas 推断 ~26h。改 `ThreadPoolExecutor(workers=16)` 后:1995 AFDB ~12 min（2.8/s），1945 MGnify ~18 min（1.5/s）。3940/3940 零失败。
+  7. **orchestrator/filter_uhgg 多处 `row["source_db"]` bug**：`source_db` 列直到 Step 8 merge 才注入（来自 Stage 1 join），但 Step 7 提前访问。改用 target_id 前缀判别（`AF-` → AFDB，否则 MGnify）。涉及 `run_stage2_pipeline.py:96`、`filter_uhgg.py::apply_gut_confirmed` 和 `filter_uhgg.py::main`。
+  8. **merge schema mismatches**：(a) 数据列 `fs_prob_IgV` vs schema `fs_prob_igv`（大小写不一致），merge 时 rename；(b) Stage 1 MGnify ID 带 `.pdb.gz` 后缀，Stage 2 用 bare ID，merge 前 strip 后缀；(c) Stage 1 select 漏 `source_db`。
+  9. **Pool 规模 504 超 spec 目标 50–200**：2-of-3 放宽 + 无 UHGG 收窄 + 高 prob 阈值召回多 → 偏大。spec §7 仅规定下限，无上限强制。Stage 3（Boltz-2/Chai-1 + AF3）可继续以 ipTM 收窄。
+  10. **UHGG 跳过**：5GB FASTA 未下载（plan 允许）。381 MGnify 全部标 `gut_confirmed=False/mgn_unresolved`，保留不硬排除。如果 Stage 3 想确认肠道来源,再补跑 UHGG。
+  11. **PDB CRLF 行尾**：WSL 迁移引入 CRLF（git diff 显示整文件重写）。从 git 恢复 LF 版本即可，行尾不影响 Foldseek/TM-align(若已规范)。

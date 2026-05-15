@@ -72,9 +72,11 @@ def apply_gut_confirmed(
         confirmed_ids = set(uhgg_df["query"].tolist())
 
     def _gut_confirmed(row):
-        if row["source_db"] == "AFDB":
+        # source_db column is only attached at the final merge; derive from id prefix here
+        tid = str(row["target_id"])
+        if tid.startswith("AF-"):
             return "NA"
-        return "True" if row["target_id"] in confirmed_ids else "False"
+        return "True" if tid in confirmed_ids else "False"
 
     df["gut_confirmed"] = df.apply(_gut_confirmed, axis=1)
     unresolved = (df["gut_confirmed"] == "False").sum()
@@ -95,7 +97,7 @@ def main() -> None:
 
     homology_tsv = Path(s2["homology_dir"]) / "homology_filtered.tsv"
     df = pd.read_csv(homology_tsv, sep="\t")
-    mgnify_ids = df[df["source_db"] == "MGnify"]["target_id"].tolist()
+    mgnify_ids = [tid for tid in df["target_id"] if not str(tid).startswith("AF-")]
 
     from scripts.stage2.filter_human_homology import build_candidate_fasta
     mgnify_fasta = Path(s2["uhgg_dir"]) / "mgnify_candidates.fasta"

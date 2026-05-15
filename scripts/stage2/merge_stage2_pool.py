@@ -25,9 +25,18 @@ def merge_stage2_pool(
 ) -> pd.DataFrame:
     """Join UHGG-annotated Stage 2 survivors with Stage 1 metadata."""
     df = pd.read_csv(uhgg_tsv, sep="\t")
+    # Foldseek prob column name in upstream artifacts is mixed-case (fs_prob_IgV);
+    # SCHEMA uses lowercase per spec §5.
+    df = df.rename(columns={"fs_prob_IgV": "fs_prob_igv"})
+
     s1 = pd.read_csv(stage1_pool, sep="\t")[
-        ["target_id", "organism", "phylum", "seq_identity", "aln_length", "notes"]
+        ["target_id", "source_db", "organism", "phylum", "seq_identity", "aln_length", "notes"]
     ].rename(columns={"seq_identity": "_s1_seqid", "aln_length": "_s1_alnlen"})
+    # Stage 1 MGnify ids carry a `.pdb.gz` suffix; Stage 2 outputs use the bare id.
+    # Strip the suffix on Stage 1 so the merge keys match.
+    s1["target_id"] = s1["target_id"].str.replace(r"\.pdb(\.gz)?$", "", regex=True)
+    # Stage 1 may have multiple rows per target (different query_types); keep one.
+    s1 = s1.drop_duplicates(subset="target_id", keep="first")
 
     merged = df.merge(s1, on="target_id", how="left")
 

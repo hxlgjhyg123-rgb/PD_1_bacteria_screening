@@ -1,0 +1,2452 @@
+
+[Step 1] Downloading candidate structures...
+Downloading 1995 AFDB structures with 16 workers...
+  AFDB: 1995/1995  ok=1995  fail=0  rate=14168.7/s  eta=0.0min
+Downloading 1945 MGnify structures with 16 workers...
+  MGnify: 1945/1945  ok=1945  fail=0  rate=16035.9/s  eta=0.0min
+Done. 3940 structures downloaded, 0 failed.
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db exists and will be overwritten
+createdb /home/brook/projects/PD_1_bacteria_screening/data/structures /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db --threads 16 
+
+MMseqs Version:             	10.941cd33
+Use GPU                     	0
+Path to ProstT5             	
+Chain name mode             	0
+Createdb extraction mode    	0
+Interface distance threshold	8
+Write mapping file          	0
+Mask b-factor threshold     	0
+Coord store mode            	2
+Write lookup file           	1
+Input format                	0
+File Inclusion Regex        	.*
+File Exclusion Regex        	^$
+Threads                     	16
+Verbosity                   	3
+
+Output file: /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db
+[=================================================================] 3.94K 1s 269ms
+Time for merging to candidates_db_ss: 0h 0m 0s 5ms
+Time for merging to candidates_db_h: 0h 0m 0s 2ms
+Time for merging to candidates_db_ca: 0h 0m 0s 16ms
+Time for merging to candidates_db: 0h 0m 0s 3ms
+Ignore 0 out of 3940.
+Too short: 0, incorrect: 0, not proteins: 0.
+Time for processing: 0h 0m 1s 368ms
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_full.tsv exists and will be overwritten
+easy-search /home/brook/projects/PD_1_bacteria_screening/data/refs/PDL1_full.pdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_full.tsv /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek --format-output query,target,prob,fident,alnlen,evalue --alignment-type 2 -e 1000 -s 9.5 --max-seqs 10000 --threads 16 
+
+MMseqs Version:                    	10.941cd33
+Seq. id. threshold                 	0
+Coverage threshold                 	0
+Coverage mode                      	0
+Max reject                         	2147483647
+Max accept                         	2147483647
+Add backtrace                      	false
+TMscore threshold                  	0
+TMscore threshold mode             	0
+TMalign hit order                  	0
+TMalign fast                       	1
+Preload mode                       	0
+Threads                            	16
+Verbosity                          	3
+LDDT threshold                     	0
+Sort by structure bit score        	1
+Alignment type                     	2
+Exact TMscore                      	0
+Substitution matrix                	aa:3di.out,nucl:3di.out
+Alignment mode                     	3
+Alignment mode                     	0
+E-value threshold                  	1000
+Min alignment length               	0
+Seq. id. mode                      	0
+Alternative alignments             	0
+Max sequence length                	65535
+Compositional bias                 	1
+Compositional bias                 	1
+Gap open cost                      	aa:10,nucl:10
+Gap extension cost                 	aa:1,nucl:1
+Compressed                         	0
+Seed substitution matrix           	aa:3di.out,nucl:3di.out
+Sensitivity                        	9.5
+k-mer length                       	6
+Target search mode                 	0
+k-score                            	seq:2147483647,prof:2147483647
+Max results per query              	10000
+Split database                     	0
+Split mode                         	2
+Split memory limit                 	0
+Diagonal scoring                   	true
+Exact k-mer matching               	0
+Mask residues                      	0
+Mask residues probability          	0.999995
+Mask lower case residues           	1
+Mask lower letter repeating N times	6
+Minimum diagonal score             	30
+Selected taxa                      	
+Spaced k-mers                      	1
+Spaced k-mer pattern               	
+Local temporary path               	
+Use GPU                            	0
+Use GPU server                     	0
+Wait for GPU server                	600
+Prefilter mode                     	0
+Exhaustive search mode             	false
+Search iterations                  	1
+Remove temporary files             	true
+MPI runner                         	
+Force restart with latest tmp      	false
+Cluster search                     	0
+Path to ProstT5                    	
+Chain name mode                    	0
+Createdb extraction mode           	0
+Interface distance threshold       	8
+Write mapping file                 	0
+Mask b-factor threshold            	0
+Coord store mode                   	2
+Write lookup file                  	1
+Input format                       	0
+File Inclusion Regex               	.*
+File Exclusion Regex               	^$
+Alignment format                   	0
+Format alignment output            	query,target,prob,fident,alnlen,evalue
+Database output                    	false
+Report mode                        	2
+Greedy best hits                   	false
+
+Alignment backtraces will be computed, since they were requested by output format.
+createdb /home/brook/projects/PD_1_bacteria_screening/data/refs/PDL1_full.pdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query --gpu 0 --chain-name-mode 0 --db-extraction-mode 0 --distance-threshold 8 --write-mapping 0 --mask-bfactor-threshold 0 --coord-store-mode 2 --write-lookup 1 --input-format 0 --file-include '.*' --file-exclude '^$' --threads 16 -v 3 
+
+Output file: /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query
+[=================================================================] 1 0s 9ms
+Time for merging to query_ss: 0h 0m 0s 3ms
+Time for merging to query_h: 0h 0m 0s 1ms
+Time for merging to query_ca: 0h 0m 0s 0ms
+Time for merging to query: 0h 0m 0s 0ms
+Ignore 0 out of 1.
+Too short: 0, incorrect: 0, not proteins: 0.
+Time for processing: 0h 0m 0s 40ms
+Create directory /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp
+search /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp -a 1 --threads 16 --alignment-type 2 --alignment-mode 3 -e 1000 -s 9.5 -k 6 --max-seqs 10000 --remove-tmp-files 1 
+
+prefilter /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query_ss /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db_ss /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp/18049386255840025261/pref --sub-mat 'aa:3di.out,nucl:3di.out' --seed-sub-mat 'aa:3di.out,nucl:3di.out' -s 9.5 -k 6 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 10000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 0.15 --diag-score 1 --exact-kmer-matching 0 --mask 0 --mask-prob 0.999995 --mask-lower-case 1 --mask-n-repeat 6 --min-ungapped-score 30 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 16 --compressed 0 -v 3 
+
+Query database size: 1 type: Aminoacid
+Estimated memory consumption: 992M
+Target database size: 3940 type: Aminoacid
+Index table k-mer threshold: 78 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 3.94K 0s 23ms
+Index table: Masked residues: 131652
+Index table: fill
+[=================================================================] 3.94K 0s 50ms
+Index statistics
+Entries:          1414679
+DB size:          496 MB
+Avg k-mer size:   0.022104
+Top 10 k-mers
+    DDDDDD	613
+    DIIIYD	505
+    LVLVVV	436
+    DDDDDP	360
+    KWDPTD	330
+    DFKKMW	326
+    VVLVVV	304
+    MWAPDI	276
+    EDADKI	274
+    LVVVVV	274
+Time for index table init: 0h 0m 1s 26ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 78
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 1
+Target db start 1 to 3940
+[=================================================================] 1 0s 0ms
+
+13008.763636 k-mers per position
+1207981 DB matches per sequence
+0 overflows
+3940 sequences passed prefiltering per query sequence
+3940 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref: 0h 0m 0s 0ms
+Time for processing: 0h 0m 1s 561ms
+structurealign /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp/18049386255840025261/pref /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp/18049386255840025261/strualn --tmscore-threshold 0 --tmscore-threshold-mode 0 --lddt-threshold 0 --sort-by-structure-bits 1 --alignment-type 2 --exact-tmscore 0 --sub-mat 'aa:3di.out,nucl:3di.out' -a 1 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 1000 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 0.5 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:10,nucl:10 --gap-extend aa:1,nucl:1 --zdrop 40 --threads 16 --compressed 0 -v 3 
+
+[=================================================================] 1 0s 65ms
+Time for merging to strualn: 0h 0m 0s 2ms
+Time for processing: 0h 0m 1s 873ms
+mvdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp/18049386255840025261/strualn /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp/18049386255840025261/aln -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+mvdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp/18049386255840025261/aln /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/result -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+Removing temporary files
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/search_tmp/18049386255840025261/pref -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_full.tsv exists and will be overwritten
+convertalis /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_full.tsv --sub-mat 'aa:3di.out,nucl:3di.out' --format-mode 0 --format-output query,target,prob,fident,alnlen,evalue --translation-table 1 --gap-open aa:10,nucl:10 --gap-extend aa:1,nucl:1 --db-output 0 --db-load-mode 0 --search-type 0 --threads 16 --compressed 0 -v 3 --exact-tmscore 0 
+
+[=================================================================] 1 0s 3ms
+Time for merging to hits_full.tsv: 0h 0m 0s 1ms
+Time for processing: 0h 0m 0s 349ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query_ca -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/1085776464400805120/query_ss -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_IgV.tsv exists and will be overwritten
+easy-search /home/brook/projects/PD_1_bacteria_screening/data/refs/PDL1_IgV.pdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_IgV.tsv /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek --format-output query,target,prob,fident,alnlen,evalue --alignment-type 2 -e 1000 -s 9.5 --max-seqs 10000 --threads 16 
+
+MMseqs Version:                    	10.941cd33
+Seq. id. threshold                 	0
+Coverage threshold                 	0
+Coverage mode                      	0
+Max reject                         	2147483647
+Max accept                         	2147483647
+Add backtrace                      	false
+TMscore threshold                  	0
+TMscore threshold mode             	0
+TMalign hit order                  	0
+TMalign fast                       	1
+Preload mode                       	0
+Threads                            	16
+Verbosity                          	3
+LDDT threshold                     	0
+Sort by structure bit score        	1
+Alignment type                     	2
+Exact TMscore                      	0
+Substitution matrix                	aa:3di.out,nucl:3di.out
+Alignment mode                     	3
+Alignment mode                     	0
+E-value threshold                  	1000
+Min alignment length               	0
+Seq. id. mode                      	0
+Alternative alignments             	0
+Max sequence length                	65535
+Compositional bias                 	1
+Compositional bias                 	1
+Gap open cost                      	aa:10,nucl:10
+Gap extension cost                 	aa:1,nucl:1
+Compressed                         	0
+Seed substitution matrix           	aa:3di.out,nucl:3di.out
+Sensitivity                        	9.5
+k-mer length                       	6
+Target search mode                 	0
+k-score                            	seq:2147483647,prof:2147483647
+Max results per query              	10000
+Split database                     	0
+Split mode                         	2
+Split memory limit                 	0
+Diagonal scoring                   	true
+Exact k-mer matching               	0
+Mask residues                      	0
+Mask residues probability          	0.999995
+Mask lower case residues           	1
+Mask lower letter repeating N times	6
+Minimum diagonal score             	30
+Selected taxa                      	
+Spaced k-mers                      	1
+Spaced k-mer pattern               	
+Local temporary path               	
+Use GPU                            	0
+Use GPU server                     	0
+Wait for GPU server                	600
+Prefilter mode                     	0
+Exhaustive search mode             	false
+Search iterations                  	1
+Remove temporary files             	true
+MPI runner                         	
+Force restart with latest tmp      	false
+Cluster search                     	0
+Path to ProstT5                    	
+Chain name mode                    	0
+Createdb extraction mode           	0
+Interface distance threshold       	8
+Write mapping file                 	0
+Mask b-factor threshold            	0
+Coord store mode                   	2
+Write lookup file                  	1
+Input format                       	0
+File Inclusion Regex               	.*
+File Exclusion Regex               	^$
+Alignment format                   	0
+Format alignment output            	query,target,prob,fident,alnlen,evalue
+Database output                    	false
+Report mode                        	2
+Greedy best hits                   	false
+
+Alignment backtraces will be computed, since they were requested by output format.
+createdb /home/brook/projects/PD_1_bacteria_screening/data/refs/PDL1_IgV.pdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query --gpu 0 --chain-name-mode 0 --db-extraction-mode 0 --distance-threshold 8 --write-mapping 0 --mask-bfactor-threshold 0 --coord-store-mode 2 --write-lookup 1 --input-format 0 --file-include '.*' --file-exclude '^$' --threads 16 -v 3 
+
+Output file: /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query
+[=================================================================] 1 0s 12ms
+Time for merging to query_ss: 0h 0m 0s 1ms
+Time for merging to query_h: 0h 0m 0s 0ms
+Time for merging to query_ca: 0h 0m 0s 0ms
+Time for merging to query: 0h 0m 0s 1ms
+Ignore 0 out of 1.
+Too short: 0, incorrect: 0, not proteins: 0.
+Time for processing: 0h 0m 0s 32ms
+Create directory /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp
+search /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp -a 1 --threads 16 --alignment-type 2 --alignment-mode 3 -e 1000 -s 9.5 -k 6 --max-seqs 10000 --remove-tmp-files 1 
+
+prefilter /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query_ss /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db_ss /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp/8098509982848129305/pref --sub-mat 'aa:3di.out,nucl:3di.out' --seed-sub-mat 'aa:3di.out,nucl:3di.out' -s 9.5 -k 6 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 10000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 0.15 --diag-score 1 --exact-kmer-matching 0 --mask 0 --mask-prob 0.999995 --mask-lower-case 1 --mask-n-repeat 6 --min-ungapped-score 30 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 16 --compressed 0 -v 3 
+
+Query database size: 1 type: Aminoacid
+Estimated memory consumption: 992M
+Target database size: 3940 type: Aminoacid
+Index table k-mer threshold: 78 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 3.94K 0s 28ms
+Index table: Masked residues: 131652
+Index table: fill
+[=================================================================] 3.94K 0s 48ms
+Index statistics
+Entries:          1414679
+DB size:          496 MB
+Avg k-mer size:   0.022104
+Top 10 k-mers
+    DDDDDD	613
+    DIIIYD	505
+    LVLVVV	436
+    DDDDDP	360
+    KWDPTD	330
+    DFKKMW	326
+    VVLVVV	304
+    MWAPDI	276
+    EDADKI	274
+    LVVVVV	274
+Time for index table init: 0h 0m 1s 83ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 78
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 1
+Target db start 1 to 3940
+[=================================================================] 1 0s 0ms
+
+9823.697248 k-mers per position
+439450 DB matches per sequence
+0 overflows
+3898 sequences passed prefiltering per query sequence
+3898 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref: 0h 0m 0s 0ms
+Time for processing: 0h 0m 1s 543ms
+structurealign /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp/8098509982848129305/pref /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp/8098509982848129305/strualn --tmscore-threshold 0 --tmscore-threshold-mode 0 --lddt-threshold 0 --sort-by-structure-bits 1 --alignment-type 2 --exact-tmscore 0 --sub-mat 'aa:3di.out,nucl:3di.out' -a 1 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 1000 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 0.5 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:10,nucl:10 --gap-extend aa:1,nucl:1 --zdrop 40 --threads 16 --compressed 0 -v 3 
+
+[=================================================================] 1 0s 35ms
+Time for merging to strualn: 0h 0m 0s 1ms
+Time for processing: 0h 0m 0s 992ms
+mvdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp/8098509982848129305/strualn /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp/8098509982848129305/aln -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+mvdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp/8098509982848129305/aln /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/result -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+Removing temporary files
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/search_tmp/8098509982848129305/pref -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_IgV.tsv exists and will be overwritten
+convertalis /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_IgV.tsv --sub-mat 'aa:3di.out,nucl:3di.out' --format-mode 0 --format-output query,target,prob,fident,alnlen,evalue --translation-table 1 --gap-open aa:10,nucl:10 --gap-extend aa:1,nucl:1 --db-output 0 --db-load-mode 0 --search-type 0 --threads 16 --compressed 0 -v 3 --exact-tmscore 0 
+
+[=================================================================] 1 0s 3ms
+Time for merging to hits_IgV.tsv: 0h 0m 0s 0ms
+Time for processing: 0h 0m 0s 196ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query_ca -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12499369535327818199/query_ss -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_interface.tsv exists and will be overwritten
+easy-search /home/brook/projects/PD_1_bacteria_screening/data/refs/PDL1_interface.pdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_interface.tsv /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek --format-output query,target,prob,fident,alnlen,evalue --alignment-type 2 -e 1000 -s 9.5 --max-seqs 10000 --threads 16 
+
+MMseqs Version:                    	10.941cd33
+Seq. id. threshold                 	0
+Coverage threshold                 	0
+Coverage mode                      	0
+Max reject                         	2147483647
+Max accept                         	2147483647
+Add backtrace                      	false
+TMscore threshold                  	0
+TMscore threshold mode             	0
+TMalign hit order                  	0
+TMalign fast                       	1
+Preload mode                       	0
+Threads                            	16
+Verbosity                          	3
+LDDT threshold                     	0
+Sort by structure bit score        	1
+Alignment type                     	2
+Exact TMscore                      	0
+Substitution matrix                	aa:3di.out,nucl:3di.out
+Alignment mode                     	3
+Alignment mode                     	0
+E-value threshold                  	1000
+Min alignment length               	0
+Seq. id. mode                      	0
+Alternative alignments             	0
+Max sequence length                	65535
+Compositional bias                 	1
+Compositional bias                 	1
+Gap open cost                      	aa:10,nucl:10
+Gap extension cost                 	aa:1,nucl:1
+Compressed                         	0
+Seed substitution matrix           	aa:3di.out,nucl:3di.out
+Sensitivity                        	9.5
+k-mer length                       	6
+Target search mode                 	0
+k-score                            	seq:2147483647,prof:2147483647
+Max results per query              	10000
+Split database                     	0
+Split mode                         	2
+Split memory limit                 	0
+Diagonal scoring                   	true
+Exact k-mer matching               	0
+Mask residues                      	0
+Mask residues probability          	0.999995
+Mask lower case residues           	1
+Mask lower letter repeating N times	6
+Minimum diagonal score             	30
+Selected taxa                      	
+Spaced k-mers                      	1
+Spaced k-mer pattern               	
+Local temporary path               	
+Use GPU                            	0
+Use GPU server                     	0
+Wait for GPU server                	600
+Prefilter mode                     	0
+Exhaustive search mode             	false
+Search iterations                  	1
+Remove temporary files             	true
+MPI runner                         	
+Force restart with latest tmp      	false
+Cluster search                     	0
+Path to ProstT5                    	
+Chain name mode                    	0
+Createdb extraction mode           	0
+Interface distance threshold       	8
+Write mapping file                 	0
+Mask b-factor threshold            	0
+Coord store mode                   	2
+Write lookup file                  	1
+Input format                       	0
+File Inclusion Regex               	.*
+File Exclusion Regex               	^$
+Alignment format                   	0
+Format alignment output            	query,target,prob,fident,alnlen,evalue
+Database output                    	false
+Report mode                        	2
+Greedy best hits                   	false
+
+Alignment backtraces will be computed, since they were requested by output format.
+createdb /home/brook/projects/PD_1_bacteria_screening/data/refs/PDL1_interface.pdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query --gpu 0 --chain-name-mode 0 --db-extraction-mode 0 --distance-threshold 8 --write-mapping 0 --mask-bfactor-threshold 0 --coord-store-mode 2 --write-lookup 1 --input-format 0 --file-include '.*' --file-exclude '^$' --threads 16 -v 3 
+
+Output file: /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query
+[=================================================================] 1 0s 13ms
+Time for merging to query_ss: 0h 0m 0s 1ms
+Time for merging to query_h: 0h 0m 0s 6ms
+Time for merging to query_ca: 0h 0m 0s 1ms
+Time for merging to query: 0h 0m 0s 0ms
+Ignore 0 out of 1.
+Too short: 0, incorrect: 0, not proteins: 0.
+Time for processing: 0h 0m 0s 42ms
+Create directory /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp
+search /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp -a 1 --threads 16 --alignment-type 2 --alignment-mode 3 -e 1000 -s 9.5 -k 6 --max-seqs 10000 --remove-tmp-files 1 
+
+prefilter /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query_ss /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db_ss /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp/6316878366878875358/pref --sub-mat 'aa:3di.out,nucl:3di.out' --seed-sub-mat 'aa:3di.out,nucl:3di.out' -s 9.5 -k 6 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 10000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 0.15 --diag-score 1 --exact-kmer-matching 0 --mask 0 --mask-prob 0.999995 --mask-lower-case 1 --mask-n-repeat 6 --min-ungapped-score 30 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 16 --compressed 0 -v 3 
+
+Query database size: 1 type: Aminoacid
+Estimated memory consumption: 992M
+Target database size: 3940 type: Aminoacid
+Index table k-mer threshold: 78 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 3.94K 0s 23ms
+Index table: Masked residues: 131652
+Index table: fill
+[=================================================================] 3.94K 0s 48ms
+Index statistics
+Entries:          1414679
+DB size:          496 MB
+Avg k-mer size:   0.022104
+Top 10 k-mers
+    DDDDDD	613
+    DIIIYD	505
+    LVLVVV	436
+    DDDDDP	360
+    KWDPTD	330
+    DFKKMW	326
+    VVLVVV	304
+    MWAPDI	276
+    EDADKI	274
+    LVVVVV	274
+Time for index table init: 0h 0m 1s 49ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 78
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 1
+Target db start 1 to 3940
+[=================================================================] 1 0s 0ms
+
+1509.363636 k-mers per position
+1809 DB matches per sequence
+0 overflows
+12 sequences passed prefiltering per query sequence
+12 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref: 0h 0m 0s 0ms
+Time for processing: 0h 0m 1s 460ms
+structurealign /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp/6316878366878875358/pref /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp/6316878366878875358/strualn --tmscore-threshold 0 --tmscore-threshold-mode 0 --lddt-threshold 0 --sort-by-structure-bits 1 --alignment-type 2 --exact-tmscore 0 --sub-mat 'aa:3di.out,nucl:3di.out' -a 1 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 1000 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 0.5 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:10,nucl:10 --gap-extend aa:1,nucl:1 --zdrop 40 --threads 16 --compressed 0 -v 3 
+
+[=================================================================] 1 0s 27ms
+Time for merging to strualn: 0h 0m 0s 0ms
+Time for processing: 0h 0m 0s 308ms
+mvdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp/6316878366878875358/strualn /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp/6316878366878875358/aln -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+mvdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp/6316878366878875358/aln /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+Removing temporary files
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/search_tmp/6316878366878875358/pref -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_interface.tsv exists and will be overwritten
+convertalis /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_db/candidates_db /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/hits_interface.tsv --sub-mat 'aa:3di.out,nucl:3di.out' --format-mode 0 --format-output query,target,prob,fident,alnlen,evalue --translation-table 1 --gap-open aa:10,nucl:10 --gap-extend aa:1,nucl:1 --db-output 0 --db-load-mode 0 --search-type 0 --threads 16 --compressed 0 -v 3 --exact-tmscore 0 
+
+[=================================================================] 1 0s 3ms
+Time for merging to hits_interface.tsv: 0h 0m 0s 0ms
+Time for processing: 0h 0m 0s 9ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query_ca -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/foldseek_hits/tmp_foldseek/12713363605815463346/query_ss -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+
+[Step 2] Building Foldseek database...
+Foldseek DB built: results/stage2/foldseek_db/candidates_db
+
+[Step 3+4] Running 3-strategy Foldseek search + intersection...
+  [full] running Foldseek search...
+  [full] 2823 hits with prob >= 0.5
+  [IgV] running Foldseek search...
+  [IgV] 1627 hits with prob >= 0.5
+  [interface] running Foldseek search...
+  [interface] 0 hits with prob >= 0.5
+  3-of-3 intersection: 1305 candidates
+  Intersection saved: results/stage2/foldseek_hits/intersection.tsv
+
+[Step 5] Running TM-align precise scoring...
+  [PASS] AF-A0A953MKV8-F1-model_v6: TM-score(full)=0.535, TM-score(IgV)=0.484
+  [FAIL] AF-A0A932DAE1-F1-model_v6: TM-score(full)=0.454 < 0.5
+  [FAIL] MGYP001207594155: TM-score(full)=0.417 < 0.5
+  [PASS] AF-A0A4P7W1V4-F1-model_v6: TM-score(full)=0.561, TM-score(IgV)=0.526
+  [FAIL] AF-A0A1V4RCU4-F1-model_v6: TM-score(full)=0.364 < 0.5
+  [PASS] MGYP001322495036: TM-score(full)=0.541, TM-score(IgV)=0.576
+  [FAIL] MGYP001045076941: TM-score(full)=0.391 < 0.5
+  [FAIL] MGYP002535722456: TM-score(full)=0.475 < 0.5
+  [FAIL] AF-A0A971Z7Y8-F1-model_v6: TM-score(full)=0.426 < 0.5
+  [FAIL] AF-A0A454D4P3-F1-model_v6: TM-score(full)=0.442 < 0.5
+  [FAIL] MGYP000435067099: TM-score(full)=0.415 < 0.5
+  [FAIL] AF-A0A061M0U3-F1-model_v6: TM-score(full)=0.447 < 0.5
+  [FAIL] MGYP002601485563: TM-score(full)=0.467 < 0.5
+  [PASS] MGYP002477288503: TM-score(full)=0.749, TM-score(IgV)=0.752
+  [PASS] MGYP002513590700: TM-score(full)=0.501, TM-score(IgV)=0.557
+  [FAIL] AF-A0A1M5ZZ24-F1-model_v6: TM-score(full)=0.390 < 0.5
+  [FAIL] MGYP003890867253: TM-score(full)=0.480 < 0.5
+  [PASS] MGYP000409727481: TM-score(full)=0.749, TM-score(IgV)=0.702
+  [PASS] MGYP002778709459: TM-score(full)=0.542, TM-score(IgV)=0.512
+  [FAIL] MGYP002782310383: TM-score(full)=0.476 < 0.5
+  [PASS] MGYP000485960114: TM-score(full)=0.719, TM-score(IgV)=0.775
+  [FAIL] MGYP000484195428: TM-score(full)=0.433 < 0.5
+  [PASS] MGYP001559944857: TM-score(full)=0.510, TM-score(IgV)=0.511
+  [PASS] MGYP001239085867: TM-score(full)=0.526, TM-score(IgV)=0.705
+  [PASS] AF-A0A849MF44-F1-model_v6: TM-score(full)=0.584, TM-score(IgV)=0.546
+  [PASS] MGYP000638151903: TM-score(full)=0.720, TM-score(IgV)=0.655
+  [PASS] MGYP003573135456: TM-score(full)=0.530, TM-score(IgV)=0.616
+  [FAIL] AF-A0A345UNE1-F1-model_v6: TM-score(full)=0.387 < 0.5
+  [PASS] MGYP001176493487: TM-score(full)=0.767, TM-score(IgV)=0.701
+  [PASS] MGYP003572661737: TM-score(full)=0.502, TM-score(IgV)=0.659
+  [PASS] MGYP000739995536: TM-score(full)=0.723, TM-score(IgV)=0.727
+  [FAIL] MGYP000653365356: TM-score(full)=0.465 < 0.5
+  [PASS] MGYP001455588017: TM-score(full)=0.536, TM-score(IgV)=0.638
+  [PASS] MGYP001794290692: TM-score(full)=0.681, TM-score(IgV)=0.674
+  [FAIL] MGYP000575159929: TM-score(full)=0.494 < 0.5
+  [FAIL] MGYP000259152739: TM-score(full)=0.454 < 0.5
+  [PASS] MGYP002853386163: TM-score(full)=0.538, TM-score(IgV)=0.472
+  [PASS] MGYP000420003376: TM-score(full)=0.765, TM-score(IgV)=0.749
+  [FAIL] MGYP000150689090: TM-score(full)=0.416 < 0.5
+  [PASS] MGYP002743058684: TM-score(full)=0.732, TM-score(IgV)=0.754
+  [FAIL] MGYP001581827235: TM-score(full)=0.455 < 0.5
+  [PASS] MGYP002338581520: TM-score(full)=0.852, TM-score(IgV)=0.772
+  [FAIL] AF-A0A3D3XKM0-F1-model_v6: TM-score(full)=0.447 < 0.5
+  [PASS] MGYP002650292145: TM-score(full)=0.652, TM-score(IgV)=0.661
+  [PASS] MGYP001335347153: TM-score(full)=0.730, TM-score(IgV)=0.709
+  [PASS] MGYP000396411414: TM-score(full)=0.757, TM-score(IgV)=0.712
+  [PASS] MGYP000535429661: TM-score(full)=0.717, TM-score(IgV)=0.697
+  [FAIL] MGYP000978894343: TM-score(full)=0.479 < 0.5
+  [FAIL] AF-A0A0M4DHC0-F1-model_v6: TM-score(full)=0.477 < 0.5
+  [FAIL] MGYP000450834328: TM-score(full)=0.444 < 0.5
+  [PASS] MGYP000225443115: TM-score(full)=0.608, TM-score(IgV)=0.661
+  [PASS] AF-A0AAU9CPS1-F1-model_v6: TM-score(full)=0.579, TM-score(IgV)=0.623
+  [FAIL] MGYP001777435890: TM-score(full)=0.404 < 0.5
+  [PASS] MGYP002653917327: TM-score(full)=0.537, TM-score(IgV)=0.743
+  [PASS] MGYP000005826464: TM-score(full)=0.555, TM-score(IgV)=0.579
+  [PASS] MGYP001765761461: TM-score(full)=0.623, TM-score(IgV)=0.535
+  [PASS] MGYP001545303714: TM-score(full)=0.514, TM-score(IgV)=0.605
+  [FAIL] AF-A0A3D0XYJ9-F1-model_v6: TM-score(full)=0.457 < 0.5
+  [FAIL] MGYP003312953623: TM-score(full)=0.377 < 0.5
+  [PASS] MGYP000659691537: TM-score(full)=0.506, TM-score(IgV)=0.433
+  [FAIL] AF-A0A7V9TJH9-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [FAIL] MGYP000859680295: TM-score(full)=0.345 < 0.5
+  [FAIL] MGYP000895419046: TM-score(full)=0.454 < 0.5
+  [PASS] MGYP000864661940: TM-score(full)=0.646, TM-score(IgV)=0.525
+  [FAIL] MGYP001564554867: TM-score(full)=0.427 < 0.5
+  [FAIL] MGYP003572148755: TM-score(full)=0.476 < 0.5
+  [PASS] MGYP002338410556: TM-score(full)=0.732, TM-score(IgV)=0.738
+  [FAIL] MGYP001602769631: TM-score(full)=0.382 < 0.5
+  [FAIL] MGYP001477677199: TM-score(full)=0.446 < 0.5
+  [PASS] AF-A0A068NZ59-F1-model_v6: TM-score(full)=0.510, TM-score(IgV)=0.500
+  [FAIL] AF-A0A9D7GCF3-F1-model_v6: TM-score(full)=0.427 < 0.5
+  [FAIL] AF-A0A952WDS8-F1-model_v6: TM-score(full)=0.434 < 0.5
+  [FAIL] MGYP000039796688: TM-score(full)=0.425 < 0.5
+  [PASS] MGYP002716098443: TM-score(full)=0.600, TM-score(IgV)=0.693
+  [PASS] MGYP000067796419: TM-score(full)=0.646, TM-score(IgV)=0.688
+  [FAIL] AF-A0A937AGE6-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [PASS] MGYP002716459010: TM-score(full)=0.603, TM-score(IgV)=0.734
+  [FAIL] MGYP003332359794: TM-score(full)=0.473 < 0.5
+  [FAIL] MGYP001026634129: TM-score(full)=0.477 < 0.5
+  [PASS] MGYP001383766877: TM-score(full)=0.737, TM-score(IgV)=0.676
+  [PASS] MGYP001207922439: TM-score(full)=0.619, TM-score(IgV)=0.598
+  [FAIL] MGYP000004977461: TM-score(full)=0.418 < 0.5
+  [PASS] MGYP000393603895: TM-score(full)=0.530, TM-score(IgV)=0.494
+  [PASS] AF-A0A2E7UVI0-F1-model_v6: TM-score(full)=0.505, TM-score(IgV)=0.556
+  [FAIL] MGYP001331384628: TM-score(full)=0.448 < 0.5
+  [PASS] MGYP002640573664: TM-score(full)=0.559, TM-score(IgV)=0.630
+  [FAIL] AF-A0A1Y3TPE6-F1-model_v6: TM-score(full)=0.459 < 0.5
+  [FAIL] AF-A0A6N2X664-F1-model_v6: TM-score(full)=0.404 < 0.5
+  [PASS] MGYP000294301359: TM-score(full)=0.761, TM-score(IgV)=0.729
+  [PASS] MGYP001044617282: TM-score(full)=0.561, TM-score(IgV)=0.502
+  [FAIL] AF-A0A925JT72-F1-model_v6: TM-score(full)=0.423 < 0.5
+  [FAIL] AF-A0A954TPM4-F1-model_v6: TM-score(full)=0.483 < 0.5
+  [PASS] AF-A0A831XQC3-F1-model_v6: TM-score(full)=0.562, TM-score(IgV)=0.616
+  [FAIL] AF-A0A136M0T1-F1-model_v6: TM-score(full)=0.426 < 0.5
+  [PASS] AF-A0A7W6MYC4-F1-model_v6: TM-score(full)=0.597, TM-score(IgV)=0.671
+  [FAIL] AF-A0A841HZW8-F1-model_v6: TM-score(full)=0.440 < 0.5
+  [FAIL] MGYP003931786387: TM-score(full)=0.470 < 0.5
+  [FAIL] AF-A0A971JNG8-F1-model_v6: TM-score(full)=0.297 < 0.5
+  [PASS] AF-A0A6C1TXN8-F1-model_v6: TM-score(full)=0.703, TM-score(IgV)=0.481
+  [FAIL] MGYP001153923148: TM-score(full)=0.436 < 0.5
+  [FAIL] MGYP001093995662: TM-score(full)=0.460 < 0.5
+  [FAIL] AF-A0A1W9SCV8-F1-model_v6: TM-score(full)=0.456 < 0.5
+  [FAIL] MGYP000083901668: TM-score(full)=0.468 < 0.5
+  [PASS] MGYP001244602388: TM-score(full)=0.571, TM-score(IgV)=0.515
+  [PASS] AF-A0A925VJS4-F1-model_v6: TM-score(full)=0.537, TM-score(IgV)=0.506
+  [PASS] AF-A0A1G0FUJ7-F1-model_v6: TM-score(full)=0.562, TM-score(IgV)=0.545
+  [FAIL] AF-A0A1D8P4L6-F1-model_v6: TM-score(full)=0.416 < 0.5
+  [FAIL] MGYP002583784150: TM-score(full)=0.452 < 0.5
+  [FAIL] MGYP001579095687: TM-score(full)=0.470 < 0.5
+  [PASS] MGYP000191361405: TM-score(full)=0.646, TM-score(IgV)=0.611
+  [PASS] MGYP003579739102: TM-score(full)=0.537, TM-score(IgV)=0.580
+  [FAIL] AF-A0A4Q5SS54-F1-model_v6: TM-score(full)=0.429 < 0.5
+  [FAIL] MGYP000964312263: TM-score(full)=0.452 < 0.5
+  [FAIL] AF-A0A925D506-F1-model_v6: TM-score(full)=0.481 < 0.5
+  [PASS] AF-A0A4Q3V7P2-F1-model_v6: TM-score(full)=0.522, TM-score(IgV)=0.503
+  [PASS] MGYP001603201940: TM-score(full)=0.548, TM-score(IgV)=0.571
+  [FAIL] MGYP002682863444: TM-score(full)=0.455 < 0.5
+  [FAIL] MGYP001606286878: TM-score(full)=0.480 < 0.5
+  [FAIL] AF-A0A1W1Y7P0-F1-model_v6: TM-score(full)=0.371 < 0.5
+  [PASS] MGYP001608166799: TM-score(full)=0.589, TM-score(IgV)=0.544
+  [FAIL] AF-A0A976IVB5-F1-model_v6: TM-score(full)=0.467 < 0.5
+  [PASS] MGYP002789965955: TM-score(full)=0.630, TM-score(IgV)=0.545
+  [PASS] MGYP002650260734: TM-score(full)=0.586, TM-score(IgV)=0.670
+  [FAIL] AF-A0A972DLT2-F1-model_v6: TM-score(full)=0.447 < 0.5
+  [FAIL] AF-A0A1E7IN72-F1-model_v6: TM-score(full)=0.387 < 0.5
+  [FAIL] AF-A0A4Q6EMP8-F1-model_v6: TM-score(full)=0.363 < 0.5
+  [PASS] MGYP000443738935: TM-score(full)=0.533, TM-score(IgV)=0.544
+  [PASS] MGYP001362389188: TM-score(full)=0.506, TM-score(IgV)=0.512
+  [PASS] AF-A0A964EUZ3-F1-model_v6: TM-score(full)=0.564, TM-score(IgV)=0.577
+  [PASS] MGYP001919160681: TM-score(full)=0.575, TM-score(IgV)=0.677
+  [FAIL] AF-A0A9D8XBQ2-F1-model_v6: TM-score(full)=0.453 < 0.5
+  [PASS] MGYP001795672056: TM-score(full)=0.698, TM-score(IgV)=0.686
+  [PASS] MGYP000049796249: TM-score(full)=0.616, TM-score(IgV)=0.797
+  [FAIL] MGYP003348230498: TM-score(full)=0.488 < 0.5
+  [FAIL] AF-A0A927PE92-F1-model_v6: TM-score(full)=0.430 < 0.5
+  [FAIL] AF-A0A3D4JX95-F1-model_v6: TM-score(full)=0.411 < 0.5
+  [FAIL] MGYP001004244678: TM-score(full)=0.425 < 0.5
+  [FAIL] MGYP001229385339: TM-score(full)=0.464 < 0.5
+  [PASS] MGYP003295572914: TM-score(full)=0.569, TM-score(IgV)=0.541
+  [FAIL] MGYP001050917328: TM-score(full)=0.425 < 0.5
+  [FAIL] AF-A0A934EE30-F1-model_v6: TM-score(full)=0.393 < 0.5
+  [FAIL] MGYP000906829932: TM-score(full)=0.439 < 0.5
+  [PASS] AF-A0A831UR88-F1-model_v6: TM-score(full)=0.545, TM-score(IgV)=0.560
+  [FAIL] MGYP001073672502: TM-score(full)=0.478 < 0.5
+  [FAIL] AF-A0A350MRJ7-F1-model_v6: TM-score(full)=0.463 < 0.5
+  [FAIL] MGYP000896937011: TM-score(full)=0.462 < 0.5
+  [FAIL] MGYP002632073560: TM-score(full)=0.499 < 0.5
+  [PASS] AF-A0A161M6G4-F1-model_v6: TM-score(full)=0.519, TM-score(IgV)=0.633
+  [PASS] AF-A0A2V5MVS1-F1-model_v6: TM-score(full)=0.539, TM-score(IgV)=0.576
+  [PASS] MGYP001196797075: TM-score(full)=0.755, TM-score(IgV)=0.699
+  [PASS] AF-A0A921AZZ5-F1-model_v6: TM-score(full)=0.532, TM-score(IgV)=0.564
+  [PASS] MGYP002384608082: TM-score(full)=0.551, TM-score(IgV)=0.671
+  [PASS] MGYP001613666248: TM-score(full)=0.537, TM-score(IgV)=0.524
+  [FAIL] MGYP000982284111: TM-score(full)=0.390 < 0.5
+  [PASS] MGYP000311991094: TM-score(full)=0.691, TM-score(IgV)=0.790
+  [FAIL] MGYP002768352999: TM-score(full)=0.486 < 0.5
+  [PASS] MGYP002715420370: TM-score(full)=0.745, TM-score(IgV)=0.691
+  [PASS] MGYP001798510762: TM-score(full)=0.607, TM-score(IgV)=0.668
+  [PASS] MGYP000679435061: TM-score(full)=0.758, TM-score(IgV)=0.812
+  [PASS] MGYP003691581615: TM-score(full)=0.651, TM-score(IgV)=0.753
+  [PASS] MGYP001171102964: TM-score(full)=0.618, TM-score(IgV)=0.644
+  [PASS] MGYP000658859588: TM-score(full)=0.750, TM-score(IgV)=0.790
+  [FAIL] AF-A0A1V6CCR5-F1-model_v6: TM-score(full)=0.457 < 0.5
+  [FAIL] MGYP001450344885: TM-score(full)=0.424 < 0.5
+  [FAIL] MGYP000099914282: TM-score(full)=0.385 < 0.5
+  [PASS] MGYP001273941181: TM-score(full)=0.509, TM-score(IgV)=0.590
+  [FAIL] MGYP001139759227: TM-score(full)=0.477 < 0.5
+  [PASS] MGYP003507163039: TM-score(full)=0.589, TM-score(IgV)=0.530
+  [PASS] MGYP001494557408: TM-score(full)=0.503, TM-score(IgV)=0.495
+  [PASS] MGYP001594606587: TM-score(full)=0.576, TM-score(IgV)=0.548
+  [PASS] MGYP001085764813: TM-score(full)=0.538, TM-score(IgV)=0.581
+  [PASS] MGYP002559348689: TM-score(full)=0.588, TM-score(IgV)=0.645
+  [PASS] MGYP000087222856: TM-score(full)=0.550, TM-score(IgV)=0.670
+  [PASS] MGYP003692525117: TM-score(full)=0.736, TM-score(IgV)=0.596
+  [FAIL] AF-A0A4U9QY61-F1-model_v6: TM-score(full)=0.456 < 0.5
+  [FAIL] AF-A0A9W4TQK2-F1-model_v6: TM-score(full)=0.359 < 0.5
+  [PASS] MGYP000055125738: TM-score(full)=0.627, TM-score(IgV)=0.609
+  [FAIL] AF-A0A9J6RNT6-F1-model_v6: TM-score(full)=0.363 < 0.5
+  [PASS] MGYP000393891468: TM-score(full)=0.645, TM-score(IgV)=0.678
+  [FAIL] AF-A0A923XRG5-F1-model_v6: TM-score(full)=0.320 < 0.5
+  [FAIL] MGYP001397281249: TM-score(full)=0.432 < 0.5
+  [PASS] MGYP000739796835: TM-score(full)=0.749, TM-score(IgV)=0.755
+  [FAIL] AF-A0A512TNH9-F1-model_v6: TM-score(full)=0.369 < 0.5
+  [FAIL] AF-A0A969B323-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [FAIL] MGYP001291897334: TM-score(full)=0.472 < 0.5
+  [PASS] MGYP000020166485: TM-score(full)=0.509, TM-score(IgV)=0.648
+  [PASS] MGYP003687373607: TM-score(full)=0.686, TM-score(IgV)=0.775
+  [PASS] MGYP000188538550: TM-score(full)=0.941, TM-score(IgV)=0.856
+  [FAIL] AF-A0A250KHT4-F1-model_v6: TM-score(full)=0.387 < 0.5
+  [FAIL] AF-A0A948S170-F1-model_v6: TM-score(full)=0.468 < 0.5
+  [PASS] MGYP000103114169: TM-score(full)=0.621, TM-score(IgV)=0.802
+  [PASS] MGYP001944816442: TM-score(full)=0.686, TM-score(IgV)=0.696
+  [FAIL] MGYP000474268520: TM-score(full)=0.458 < 0.5
+  [PASS] MGYP001768598285: TM-score(full)=0.534, TM-score(IgV)=0.583
+  [FAIL] MGYP001555547602: TM-score(full)=0.399 < 0.5
+  [FAIL] MGYP001582846633: TM-score(full)=0.494 < 0.5
+  [FAIL] AF-A0A661B2K1-F1-model_v6: TM-score(full)=0.318 < 0.5
+  [FAIL] MGYP000387748626: TM-score(full)=0.428 < 0.5
+  [FAIL] MGYP001576403832: TM-score(full)=0.439 < 0.5
+  [FAIL] MGYP001570403703: TM-score(full)=0.449 < 0.5
+  [PASS] MGYP000205897163: TM-score(full)=0.674, TM-score(IgV)=0.687
+  [FAIL] MGYP002655383134: TM-score(full)=0.410 < 0.5
+  [FAIL] AF-A0A844GDP6-F1-model_v6: TM-score(full)=0.373 < 0.5
+  [PASS] MGYP000630458494: TM-score(full)=0.733, TM-score(IgV)=0.761
+  [PASS] MGYP000508466330: TM-score(full)=0.639, TM-score(IgV)=0.761
+  [FAIL] MGYP000665072905: TM-score(full)=0.424 < 0.5
+  [FAIL] MGYP002205591458: TM-score(full)=0.419 < 0.5
+  [PASS] MGYP000178120150: TM-score(full)=0.574, TM-score(IgV)=0.716
+  [FAIL] AF-A0A660E3R7-F1-model_v6: TM-score(full)=0.420 < 0.5
+  [FAIL] MGYP002534905253: TM-score(full)=0.358 < 0.5
+  [PASS] MGYP000483013737: TM-score(full)=0.644, TM-score(IgV)=0.641
+  [FAIL] AF-A0A955Z7J7-F1-model_v6: TM-score(full)=0.340 < 0.5
+  [PASS] MGYP002716705955: TM-score(full)=0.714, TM-score(IgV)=0.670
+  [FAIL] AF-A0A927P1A0-F1-model_v6: TM-score(full)=0.443 < 0.5
+  [PASS] AF-A0A924RCX6-F1-model_v6: TM-score(full)=0.523, TM-score(IgV)=0.563
+  [PASS] MGYP003542406171: TM-score(full)=0.538, TM-score(IgV)=0.623
+  [FAIL] MGYP002671968482: TM-score(full)=0.467 < 0.5
+  [PASS] MGYP002172868967: TM-score(full)=0.621, TM-score(IgV)=0.717
+  [PASS] AF-A0A5B1BCK6-F1-model_v6: TM-score(full)=0.547, TM-score(IgV)=0.577
+  [PASS] MGYP001919070027: TM-score(full)=0.597, TM-score(IgV)=0.687
+  [FAIL] MGYP001157485110: TM-score(full)=0.398 < 0.5
+  [FAIL] AF-A0A2E4EK31-F1-model_v6: TM-score(full)=0.452 < 0.5
+  [PASS] MGYP000367699184: TM-score(full)=0.682, TM-score(IgV)=0.653
+  [FAIL] AF-A0A3D0NXC0-F1-model_v6: TM-score(full)=0.453 < 0.5
+  [PASS] MGYP001544510910: TM-score(full)=0.569, TM-score(IgV)=0.650
+  [FAIL] AF-A0A4Q5UFX8-F1-model_v6: TM-score(full)=0.462 < 0.5
+  [FAIL] AF-A0A7G7CMM6-F1-model_v6: TM-score(full)=0.368 < 0.5
+  [FAIL] MGYP001072961425: TM-score(full)=0.480 < 0.5
+  [PASS] MGYP001091926198: TM-score(full)=0.745, TM-score(IgV)=0.833
+  [PASS] MGYP003572814075: TM-score(full)=0.572, TM-score(IgV)=0.671
+  [PASS] AF-A0A538TAH1-F1-model_v6: TM-score(full)=0.527, TM-score(IgV)=0.616
+  [PASS] MGYP000654304025: TM-score(full)=0.538, TM-score(IgV)=0.653
+  [PASS] MGYP002752016914: TM-score(full)=0.700, TM-score(IgV)=0.555
+  [PASS] MGYP000439312371: TM-score(full)=0.641, TM-score(IgV)=0.754
+  [FAIL] MGYP003579357767: TM-score(full)=0.421 < 0.5
+  [FAIL] AF-A0A0G1UNF0-F1-model_v6: TM-score(full)=0.455 < 0.5
+  [PASS] MGYP001561559825: TM-score(full)=0.514, TM-score(IgV)=0.546
+  [PASS] MGYP000128074359: TM-score(full)=0.770, TM-score(IgV)=0.679
+  [FAIL] MGYP000933570615: TM-score(full)=0.385 < 0.5
+  [FAIL] MGYP000660477737: TM-score(full)=0.396 < 0.5
+  [FAIL] MGYP000269811546: TM-score(full)=0.465 < 0.5
+  [FAIL] AF-A0A7X8A538-F1-model_v6: TM-score(full)=0.459 < 0.5
+  [FAIL] MGYP001426292086: TM-score(full)=0.487 < 0.5
+  [PASS] MGYP003336271154: TM-score(full)=0.781, TM-score(IgV)=0.683
+  [FAIL] AF-A0A9D8IBR6-F1-model_v6: TM-score(full)=0.443 < 0.5
+  [PASS] MGYP000637057000: TM-score(full)=0.715, TM-score(IgV)=0.658
+  [PASS] AF-A0A7V4P3F4-F1-model_v6: TM-score(full)=0.563, TM-score(IgV)=0.561
+  [FAIL] AF-A0A4Q6AKX0-F1-model_v6: TM-score(full)=0.461 < 0.5
+  [FAIL] AF-A0A1I2VLG1-F1-model_v6: TM-score(full)=0.465 < 0.5
+  [FAIL] AF-A0A7D5MNE9-F1-model_v6: TM-score(full)=0.474 < 0.5
+  [PASS] MGYP001607267956: TM-score(full)=0.615, TM-score(IgV)=0.522
+  [FAIL] MGYP003571967417: TM-score(full)=0.492 < 0.5
+  [PASS] AF-A0A9D7MC90-F1-model_v6: TM-score(full)=0.518, TM-score(IgV)=0.584
+  [FAIL] AF-B3E8D9-F1-model_v6: TM-score(full)=0.474 < 0.5
+  [PASS] AF-A0A954YU99-F1-model_v6: TM-score(full)=0.519, TM-score(IgV)=0.611
+  [FAIL] MGYP001545877490: TM-score(full)=0.468 < 0.5
+  [PASS] MGYP000129860075: TM-score(full)=0.507, TM-score(IgV)=0.732
+  [FAIL] MGYP000939928505: TM-score(full)=0.433 < 0.5
+  [FAIL] AF-A0A9E0AD44-F1-model_v6: TM-score(full)=0.419 < 0.5
+  [FAIL] MGYP000194580513: TM-score(full)=0.434 < 0.5
+  [FAIL] MGYP000099804851: TM-score(full)=0.388 < 0.5
+  [FAIL] AF-A0A957J8Z7-F1-model_v6: TM-score(full)=0.451 < 0.5
+  [PASS] MGYP001023033076: TM-score(full)=0.620, TM-score(IgV)=0.773
+  [FAIL] AF-A0A3G8JHX9-F1-model_v6: TM-score(full)=0.466 < 0.5
+  [FAIL] MGYP001490235175: TM-score(full)=0.470 < 0.5
+  [FAIL] AF-A0A7C5EKZ3-F1-model_v6: TM-score(full)=0.476 < 0.5
+  [PASS] MGYP002385746665: TM-score(full)=0.581, TM-score(IgV)=0.654
+  [PASS] MGYP001109965057: TM-score(full)=0.545, TM-score(IgV)=0.566
+  [PASS] MGYP000214933360: TM-score(full)=0.504, TM-score(IgV)=0.574
+  [PASS] MGYP000119939175: TM-score(full)=0.668, TM-score(IgV)=0.570
+  [FAIL] MGYP001310935281: TM-score(full)=0.473 < 0.5
+  [PASS] AF-A0A0R1JFY8-F1-model_v6: TM-score(full)=0.561, TM-score(IgV)=0.607
+  [FAIL] MGYP003109781120: TM-score(full)=0.478 < 0.5
+  [PASS] MGYP003384668710: TM-score(full)=0.580, TM-score(IgV)=0.489
+  [FAIL] MGYP003291170979: TM-score(full)=0.440 < 0.5
+  [PASS] MGYP003572647217: TM-score(full)=0.558, TM-score(IgV)=0.654
+  [FAIL] MGYP002655329041: TM-score(full)=0.456 < 0.5
+  [FAIL] AF-A0A942ARQ5-F1-model_v6: TM-score(full)=0.437 < 0.5
+  [FAIL] AF-A0A3D4M8P2-F1-model_v6: TM-score(full)=0.475 < 0.5
+  [PASS] MGYP002655393423: TM-score(full)=0.581, TM-score(IgV)=0.724
+  [PASS] MGYP001764056522: TM-score(full)=0.637, TM-score(IgV)=0.618
+  [FAIL] MGYP000572182365: TM-score(full)=0.480 < 0.5
+  [FAIL] AF-A0A939R1F3-F1-model_v6: TM-score(full)=0.380 < 0.5
+  [FAIL] AF-A0A537K370-F1-model_v6: TM-score(full)=0.478 < 0.5
+  [FAIL] AF-A0A7C1JX10-F1-model_v6: TM-score(full)=0.497 < 0.5
+  [PASS] AF-A0A928BBR0-F1-model_v6: TM-score(full)=0.509, TM-score(IgV)=0.552
+  [FAIL] MGYP000107613178: TM-score(full)=0.420 < 0.5
+  [PASS] MGYP003487642797: TM-score(full)=0.721, TM-score(IgV)=0.652
+  [PASS] MGYP003580885184: TM-score(full)=0.538, TM-score(IgV)=0.540
+  [FAIL] AF-A0A2V9G392-F1-model_v6: TM-score(full)=0.423 < 0.5
+  [FAIL] AF-A0A2V5W8W7-F1-model_v6: TM-score(full)=0.399 < 0.5
+  [FAIL] AF-A0A916ZCS8-F1-model_v6: TM-score(full)=0.411 < 0.5
+  [PASS] MGYP002889448773: TM-score(full)=0.677, TM-score(IgV)=0.807
+  [PASS] MGYP000017351103: TM-score(full)=0.551, TM-score(IgV)=0.513
+  [FAIL] AF-A0A1G0LP93-F1-model_v6: TM-score(full)=0.437 < 0.5
+  [PASS] AF-A0A535DIU1-F1-model_v6: TM-score(full)=0.577, TM-score(IgV)=0.570
+  [PASS] MGYP001075465981: TM-score(full)=0.628, TM-score(IgV)=0.508
+  [FAIL] AF-A0A1H7G0W4-F1-model_v6: TM-score(full)=0.473 < 0.5
+  [FAIL] MGYP002765224008: TM-score(full)=0.354 < 0.5
+  [FAIL] MGYP002213617433: TM-score(full)=0.447 < 0.5
+  [FAIL] AF-A0A2E0WD11-F1-model_v6: TM-score(full)=0.427 < 0.5
+  [FAIL] AF-A0A946WQ28-F1-model_v6: TM-score(full)=0.462 < 0.5
+  [FAIL] MGYP001495228619: TM-score(full)=0.399 < 0.5
+  [FAIL] AF-A0A960UGW9-F1-model_v6: TM-score(full)=0.451 < 0.5
+  [PASS] MGYP002060897830: TM-score(full)=0.555, TM-score(IgV)=0.491
+  [FAIL] MGYP001056875894: TM-score(full)=0.424 < 0.5
+  [PASS] MGYP001184688409: TM-score(full)=0.578, TM-score(IgV)=0.709
+  [PASS] MGYP000385329529: TM-score(full)=0.534, TM-score(IgV)=0.523
+  [FAIL] AF-A0A265Q7R1-F1-model_v6: TM-score(full)=0.462 < 0.5
+  [PASS] MGYP000564356502: TM-score(full)=0.709, TM-score(IgV)=0.676
+  [PASS] MGYP002338491593: TM-score(full)=0.741, TM-score(IgV)=0.739
+  [FAIL] MGYP001081590552: TM-score(full)=0.469 < 0.5
+  [FAIL] AF-A0A534QDQ7-F1-model_v6: TM-score(full)=0.414 < 0.5
+  [FAIL] AF-A0A9C8AN37-F1-model_v6: TM-score(full)=0.376 < 0.5
+  [FAIL] MGYP001571485562: TM-score(full)=0.420 < 0.5
+  [FAIL] AF-A0A411DH01-F1-model_v6: TM-score(full)=0.431 < 0.5
+  [PASS] MGYP000720923027: TM-score(full)=0.558, TM-score(IgV)=0.491
+  [PASS] MGYP002637685260: TM-score(full)=0.505, TM-score(IgV)=0.593
+  [PASS] AF-A0A953Y103-F1-model_v6: TM-score(full)=0.523, TM-score(IgV)=0.567
+  [FAIL] AF-A0AAC9Y0I3-F1-model_v6: TM-score(full)=0.440 < 0.5
+  [PASS] MGYP001555997422: TM-score(full)=0.543, TM-score(IgV)=0.633
+  [FAIL] MGYP001041292672: TM-score(full)=0.471 < 0.5
+  [FAIL] MGYP001227106794: TM-score(full)=0.435 < 0.5
+  [FAIL] MGYP001078565466: TM-score(full)=0.438 < 0.5
+  [FAIL] AF-A0A660VM92-F1-model_v6: TM-score(full)=0.417 < 0.5
+  [FAIL] AF-A0A7G9WKV1-F1-model_v6: TM-score(full)=0.453 < 0.5
+  [PASS] MGYP000403392562: TM-score(full)=0.680, TM-score(IgV)=0.739
+  [PASS] AF-A0A7V1AQE6-F1-model_v6: TM-score(full)=0.508, TM-score(IgV)=0.508
+  [PASS] MGYP002635338198: TM-score(full)=0.614, TM-score(IgV)=0.586
+  [PASS] MGYP003573367656: TM-score(full)=0.681, TM-score(IgV)=0.640
+  [PASS] MGYP000099677982: TM-score(full)=0.674, TM-score(IgV)=0.637
+  [PASS] AF-A0A9E2M284-F1-model_v6: TM-score(full)=0.544, TM-score(IgV)=0.553
+  [PASS] MGYP002153691781: TM-score(full)=0.550, TM-score(IgV)=0.629
+  [FAIL] AF-A0A7X6BLL1-F1-model_v6: TM-score(full)=0.463 < 0.5
+  [PASS] MGYP003442352939: TM-score(full)=0.579, TM-score(IgV)=0.581
+  [PASS] MGYP002651916850: TM-score(full)=0.836, TM-score(IgV)=0.840
+  [PASS] AF-A0A524JMY1-F1-model_v6: TM-score(full)=0.509, TM-score(IgV)=0.507
+  [PASS] AF-A0A2N9NI35-F1-model_v6: TM-score(full)=0.507, TM-score(IgV)=0.631
+  [FAIL] AF-A0A2E5DYV9-F1-model_v6: TM-score(full)=0.371 < 0.5
+  [FAIL] AF-A0A931ZA74-F1-model_v6: TM-score(full)=0.479 < 0.5
+  [FAIL] AF-A0A3D6D3W2-F1-model_v6: TM-score(full)=0.436 < 0.5
+  [FAIL] MGYP001803500065: TM-score(full)=0.491 < 0.5
+  [PASS] MGYP000010313697: TM-score(full)=0.691, TM-score(IgV)=0.596
+  [PASS] MGYP001798116667: TM-score(full)=0.656, TM-score(IgV)=0.791
+  [PASS] MGYP003339007976: TM-score(full)=0.701, TM-score(IgV)=0.695
+  [PASS] MGYP000514788212: TM-score(full)=0.691, TM-score(IgV)=0.731
+  [PASS] MGYP000707830539: TM-score(full)=0.649, TM-score(IgV)=0.652
+  [PASS] AF-A0A2V8F2F2-F1-model_v6: TM-score(full)=0.504, TM-score(IgV)=0.508
+  [PASS] MGYP003449350130: TM-score(full)=0.504, TM-score(IgV)=0.626
+  [PASS] MGYP001007869563: TM-score(full)=0.560, TM-score(IgV)=0.539
+  [PASS] MGYP002523687927: TM-score(full)=0.507, TM-score(IgV)=0.594
+  [FAIL] AF-A0A937WS15-F1-model_v6: TM-score(full)=0.421 < 0.5
+  [PASS] MGYP003372191151: TM-score(full)=0.679, TM-score(IgV)=0.648
+  [FAIL] MGYP001307947678: TM-score(full)=0.332 < 0.5
+  [PASS] MGYP000151667214: TM-score(full)=0.711, TM-score(IgV)=0.720
+  [FAIL] MGYP003577816148: TM-score(full)=0.361 < 0.5
+  [PASS] MGYP000942814824: TM-score(full)=0.511, TM-score(IgV)=0.528
+  [PASS] MGYP000095834935: TM-score(full)=0.583, TM-score(IgV)=0.560
+  [FAIL] AF-A0A9D9QJH2-F1-model_v6: TM-score(full)=0.447 < 0.5
+  [FAIL] AF-A0A1E4R2T5-F1-model_v6: TM-score(full)=0.415 < 0.5
+  [FAIL] MGYP001431968303: TM-score(full)=0.497 < 0.5
+  [PASS] MGYP000717692155: TM-score(full)=0.810, TM-score(IgV)=0.756
+  [FAIL] AF-A0A7C3HXI2-F1-model_v6: TM-score(full)=0.431 < 0.5
+  [FAIL] AF-A0A0R1JPV9-F1-model_v6: TM-score(full)=0.446 < 0.5
+  [FAIL] MGYP000361848896: TM-score(full)=0.470 < 0.5
+  [FAIL] MGYP000655917481: TM-score(full)=0.412 < 0.5
+  [FAIL] MGYP003395605755: TM-score(full)=0.396 < 0.5
+  [PASS] MGYP003352208054: TM-score(full)=0.522, TM-score(IgV)=0.571
+  [FAIL] AF-A0A090KHR7-F1-model_v6: TM-score(full)=0.445 < 0.5
+  [FAIL] AF-A0A6I3E391-F1-model_v6: TM-score(full)=0.435 < 0.5
+  [FAIL] AF-A0A498DZW3-F1-model_v6: TM-score(full)=0.384 < 0.5
+  [PASS] MGYP000704187266: TM-score(full)=0.679, TM-score(IgV)=0.763
+  [PASS] MGYP000251976308: TM-score(full)=0.632, TM-score(IgV)=0.632
+  [PASS] MGYP001121987189: TM-score(full)=0.622, TM-score(IgV)=0.591
+  [FAIL] AF-A0A3M2DYD6-F1-model_v6: TM-score(full)=0.432 < 0.5
+  [PASS] MGYP000295902232: TM-score(full)=0.726, TM-score(IgV)=0.693
+  [PASS] MGYP002712468950: TM-score(full)=0.509, TM-score(IgV)=0.632
+  [FAIL] MGYP002515729939: TM-score(full)=0.377 < 0.5
+  [FAIL] AF-A0A7W1VRK7-F1-model_v6: TM-score(full)=0.462 < 0.5
+  [FAIL] MGYP000246744481: TM-score(full)=0.478 < 0.5
+  [FAIL] MGYP000333046000: TM-score(full)=0.390 < 0.5
+  [FAIL] AF-A0A6N2CW08-F1-model_v6: TM-score(full)=0.482 < 0.5
+  [FAIL] AF-A0A2G6P1J9-F1-model_v6: TM-score(full)=0.481 < 0.5
+  [PASS] AF-A0A538T4C1-F1-model_v6: TM-score(full)=0.533, TM-score(IgV)=0.570
+  [FAIL] AF-A0A7V9BSF3-F1-model_v6: TM-score(full)=0.474 < 0.5
+  [FAIL] AF-A0A1T4Q443-F1-model_v6: TM-score(full)=0.434 < 0.5
+  [PASS] MGYP000232861014: TM-score(full)=0.704, TM-score(IgV)=0.822
+  [PASS] MGYP000049972817: TM-score(full)=0.552, TM-score(IgV)=0.633
+  [FAIL] AF-A0A933RUM8-F1-model_v6: TM-score(full)=0.485 < 0.5
+  [PASS] MGYP000526208951: TM-score(full)=0.610, TM-score(IgV)=0.659
+  [PASS] MGYP001004853850: TM-score(full)=0.522, TM-score(IgV)=0.635
+  [PASS] MGYP003333657371: TM-score(full)=0.530, TM-score(IgV)=0.564
+  [FAIL] AF-A0A497A5G1-F1-model_v6: TM-score(full)=0.323 < 0.5
+  [FAIL] AF-A0A0P7WM83-F1-model_v6: TM-score(full)=0.360 < 0.5
+  [PASS] MGYP000490826133: TM-score(full)=0.662, TM-score(IgV)=0.675
+  [PASS] MGYP001564240349: TM-score(full)=0.568, TM-score(IgV)=0.579
+  [PASS] MGYP001128268662: TM-score(full)=0.559, TM-score(IgV)=0.729
+  [FAIL] AF-A0A2E7ZVL2-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [FAIL] MGYP000083491261: TM-score(full)=0.459 < 0.5
+  [PASS] MGYP000182916774: TM-score(full)=0.614, TM-score(IgV)=0.768
+  [PASS] MGYP001097354580: TM-score(full)=0.586, TM-score(IgV)=0.433
+  [FAIL] AF-A0A9Q4GMY2-F1-model_v6: TM-score(full)=0.466 < 0.5
+  [PASS] MGYP003553270265: TM-score(full)=0.525, TM-score(IgV)=0.534
+  [FAIL] AF-A0A2V5PQS2-F1-model_v6: TM-score(full)=0.468 < 0.5
+  [FAIL] AF-A0A261EZB0-F1-model_v6: TM-score(full)=0.368 < 0.5
+  [FAIL] AF-A0A3B7BXF6-F1-model_v6: TM-score(full)=0.494 < 0.5
+  [FAIL] AF-A0A932P432-F1-model_v6: TM-score(full)=0.393 < 0.5
+  [FAIL] AF-F2R7M0-F1-model_v6: TM-score(full)=0.329 < 0.5
+  [FAIL] MGYP001602157061: TM-score(full)=0.446 < 0.5
+  [PASS] MGYP001440616151: TM-score(full)=0.636, TM-score(IgV)=0.718
+  [FAIL] AF-A0A947G0J6-F1-model_v6: TM-score(full)=0.445 < 0.5
+  [PASS] MGYP000735435264: TM-score(full)=0.819, TM-score(IgV)=0.843
+  [PASS] MGYP000718609485: TM-score(full)=0.629, TM-score(IgV)=0.581
+  [PASS] MGYP002060665627: TM-score(full)=0.554, TM-score(IgV)=0.630
+  [PASS] MGYP002714642984: TM-score(full)=0.648, TM-score(IgV)=0.742
+  [PASS] MGYP000409693371: TM-score(full)=0.631, TM-score(IgV)=0.790
+  [FAIL] AF-A0AAE4D063-F1-model_v6: TM-score(full)=0.417 < 0.5
+  [PASS] MGYP001506293999: TM-score(full)=0.687, TM-score(IgV)=0.667
+  [PASS] MGYP000422806414: TM-score(full)=0.683, TM-score(IgV)=0.690
+  [FAIL] AF-A0A350I1V1-F1-model_v6: TM-score(full)=0.442 < 0.5
+  [FAIL] MGYP000204884372: TM-score(full)=0.451 < 0.5
+  [PASS] MGYP002517771798: TM-score(full)=0.566, TM-score(IgV)=0.541
+  [PASS] MGYP002716536928: TM-score(full)=0.592, TM-score(IgV)=0.655
+  [PASS] MGYP000382572697: TM-score(full)=0.503, TM-score(IgV)=0.541
+  [FAIL] AF-A0A9E3WTJ2-F1-model_v6: TM-score(full)=0.484 < 0.5
+  [PASS] MGYP002655380178: TM-score(full)=0.623, TM-score(IgV)=0.667
+  [PASS] MGYP000575131555: TM-score(full)=0.647, TM-score(IgV)=0.659
+  [PASS] MGYP003590408300: TM-score(full)=0.514, TM-score(IgV)=0.628
+  [PASS] AF-A0A4P7U909-F1-model_v6: TM-score(full)=0.573, TM-score(IgV)=0.590
+  [FAIL] MGYP001321508406: TM-score(full)=0.366 < 0.5
+  [FAIL] AF-A0A351ZZK8-F1-model_v6: TM-score(full)=0.451 < 0.5
+  [PASS] MGYP001583034925: TM-score(full)=0.526, TM-score(IgV)=0.585
+  [PASS] MGYP000331479333: TM-score(full)=0.697, TM-score(IgV)=0.828
+  [FAIL] MGYP003550164609: TM-score(full)=0.420 < 0.5
+  [PASS] MGYP000299030111: TM-score(full)=0.794, TM-score(IgV)=0.830
+  [PASS] MGYP002780117224: TM-score(full)=0.518, TM-score(IgV)=0.490
+  [PASS] MGYP000468271885: TM-score(full)=0.595, TM-score(IgV)=0.655
+  [FAIL] AF-A0A936XFF3-F1-model_v6: TM-score(full)=0.456 < 0.5
+  [PASS] MGYP002803308809: TM-score(full)=0.868, TM-score(IgV)=0.836
+  [FAIL] AF-A0A938GBJ6-F1-model_v6: TM-score(full)=0.400 < 0.5
+  [PASS] AF-A0A385SUJ4-F1-model_v6: TM-score(full)=0.511, TM-score(IgV)=0.630
+  [FAIL] AF-A0A7C1EAM4-F1-model_v6: TM-score(full)=0.498 < 0.5
+  [FAIL] MGYP003395835291: TM-score(full)=0.426 < 0.5
+  [PASS] MGYP000261860715: TM-score(full)=0.679, TM-score(IgV)=0.747
+  [FAIL] AF-A0A2H6EST4-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [FAIL] AF-A0A522BZT4-F1-model_v6: TM-score(full)=0.433 < 0.5
+  [PASS] AF-A0A946WCK8-F1-model_v6: TM-score(full)=0.510, TM-score(IgV)=0.497
+  [FAIL] AF-A0A7V9CIX6-F1-model_v6: TM-score(full)=0.440 < 0.5
+  [PASS] MGYP000503345826: TM-score(full)=0.786, TM-score(IgV)=0.746
+  [PASS] MGYP000424308475: TM-score(full)=0.766, TM-score(IgV)=0.719
+  [PASS] MGYP001077246548: TM-score(full)=0.551, TM-score(IgV)=0.481
+  [FAIL] AF-A0A7V9TD36-F1-model_v6: TM-score(full)=0.416 < 0.5
+  [FAIL] AF-A0A950RL65-F1-model_v6: TM-score(full)=0.459 < 0.5
+  [PASS] MGYP000612062972: TM-score(full)=0.577, TM-score(IgV)=0.756
+  [PASS] MGYP002715609761: TM-score(full)=0.714, TM-score(IgV)=0.771
+  [PASS] MGYP001564615785: TM-score(full)=0.657, TM-score(IgV)=0.559
+  [PASS] MGYP001627636299: TM-score(full)=0.502, TM-score(IgV)=0.607
+  [FAIL] MGYP000574747195: TM-score(full)=0.495 < 0.5
+  [PASS] MGYP002080013784: TM-score(full)=0.646, TM-score(IgV)=0.742
+  [PASS] AF-A0A0Q7QGB6-F1-model_v6: TM-score(full)=0.514, TM-score(IgV)=0.531
+  [FAIL] AF-A0A947YSW2-F1-model_v6: TM-score(full)=0.489 < 0.5
+  [PASS] AF-A0A2V9FYW8-F1-model_v6: TM-score(full)=0.511, TM-score(IgV)=0.568
+  [PASS] AF-A0AAP2UXA1-F1-model_v6: TM-score(full)=0.532, TM-score(IgV)=0.556
+  [PASS] MGYP000610133985: TM-score(full)=0.572, TM-score(IgV)=0.599
+  [PASS] MGYP002634075420: TM-score(full)=0.701, TM-score(IgV)=0.631
+  [PASS] MGYP001595225578: TM-score(full)=0.505, TM-score(IgV)=0.561
+  [FAIL] AF-A0A518C0Y5-F1-model_v6: TM-score(full)=0.492 < 0.5
+  [FAIL] MGYP001049817744: TM-score(full)=0.455 < 0.5
+  [FAIL] AF-A0A8J7RGR5-F1-model_v6: TM-score(full)=0.457 < 0.5
+  [FAIL] MGYP003997884683: TM-score(full)=0.432 < 0.5
+  [FAIL] MGYP003571907062: TM-score(full)=0.391 < 0.5
+  [FAIL] MGYP001122442137: TM-score(full)=0.465 < 0.5
+  [PASS] MGYP000340328565: TM-score(full)=0.847, TM-score(IgV)=0.837
+  [FAIL] MGYP000538130060: TM-score(full)=0.422 < 0.5
+  [FAIL] MGYP001161694214: TM-score(full)=0.413 < 0.5
+  [FAIL] AF-A0A7V3T5F8-F1-model_v6: TM-score(full)=0.482 < 0.5
+  [PASS] MGYP001571978814: TM-score(full)=0.546, TM-score(IgV)=0.520
+  [FAIL] AF-A0A1Y4JMB4-F1-model_v6: TM-score(full)=0.404 < 0.5
+  [PASS] MGYP000027754391: TM-score(full)=0.631, TM-score(IgV)=0.686
+  [FAIL] AF-A0A7V4MVL9-F1-model_v6: TM-score(full)=0.411 < 0.5
+  [PASS] AF-A0A1H4GA84-F1-model_v6: TM-score(full)=0.530, TM-score(IgV)=0.551
+  [FAIL] MGYP003576851709: TM-score(full)=0.443 < 0.5
+  [FAIL] MGYP003304804196: TM-score(full)=0.480 < 0.5
+  [PASS] MGYP000066210565: TM-score(full)=0.660, TM-score(IgV)=0.616
+  [FAIL] MGYP003393468704: TM-score(full)=0.449 < 0.5
+  [PASS] MGYP000902684582: TM-score(full)=0.586, TM-score(IgV)=0.633
+  [PASS] MGYP000208781171: TM-score(full)=0.689, TM-score(IgV)=0.775
+  [PASS] MGYP002715606129: TM-score(full)=0.662, TM-score(IgV)=0.625
+  [FAIL] MGYP001370593591: TM-score(full)=0.404 < 0.5
+  [PASS] MGYP000496672628: TM-score(full)=0.802, TM-score(IgV)=0.746
+  [PASS] MGYP000438120439: TM-score(full)=0.680, TM-score(IgV)=0.628
+  [PASS] MGYP001409377306: TM-score(full)=0.765, TM-score(IgV)=0.791
+  [FAIL] AF-A0A318D6C2-F1-model_v6: TM-score(full)=0.454 < 0.5
+  [FAIL] AF-A0A1U9NLJ4-F1-model_v6: TM-score(full)=0.483 < 0.5
+  [PASS] MGYP000037749721: TM-score(full)=0.708, TM-score(IgV)=0.701
+  [PASS] AF-A0A352JC80-F1-model_v6: TM-score(full)=0.555, TM-score(IgV)=0.533
+  [FAIL] AF-A0A5C5VVM5-F1-model_v6: TM-score(full)=0.430 < 0.5
+  [FAIL] MGYP000302462611: TM-score(full)=0.498 < 0.5
+  [PASS] MGYP002884907798: TM-score(full)=0.584, TM-score(IgV)=0.766
+  [PASS] MGYP000512576374: TM-score(full)=0.621, TM-score(IgV)=0.694
+  [PASS] AF-A0A918XNY2-F1-model_v6: TM-score(full)=0.584, TM-score(IgV)=0.574
+  [FAIL] AF-A0A2G6HZ70-F1-model_v6: TM-score(full)=0.367 < 0.5
+  [PASS] MGYP000565264087: TM-score(full)=0.769, TM-score(IgV)=0.662
+  [FAIL] AF-A0A542DWY0-F1-model_v6: TM-score(full)=0.351 < 0.5
+  [FAIL] AF-A0A7C3KBM3-F1-model_v6: TM-score(full)=0.483 < 0.5
+  [PASS] MGYP001126476148: TM-score(full)=0.544, TM-score(IgV)=0.506
+  [FAIL] AF-A0AAU7U4B1-F1-model_v6: TM-score(full)=0.410 < 0.5
+  [FAIL] AF-A0A938FEJ3-F1-model_v6: TM-score(full)=0.490 < 0.5
+  [PASS] MGYP000188133449: TM-score(full)=0.616, TM-score(IgV)=0.785
+  [FAIL] AF-A0A6I3LJY2-F1-model_v6: TM-score(full)=0.464 < 0.5
+  [FAIL] MGYP001239142507: TM-score(full)=0.433 < 0.5
+  [PASS] MGYP000477121203: TM-score(full)=0.663, TM-score(IgV)=0.787
+  [FAIL] AF-A0A1M5MC87-F1-model_v6: TM-score(full)=0.461 < 0.5
+  [FAIL] AF-A0A1W9SPJ4-F1-model_v6: TM-score(full)=0.467 < 0.5
+  [FAIL] MGYP001313655362: TM-score(full)=0.438 < 0.5
+  [FAIL] AF-A0A969JN34-F1-model_v6: TM-score(full)=0.429 < 0.5
+  [FAIL] MGYP000285991871: TM-score(full)=0.474 < 0.5
+  [FAIL] AF-A0A933VRW9-F1-model_v6: TM-score(full)=0.373 < 0.5
+  [PASS] MGYP001574853157: TM-score(full)=0.554, TM-score(IgV)=0.572
+  [FAIL] AF-A0A7V0XHF1-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [FAIL] MGYP000845472504: TM-score(full)=0.487 < 0.5
+  [PASS] MGYP000696045493: TM-score(full)=0.617, TM-score(IgV)=0.739
+  [FAIL] AF-A0A517YIJ4-F1-model_v6: TM-score(full)=0.500 < 0.5
+  [FAIL] AF-A0A6I3SL49-F1-model_v6: TM-score(full)=0.495 < 0.5
+  [FAIL] MGYP000851047628: TM-score(full)=0.460 < 0.5
+  [FAIL] AF-A0A5C4U6A5-F1-model_v6: TM-score(full)=0.398 < 0.5
+  [FAIL] MGYP003577967108: TM-score(full)=0.494 < 0.5
+  [FAIL] AF-A0A933UCU8-F1-model_v6: TM-score(full)=0.460 < 0.5
+  [FAIL] AF-A0A1G2SEZ0-F1-model_v6: TM-score(full)=0.380 < 0.5
+  [FAIL] AF-A0A7V0YDE3-F1-model_v6: TM-score(full)=0.344 < 0.5
+  [FAIL] AF-A0A6A2FS84-F1-model_v6: TM-score(full)=0.467 < 0.5
+  [FAIL] MGYP000673786490: TM-score(full)=0.440 < 0.5
+  [PASS] AF-A0A126T4A5-F1-model_v6: TM-score(full)=0.544, TM-score(IgV)=0.563
+  [PASS] MGYP001594600347: TM-score(full)=0.642, TM-score(IgV)=0.583
+  [FAIL] MGYP001613882093: TM-score(full)=0.391 < 0.5
+  [PASS] AF-A0A8J7QFN4-F1-model_v6: TM-score(full)=0.524, TM-score(IgV)=0.574
+  [FAIL] MGYP001384159637: TM-score(full)=0.409 < 0.5
+  [PASS] MGYP002751758771: TM-score(full)=0.693, TM-score(IgV)=0.766
+  [FAIL] AF-A0A2E8GT17-F1-model_v6: TM-score(full)=0.488 < 0.5
+  [PASS] AF-A0AA95M1P8-F1-model_v6: TM-score(full)=0.593, TM-score(IgV)=0.547
+  [FAIL] AF-A0A7Y1ULA0-F1-model_v6: TM-score(full)=0.416 < 0.5
+  [PASS] MGYP002052367172: TM-score(full)=0.716, TM-score(IgV)=0.674
+  [FAIL] AF-A0AAP2E3M3-F1-model_v6: TM-score(full)=0.429 < 0.5
+  [PASS] MGYP003297404704: TM-score(full)=0.506, TM-score(IgV)=0.500
+  [PASS] AF-A0A7V2X7D6-F1-model_v6: TM-score(full)=0.521, TM-score(IgV)=0.672
+  [FAIL] MGYP001003685721: TM-score(full)=0.405 < 0.5
+  [PASS] AF-A0A2P8G2B0-F1-model_v6: TM-score(full)=0.518, TM-score(IgV)=0.484
+  [PASS] AF-A0A945AHH7-F1-model_v6: TM-score(full)=0.530, TM-score(IgV)=0.560
+  [PASS] MGYP003623866077: TM-score(full)=0.752, TM-score(IgV)=0.677
+  [PASS] AF-A0A1W6LL88-F1-model_v6: TM-score(full)=0.532, TM-score(IgV)=0.416
+  [FAIL] MGYP003978531987: TM-score(full)=0.401 < 0.5
+  [FAIL] AF-A0AA47BRI3-F1-model_v6: TM-score(full)=0.383 < 0.5
+  [FAIL] AF-A0A922XQ58-F1-model_v6: TM-score(full)=0.368 < 0.5
+  [PASS] MGYP000676602338: TM-score(full)=0.775, TM-score(IgV)=0.710
+  [PASS] AF-A0A539ED72-F1-model_v6: TM-score(full)=0.568, TM-score(IgV)=0.534
+  [PASS] MGYP001610575430: TM-score(full)=0.515, TM-score(IgV)=0.551
+  [FAIL] MGYP003563702122: TM-score(full)=0.351 < 0.5
+  [PASS] AF-A0A845TY78-F1-model_v6: TM-score(full)=0.535, TM-score(IgV)=0.518
+  [FAIL] AF-A0AA43JN75-F1-model_v6: TM-score(full)=0.403 < 0.5
+  [FAIL] AF-A0A971JN85-F1-model_v6: TM-score(full)=0.373 < 0.5
+  [PASS] MGYP002223785725: TM-score(full)=0.630, TM-score(IgV)=0.665
+  [PASS] MGYP001021946672: TM-score(full)=0.536, TM-score(IgV)=0.620
+  [PASS] MGYP000428841734: TM-score(full)=0.676, TM-score(IgV)=0.674
+  [FAIL] MGYP001211621392: TM-score(full)=0.457 < 0.5
+  [FAIL] AF-A0A132H4Y2-F1-model_v6: TM-score(full)=0.419 < 0.5
+  [FAIL] MGYP003596485876: TM-score(full)=0.451 < 0.5
+  [PASS] AF-A0A538TET5-F1-model_v6: TM-score(full)=0.552, TM-score(IgV)=0.542
+  [FAIL] MGYP003624047671: TM-score(full)=0.455 < 0.5
+  [PASS] MGYP002785160826: TM-score(full)=0.611, TM-score(IgV)=0.658
+  [FAIL] AF-A0A2V6RD42-F1-model_v6: TM-score(full)=0.445 < 0.5
+  [FAIL] MGYP001389611720: TM-score(full)=0.406 < 0.5
+  [PASS] MGYP000120476474: TM-score(full)=0.778, TM-score(IgV)=0.721
+  [PASS] MGYP003485871869: TM-score(full)=0.656, TM-score(IgV)=0.570
+  [FAIL] AF-A0A256ACF0-F1-model_v6: TM-score(full)=0.436 < 0.5
+  [PASS] MGYP001156568940: TM-score(full)=0.655, TM-score(IgV)=0.680
+  [PASS] MGYP000046833480: TM-score(full)=0.528, TM-score(IgV)=0.447
+  [PASS] MGYP000387417128: TM-score(full)=0.712, TM-score(IgV)=0.757
+  [PASS] MGYP000679433639: TM-score(full)=0.648, TM-score(IgV)=0.632
+  [FAIL] AF-A0A385SLA0-F1-model_v6: TM-score(full)=0.492 < 0.5
+  [FAIL] MGYP003395743383: TM-score(full)=0.493 < 0.5
+  [FAIL] AF-A0A9D8BQE1-F1-model_v6: TM-score(full)=0.421 < 0.5
+  [PASS] MGYP003596135904: TM-score(full)=0.532, TM-score(IgV)=0.526
+  [FAIL] MGYP001360617060: TM-score(full)=0.357 < 0.5
+  [PASS] AF-A0A2S1R1H5-F1-model_v6: TM-score(full)=0.565, TM-score(IgV)=0.557
+  [FAIL] MGYP001587359237: TM-score(full)=0.494 < 0.5
+  [FAIL] AF-A0A7X6SQK8-F1-model_v6: TM-score(full)=0.452 < 0.5
+  [PASS] MGYP000136928767: TM-score(full)=0.712, TM-score(IgV)=0.665
+  [FAIL] MGYP002870024110: TM-score(full)=0.432 < 0.5
+  [FAIL] MGYP001606615574: TM-score(full)=0.468 < 0.5
+  [FAIL] AF-A0A3N0CNN0-F1-model_v6: TM-score(full)=0.376 < 0.5
+  [PASS] MGYP000069880417: TM-score(full)=0.629, TM-score(IgV)=0.785
+  [FAIL] MGYP001557669287: TM-score(full)=0.470 < 0.5
+  [PASS] MGYP000314944008: TM-score(full)=0.677, TM-score(IgV)=0.763
+  [FAIL] MGYP000398366645: TM-score(full)=0.392 < 0.5
+  [FAIL] AF-A0A2V6BMT2-F1-model_v6: TM-score(full)=0.484 < 0.5
+  [PASS] MGYP002632737604: TM-score(full)=0.542, TM-score(IgV)=0.542
+  [FAIL] AF-A0AAV6CKD4-F1-model_v6: TM-score(full)=0.412 < 0.5
+  [FAIL] AF-A0A962WGN5-F1-model_v6: TM-score(full)=0.437 < 0.5
+  [PASS] MGYP000688441967: TM-score(full)=0.534, TM-score(IgV)=0.680
+  [FAIL] AF-A0A9E2R721-F1-model_v6: TM-score(full)=0.425 < 0.5
+  [PASS] MGYP001218867983: TM-score(full)=0.718, TM-score(IgV)=0.680
+  [PASS] MGYP000464232814: TM-score(full)=0.719, TM-score(IgV)=0.775
+  [PASS] MGYP000898959723: TM-score(full)=0.507, TM-score(IgV)=0.561
+  [FAIL] MGYP000338935864: TM-score(full)=0.449 < 0.5
+  [FAIL] AF-A0A9D7UGN1-F1-model_v6: TM-score(full)=0.488 < 0.5
+  [PASS] MGYP001339407858: TM-score(full)=0.762, TM-score(IgV)=0.748
+  [FAIL] AF-A0A7C3HW52-F1-model_v6: TM-score(full)=0.466 < 0.5
+  [FAIL] AF-A0A3B9UBC8-F1-model_v6: TM-score(full)=0.475 < 0.5
+  [FAIL] AF-A0A949S050-F1-model_v6: TM-score(full)=0.438 < 0.5
+  [FAIL] MGYP001039312778: TM-score(full)=0.475 < 0.5
+  [PASS] MGYP002626592833: TM-score(full)=0.533, TM-score(IgV)=0.550
+  [FAIL] MGYP001420557339: TM-score(full)=0.372 < 0.5
+  [PASS] MGYP003473891100: TM-score(full)=0.729, TM-score(IgV)=0.743
+  [FAIL] AF-A0A354BPQ2-F1-model_v6: TM-score(full)=0.367 < 0.5
+  [PASS] AF-A0AB34R2X7-F1-model_v6: TM-score(full)=0.611, TM-score(IgV)=0.759
+  [FAIL] AF-A0A3N0ZQW4-F1-model_v6: TM-score(full)=0.481 < 0.5
+  [FAIL] AF-A0A349MAH1-F1-model_v6: TM-score(full)=0.431 < 0.5
+  [PASS] AF-A0A661A7K9-F1-model_v6: TM-score(full)=0.520, TM-score(IgV)=0.544
+  [PASS] MGYP000424289105: TM-score(full)=0.591, TM-score(IgV)=0.691
+  [FAIL] MGYP001795656809: TM-score(full)=0.462 < 0.5
+  [PASS] MGYP002756125061: TM-score(full)=0.583, TM-score(IgV)=0.707
+  [PASS] MGYP000639306285: TM-score(full)=0.662, TM-score(IgV)=0.748
+  [PASS] MGYP000630078319: TM-score(full)=0.576, TM-score(IgV)=0.524
+  [PASS] MGYP000116337219: TM-score(full)=0.605, TM-score(IgV)=0.751
+  [FAIL] MGYP003513018896: TM-score(full)=0.441 < 0.5
+  [FAIL] AF-A0A3B8VLK7-F1-model_v6: TM-score(full)=0.357 < 0.5
+  [FAIL] MGYP003567789734: TM-score(full)=0.406 < 0.5
+  [FAIL] MGYP001327100196: TM-score(full)=0.497 < 0.5
+  [PASS] AF-A0A841J5B8-F1-model_v6: TM-score(full)=0.547, TM-score(IgV)=0.507
+  [PASS] MGYP001390513186: TM-score(full)=0.651, TM-score(IgV)=0.668
+  [FAIL] AF-U3ARZ4-F1-model_v6: TM-score(full)=0.467 < 0.5
+  [PASS] MGYP000307960671: TM-score(full)=0.638, TM-score(IgV)=0.614
+  [PASS] AF-A0A421CNE0-F1-model_v6: TM-score(full)=0.546, TM-score(IgV)=0.574
+  [FAIL] AF-A0A6C1TYI2-F1-model_v6: TM-score(full)=0.400 < 0.5
+  [FAIL] MGYP002377787118: TM-score(full)=0.427 < 0.5
+  [FAIL] AF-A0A8T7DY84-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [PASS] MGYP000512332585: TM-score(full)=0.688, TM-score(IgV)=0.741
+  [FAIL] AF-A0A2V6PJ89-F1-model_v6: TM-score(full)=0.494 < 0.5
+  [FAIL] MGYP003321029534: TM-score(full)=0.395 < 0.5
+  [FAIL] AF-A0A970ZVU6-F1-model_v6: TM-score(full)=0.344 < 0.5
+  [FAIL] AF-A0A9E6W637-F1-model_v6: TM-score(full)=0.477 < 0.5
+  [FAIL] AF-A0A933X6G2-F1-model_v6: TM-score(full)=0.478 < 0.5
+  [PASS] MGYP000574254392: TM-score(full)=0.501, TM-score(IgV)=0.521
+  [PASS] AF-A0A946GUN8-F1-model_v6: TM-score(full)=0.599, TM-score(IgV)=0.583
+  [FAIL] AF-A0A1W2A673-F1-model_v6: TM-score(full)=0.436 < 0.5
+  [FAIL] AF-A0A1G3AGG2-F1-model_v6: TM-score(full)=0.477 < 0.5
+  [FAIL] AF-A0A3D4B2S4-F1-model_v6: TM-score(full)=0.426 < 0.5
+  [PASS] MGYP001582292873: TM-score(full)=0.501, TM-score(IgV)=0.656
+  [PASS] MGYP000220260432: TM-score(full)=0.701, TM-score(IgV)=0.757
+  [FAIL] AF-A0A933X4X3-F1-model_v6: TM-score(full)=0.468 < 0.5
+  [PASS] MGYP002648951805: TM-score(full)=0.727, TM-score(IgV)=0.848
+  [PASS] MGYP003687346099: TM-score(full)=0.695, TM-score(IgV)=0.796
+  [FAIL] AF-A0A938HVQ6-F1-model_v6: TM-score(full)=0.479 < 0.5
+  [FAIL] MGYP001813779241: TM-score(full)=0.400 < 0.5
+  [FAIL] MGYP001166946018: TM-score(full)=0.466 < 0.5
+  [FAIL] AF-A0A356NHX2-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [PASS] MGYP001386691211: TM-score(full)=0.576, TM-score(IgV)=0.557
+  [FAIL] MGYP001268813895: TM-score(full)=0.479 < 0.5
+  [FAIL] AF-A0A847ALB9-F1-model_v6: TM-score(full)=0.409 < 0.5
+  [FAIL] AF-A0A193QGS0-F1-model_v6: TM-score(full)=0.383 < 0.5
+  [FAIL] AF-A0A2G4GF32-F1-model_v6: TM-score(full)=0.460 < 0.5
+  [PASS] MGYP002787119922: TM-score(full)=0.763, TM-score(IgV)=0.772
+  [PASS] AF-A0A2V5PLP9-F1-model_v6: TM-score(full)=0.531, TM-score(IgV)=0.628
+  [FAIL] MGYP003915782915: TM-score(full)=0.451 < 0.5
+  [PASS] MGYP000488204394: TM-score(full)=0.587, TM-score(IgV)=0.735
+  [PASS] MGYP001770350986: TM-score(full)=0.588, TM-score(IgV)=0.622
+  [PASS] MGYP003538106677: TM-score(full)=0.563, TM-score(IgV)=0.468
+  [FAIL] MGYP001057649172: TM-score(full)=0.441 < 0.5
+  [PASS] MGYP000711844516: TM-score(full)=0.788, TM-score(IgV)=0.782
+  [PASS] AF-A0A925GVF4-F1-model_v6: TM-score(full)=0.564, TM-score(IgV)=0.498
+  [PASS] MGYP001157520077: TM-score(full)=0.535, TM-score(IgV)=0.658
+  [PASS] MGYP000560203597: TM-score(full)=0.771, TM-score(IgV)=0.688
+  [FAIL] AF-A0AA43J6J9-F1-model_v6: TM-score(full)=0.461 < 0.5
+  [FAIL] AF-A0A956A590-F1-model_v6: TM-score(full)=0.390 < 0.5
+  [FAIL] AF-A0A4Y8UJX4-F1-model_v6: TM-score(full)=0.408 < 0.5
+  [FAIL] MGYP000131844181: TM-score(full)=0.392 < 0.5
+  [FAIL] AF-A0A2R3JN45-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [PASS] MGYP003347764527: TM-score(full)=0.556, TM-score(IgV)=0.644
+  [FAIL] AF-A0A925XZR6-F1-model_v6: TM-score(full)=0.470 < 0.5
+  [PASS] MGYP001570739346: TM-score(full)=0.504, TM-score(IgV)=0.618
+  [PASS] MGYP002715453398: TM-score(full)=0.718, TM-score(IgV)=0.705
+  [PASS] AF-A0A938F7L6-F1-model_v6: TM-score(full)=0.547, TM-score(IgV)=0.612
+  [FAIL] AF-A0A2V5XBV3-F1-model_v6: TM-score(full)=0.401 < 0.5
+  [FAIL] AF-A0A651H2J0-F1-model_v6: TM-score(full)=0.435 < 0.5
+  [FAIL] AF-A0A945WPQ5-F1-model_v6: TM-score(full)=0.345 < 0.5
+  [PASS] MGYP000281334345: TM-score(full)=0.782, TM-score(IgV)=0.746
+  [FAIL] MGYP000079534465: TM-score(full)=0.392 < 0.5
+  [FAIL] AF-A0A5N1IPA3-F1-model_v6: TM-score(full)=0.444 < 0.5
+  [PASS] MGYP000214017995: TM-score(full)=0.841, TM-score(IgV)=0.766
+  [FAIL] AF-A0A2E7D2A7-F1-model_v6: TM-score(full)=0.458 < 0.5
+  [FAIL] AF-A0A3D4F819-F1-model_v6: TM-score(full)=0.446 < 0.5
+  [FAIL] MGYP000050081671: TM-score(full)=0.455 < 0.5
+  [FAIL] MGYP000741592620: TM-score(full)=0.460 < 0.5
+  [FAIL] MGYP001568442342: TM-score(full)=0.397 < 0.5
+  [PASS] AF-A0A1G0J6Z8-F1-model_v6: TM-score(full)=0.586, TM-score(IgV)=0.555
+  [PASS] MGYP000341890852: TM-score(full)=0.538, TM-score(IgV)=0.570
+  [FAIL] AF-A0A522M6I5-F1-model_v6: TM-score(full)=0.364 < 0.5
+  [FAIL] MGYP001296069994: TM-score(full)=0.492 < 0.5
+  [PASS] MGYP001085534108: TM-score(full)=0.709, TM-score(IgV)=0.673
+  [PASS] AF-A0A523QU40-F1-model_v6: TM-score(full)=0.542, TM-score(IgV)=0.536
+  [FAIL] MGYP003962728403: TM-score(full)=0.380 < 0.5
+  [FAIL] AF-Q30Z96-F1-model_v6: TM-score(full)=0.373 < 0.5
+  [PASS] MGYP000568439123: TM-score(full)=0.550, TM-score(IgV)=0.633
+  [FAIL] AF-A0A0Q5JVY9-F1-model_v6: TM-score(full)=0.367 < 0.5
+  [PASS] MGYP003307893062: TM-score(full)=0.521, TM-score(IgV)=0.502
+  [PASS] MGYP003384927894: TM-score(full)=0.606, TM-score(IgV)=0.576
+  [PASS] MGYP001554885150: TM-score(full)=0.578, TM-score(IgV)=0.640
+  [FAIL] AF-A0A3D4B2P5-F1-model_v6: TM-score(full)=0.439 < 0.5
+  [FAIL] AF-A0A345UKJ1-F1-model_v6: TM-score(full)=0.431 < 0.5
+  [PASS] MGYP000614802118: TM-score(full)=0.538, TM-score(IgV)=0.508
+  [FAIL] AF-A0A7C5HP63-F1-model_v6: TM-score(full)=0.444 < 0.5
+  [PASS] AF-A0A7C2W9C5-F1-model_v6: TM-score(full)=0.567, TM-score(IgV)=0.590
+  [PASS] MGYP003302623134: TM-score(full)=0.524, TM-score(IgV)=0.660
+  [FAIL] MGYP000933832876: TM-score(full)=0.466 < 0.5
+  [FAIL] MGYP001569788424: TM-score(full)=0.455 < 0.5
+  [FAIL] AF-A0A840X0R9-F1-model_v6: TM-score(full)=0.487 < 0.5
+  [FAIL] AF-A0A7V4A918-F1-model_v6: TM-score(full)=0.476 < 0.5
+  [PASS] MGYP003349355531: TM-score(full)=0.518, TM-score(IgV)=0.681
+  [PASS] MGYP003467804798: TM-score(full)=0.510, TM-score(IgV)=0.596
+  [PASS] AF-A0A7X8IE37-F1-model_v6: TM-score(full)=0.525, TM-score(IgV)=0.436
+  [PASS] MGYP002789225930: TM-score(full)=0.696, TM-score(IgV)=0.698
+  [FAIL] AF-A0A5C5X3Q9-F1-model_v6: TM-score(full)=0.493 < 0.5
+  [FAIL] MGYP000573638153: TM-score(full)=0.371 < 0.5
+  [PASS] AF-A0A9E1IE90-F1-model_v6: TM-score(full)=0.564, TM-score(IgV)=0.575
+  [PASS] MGYP001047349769: TM-score(full)=0.530, TM-score(IgV)=0.546
+  [FAIL] AF-A0A367ER08-F1-model_v6: TM-score(full)=0.415 < 0.5
+  [FAIL] MGYP001553295419: TM-score(full)=0.370 < 0.5
+  [FAIL] MGYP002523262848: TM-score(full)=0.479 < 0.5
+  [FAIL] AF-A0A4P5ZB47-F1-model_v6: TM-score(full)=0.492 < 0.5
+  [FAIL] AF-A0A536RRJ6-F1-model_v6: TM-score(full)=0.467 < 0.5
+  [FAIL] AF-A0A1V4WYG6-F1-model_v6: TM-score(full)=0.443 < 0.5
+  [PASS] MGYP001021322884: TM-score(full)=0.768, TM-score(IgV)=0.704
+  [FAIL] AF-A0A534ZT23-F1-model_v6: TM-score(full)=0.370 < 0.5
+  [PASS] MGYP003640172089: TM-score(full)=0.630, TM-score(IgV)=0.708
+  [PASS] MGYP000384533980: TM-score(full)=0.601, TM-score(IgV)=0.561
+  [FAIL] MGYP003291917714: TM-score(full)=0.478 < 0.5
+  [PASS] MGYP001578313701: TM-score(full)=0.535, TM-score(IgV)=0.538
+  [PASS] MGYP000474870910: TM-score(full)=0.669, TM-score(IgV)=0.645
+  [PASS] MGYP000099686589: TM-score(full)=0.652, TM-score(IgV)=0.667
+  [FAIL] MGYP001307182498: TM-score(full)=0.367 < 0.5
+  [FAIL] MGYP001557634713: TM-score(full)=0.435 < 0.5
+  [PASS] MGYP000386464039: TM-score(full)=0.579, TM-score(IgV)=0.760
+  [FAIL] MGYP003305583774: TM-score(full)=0.419 < 0.5
+  [FAIL] AF-A0A6J5EQS2-F1-model_v6: TM-score(full)=0.368 < 0.5
+  [PASS] AF-A0A938BRU8-F1-model_v6: TM-score(full)=0.506, TM-score(IgV)=0.494
+  [PASS] MGYP001587180614: TM-score(full)=0.653, TM-score(IgV)=0.834
+  [FAIL] AF-A0A9E4J2K4-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [PASS] MGYP002718137916: TM-score(full)=0.602, TM-score(IgV)=0.680
+  [PASS] MGYP000772805637: TM-score(full)=0.589, TM-score(IgV)=0.780
+  [FAIL] MGYP000712265713: TM-score(full)=0.460 < 0.5
+  [FAIL] AF-A0A7V8YG98-F1-model_v6: TM-score(full)=0.454 < 0.5
+  [FAIL] AF-A0A1M4UTJ3-F1-model_v6: TM-score(full)=0.417 < 0.5
+  [PASS] MGYP000285023581: TM-score(full)=0.629, TM-score(IgV)=0.762
+  [PASS] MGYP000073546535: TM-score(full)=0.684, TM-score(IgV)=0.648
+  [PASS] MGYP001794090611: TM-score(full)=0.769, TM-score(IgV)=0.703
+  [FAIL] MGYP001385451362: TM-score(full)=0.487 < 0.5
+  [PASS] MGYP000527500444: TM-score(full)=0.532, TM-score(IgV)=0.710
+  [FAIL] MGYP000919494752: TM-score(full)=0.453 < 0.5
+  [FAIL] AF-A0A1I1UZH3-F1-model_v6: TM-score(full)=0.497 < 0.5
+  [FAIL] MGYP003302989874: TM-score(full)=0.403 < 0.5
+  [FAIL] AF-A0A1T3NM43-F1-model_v6: TM-score(full)=0.456 < 0.5
+  [FAIL] MGYP001398761936: TM-score(full)=0.497 < 0.5
+  [FAIL] AF-A0A972HJB2-F1-model_v6: TM-score(full)=0.406 < 0.5
+  [PASS] MGYP000481930342: TM-score(full)=0.718, TM-score(IgV)=0.660
+  [PASS] MGYP003349398104: TM-score(full)=0.583, TM-score(IgV)=0.657
+  [PASS] MGYP001223753244: TM-score(full)=0.555, TM-score(IgV)=0.584
+  [PASS] MGYP002633581392: TM-score(full)=0.579, TM-score(IgV)=0.677
+  [PASS] MGYP000576153638: TM-score(full)=0.580, TM-score(IgV)=0.692
+  [FAIL] MGYP003571898523: TM-score(full)=0.492 < 0.5
+  [FAIL] MGYP001359656102: TM-score(full)=0.415 < 0.5
+  [FAIL] AF-A0A2S8G4G7-F1-model_v6: TM-score(full)=0.418 < 0.5
+  [FAIL] MGYP002716838700: TM-score(full)=0.477 < 0.5
+  [PASS] MGYP001560083824: TM-score(full)=0.571, TM-score(IgV)=0.557
+  [FAIL] MGYP001137329437: TM-score(full)=0.448 < 0.5
+  [FAIL] AF-A0A969FUL1-F1-model_v6: TM-score(full)=0.388 < 0.5
+  [PASS] AF-A0A1M3L3H2-F1-model_v6: TM-score(full)=0.506, TM-score(IgV)=0.511
+  [PASS] AF-A0A936JNN5-F1-model_v6: TM-score(full)=0.509, TM-score(IgV)=0.650
+  [PASS] MGYP000288405346: TM-score(full)=0.671, TM-score(IgV)=0.696
+  [FAIL] MGYP000382519680: TM-score(full)=0.415 < 0.5
+  [PASS] MGYP001916172917: TM-score(full)=0.689, TM-score(IgV)=0.751
+  [PASS] MGYP003572277033: TM-score(full)=0.508, TM-score(IgV)=0.717
+  [PASS] MGYP000521603949: TM-score(full)=0.515, TM-score(IgV)=0.677
+  [FAIL] MGYP003979412739: TM-score(full)=0.474 < 0.5
+  [PASS] AF-A0A1I4ISJ8-F1-model_v6: TM-score(full)=0.501, TM-score(IgV)=0.551
+  [FAIL] AF-A0A9D8FR61-F1-model_v6: TM-score(full)=0.458 < 0.5
+  [PASS] MGYP000433286564: TM-score(full)=0.672, TM-score(IgV)=0.742
+  [FAIL] AF-A0A1F5QP37-F1-model_v6: TM-score(full)=0.410 < 0.5
+  [PASS] MGYP002745212262: TM-score(full)=0.677, TM-score(IgV)=0.817
+  [PASS] AF-S7XAS7-F1-model_v6: TM-score(full)=0.512, TM-score(IgV)=0.558
+  [FAIL] MGYP002626663921: TM-score(full)=0.456 < 0.5
+  [PASS] MGYP002053482443: TM-score(full)=0.743, TM-score(IgV)=0.670
+  [PASS] MGYP000084620532: TM-score(full)=0.701, TM-score(IgV)=0.737
+  [FAIL] MGYP000896165360: TM-score(full)=0.462 < 0.5
+  [FAIL] MGYP002656255071: TM-score(full)=0.416 < 0.5
+  [FAIL] AF-A0A379MS70-F1-model_v6: TM-score(full)=0.437 < 0.5
+  [FAIL] MGYP001152449162: TM-score(full)=0.419 < 0.5
+  [FAIL] MGYP002561878368: TM-score(full)=0.479 < 0.5
+  [FAIL] MGYP001436994558: TM-score(full)=0.493 < 0.5
+  [FAIL] AF-A0A1U9NLL9-F1-model_v6: TM-score(full)=0.498 < 0.5
+  [FAIL] AF-A0A358N2K3-F1-model_v6: TM-score(full)=0.439 < 0.5
+  [PASS] MGYP003382788117: TM-score(full)=0.512, TM-score(IgV)=0.589
+  [PASS] MGYP000422998817: TM-score(full)=0.643, TM-score(IgV)=0.613
+  [FAIL] AF-G8X5U9-F1-model_v6: TM-score(full)=0.370 < 0.5
+  [FAIL] AF-A0AB36TDE9-F1-model_v6: TM-score(full)=0.391 < 0.5
+  [PASS] MGYP001918265873: TM-score(full)=0.713, TM-score(IgV)=0.848
+  [FAIL] AF-A0A242KV53-F1-model_v6: TM-score(full)=0.396 < 0.5
+  [PASS] MGYP000568536180: TM-score(full)=0.703, TM-score(IgV)=0.627
+  [PASS] MGYP000270397569: TM-score(full)=0.684, TM-score(IgV)=0.735
+  [FAIL] MGYP001222993320: TM-score(full)=0.478 < 0.5
+  [FAIL] MGYP001456758215: TM-score(full)=0.498 < 0.5
+  [PASS] MGYP002779957592: TM-score(full)=0.784, TM-score(IgV)=0.735
+  [PASS] AF-A0A0G0IWC3-F1-model_v6: TM-score(full)=0.564, TM-score(IgV)=0.577
+  [FAIL] AF-A0A4Q5NT66-F1-model_v6: TM-score(full)=0.399 < 0.5
+  [PASS] MGYP000572179358: TM-score(full)=0.757, TM-score(IgV)=0.679
+  [PASS] MGYP000642655971: TM-score(full)=0.682, TM-score(IgV)=0.742
+  [PASS] MGYP000092745354: TM-score(full)=0.722, TM-score(IgV)=0.802
+  [PASS] MGYP000028904530: TM-score(full)=0.706, TM-score(IgV)=0.658
+  [PASS] MGYP001796560044: TM-score(full)=0.758, TM-score(IgV)=0.682
+  [FAIL] MGYP000247115693: TM-score(full)=0.467 < 0.5
+  [FAIL] MGYP001392181685: TM-score(full)=0.401 < 0.5
+  [PASS] AF-A0A7W6HUA9-F1-model_v6: TM-score(full)=0.553, TM-score(IgV)=0.641
+  [FAIL] AF-A0A3D1NT08-F1-model_v6: TM-score(full)=0.450 < 0.5
+  [PASS] MGYP000561547740: TM-score(full)=0.630, TM-score(IgV)=0.576
+  [FAIL] MGYP001590648639: TM-score(full)=0.431 < 0.5
+  [PASS] MGYP003507338926: TM-score(full)=0.540, TM-score(IgV)=0.717
+  [PASS] AF-A0A7K0TL15-F1-model_v6: TM-score(full)=0.575, TM-score(IgV)=0.569
+  [FAIL] AF-A0A971FF76-F1-model_v6: TM-score(full)=0.467 < 0.5
+  [FAIL] MGYP000343400627: TM-score(full)=0.465 < 0.5
+  [PASS] MGYP001796198515: TM-score(full)=0.691, TM-score(IgV)=0.735
+  [FAIL] MGYP003337195410: TM-score(full)=0.443 < 0.5
+  [FAIL] AF-A0A2V6X4R1-F1-model_v6: TM-score(full)=0.491 < 0.5
+  [FAIL] AF-A0AAU9CCW7-F1-model_v6: TM-score(full)=0.433 < 0.5
+  [FAIL] AF-A0A7R7TGC0-F1-model_v6: TM-score(full)=0.478 < 0.5
+  [PASS] MGYP001796516090: TM-score(full)=0.714, TM-score(IgV)=0.694
+  [PASS] AF-A0A968U807-F1-model_v6: TM-score(full)=0.520, TM-score(IgV)=0.475
+  [PASS] MGYP000230122740: TM-score(full)=0.716, TM-score(IgV)=0.758
+  [FAIL] MGYP003296712035: TM-score(full)=0.496 < 0.5
+  [FAIL] AF-A0A928BSG5-F1-model_v6: TM-score(full)=0.404 < 0.5
+  [FAIL] AF-A0A7V2WVY7-F1-model_v6: TM-score(full)=0.432 < 0.5
+  [FAIL] MGYP001029723562: TM-score(full)=0.499 < 0.5
+  [PASS] MGYP002223775412: TM-score(full)=0.604, TM-score(IgV)=0.791
+  [FAIL] MGYP000302111445: TM-score(full)=0.475 < 0.5
+  [FAIL] MGYP003588193603: TM-score(full)=0.455 < 0.5
+  [PASS] MGYP000000873825: TM-score(full)=0.547, TM-score(IgV)=0.534
+  [FAIL] MGYP001578128347: TM-score(full)=0.346 < 0.5
+  [PASS] MGYP001395833190: TM-score(full)=0.628, TM-score(IgV)=0.775
+  [FAIL] AF-A0A955CB17-F1-model_v6: TM-score(full)=0.463 < 0.5
+  [PASS] MGYP001234753689: TM-score(full)=0.686, TM-score(IgV)=0.775
+  [FAIL] AF-A0A2D6Q2X6-F1-model_v6: TM-score(full)=0.443 < 0.5
+  [PASS] MGYP003581206617: TM-score(full)=0.601, TM-score(IgV)=0.550
+  [PASS] MGYP002649546786: TM-score(full)=0.632, TM-score(IgV)=0.676
+  [PASS] MGYP000261976167: TM-score(full)=0.533, TM-score(IgV)=0.565
+  [PASS] MGYP002717299675: TM-score(full)=0.717, TM-score(IgV)=0.668
+  [PASS] MGYP002715700666: TM-score(full)=0.621, TM-score(IgV)=0.692
+  [PASS] MGYP003476936305: TM-score(full)=0.692, TM-score(IgV)=0.677
+  [PASS] MGYP002649292769: TM-score(full)=0.655, TM-score(IgV)=0.629
+  [FAIL] AF-A0A964MWL1-F1-model_v6: TM-score(full)=0.497 < 0.5
+  [FAIL] AF-A0A7Y5RV67-F1-model_v6: TM-score(full)=0.496 < 0.5
+  [PASS] MGYP003362036509: TM-score(full)=0.555, TM-score(IgV)=0.585
+  [PASS] AF-L2F6H1-F1-model_v6: TM-score(full)=0.511, TM-score(IgV)=0.540
+  [FAIL] MGYP001613746097: TM-score(full)=0.459 < 0.5
+  [FAIL] MGYP001558884646: TM-score(full)=0.488 < 0.5
+  [FAIL] MGYP000996439892: TM-score(full)=0.484 < 0.5
+  [PASS] MGYP001619511582: TM-score(full)=0.633, TM-score(IgV)=0.679
+  [FAIL] AF-A0A930Y6B6-F1-model_v6: TM-score(full)=0.369 < 0.5
+  [FAIL] MGYP002655304465: TM-score(full)=0.433 < 0.5
+  [PASS] AF-A0A350M0Y7-F1-model_v6: TM-score(full)=0.658, TM-score(IgV)=0.541
+  [FAIL] MGYP001284204159: TM-score(full)=0.489 < 0.5
+  [FAIL] AF-A0A4V1SZM4-F1-model_v6: TM-score(full)=0.480 < 0.5
+  [FAIL] AF-A0A4P5TM06-F1-model_v6: TM-score(full)=0.353 < 0.5
+  [FAIL] MGYP001602300735: TM-score(full)=0.474 < 0.5
+  [PASS] MGYP000453531365: TM-score(full)=0.653, TM-score(IgV)=0.714
+  [FAIL] AF-A0A7Y4QMA0-F1-model_v6: TM-score(full)=0.430 < 0.5
+  [FAIL] AF-A0A938WLQ5-F1-model_v6: TM-score(full)=0.481 < 0.5
+  [FAIL] AF-A0A935FMT0-F1-model_v6: TM-score(full)=0.487 < 0.5
+  [FAIL] MGYP002523665385: TM-score(full)=0.433 < 0.5
+  [PASS] MGYP001801006675: TM-score(full)=0.658, TM-score(IgV)=0.662
+  [FAIL] MGYP003541405005: TM-score(full)=0.496 < 0.5
+  [FAIL] MGYP003572711696: TM-score(full)=0.483 < 0.5
+  [FAIL] MGYP001365906291: TM-score(full)=0.498 < 0.5
+  [PASS] MGYP000050950128: TM-score(full)=0.582, TM-score(IgV)=0.515
+  [FAIL] AF-A0A523TSG1-F1-model_v6: TM-score(full)=0.427 < 0.5
+  [PASS] AF-A0A7Y5G943-F1-model_v6: TM-score(full)=0.559, TM-score(IgV)=0.581
+  [PASS] AF-A0A7X8EWG9-F1-model_v6: TM-score(full)=0.590, TM-score(IgV)=0.660
+  [FAIL] MGYP003571613487: TM-score(full)=0.449 < 0.5
+  [PASS] MGYP000145689440: TM-score(full)=0.710, TM-score(IgV)=0.711
+  [PASS] AF-A0A2V2S4W8-F1-model_v6: TM-score(full)=0.514, TM-score(IgV)=0.628
+  [PASS] MGYP001795166710: TM-score(full)=0.696, TM-score(IgV)=0.662
+  [FAIL] MGYP003422743803: TM-score(full)=0.476 < 0.5
+  [FAIL] MGYP000550937354: TM-score(full)=0.452 < 0.5
+  [FAIL] AF-A0A955WLL0-F1-model_v6: TM-score(full)=0.448 < 0.5
+  [PASS] MGYP001918981425: TM-score(full)=0.681, TM-score(IgV)=0.692
+  [PASS] MGYP003702815981: TM-score(full)=0.529, TM-score(IgV)=0.578
+  [PASS] MGYP000096728417: TM-score(full)=0.758, TM-score(IgV)=0.682
+  [PASS] MGYP000668777954: TM-score(full)=0.723, TM-score(IgV)=0.677
+  [PASS] MGYP002748120382: TM-score(full)=0.685, TM-score(IgV)=0.668
+  [FAIL] AF-A0A1K1QFN6-F1-model_v6: TM-score(full)=0.407 < 0.5
+  [FAIL] MGYP001237140551: TM-score(full)=0.417 < 0.5
+  [PASS] MGYP001392305581: TM-score(full)=0.508, TM-score(IgV)=0.571
+  [PASS] MGYP002714340710: TM-score(full)=0.724, TM-score(IgV)=0.649
+  [PASS] MGYP002338350599: TM-score(full)=0.802, TM-score(IgV)=0.868
+  [PASS] AF-A0A3D3JHB9-F1-model_v6: TM-score(full)=0.512, TM-score(IgV)=0.535
+  [FAIL] MGYP001477409133: TM-score(full)=0.494 < 0.5
+  [FAIL] AF-A0A8J7DKR0-F1-model_v6: TM-score(full)=0.357 < 0.5
+  [PASS] AF-A0A916CXW5-F1-model_v6: TM-score(full)=0.612, TM-score(IgV)=0.666
+  [PASS] AF-A0A2E3R1S2-F1-model_v6: TM-score(full)=0.520, TM-score(IgV)=0.502
+  [FAIL] MGYP001595573087: TM-score(full)=0.447 < 0.5
+  [PASS] MGYP000232373566: TM-score(full)=0.571, TM-score(IgV)=0.787
+  [FAIL] MGYP000808130253: TM-score(full)=0.396 < 0.5
+  [FAIL] AF-A0A538UCH9-F1-model_v6: TM-score(full)=0.466 < 0.5
+  [PASS] MGYP002213401395: TM-score(full)=0.702, TM-score(IgV)=0.718
+  [PASS] MGYP000268188349: TM-score(full)=0.596, TM-score(IgV)=0.658
+  [FAIL] MGYP000679849268: TM-score(full)=0.434 < 0.5
+  [FAIL] MGYP001338025168: TM-score(full)=0.452 < 0.5
+  [FAIL] AF-A0A7V4IEY4-F1-model_v6: TM-score(full)=0.438 < 0.5
+  [FAIL] MGYP000368203843: TM-score(full)=0.479 < 0.5
+  [FAIL] AF-A0A2N6A7P3-F1-model_v6: TM-score(full)=0.423 < 0.5
+  [FAIL] MGYP003565801210: TM-score(full)=0.421 < 0.5
+  [FAIL] AF-A0A0S8FR44-F1-model_v6: TM-score(full)=0.446 < 0.5
+  [FAIL] MGYP003464722512: TM-score(full)=0.487 < 0.5
+  [PASS] MGYP002685464197: TM-score(full)=0.608, TM-score(IgV)=0.571
+  [FAIL] AF-A0A176RT20-F1-model_v6: TM-score(full)=0.372 < 0.5
+  [PASS] MGYP000270783178: TM-score(full)=0.532, TM-score(IgV)=0.559
+  [FAIL] MGYP000473469748: TM-score(full)=0.473 < 0.5
+  [PASS] MGYP000514686676: TM-score(full)=0.550, TM-score(IgV)=0.586
+  [FAIL] MGYP001110123450: TM-score(full)=0.469 < 0.5
+  [FAIL] AF-A0A840CPK1-F1-model_v6: TM-score(full)=0.394 < 0.5
+  [FAIL] AF-A0A7X7QK52-F1-model_v6: TM-score(full)=0.398 < 0.5
+  [FAIL] AF-A0A9D5YGR6-F1-model_v6: TM-score(full)=0.378 < 0.5
+  [PASS] MGYP001798097098: TM-score(full)=0.642, TM-score(IgV)=0.708
+  [PASS] MGYP001017961676: TM-score(full)=0.582, TM-score(IgV)=0.556
+  [PASS] MGYP001574668919: TM-score(full)=0.570, TM-score(IgV)=0.569
+  [PASS] AF-A0A2D4SNC3-F1-model_v6: TM-score(full)=0.582, TM-score(IgV)=0.556
+  [PASS] AF-A0A7C1DUW5-F1-model_v6: TM-score(full)=0.503, TM-score(IgV)=0.583
+  [PASS] MGYP000753409852: TM-score(full)=0.508, TM-score(IgV)=0.561
+  [FAIL] MGYP000063900355: TM-score(full)=0.492 < 0.5
+  [PASS] MGYP000565985389: TM-score(full)=0.759, TM-score(IgV)=0.733
+  [PASS] MGYP001585184370: TM-score(full)=0.513, TM-score(IgV)=0.623
+  [PASS] MGYP003689777953: TM-score(full)=0.683, TM-score(IgV)=0.674
+  [PASS] MGYP000665527288: TM-score(full)=0.661, TM-score(IgV)=0.767
+  [PASS] MGYP001803288168: TM-score(full)=0.561, TM-score(IgV)=0.566
+  [PASS] MGYP003300312860: TM-score(full)=0.694, TM-score(IgV)=0.648
+  [FAIL] AF-A0A923D128-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [FAIL] MGYP001068986233: TM-score(full)=0.455 < 0.5
+  [FAIL] AF-A0A2A5M473-F1-model_v6: TM-score(full)=0.396 < 0.5
+  [FAIL] AF-B0CJ11-F1-model_v6: TM-score(full)=0.429 < 0.5
+  [FAIL] AF-R5M653-F1-model_v6: TM-score(full)=0.452 < 0.5
+  [PASS] AF-A0A1U9NMA7-F1-model_v6: TM-score(full)=0.580, TM-score(IgV)=0.427
+  [FAIL] AF-A0AAW8L008-F1-model_v6: TM-score(full)=0.445 < 0.5
+  [PASS] MGYP003572519545: TM-score(full)=0.595, TM-score(IgV)=0.556
+  [PASS] MGYP001600416681: TM-score(full)=0.517, TM-score(IgV)=0.545
+  [FAIL] AF-A0A3M1LS21-F1-model_v6: TM-score(full)=0.471 < 0.5
+  [FAIL] MGYP000901227615: TM-score(full)=0.383 < 0.5
+  [FAIL] AF-A0A4Q3EZN2-F1-model_v6: TM-score(full)=0.418 < 0.5
+  [PASS] MGYP002655136053: TM-score(full)=0.619, TM-score(IgV)=0.636
+  [FAIL] AF-A0A936NMG3-F1-model_v6: TM-score(full)=0.409 < 0.5
+  [PASS] AF-A0A8J3D367-F1-model_v6: TM-score(full)=0.622, TM-score(IgV)=0.555
+  [PASS] MGYP000373729763: TM-score(full)=0.546, TM-score(IgV)=0.551
+  [PASS] MGYP002751349882: TM-score(full)=0.612, TM-score(IgV)=0.793
+  [PASS] AF-A0A3N2KU43-F1-model_v6: TM-score(full)=0.543, TM-score(IgV)=0.535
+  [PASS] MGYP000474607614: TM-score(full)=0.656, TM-score(IgV)=0.634
+  [PASS] MGYP002884725900: TM-score(full)=0.620, TM-score(IgV)=0.633
+  [PASS] MGYP002653058068: TM-score(full)=0.548, TM-score(IgV)=0.481
+  [PASS] MGYP003581458424: TM-score(full)=0.556, TM-score(IgV)=0.578
+  [PASS] MGYP002714446886: TM-score(full)=0.587, TM-score(IgV)=0.718
+  [PASS] AF-A0A849AD72-F1-model_v6: TM-score(full)=0.560, TM-score(IgV)=0.565
+  [FAIL] MGYP001132005090: TM-score(full)=0.498 < 0.5
+  [PASS] AF-A0A2V9AUG2-F1-model_v6: TM-score(full)=0.516, TM-score(IgV)=0.518
+  [PASS] AF-A0A1W9VXT9-F1-model_v6: TM-score(full)=0.592, TM-score(IgV)=0.593
+  [PASS] MGYP001604541174: TM-score(full)=0.539, TM-score(IgV)=0.498
+  [FAIL] MGYP001273818943: TM-score(full)=0.446 < 0.5
+  [FAIL] AF-A0A3D0UT62-F1-model_v6: TM-score(full)=0.437 < 0.5
+  [PASS] MGYP000233072797: TM-score(full)=0.779, TM-score(IgV)=0.757
+  [FAIL] AF-A0A167DI38-F1-model_v6: TM-score(full)=0.420 < 0.5
+  [FAIL] AF-A0A180F4E1-F1-model_v6: TM-score(full)=0.444 < 0.5
+  [FAIL] MGYP001586764906: TM-score(full)=0.428 < 0.5
+  [FAIL] MGYP003109727347: TM-score(full)=0.404 < 0.5
+  [FAIL] MGYP000122820243: TM-score(full)=0.493 < 0.5
+  [PASS] MGYP000196319395: TM-score(full)=0.696, TM-score(IgV)=0.688
+  [FAIL] MGYP000188549739: TM-score(full)=0.472 < 0.5
+  [FAIL] MGYP000999492208: TM-score(full)=0.449 < 0.5
+  [PASS] MGYP000401143365: TM-score(full)=0.716, TM-score(IgV)=0.650
+  [FAIL] MGYP000052309889: TM-score(full)=0.399 < 0.5
+  [PASS] AF-A0A2D6AK89-F1-model_v6: TM-score(full)=0.536, TM-score(IgV)=0.510
+  [FAIL] MGYP001571347895: TM-score(full)=0.423 < 0.5
+  [PASS] MGYP001108088293: TM-score(full)=0.537, TM-score(IgV)=0.561
+  [PASS] MGYP000901976356: TM-score(full)=0.700, TM-score(IgV)=0.704
+  [PASS] MGYP000735692062: TM-score(full)=0.502, TM-score(IgV)=0.554
+  [FAIL] AF-A0A7X0R3R4-F1-model_v6: TM-score(full)=0.498 < 0.5
+  [FAIL] AF-Q1PVN9-F1-model_v6: TM-score(full)=0.333 < 0.5
+  [FAIL] AF-A0A2V9H300-F1-model_v6: TM-score(full)=0.429 < 0.5
+  [FAIL] AF-A0A8G0KVH8-F1-model_v6: TM-score(full)=0.335 < 0.5
+  [FAIL] MGYP003297258378: TM-score(full)=0.455 < 0.5
+  [FAIL] MGYP001118407618: TM-score(full)=0.462 < 0.5
+  [PASS] MGYP000538720644: TM-score(full)=0.548, TM-score(IgV)=0.682
+  [FAIL] MGYP001195407950: TM-score(full)=0.386 < 0.5
+  [FAIL] AF-A0A7Y2B1Z2-F1-model_v6: TM-score(full)=0.444 < 0.5
+  [PASS] MGYP001349843758: TM-score(full)=0.600, TM-score(IgV)=0.722
+  [PASS] MGYP003701709247: TM-score(full)=0.516, TM-score(IgV)=0.484
+  [FAIL] AF-A0A2E5W2A7-F1-model_v6: TM-score(full)=0.424 < 0.5
+  [FAIL] AF-A0A1W1YH39-F1-model_v6: TM-score(full)=0.369 < 0.5
+  [PASS] MGYP000577534805: TM-score(full)=0.645, TM-score(IgV)=0.797
+  [PASS] MGYP001587359139: TM-score(full)=0.584, TM-score(IgV)=0.577
+  [PASS] AF-A0A351HQV3-F1-model_v6: TM-score(full)=0.540, TM-score(IgV)=0.632
+  [FAIL] AF-A0AA42YA60-F1-model_v6: TM-score(full)=0.446 < 0.5
+  [PASS] MGYP002655040464: TM-score(full)=0.804, TM-score(IgV)=0.742
+  [FAIL] MGYP000457467181: TM-score(full)=0.490 < 0.5
+  [PASS] AF-A0A2V7YY38-F1-model_v6: TM-score(full)=0.509, TM-score(IgV)=0.623
+  [FAIL] AF-A0A832C0G9-F1-model_v6: TM-score(full)=0.386 < 0.5
+  [PASS] AF-A0A534W9R5-F1-model_v6: TM-score(full)=0.503, TM-score(IgV)=0.620
+  [PASS] MGYP001034775289: TM-score(full)=0.526, TM-score(IgV)=0.517
+  [PASS] MGYP001795335269: TM-score(full)=0.560, TM-score(IgV)=0.543
+  [PASS] MGYP000125287879: TM-score(full)=0.588, TM-score(IgV)=0.565
+  [PASS] MGYP000620386447: TM-score(full)=0.730, TM-score(IgV)=0.729
+  [PASS] MGYP000007556461: TM-score(full)=0.657, TM-score(IgV)=0.767
+  [FAIL] MGYP002623912742: TM-score(full)=0.482 < 0.5
+  [PASS] MGYP002591629277: TM-score(full)=0.627, TM-score(IgV)=0.763
+  [FAIL] AF-A0A9E5FHG4-F1-model_v6: TM-score(full)=0.434 < 0.5
+  [PASS] AF-A0A9D7EN55-F1-model_v6: TM-score(full)=0.588, TM-score(IgV)=0.588
+  [FAIL] AF-B1Y6D7-F1-model_v6: TM-score(full)=0.378 < 0.5
+  [FAIL] AF-W4V6S8-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [FAIL] MGYP001280715364: TM-score(full)=0.478 < 0.5
+  [PASS] MGYP001257798347: TM-score(full)=0.626, TM-score(IgV)=0.668
+  [PASS] AF-A0A7X4BL49-F1-model_v6: TM-score(full)=0.560, TM-score(IgV)=0.520
+  [PASS] MGYP000176498459: TM-score(full)=0.713, TM-score(IgV)=0.708
+  [PASS] MGYP000745140976: TM-score(full)=0.787, TM-score(IgV)=0.716
+  [FAIL] AF-A0A940I5L4-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [FAIL] AF-A0A925WIC7-F1-model_v6: TM-score(full)=0.418 < 0.5
+  [PASS] AF-A0A1H1LXA1-F1-model_v6: TM-score(full)=0.535, TM-score(IgV)=0.537
+  [PASS] AF-A0A6I4ZGM9-F1-model_v6: TM-score(full)=0.511, TM-score(IgV)=0.550
+  [FAIL] AF-A0A934AD57-F1-model_v6: TM-score(full)=0.381 < 0.5
+  [FAIL] MGYP001501433360: TM-score(full)=0.429 < 0.5
+  [FAIL] AF-A0A2D7H858-F1-model_v6: TM-score(full)=0.408 < 0.5
+  [PASS] MGYP002280634909: TM-score(full)=0.567, TM-score(IgV)=0.674
+  [PASS] MGYP001623559280: TM-score(full)=0.716, TM-score(IgV)=0.740
+  [PASS] MGYP001355490593: TM-score(full)=0.582, TM-score(IgV)=0.515
+  [FAIL] AF-A0A8D5GFL6-F1-model_v6: TM-score(full)=0.447 < 0.5
+  [FAIL] AF-A0A1M5W1X6-F1-model_v6: TM-score(full)=0.465 < 0.5
+  [FAIL] MGYP001350053842: TM-score(full)=0.423 < 0.5
+  [FAIL] AF-A0A1C6F617-F1-model_v6: TM-score(full)=0.466 < 0.5
+  [FAIL] AF-A0A496SII8-F1-model_v6: TM-score(full)=0.378 < 0.5
+  [PASS] MGYP000070510224: TM-score(full)=0.559, TM-score(IgV)=0.529
+  [FAIL] AF-A0A3L7VN31-F1-model_v6: TM-score(full)=0.393 < 0.5
+  [FAIL] MGYP000376173350: TM-score(full)=0.464 < 0.5
+  [PASS] MGYP002713295410: TM-score(full)=0.781, TM-score(IgV)=0.794
+  [PASS] MGYP002260141027: TM-score(full)=0.617, TM-score(IgV)=0.749
+  [FAIL] MGYP000701057341: TM-score(full)=0.435 < 0.5
+  [FAIL] MGYP000344607698: TM-score(full)=0.450 < 0.5
+  [PASS] AF-A0A2H6HCB0-F1-model_v6: TM-score(full)=0.501, TM-score(IgV)=0.492
+  [PASS] AF-A0A2U8E1H2-F1-model_v6: TM-score(full)=0.510, TM-score(IgV)=0.629
+  [PASS] MGYP000709883225: TM-score(full)=0.521, TM-score(IgV)=0.553
+  [FAIL] AF-J2JFF6-F1-model_v6: TM-score(full)=0.485 < 0.5
+  [FAIL] AF-A0A2Z3JBM0-F1-model_v6: TM-score(full)=0.387 < 0.5
+  [FAIL] MGYP001400461618: TM-score(full)=0.496 < 0.5
+  [PASS] AF-A0A401FTA4-F1-model_v6: TM-score(full)=0.589, TM-score(IgV)=0.502
+  [PASS] MGYP003420182029: TM-score(full)=0.758, TM-score(IgV)=0.730
+  [FAIL] MGYP000980362022: TM-score(full)=0.496 < 0.5
+  [PASS] MGYP000741272372: TM-score(full)=0.700, TM-score(IgV)=0.667
+  [FAIL] MGYP003551025548: TM-score(full)=0.456 < 0.5
+  [PASS] MGYP003150439813: TM-score(full)=0.542, TM-score(IgV)=0.555
+  [PASS] MGYP000554485556: TM-score(full)=0.632, TM-score(IgV)=0.629
+  [FAIL] MGYP000627922401: TM-score(full)=0.469 < 0.5
+  [FAIL] MGYP000698822305: TM-score(full)=0.372 < 0.5
+  [FAIL] AF-A0A2E2NBX2-F1-model_v6: TM-score(full)=0.393 < 0.5
+  [FAIL] AF-A0A9X1HEU2-F1-model_v6: TM-score(full)=0.353 < 0.5
+  [FAIL] AF-A0A927FBZ3-F1-model_v6: TM-score(full)=0.370 < 0.5
+  [PASS] AF-A0A2V8Y1I5-F1-model_v6: TM-score(full)=0.534, TM-score(IgV)=0.519
+  [FAIL] MGYP003794329483: TM-score(full)=0.451 < 0.5
+  [PASS] MGYP003981769155: TM-score(full)=0.557, TM-score(IgV)=0.585
+  [PASS] MGYP000426991559: TM-score(full)=0.730, TM-score(IgV)=0.710
+  [FAIL] MGYP003576749283: TM-score(full)=0.498 < 0.5
+  [FAIL] AF-A0A3M1YHC5-F1-model_v6: TM-score(full)=0.361 < 0.5
+  [PASS] MGYP001770659187: TM-score(full)=0.528, TM-score(IgV)=0.528
+  [PASS] MGYP001318994851: TM-score(full)=0.713, TM-score(IgV)=0.736
+  [FAIL] AF-A0A972IGN3-F1-model_v6: TM-score(full)=0.449 < 0.5
+  [FAIL] MGYP001601479509: TM-score(full)=0.497 < 0.5
+  [FAIL] AF-A0A7W1VU32-F1-model_v6: TM-score(full)=0.488 < 0.5
+  [PASS] MGYP000251977755: TM-score(full)=0.669, TM-score(IgV)=0.675
+  [PASS] MGYP000188136740: TM-score(full)=0.701, TM-score(IgV)=0.723
+  [PASS] MGYP000544272792: TM-score(full)=0.735, TM-score(IgV)=0.712
+  [FAIL] AF-A0A2V6FMT9-F1-model_v6: TM-score(full)=0.465 < 0.5
+  [PASS] MGYP001796783435: TM-score(full)=0.669, TM-score(IgV)=0.658
+  [FAIL] AF-A0A3B8Q298-F1-model_v6: TM-score(full)=0.327 < 0.5
+  [PASS] MGYP002423982667: TM-score(full)=0.602, TM-score(IgV)=0.713
+  [FAIL] AF-A0A1Q2TZN2-F1-model_v6: TM-score(full)=0.397 < 0.5
+  [PASS] MGYP000459420342: TM-score(full)=0.700, TM-score(IgV)=0.742
+  [PASS] MGYP001610327688: TM-score(full)=0.528, TM-score(IgV)=0.541
+  [PASS] MGYP001612610788: TM-score(full)=0.530, TM-score(IgV)=0.550
+  [FAIL] MGYP001087040787: TM-score(full)=0.465 < 0.5
+  [FAIL] AF-A0A3D4ZRC6-F1-model_v6: TM-score(full)=0.411 < 0.5
+  [FAIL] MGYP001601105767: TM-score(full)=0.449 < 0.5
+  [FAIL] MGYP000473960997: TM-score(full)=0.390 < 0.5
+  [FAIL] AF-A0A925LSN4-F1-model_v6: TM-score(full)=0.476 < 0.5
+  [PASS] MGYP000307873395: TM-score(full)=0.798, TM-score(IgV)=0.756
+  [PASS] MGYP002786498586: TM-score(full)=0.733, TM-score(IgV)=0.748
+  [PASS] MGYP001913092130: TM-score(full)=0.616, TM-score(IgV)=0.769
+  [FAIL] AF-A0A7C5Z2G4-F1-model_v6: TM-score(full)=0.411 < 0.5
+  [FAIL] AF-A0A935Q7K1-F1-model_v6: TM-score(full)=0.418 < 0.5
+  [PASS] MGYP002636530783: TM-score(full)=0.522, TM-score(IgV)=0.456
+  [FAIL] MGYP002732600968: TM-score(full)=0.483 < 0.5
+  [PASS] MGYP000101842936: TM-score(full)=0.556, TM-score(IgV)=0.549
+  [PASS] MGYP001393551922: TM-score(full)=0.533, TM-score(IgV)=0.567
+  [PASS] MGYP000514221597: TM-score(full)=0.703, TM-score(IgV)=0.665
+  [FAIL] MGYP000656819859: TM-score(full)=0.444 < 0.5
+  [FAIL] AF-A0A6M2CBS4-F1-model_v6: TM-score(full)=0.496 < 0.5
+  [PASS] MGYP001099123410: TM-score(full)=0.518, TM-score(IgV)=0.516
+  [FAIL] AF-A0A847AY69-F1-model_v6: TM-score(full)=0.362 < 0.5
+  [FAIL] AF-A0A7X8EWR5-F1-model_v6: TM-score(full)=0.426 < 0.5
+  [PASS] MGYP001791422595: TM-score(full)=0.681, TM-score(IgV)=0.672
+  [FAIL] AF-A0A2V5PBQ9-F1-model_v6: TM-score(full)=0.488 < 0.5
+  [PASS] MGYP000517160970: TM-score(full)=0.706, TM-score(IgV)=0.720
+  [PASS] MGYP002715580912: TM-score(full)=0.553, TM-score(IgV)=0.617
+  [PASS] MGYP001242649482: TM-score(full)=0.530, TM-score(IgV)=0.507
+  [PASS] MGYP001765095813: TM-score(full)=0.650, TM-score(IgV)=0.717
+  [FAIL] MGYP001007008580: TM-score(full)=0.350 < 0.5
+  [FAIL] MGYP002623928342: TM-score(full)=0.361 < 0.5
+  [FAIL] MGYP003353718721: TM-score(full)=0.473 < 0.5
+  [FAIL] AF-A0A2N1VJW7-F1-model_v6: TM-score(full)=0.452 < 0.5
+  [PASS] MGYP000663410442: TM-score(full)=0.739, TM-score(IgV)=0.671
+  [FAIL] AF-A0A949CI92-F1-model_v6: TM-score(full)=0.369 < 0.5
+  [PASS] MGYP000004281818: TM-score(full)=0.693, TM-score(IgV)=0.628
+  [FAIL] AF-A0A7C5LMM6-F1-model_v6: TM-score(full)=0.412 < 0.5
+  [FAIL] MGYP000033947311: TM-score(full)=0.477 < 0.5
+  [PASS] MGYP000318125987: TM-score(full)=0.609, TM-score(IgV)=0.613
+  [FAIL] AF-A0A7X8V7X8-F1-model_v6: TM-score(full)=0.478 < 0.5
+  [FAIL] AF-A0A2M6X8E9-F1-model_v6: TM-score(full)=0.420 < 0.5
+  [PASS] MGYP000514414367: TM-score(full)=0.560, TM-score(IgV)=0.701
+  [FAIL] MGYP003623943022: TM-score(full)=0.440 < 0.5
+  [FAIL] MGYP001620177457: TM-score(full)=0.426 < 0.5
+  [FAIL] AF-A0A7Y5S951-F1-model_v6: TM-score(full)=0.478 < 0.5
+  [PASS] AF-A0A971JI86-F1-model_v6: TM-score(full)=0.651, TM-score(IgV)=0.636
+  [FAIL] MGYP001574881562: TM-score(full)=0.459 < 0.5
+  [PASS] AF-A0A3D4PIY7-F1-model_v6: TM-score(full)=0.558, TM-score(IgV)=0.522
+  [FAIL] MGYP001310736786: TM-score(full)=0.361 < 0.5
+  [FAIL] AF-A0A7Y5N511-F1-model_v6: TM-score(full)=0.438 < 0.5
+  [FAIL] AF-A0A841TGE5-F1-model_v6: TM-score(full)=0.363 < 0.5
+  [FAIL] AF-W0JC77-F1-model_v6: TM-score(full)=0.447 < 0.5
+  [PASS] AF-A0A7X7VGI6-F1-model_v6: TM-score(full)=0.598, TM-score(IgV)=0.527
+  [FAIL] AF-A0A926AYT8-F1-model_v6: TM-score(full)=0.478 < 0.5
+  [PASS] MGYP000272582082: TM-score(full)=0.570, TM-score(IgV)=0.546
+  [PASS] MGYP000577180046: TM-score(full)=0.584, TM-score(IgV)=0.543
+  [PASS] MGYP001455874197: TM-score(full)=0.640, TM-score(IgV)=0.801
+  [FAIL] MGYP001595470854: TM-score(full)=0.449 < 0.5
+  [FAIL] AF-A0A7C4XTN1-F1-model_v6: TM-score(full)=0.454 < 0.5
+  [PASS] AF-A0A661L9J8-F1-model_v6: TM-score(full)=0.517, TM-score(IgV)=0.641
+  [FAIL] MGYP001214361488: TM-score(full)=0.479 < 0.5
+  [FAIL] MGYP002522861515: TM-score(full)=0.473 < 0.5
+  [FAIL] AF-A0A1H9UPC4-F1-model_v6: TM-score(full)=0.500 < 0.5
+  [FAIL] AF-A0A2Z2KMM3-F1-model_v6: TM-score(full)=0.421 < 0.5
+  [FAIL] MGYP001240642969: TM-score(full)=0.470 < 0.5
+  [FAIL] MGYP001333266086: TM-score(full)=0.424 < 0.5
+  [PASS] MGYP001828078445: TM-score(full)=0.632, TM-score(IgV)=0.571
+  [PASS] MGYP002715631904: TM-score(full)=0.771, TM-score(IgV)=0.712
+  [FAIL] MGYP000447240609: TM-score(full)=0.438 < 0.5
+  [FAIL] AF-A0A6N9YQV1-F1-model_v6: TM-score(full)=0.475 < 0.5
+  [FAIL] MGYP001112702940: TM-score(full)=0.460 < 0.5
+  [PASS] AF-A0A952AK55-F1-model_v6: TM-score(full)=0.533, TM-score(IgV)=0.577
+  [FAIL] AF-D1W382-F1-model_v6: TM-score(full)=0.372 < 0.5
+  [FAIL] MGYP000207868687: TM-score(full)=0.343 < 0.5
+  [PASS] MGYP000487739063: TM-score(full)=0.650, TM-score(IgV)=0.809
+  [FAIL] MGYP001617938892: TM-score(full)=0.362 < 0.5
+  [PASS] MGYP002788244542: TM-score(full)=0.711, TM-score(IgV)=0.659
+  [PASS] AF-A0A7Y2EGH5-F1-model_v6: TM-score(full)=0.507, TM-score(IgV)=0.607
+  [PASS] MGYP001400017210: TM-score(full)=0.736, TM-score(IgV)=0.685
+  [PASS] MGYP002715755427: TM-score(full)=0.818, TM-score(IgV)=0.773
+  [FAIL] AF-A0A2N2XNF2-F1-model_v6: TM-score(full)=0.463 < 0.5
+  [FAIL] MGYP000552879386: TM-score(full)=0.499 < 0.5
+  [PASS] MGYP002745495501: TM-score(full)=0.579, TM-score(IgV)=0.722
+  [PASS] MGYP001619640649: TM-score(full)=0.539, TM-score(IgV)=0.582
+  [PASS] MGYP002507255220: TM-score(full)=0.664, TM-score(IgV)=0.779
+  [FAIL] AF-A0A925WE84-F1-model_v6: TM-score(full)=0.423 < 0.5
+  [FAIL] AF-A0A520VZT9-F1-model_v6: TM-score(full)=0.398 < 0.5
+  [PASS] MGYP000751351720: TM-score(full)=0.725, TM-score(IgV)=0.718
+  [FAIL] AF-A0A933WAH5-F1-model_v6: TM-score(full)=0.350 < 0.5
+  [PASS] MGYP000414875554: TM-score(full)=0.805, TM-score(IgV)=0.752
+  [PASS] MGYP000216475082: TM-score(full)=0.771, TM-score(IgV)=0.764
+  [PASS] MGYP000738390980: TM-score(full)=0.735, TM-score(IgV)=0.786
+  [FAIL] AF-A0A831UCM8-F1-model_v6: TM-score(full)=0.461 < 0.5
+  [FAIL] MGYP000600165249: TM-score(full)=0.461 < 0.5
+  [FAIL] AF-A0A1V5GDG5-F1-model_v6: TM-score(full)=0.492 < 0.5
+  [PASS] MGYP000812627829: TM-score(full)=0.506, TM-score(IgV)=0.732
+  [FAIL] MGYP000398316018: TM-score(full)=0.408 < 0.5
+  [PASS] AF-A0A2V5PM71-F1-model_v6: TM-score(full)=0.532, TM-score(IgV)=0.673
+  [PASS] MGYP000063983271: TM-score(full)=0.520, TM-score(IgV)=0.753
+  [PASS] AF-A0A6N6KV27-F1-model_v6: TM-score(full)=0.531, TM-score(IgV)=0.550
+  [FAIL] AF-A0A432F3R1-F1-model_v6: TM-score(full)=0.402 < 0.5
+  [FAIL] MGYP001181821014: TM-score(full)=0.473 < 0.5
+  [FAIL] AF-A0A7C4YMW9-F1-model_v6: TM-score(full)=0.403 < 0.5
+  [FAIL] AF-A0A1V6EGA3-F1-model_v6: TM-score(full)=0.474 < 0.5
+  [FAIL] AF-A0A938FG67-F1-model_v6: TM-score(full)=0.458 < 0.5
+  [FAIL] MGYP003592729876: TM-score(full)=0.463 < 0.5
+  [FAIL] MGYP003995854073: TM-score(full)=0.445 < 0.5
+  [FAIL] MGYP000963514891: TM-score(full)=0.457 < 0.5
+  [FAIL] AF-A0A2T4X719-F1-model_v6: TM-score(full)=0.350 < 0.5
+  [FAIL] MGYP003486739331: TM-score(full)=0.483 < 0.5
+  [FAIL] AF-A0AAE2A728-F1-model_v6: TM-score(full)=0.349 < 0.5
+  [FAIL] AF-A0A3E4ZYQ2-F1-model_v6: TM-score(full)=0.463 < 0.5
+  [FAIL] AF-A0A925DTK8-F1-model_v6: TM-score(full)=0.394 < 0.5
+  [PASS] MGYP000341481371: TM-score(full)=0.764, TM-score(IgV)=0.716
+  [PASS] MGYP003349304610: TM-score(full)=0.737, TM-score(IgV)=0.739
+  [FAIL] MGYP000418548063: TM-score(full)=0.464 < 0.5
+  [PASS] MGYP000334548624: TM-score(full)=0.620, TM-score(IgV)=0.667
+  [PASS] MGYP000485048578: TM-score(full)=0.546, TM-score(IgV)=0.549
+  [FAIL] AF-A0A3N2IJK2-F1-model_v6: TM-score(full)=0.365 < 0.5
+  [FAIL] AF-A0A6M0CML2-F1-model_v6: TM-score(full)=0.429 < 0.5
+  [PASS] MGYP001507085474: TM-score(full)=0.572, TM-score(IgV)=0.652
+  [FAIL] AF-A0A2M7KH18-F1-model_v6: TM-score(full)=0.363 < 0.5
+  [FAIL] MGYP003623290463: TM-score(full)=0.440 < 0.5
+  [FAIL] AF-A0A9E1F302-F1-model_v6: TM-score(full)=0.365 < 0.5
+  [FAIL] AF-A0A955X9S9-F1-model_v6: TM-score(full)=0.496 < 0.5
+  [FAIL] MGYP003293743490: TM-score(full)=0.303 < 0.5
+  [FAIL] MGYP000901946028: TM-score(full)=0.456 < 0.5
+  [FAIL] AF-A0A7X9L1B0-F1-model_v6: TM-score(full)=0.365 < 0.5
+  [PASS] MGYP000474170118: TM-score(full)=0.592, TM-score(IgV)=0.762
+  [PASS] MGYP000033569044: TM-score(full)=0.683, TM-score(IgV)=0.612
+  [PASS] AF-A0A5Q4GND6-F1-model_v6: TM-score(full)=0.584, TM-score(IgV)=0.584
+  [PASS] MGYP001812480074: TM-score(full)=0.566, TM-score(IgV)=0.573
+  [PASS] MGYP001792530915: TM-score(full)=0.543, TM-score(IgV)=0.555
+  [PASS] MGYP003312581180: TM-score(full)=0.524, TM-score(IgV)=0.549
+  [FAIL] AF-A0A552V883-F1-model_v6: TM-score(full)=0.484 < 0.5
+  [PASS] MGYP001404468419: TM-score(full)=0.560, TM-score(IgV)=0.567
+  [PASS] MGYP001506788339: TM-score(full)=0.789, TM-score(IgV)=0.766
+  [PASS] MGYP001435454686: TM-score(full)=0.559, TM-score(IgV)=0.624
+  [PASS] AF-A0A7V8VG05-F1-model_v6: TM-score(full)=0.565, TM-score(IgV)=0.567
+  [FAIL] MGYP000016081074: TM-score(full)=0.394 < 0.5
+  [PASS] MGYP001800877511: TM-score(full)=0.756, TM-score(IgV)=0.762
+  [PASS] AF-A0A956Y4K2-F1-model_v6: TM-score(full)=0.594, TM-score(IgV)=0.540
+  [FAIL] AF-A0AA97G858-F1-model_v6: TM-score(full)=0.398 < 0.5
+  [FAIL] AF-A0AAW3JTI9-F1-model_v6: TM-score(full)=0.405 < 0.5
+  [FAIL] MGYP003290074140: TM-score(full)=0.384 < 0.5
+  [PASS] AF-A0A9E1KCA2-F1-model_v6: TM-score(full)=0.562, TM-score(IgV)=0.576
+  [PASS] MGYP002602963710: TM-score(full)=0.634, TM-score(IgV)=0.650
+  [FAIL] MGYP000143726447: TM-score(full)=0.394 < 0.5
+  [FAIL] AF-A0A831UJE9-F1-model_v6: TM-score(full)=0.427 < 0.5
+  [PASS] MGYP001793650001: TM-score(full)=0.750, TM-score(IgV)=0.755
+  [PASS] MGYP003686707635: TM-score(full)=0.716, TM-score(IgV)=0.629
+  [FAIL] AF-A0A2E5EFV0-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [FAIL] AF-A0A9D8AMS0-F1-model_v6: TM-score(full)=0.437 < 0.5
+  [PASS] MGYP000212239430: TM-score(full)=0.679, TM-score(IgV)=0.625
+  [PASS] MGYP000744550183: TM-score(full)=0.534, TM-score(IgV)=0.558
+  [PASS] MGYP001068840240: TM-score(full)=0.561, TM-score(IgV)=0.545
+  [PASS] AF-A0A961CAQ3-F1-model_v6: TM-score(full)=0.501, TM-score(IgV)=0.549
+  [FAIL] MGYP000032451628: TM-score(full)=0.414 < 0.5
+  [PASS] AF-A0A2V8Y1B3-F1-model_v6: TM-score(full)=0.543, TM-score(IgV)=0.515
+  [FAIL] AF-W9GHF3-F1-model_v6: TM-score(full)=0.328 < 0.5
+  [FAIL] AF-A0A077MCT0-F1-model_v6: TM-score(full)=0.490 < 0.5
+  [FAIL] AF-A0A1B9F8M7-F1-model_v6: TM-score(full)=0.486 < 0.5
+  [PASS] MGYP002476103214: TM-score(full)=0.664, TM-score(IgV)=0.743
+  [FAIL] AF-A0A9X3NPX8-F1-model_v6: TM-score(full)=0.403 < 0.5
+  [PASS] MGYP001298328721: TM-score(full)=0.741, TM-score(IgV)=0.763
+  [FAIL] AF-A0A1I0M873-F1-model_v6: TM-score(full)=0.396 < 0.5
+  [FAIL] AF-A0A7C3X0T6-F1-model_v6: TM-score(full)=0.456 < 0.5
+  [PASS] AF-A0A964LEB8-F1-model_v6: TM-score(full)=0.516, TM-score(IgV)=0.531
+  [PASS] AF-A0A1Q3WDB5-F1-model_v6: TM-score(full)=0.512, TM-score(IgV)=0.531
+  [PASS] MGYP000126085973: TM-score(full)=0.709, TM-score(IgV)=0.778
+  [PASS] MGYP002802081721: TM-score(full)=0.586, TM-score(IgV)=0.460
+  [PASS] MGYP000416956067: TM-score(full)=0.771, TM-score(IgV)=0.831
+  [FAIL] AF-A0A559JBU6-F1-model_v6: TM-score(full)=0.370 < 0.5
+  [FAIL] AF-A0A1F4Y7D6-F1-model_v6: TM-score(full)=0.451 < 0.5
+  [FAIL] MGYP000462135328: TM-score(full)=0.438 < 0.5
+  [PASS] AF-A0A7C3TA17-F1-model_v6: TM-score(full)=0.531, TM-score(IgV)=0.672
+  [FAIL] AF-A0A0G1IR88-F1-model_v6: TM-score(full)=0.495 < 0.5
+  [FAIL] MGYP000373662952: TM-score(full)=0.481 < 0.5
+  [FAIL] AF-A0A9D6MZ72-F1-model_v6: TM-score(full)=0.431 < 0.5
+  [FAIL] AF-A0A2G6PHR3-F1-model_v6: TM-score(full)=0.474 < 0.5
+  [PASS] MGYP003414659840: TM-score(full)=0.575, TM-score(IgV)=0.504easy-search /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/candidates_all.fasta /home/brook/projects/PD_1_bacteria_screening/data/dbs/human_proteome.fasta /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/human_hits.tsv /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs --threads 16 -s 7.5 --format-output query,target,pident,alnlen,mismatch,gapopen,qstart,qend,tstart,tend,evalue,bits 
+
+MMseqs Version:                        	18.8cc5c
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	0.001
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	16
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	300
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,pident,alnlen,mismatch,gapopen,qstart,qend,tstart,tend,evalue,bits
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Greedy best hits                       	false
+
+createdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/candidates_all.fasta /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/query --threads 16 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 3ms
+Time for merging to query: 0h 0m 0s 2ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 25ms
+createdb /home/brook/projects/PD_1_bacteria_screening/data/dbs/human_proteome.fasta /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/target --write-lookup 0 --threads 16 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 6ms
+Time for merging to target: 0h 0m 0s 19ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 186ms
+Create directory /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp
+search /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp --alignment-mode 3 --threads 16 -s 7.5 --remove-tmp-files 1 
+
+prefilter /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp/13007212933971300325/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 300 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 16 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 125 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 19983 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 19.98K 0s 179ms
+Index table: Masked residues: 565220
+Index table: fill
+[=================================================================] 19.98K 0s 296ms
+Index statistics
+Entries:          10362392
+DB size:          547 MB
+Avg k-mer size:   0.161912
+Top 10 k-mers
+    DRVIPL	213
+    MADYIC	203
+    PMFLLS	196
+    NPISNK	159
+    DVVFEE	152
+    KASCHL	147
+    MLPILR	142
+    IYLNVK	134
+    LNLYRN	132
+    LHPYLS	132
+Time for index table init: 0h 0m 1s 519ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 125
+Target db start 1 to 19983
+[=================================================================] 125 0s 459ms
+
+1226.658699 k-mers per position
+140077 DB matches per sequence
+0 overflows
+293 sequences passed prefiltering per query sequence
+300 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 0ms
+Time for processing: 0h 0m 2s 420ms
+align /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp/13007212933971300325/pref_0 /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 0.001 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 16 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 125 type: Aminoacid
+Target database size: 19983 type: Aminoacid
+Calculation of alignments
+[=================================================================] 125 0s 334ms
+Time for merging to result: 0h 0m 0s 3ms
+36738 alignments calculated
+447 sequence pairs passed the thresholds (0.012167 of overall calculated)
+3.576000 hits per query sequence
+Time for processing: 0h 0m 0s 381ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp/13007212933971300325/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 15ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp/13007212933971300325/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp/13007212933971300325/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/search_tmp/13007212933971300325/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/human_hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,pident,alnlen,mismatch,gapopen,qstart,qend,tstart,tend,evalue,bits --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 16 --compressed 0 -v 3 
+
+[=================================================================] 125 0s 10ms
+Time for merging to human_hits.tsv: 0h 0m 0s 1ms
+Time for processing: 0h 0m 0s 29ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/5041198224711505682/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'source_db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage2/run_stage2_pipeline.py", line 140, in <module>
+    main()
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage2/run_stage2_pipeline.py", line 136, in main
+    run_pipeline(Path(args.config), threads=args.threads)
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage2/run_stage2_pipeline.py", line 96, in run_pipeline
+    mgnify_ids = filtered_df[filtered_df["source_db"] == "MGnify"]["target_id"].tolist()
+                             ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'source_db'
+
+  [PASS] MGYP003571887710: TM-score(full)=0.548, TM-score(IgV)=0.747
+  [PASS] MGYP004008158569: TM-score(full)=0.505, TM-score(IgV)=0.565
+  [FAIL] AF-A0A942QWW3-F1-model_v6: TM-score(full)=0.484 < 0.5
+  [FAIL] MGYP003240346501: TM-score(full)=0.471 < 0.5
+  [FAIL] MGYP000044183130: TM-score(full)=0.488 < 0.5
+  [FAIL] AF-A0A954YV97-F1-model_v6: TM-score(full)=0.474 < 0.5
+  [FAIL] AF-A0A3E1EEJ9-F1-model_v6: TM-score(full)=0.418 < 0.5
+  [PASS] MGYP000333056652: TM-score(full)=0.718, TM-score(IgV)=0.664
+  [PASS] MGYP001087815390: TM-score(full)=0.510, TM-score(IgV)=0.625
+  [FAIL] MGYP000187950878: TM-score(full)=0.370 < 0.5
+  [FAIL] MGYP001110574348: TM-score(full)=0.360 < 0.5
+  [FAIL] AF-A0A954YYM8-F1-model_v6: TM-score(full)=0.446 < 0.5
+  [PASS] MGYP001668471779: TM-score(full)=0.545, TM-score(IgV)=0.527
+  [PASS] MGYP001305434807: TM-score(full)=0.554, TM-score(IgV)=0.561
+  [FAIL] AF-A0A2T3W7L8-F1-model_v6: TM-score(full)=0.495 < 0.5
+  [PASS] AF-A0A7W1FI84-F1-model_v6: TM-score(full)=0.577, TM-score(IgV)=0.559
+  [FAIL] AF-A0A1V4VV46-F1-model_v6: TM-score(full)=0.408 < 0.5
+  [FAIL] MGYP001253271145: TM-score(full)=0.458 < 0.5
+  [PASS] MGYP002480450278: TM-score(full)=0.697, TM-score(IgV)=0.644
+  [FAIL] MGYP000921520524: TM-score(full)=0.438 < 0.5
+  [FAIL] MGYP000164963633: TM-score(full)=0.466 < 0.5
+  [FAIL] AF-A0A947ZF70-F1-model_v6: TM-score(full)=0.488 < 0.5
+  [PASS] AF-A0A2N5M1D5-F1-model_v6: TM-score(full)=0.506, TM-score(IgV)=0.476
+  [FAIL] MGYP000710484673: TM-score(full)=0.401 < 0.5
+  [PASS] AF-A0A7C3SBY7-F1-model_v6: TM-score(full)=0.537, TM-score(IgV)=0.523
+  [PASS] MGYP001792881848: TM-score(full)=0.592, TM-score(IgV)=0.549
+  [FAIL] AF-A0A2V7PJM2-F1-model_v6: TM-score(full)=0.443 < 0.5
+  [FAIL] MGYP002683317409: TM-score(full)=0.440 < 0.5
+  [PASS] MGYP000945541418: TM-score(full)=0.673, TM-score(IgV)=0.608
+  [PASS] MGYP000703992191: TM-score(full)=0.580, TM-score(IgV)=0.532
+  [FAIL] AF-A0A916YCG5-F1-model_v6: TM-score(full)=0.441 < 0.5
+  [FAIL] MGYP001584714154: TM-score(full)=0.478 < 0.5
+  [PASS] MGYP001363423830: TM-score(full)=0.612, TM-score(IgV)=0.752
+  [PASS] AF-A0A4R8AXG5-F1-model_v6: TM-score(full)=0.512, TM-score(IgV)=0.501
+  [PASS] MGYP000666371355: TM-score(full)=0.636, TM-score(IgV)=0.745
+  [PASS] MGYP000715975762: TM-score(full)=0.737, TM-score(IgV)=0.699
+  [FAIL] AF-A0A3E1YDT5-F1-model_v6: TM-score(full)=0.429 < 0.5
+  [PASS] AF-A0A2V5MW78-F1-model_v6: TM-score(full)=0.506, TM-score(IgV)=0.611
+  [PASS] MGYP001800384032: TM-score(full)=0.669, TM-score(IgV)=0.645
+TM-align survivors: 620 -> results/stage2/tmalign/tmalign_scores.tsv
+
+[Step 6] Running MMseqs2 human homology filter...
+  FASTA written: 125 sequences -> results/stage2/homology/candidates_all.fasta
+  Human homology: 2 hard_excluded removed; 15 soft_hgt retained
+
+[Step 7] Running UHGG gut-source confirmation...
+
+[Resume] homology_filtered: 618 rows
+
+[Step 7] Running UHGG gut-source confirmation...
+  MGnify subset: 495/618
+  FASTA written: 0 sequences -> results/stage2/uhgg/mgnify_candidates.fasta
+
+[WARN] UHGG FASTA not found: data/dbs/uhgg_proteins.fasta
+  Skipping UHGG step - MGnify hits will be marked unresolved.
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'source_db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<stdin>", line 40, in <module>
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage2/filter_uhgg.py", line 79, in apply_gut_confirmed
+    df["gut_confirmed"] = df.apply(_gut_confirmed, axis=1)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/frame.py", line 12435, in apply
+    return op.apply().__finalize__(self, method="apply")
+           ^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/apply.py", line 1015, in apply
+    return self.apply_standard()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/apply.py", line 1167, in apply_standard
+    results, res_index = self.apply_series_generator()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/apply.py", line 1183, in apply_series_generator
+    results[i] = self.func(v, *self.args, **self.kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage2/filter_uhgg.py", line 75, in _gut_confirmed
+    if row["source_db"] == "AFDB":
+       ~~~^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/series.py", line 959, in __getitem__
+    return self._get_value(key)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/series.py", line 1046, in _get_value
+    loc = self.index.get_loc(label)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'source_db'
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/human_hits.tsv exists and will be overwritten
+easy-search /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/candidates_all.fasta /home/brook/projects/PD_1_bacteria_screening/data/dbs/human_proteome.fasta /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/human_hits.tsv /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs --threads 16 -s 7.5 --format-output query,target,pident,alnlen,mismatch,gapopen,qstart,qend,tstart,tend,evalue,bits 
+
+MMseqs Version:                        	18.8cc5c
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	0.001
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	16
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	300
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,pident,alnlen,mismatch,gapopen,qstart,qend,tstart,tend,evalue,bits
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Greedy best hits                       	false
+
+createdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/candidates_all.fasta /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/query --threads 16 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 1ms
+Time for merging to query: 0h 0m 0s 2ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 19ms
+createdb /home/brook/projects/PD_1_bacteria_screening/data/dbs/human_proteome.fasta /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/target --write-lookup 0 --threads 16 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 5ms
+Time for merging to target: 0h 0m 0s 16ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 162ms
+Create directory /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp
+search /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp --alignment-mode 3 --threads 16 -s 7.5 --remove-tmp-files 1 
+
+prefilter /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp/12408465726827760069/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 300 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 16 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 620 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 19983 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 19.98K 0s 183ms
+Index table: Masked residues: 565220
+Index table: fill
+[=================================================================] 19.98K 0s 289ms
+Index statistics
+Entries:          10362392
+DB size:          547 MB
+Avg k-mer size:   0.161912
+Top 10 k-mers
+    DRVIPL	213
+    MADYIC	203
+    PMFLLS	196
+    NPISNK	159
+    DVVFEE	152
+    KASCHL	147
+    MLPILR	142
+    IYLNVK	134
+    LNLYRN	132
+    LHPYLS	132
+Time for index table init: 0h 0m 1s 454ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 620
+Target db start 1 to 19983
+[=================================================================] 620 0s 917ms
+
+1448.081798 k-mers per position
+56272 DB matches per sequence
+0 overflows
+281 sequences passed prefiltering per query sequence
+300 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 1ms
+Time for processing: 0h 0m 2s 787ms
+align /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp/12408465726827760069/pref_0 /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 0.001 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 16 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 620 type: Aminoacid
+Target database size: 19983 type: Aminoacid
+Calculation of alignments
+[=================================================================] 620 0s 804ms
+Time for merging to result: 0h 0m 0s 2ms
+174473 alignments calculated
+7325 sequence pairs passed the thresholds (0.041984 of overall calculated)
+11.814516 hits per query sequence
+Time for processing: 0h 0m 0s 836ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp/12408465726827760069/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp/12408465726827760069/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp/12408465726827760069/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/search_tmp/12408465726827760069/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+/home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/human_hits.tsv exists and will be overwritten
+convertalis /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/query /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/target /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/result /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/human_hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,pident,alnlen,mismatch,gapopen,qstart,qend,tstart,tend,evalue,bits --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 16 --compressed 0 -v 3 
+
+[=================================================================] 620 0s 6ms
+Time for merging to human_hits.tsv: 0h 0m 0s 3ms
+Time for processing: 0h 0m 0s 30ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/brook/projects/PD_1_bacteria_screening/results/stage2/homology/tmp_mmseqs/9500441983003809280/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+
+[Resume@Step6] TM-align survivors: 620 rows
+
+[Step 6] Re-running MMseqs2 human homology filter with full FASTA...
+  FASTA written: 620 sequences -> results/stage2/homology/candidates_all.fasta
+  Human homology: 116 hard_excluded removed; 23 soft_hgt retained
+  homology_filtered: 504 rows
+
+[Step 7] UHGG gut-source confirmation (no UHGG FASTA -> all MGnify marked unresolved)...
+  MGnify subset: 381/504
+UHGG gut confirmation: 0 confirmed, 381 mgn_unresolved (kept)
+  uhgg_annotated: 504 rows
+
+[Step 8] Merging final Stage 2 pool...
+Traceback (most recent call last):
+  File "<stdin>", line 55, in <module>
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage2/merge_stage2_pool.py", line 45, in merge_stage2_pool
+    out = merged[SCHEMA].copy()
+          ~~~~~~^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/frame.py", line 4384, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6302, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6355, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['source_db', 'fs_prob_igv'] not in index"
+
+[Step 8] Merging final Stage 2 pool...
+
+=== Stage 2 pool summary ===
+Total candidates: 504
+  AFDB: 123
+  MGnify: 381
+Phyla (21): ['Acidobacteriota', 'Actinomycetota', 'Armatimonadota', 'Bacillota', 'Bacteria incertae sedis', 'Bacteroidota', 'Candidatus Eiseniibacteriota', 'Candidatus Kapaibacteriota', 'Candidatus Woeseibacteriota', 'Chloroflexota']...
+MGnify gut-confirmed: 0
+HGT candidates (soft_hgt): 23
+
+[DONE] Stage 2 complete: results/stage2/stage2_pool.tsv

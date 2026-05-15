@@ -39,6 +39,41 @@ def extract_seqres_from_pdb(lines: list[str]) -> str:
     return "".join(residues)
 
 
+def extract_sequence_from_atom(lines: list[str]) -> str:
+    """Reconstruct sequence from CA ATOM records.
+
+    Used as fallback for PDBs lacking SEQRES (e.g. ESM-Atlas MGnify predictions).
+    Takes one residue per CA atom in order.
+    """
+    residues: list[str] = []
+    seen_keys: set[tuple] = set()
+    for line in lines:
+        if not (line.startswith("ATOM") or line.startswith("HETATM")):
+            continue
+        if len(line) < 27:
+            continue
+        atom_name = line[12:16].strip()
+        if atom_name != "CA":
+            continue
+        resname = line[17:20].strip().upper()
+        chain = line[21]
+        resseq = line[22:27].strip()
+        key = (chain, resseq)
+        if key in seen_keys:
+            continue
+        seen_keys.add(key)
+        residues.append(_AA3_TO_1.get(resname, "X"))
+    return "".join(residues)
+
+
+def extract_protein_sequence(lines: list[str]) -> str:
+    """SEQRES first; fall back to ATOM-CA when SEQRES is absent."""
+    seq = extract_seqres_from_pdb(lines)
+    if seq:
+        return seq
+    return extract_sequence_from_atom(lines)
+
+
 def label_homology(
     evalue: float,
     identity: float,
@@ -105,7 +140,7 @@ def build_candidate_fasta(
                 candidates = list((structures_dir / subdir).glob(f"{base}*.pdb"))
                 if candidates:
                     pdb_lines = candidates[0].read_text(errors="replace").splitlines()
-                    seq = extract_seqres_from_pdb(pdb_lines)
+                    seq = extract_protein_sequence(pdb_lines)
                     if seq:
                         fh.write(f">{tid}\n{seq}\n")
                         written += 1

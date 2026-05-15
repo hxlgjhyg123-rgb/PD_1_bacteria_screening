@@ -93,7 +93,9 @@ def run_pipeline(config_path: Path = Path("config.yaml"), threads: int = 16) -> 
 
     # Step 7: UHGG gut confirmation
     print("\n[Step 7] Running UHGG gut-source confirmation...")
-    mgnify_ids = filtered_df[filtered_df["source_db"] == "MGnify"]["target_id"].tolist()
+    # source_db column is only joined in at merge_stage2_pool; use ID prefix here
+    # (AFDB ids start with "AF-", MGnify ids start with "MGYP").
+    mgnify_ids = [tid for tid in filtered_df["target_id"] if not str(tid).startswith("AF-")]
     mgnify_fasta = uhgg_dir / "mgnify_candidates.fasta"
     build_candidate_fasta(mgnify_ids, structures_dir, mgnify_fasta)
     uhgg_hits_tsv = uhgg_dir / "uhgg_hits.tsv"

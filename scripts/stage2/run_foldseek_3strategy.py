@@ -72,9 +72,12 @@ def compute_intersection(
     """Return candidates passing the intersection criterion.
 
     mode='3of3': must be in all three sets.
+    mode='2of3': must be in at least two of the three sets.
     """
     if mode == "3of3":
         return full & igv & interface
+    if mode == "2of3":
+        return (full & igv) | (full & interface) | (igv & interface)
     raise ValueError(f"Unknown intersection mode: {mode!r}")
 
 
@@ -109,7 +112,7 @@ def run_3strategy(
     intersection = compute_intersection(
         hit_sets["full"], hit_sets["IgV"], hit_sets["interface"], mode=mode
     )
-    print(f"  3-of-3 intersection: {len(intersection)} candidates")
+    print(f"  {mode} intersection: {len(intersection)} candidates")
 
     rows = []
     for tid in intersection:
