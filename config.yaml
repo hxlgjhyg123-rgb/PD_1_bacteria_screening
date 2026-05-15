@@ -61,6 +61,39 @@ stage2:
     - human_homology
     - notes
 
+stage3:
+  # Input
+  input_pool: "results/stage2/stage2_pool_gut_strict.tsv"
+  # Reference
+  pd1_uniprot: "Q15116"
+  pd1_ecd_residues: [34, 150]          # inclusive range, ECD only
+  pd1_ref_pdb: "data/refs/PD1_ECD.pdb"
+  pdl1_complex_pdb: "data/refs/4ZQK_complex.pdb"
+  # PD-L1 key residues with strong PD-1 contact in 4ZQK
+  pdl1_key_residues: [56, 58, 113, 115, 121, 122, 123, 125]
+  # Output dirs
+  foldseek_multimer_dir: "results/stage3/foldseek_multimer"
+  msa_dir: "results/stage3/msa"
+  chai1_dir: "results/stage3/chai1_batch"
+  interface_dir: "results/stage3/interface"
+  boltz2_dir: "results/stage3/boltz2_validation"
+  af3_dir: "results/stage3/af3_validation"
+  stage3_pool: "results/stage3/stage3_pool.tsv"
+  # Modal
+  modal_app_name: "pdl1-stage3"
+  modal_gpu_chai1: "L40S"
+  modal_gpu_boltz: "L40S"
+  # Thresholds
+  foldseek_multimer_prob_min: 0.5      # soft signal, not a hard filter
+  chai_iptm_min: 0.6                   # hard filter
+  chai_ptm_min: 0.5
+  chai_pae_interface_max: 10.0         # angstroms
+  interface_overlap_min: 0.3           # fraction of PDL1 key residues overlapping
+  af3_iptm_min: 0.7                    # high-confidence final
+  # Batch sizing
+  af3_top_n: 25
+  boltz_top_n: 10
+
 paths:
   refs_dir: "data/refs"
   tier1_tsv: "data/tier1_groundtruth.tsv"
