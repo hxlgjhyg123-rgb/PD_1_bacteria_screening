@@ -1,8 +1,14 @@
 ---
 date: 2026-05-16
 topic: Stage 3 complex prediction (Foldseek-Multimer prefilter -> Chai-1 batch -> AF3 validation)
-status: draft
+status: approved
 supersedes: none
+locked_decisions:
+  predictor: Chai-1 (batch) + Boltz-2 top10 (cross-validation)
+  gpu_platform: Modal (L40S, $1.8/h)
+  af3_path: AF3 web API first; switch to self-hosted if quota insufficient
+  mgnify_recall: use strict-126 first; expand to uhgp-90 only if Stage 3 results show MGnify under-representation
+  key_residue_scoring: chemical class (aromatic/charged/polar) tier
 ---
 
 # Stage 3 设计文档:复合物预测
@@ -274,12 +280,10 @@ PD_1_bacteria_screening/
 
 ---
 
-## 10. 决策点(需用户确认后写 plan)
+## 10. 决策点(用户已确认 2026-05-16)
 
-1. **复合物预测器**:Chai-1 batch + Boltz-2 top10 复核? 还是 Boltz-2 单一? (推荐 Chai-1,$30 vs $60)
-2. **GPU 平台**:Modal (skill 完善) vs Runpod (便宜)? (推荐 Modal)
-3. **AF3 路径**:开源自部署 ($200) vs web API ($0 但 quota 受限)? (推荐 web API,quota 不够再切自部署)
-4. **MGnify 候选数**:strict pool 仅 3 个 MGnify;是否在 Stage 3 后期回补 uhgp-90? (推荐:Stage 3 跑完看 ipTM 分布再决定)
-5. **关键残基保守度评分**:用 BLOSUM62 substitution score? 还是化学性质类(芳香/带电/极性)三档? (推荐 化学类,粗粒度更鲁棒)
-
-写 plan 前需先与用户对齐这 5 点。
+1. ✅ **复合物预测器**:Chai-1 batch + Boltz-2 top10 复核
+2. ✅ **GPU 平台**:Modal (按秒计费,skill 完善)
+3. ✅ **AF3 路径**:AF3 web API 先试,quota 受限再切自部署
+4. ✅ **MGnify 召回**:strict pool 126 先跑 Stage 3,看 ipTM 分布再决定是否回补 uhgp-90
+5. ✅ **关键残基评分**:化学性质三档(芳香/带电/极性),粗粒度鲁棒
