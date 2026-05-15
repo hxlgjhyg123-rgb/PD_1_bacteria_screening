@@ -110,3 +110,10 @@
   9. **Pool 规模 504 超 spec 目标 50–200**：2-of-3 放宽 + 无 UHGG 收窄 + 高 prob 阈值召回多 → 偏大。spec §7 仅规定下限，无上限强制。Stage 3（Boltz-2/Chai-1 + AF3）可继续以 ipTM 收窄。
   10. **UHGG 跳过**：5GB FASTA 未下载（plan 允许）。381 MGnify 全部标 `gut_confirmed=False/mgn_unresolved`，保留不硬排除。如果 Stage 3 想确认肠道来源,再补跑 UHGG。
   11. **PDB CRLF 行尾**：WSL 迁移引入 CRLF（git diff 显示整文件重写）。从 git 恢复 LF 版本即可，行尾不影响 Foldseek/TM-align(若已规范)。
+- [2026-05-16] Stage 2 补跑 UHGG gut filter，产出 strict pool 126 candidates（123 AFDB + 3 MGnify gut-confirmed）。`results/stage2/stage2_pool_gut_strict.tsv` 与 loose `stage2_pool.tsv` 并存（spec §4 原本"未命中不硬排除"，本次按用户指示硬排除非肠菌 MGnify，loose 保留供回溯）。
+  1. **下载速度突破**：EBI 单连接 0.2 MB/s 国际带宽,wget 不可行。`aria2c -x16 -s16`(16 路并行)在 IP 速率上限内拉到 ~1 MB/s 稳态(uhgp-50 5.1 GB ~85 min);单连接版被 EBI 在 97% 处异常断开,`-c` 续传 + 重试 10 次自动恢复。`-x16` 不是 16 倍加速,而是绕开 per-connection 限速。
+  2. **UHGG 版本选择 trade-off**：uhgp-50/-90/-95/-100(5.1/10.5/8.9/28.3 GB)。选 uhgp-50:体积最小、下载最快。代价:50% 聚类丢失非代表成员的相似性信号——某 MGnify 候选 90% 匹配某 UHGP cluster 非代表成员、但与 rep 仅 45% identity 时,会被漏判 not-gut。对"narrowing(保守)"目的可接受。如需更精确召回,改用 uhgp-90(10.5 GB)重跑。
+  3. **MMseqs2 命中 = 3/381 MGnify**：90%/80% (identity/coverage) 阈值 + uhgp-50 聚类共同作用,仅 3 个 MGnify 严格肠菌确认。9853 alignments,过阈 3 pairs(0.03%)。strict 排除 378 个 MGnify(many possibly real gut, missed by uhgp-50)。loose pool 仍 504 条供下游 fallback。
+  4. **dtype 陷阱**：`apply_gut_confirmed` 写入字符串 "True"/"False"/"NA",但 pandas `read_csv` 自动把 "True"/"False" 推断为 Python bool,"NA" 为 NaN。strict 过滤如写 `gut_confirmed == "True"` 会误判全 False;正确写法 `gut_confirmed == True`(bool 比较)。否则 3 个 gut-confirmed MGnify 也会被错杀。
+  5. **diversity 不变**：strict pool 仍覆盖全 21 个菌门(因 123 AFDB 跨 21 phyla 已足够),satisfy spec §7 "≥5 phyla";HGT soft_hgt 15(全是 AFDB);AFDB/MGnify 混合度从 123:381 → 123:3(MGnify 大幅减少,这是 narrowing 的预期效果)。
+  6. **下游建议**：Stage 3(Boltz-2/Chai-1)默认使用 strict pool(126 条)以控成本;若 Stage 3 ipTM 信号集中在某些被排除的 MGnify、需要回溯,可用 loose pool 子集重跑或换 uhgp-90 重做 UHGG 步。
