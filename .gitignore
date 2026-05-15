@@ -19,3 +19,4 @@ results/stage2/foldseek_db/
 results/stage2/**/tmp_*/
 results/stage2/**/candidates_all.fasta
 results/stage2/**/mgnify_candidates.fasta
+results/stage3/msa/*.a3m
