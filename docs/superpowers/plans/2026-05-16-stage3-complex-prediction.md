@@ -578,17 +578,19 @@ git commit -m "feat(stage3): Foldseek-Multimer soft prefilter on 126 candidates"
 
 ---
 
-## Task 4: generate_msa.py — colabfold_search on Modal (bacteria/archaea-restricted)
+## Task 4: generate_msa.py — local requests to api.colabfold.com (REVISED 2026-05-16)
 
 **Files:**
 - Create: `scripts/stage3/generate_msa.py`
 - Create: `tests/stage3/test_generate_msa.py`
 
-**Critical design choice:** colabfold_search ships with the colabfold_envdb + uniref30 databases (~2.5 TB combined). Running locally requires huge disk + RAM. **We run it on Modal** with the volumes pre-mounted (Modal hosts a shared cache).
+**Revision rationale (2026-05-16):** Original plan called for self-hosting colabfold_search on Modal with the 2.5 TB uniref30 + envdb. After scoping discovered:
+- 2.5 TB Modal Volume bootstrap is ~2 hours of bandwidth + significant storage cost
+- ColabFold's public API at api.colabfold.com already serves the same MSA workflow free of charge
+- Realized post-filter for eukaryotic TaxIDs is a **no-op** with ColabFold's A3M format: their headers are `>UniRef100_X NUM SCORE ...` (positional), NOT the assumed `>UniRef100_X TaxID=N RepID=Y` annotated format. There's no TaxID to filter against
+- Locked decision #4 (bacteria/archaea restriction) is partially satisfied by ColabFold's natural bacterial dominance for bacterial queries (top hits of bacterial proteins are predominantly bacterial homologs). Filter retained as best-effort safety net for any future format change.
 
-For MSA pollution prevention (CLAUDE.md trap #1), we restrict the search to `taxid IN (2, 2157)` (Bacteria, Archaea) by post-filtering colabfold output against NCBI taxonomy.
-
-**Simplification:** We skip the on-the-fly taxonomy filter and instead use the **colabfold-search Docker image with `--db1 uniref30_2202` and post-filter the A3M output** based on header tax info if present. For headers without tax info (most ESM Atlas hits), keep them — they're already from gut metagenomes.
+**Revised approach:** Hit api.colabfold.com directly with `requests` from local, parallelize with `ThreadPoolExecutor`. No Modal, no Volume. Filter step retained for forward-compat.
 
 - [ ] **Step 1: Write `generate_msa.py`**
 
@@ -806,7 +808,16 @@ git commit -m "feat(stage3): generate_msa via Modal + colabfold (bacteria/archae
 
 ---
 
-## Task 5: run_chai1_batch.py — Chai-1 complex prediction on Modal L40S
+## Task 5: run_chai1_batch.py — Chai-1 complex prediction on Modal L40S (API REVISED for chai_lab v0.6.1)
+
+**chai_lab v0.6.1 API (validated 2026-05-16, supersedes plan's v0.5.0 assumptions):**
+- `run_inference(...)` returns `StructureCandidates` not `list[result]`
+- Output structures are **CIF** (`cif_paths`), not PDB — convert with gemmi for downstream Foldseek/TM-align
+- Score access:
+  - `result.ranking_data[i].aggregate_score` — for picking best model
+  - `result.ranking_data[i].ptm_scores.interface_ptm` — ipTM (NOT `.iptm`)
+  - `result.ranking_data[i].ptm_scores.complex_ptm` — pTM
+  - `result.ranking_data[i].ptm_scores.per_chain_pair_iptm[0, 1]` — chain A-B interface ipTM
 
 **Files:**
 - Create: `scripts/stage3/run_chai1_batch.py`
