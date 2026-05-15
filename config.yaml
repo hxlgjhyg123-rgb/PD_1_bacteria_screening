@@ -29,6 +29,38 @@ stage1:
     - hit_rank
     - notes
 
+stage2:
+  foldseek_prob_min: 0.5
+  tmalign_min: 0.5
+  intersection_mode: "3of3"
+  uhgg_identity_min: 90.0
+  uhgg_coverage_min: 80.0
+  structures_dir: "data/structures"
+  foldseek_db_dir: "results/stage2/foldseek_db"
+  foldseek_hits_dir: "results/stage2/foldseek_hits"
+  tmalign_dir: "results/stage2/tmalign"
+  homology_dir: "results/stage2/homology"
+  uhgg_dir: "results/stage2/uhgg"
+  stage2_pool: "results/stage2/stage2_pool.tsv"
+  download_failures: "results/stage2/download_failures.tsv"
+  human_proteome_fasta: "data/dbs/human_proteome.fasta"
+  uhgg_proteins_fasta: "data/dbs/uhgg_proteins.fasta"
+  stage2_pool_schema:
+    - target_id
+    - source_db
+    - tm_score_full
+    - tm_score_igv
+    - fs_prob_full
+    - fs_prob_igv
+    - fs_prob_interface
+    - seq_identity
+    - aln_length
+    - organism
+    - phylum
+    - gut_confirmed
+    - human_homology
+    - notes
+
 paths:
   refs_dir: "data/refs"
   tier1_tsv: "data/tier1_groundtruth.tsv"
