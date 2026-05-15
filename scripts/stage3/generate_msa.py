@@ -30,17 +30,45 @@ COLABFOLD_BASE = "https://api.colabfold.com"
 EUKARYOTIC_TAXID_BLACKLIST = {2759, 33208, 7711, 9606, 33090}  # Eukaryota/Metazoa/Chordata/Human/Viridiplantae
 
 
+def _post_with_retry(target_id: str, sequence: str, max_retries: int = 8) -> dict:
+    """POST to /ticket/msa with exponential backoff on 429."""
+    backoff = 10
+    last_err = None
+    for attempt in range(max_retries):
+        try:
+            r = requests.post(
+                f"{COLABFOLD_BASE}/ticket/msa",
+                data={"q": f">{target_id}\n{sequence}", "mode": "env"},
+                timeout=60,
+            )
+            if r.status_code == 429:
+                last_err = "429 rate-limited"
+                time.sleep(backoff)
+                backoff = min(backoff * 2, 300)
+                continue
+            r.raise_for_status()
+            return r.json()
+        except requests.HTTPError as e:
+            last_err = str(e)
+            if r.status_code == 429:
+                time.sleep(backoff)
+                backoff = min(backoff * 2, 300)
+                continue
+            raise
+        except (requests.ConnectionError, requests.Timeout) as e:
+            last_err = str(e)
+            time.sleep(backoff)
+            backoff = min(backoff * 2, 300)
+    raise RuntimeError(f"POST /ticket/msa failed after {max_retries} attempts: {last_err}")
+
+
 def fetch_colabfold_msa(
     target_id: str, sequence: str, max_wait: int = 900, poll_interval: int = 5,
 ) -> bytes:
-    """Submit -> poll -> download MSA tar.gz. Returns raw tar.gz bytes."""
-    r = requests.post(
-        f"{COLABFOLD_BASE}/ticket/msa",
-        data={"q": f">{target_id}\n{sequence}", "mode": "env"},
-        timeout=60,
-    )
-    r.raise_for_status()
-    ticket = r.json()
+    """Submit -> poll -> download MSA tar.gz. Returns raw tar.gz bytes.
+    Handles 429 rate-limit with exponential backoff.
+    """
+    ticket = _post_with_retry(target_id, sequence)
     tid = ticket["id"]
     deadline = time.time() + max_wait
     while time.time() < deadline:
