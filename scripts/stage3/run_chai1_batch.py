@@ -36,7 +36,7 @@ APP = modal.App("pdl1-stage3-chai1")
 CHAI_IMAGE = (
     modal.Image.debian_slim(python_version="3.12")
     .apt_install("git", "wget")
-    .pip_install("chai_lab==0.6.1", "biopython==1.84", "gemmi", "torch==2.6.0")
+    .pip_install("chai_lab==0.6.1", "biopython==1.84", "gemmi", "torch==2.6.0", "pyyaml", "pandas")
 )
 CHAI_VOL = modal.Volume.from_name("chai-weights", create_if_missing=True)
 
@@ -123,12 +123,16 @@ def get_candidate_sequence(target_id: str, structures_dir: Path) -> str:
 
 
 @APP.local_entrypoint()
-def main(config: str = "config.yaml", limit: int = 0):
+def main(config: str = "config.yaml", limit: int = 0, target_ids: str = ""):
     cfg = yaml.safe_load(Path(config).read_text())
     s2 = cfg["stage2"]
     s3 = cfg["stage3"]
     pool = pd.read_csv(s3["input_pool"], sep="\t")
-    if limit > 0:
+    if target_ids:
+        wanted = set(target_ids.split(","))
+        pool = pool[pool["target_id"].isin(wanted)]
+        print(f"  Filtered to {len(pool)} target(s) by --target-ids")
+    elif limit > 0:
         pool = pool.head(limit)
     chai_dir = Path(s3["chai1_dir"])
     pred_dir = chai_dir / "predictions"
