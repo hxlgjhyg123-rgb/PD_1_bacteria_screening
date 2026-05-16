@@ -70,9 +70,9 @@ def predict_complex(target_id: str, cand_seq: str, msa_a3m: str) -> dict:
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         fasta = td / "input.fasta"
-        # chai_lab fasta format: >chain_id|protein
+        # chai_lab fasta format: >protein|<name>  (entity_type first, then name)
         fasta.write_text(
-            f">A|protein\n{cand_seq}\n>B|protein\n{PD1_ECD_SEQ}\n"
+            f">protein|A\n{cand_seq}\n>protein|B\n{PD1_ECD_SEQ}\n"
         )
         # MSA: chai_lab discovers per-chain .a3m by chain id naming
         msa_dir = td / "msas"
@@ -102,12 +102,16 @@ def predict_complex(target_id: str, cand_seq: str, msa_a3m: str) -> dict:
         best = result.ranking_data[best_idx]
         best_cif = result.cif_paths[best_idx]
 
-        # Read ipTM, pTM, chain-pair iPTM
-        iptm = float(best.ptm_scores.interface_ptm)
-        ptm = float(best.ptm_scores.complex_ptm)
-        chain_pair_iptm = best.ptm_scores.per_chain_pair_iptm
-        # Chain A-B is the off-diagonal; cast to nested list for transport
-        ab_iptm = float(chain_pair_iptm[0, 1])
+        # Read ipTM, pTM, chain-pair iPTM. PTMScores tensors carry a leading
+        # sample dim (squeeze to scalar / 2D).
+        iptm = float(best.ptm_scores.interface_ptm.squeeze().item())
+        ptm = float(best.ptm_scores.complex_ptm.squeeze().item())
+        # per_chain_pair_iptm shape: (..., c, c) -> squeeze sample dim, then [0, 1]
+        chain_pair_iptm = best.ptm_scores.per_chain_pair_iptm.squeeze()
+        # If still > 2D, take first sample
+        while chain_pair_iptm.ndim > 2:
+            chain_pair_iptm = chain_pair_iptm[0]
+        ab_iptm = float(chain_pair_iptm[0, 1].item())
 
         # Convert CIF -> PDB
         st = gemmi.read_structure(str(best_cif))
