@@ -144,16 +144,24 @@ def get_candidate_sequence(target_id: str, structures_dir: Path) -> str:
     raise FileNotFoundError(f"No PDB for {target_id}")
 
 
-def process_one(target_id: str, sequence: str, out_path: Path) -> tuple[str, int, str]:
-    """Fetch + filter + write. Returns (target_id, n_lines, status)."""
+def process_one(
+    target_id: str, sequence: str, out_path: Path, post_cooldown: int = 30,
+) -> tuple[str, int, str]:
+    """Fetch + filter + write. Returns (target_id, n_lines, status).
+
+    post_cooldown: sleep this many seconds AFTER each successful submission to
+    pace POST rate (ColabFold's per-IP rate limit triggers 429 above ~1/30s).
+    """
     try:
         tar_bytes = fetch_colabfold_msa(target_id, sequence)
         raw = extract_a3m_from_tar(tar_bytes)
         filtered = filter_a3m_eukaryotic(raw)
         out_path.write_text(filtered)
-        return (target_id, len(filtered.split("\n")), "OK")
+        result = (target_id, len(filtered.split("\n")), "OK")
     except Exception as e:
-        return (target_id, 0, f"ERROR: {e}")
+        result = (target_id, 0, f"ERROR: {e}")
+    time.sleep(post_cooldown)
+    return result
 
 
 def main():
