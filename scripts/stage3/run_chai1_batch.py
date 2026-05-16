@@ -163,11 +163,19 @@ def a3m_to_pqt_bytes(a3m_path: Path) -> tuple[bytes, str]:
 
 
 @APP.local_entrypoint()
-def main(config: str = "config.yaml", limit: int = 0, target_ids: str = ""):
+def main(
+    config: str = "config.yaml",
+    limit: int = 0,
+    target_ids: str = "",
+    pool_path: str = "",
+    allow_no_msa: bool = False,
+):
     cfg = yaml.safe_load(Path(config).read_text())
     s2 = cfg["stage2"]
     s3 = cfg["stage3"]
-    pool = pd.read_csv(s3["input_pool"], sep="\t")
+    actual_pool = pool_path or s3["input_pool"]
+    print(f"  Pool: {actual_pool}  allow_no_msa={allow_no_msa}")
+    pool = pd.read_csv(actual_pool, sep="\t")
     if target_ids:
         wanted = set(target_ids.split(","))
         pool = pool[pool["target_id"].isin(wanted)]
@@ -181,25 +189,35 @@ def main(config: str = "config.yaml", limit: int = 0, target_ids: str = ""):
     structures_dir = Path(s2["structures_dir"])
 
     jobs = []
+    no_msa_count = 0
     for tid in pool["target_id"]:
         out_pdb = pred_dir / f"{tid}.pdb"
         if out_pdb.exists():
-            continue
-        msa = msa_dir / f"{tid}.a3m"
-        if not msa.exists():
-            print(f"  [SKIP] {tid}: no MSA at {msa}")
             continue
         try:
             seq = get_candidate_sequence(tid, structures_dir)
         except FileNotFoundError as e:
             print(f"  [SKIP] {e}")
             continue
-        try:
-            pqt_bytes, pqt_filename = a3m_to_pqt_bytes(msa)
-        except Exception as e:
-            print(f"  [SKIP] {tid}: a3m->pqt failed: {e}")
+        msa = msa_dir / f"{tid}.a3m"
+        if msa.exists():
+            try:
+                pqt_bytes, pqt_filename = a3m_to_pqt_bytes(msa)
+            except Exception as e:
+                print(f"  [SKIP] {tid}: a3m->pqt failed: {e}")
+                continue
+        elif allow_no_msa:
+            # No MSA -> empty pqt + non-matching filename; chai_lab falls back to single-seq.
+            # Positive control PDL1+PD-1 with empty pqt yielded ipTM=0.86, so this is acceptable.
+            pqt_bytes = b""
+            pqt_filename = "no_msa.aligned.pqt"
+            no_msa_count += 1
+        else:
+            print(f"  [SKIP] {tid}: no MSA at {msa}")
             continue
         jobs.append((tid, seq, pqt_bytes, pqt_filename))
+    if no_msa_count:
+        print(f"  {no_msa_count}/{len(jobs)} jobs run with NO MSA (single-seq fallback)")
 
     print(f"  Dispatching {len(jobs)} Chai-1 jobs on Modal L40S...")
     rows = []
