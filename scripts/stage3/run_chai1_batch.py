@@ -85,6 +85,7 @@ def predict_complex(
         (msa_dir / msa_pqt_filename).write_bytes(msa_pqt_bytes)
         # PD-1 chain B has no MSA in dir -> chai_lab uses single-seq for B
 
+
         out_dir = td / "out"
         out_dir.mkdir()
         result = run_inference(
