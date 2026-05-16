@@ -58,11 +58,16 @@ CHAI_VOL = modal.Volume.from_name("chai-weights", create_if_missing=True)
     timeout=1800,
     memory=32768,
 )
-def predict_complex(target_id: str, cand_seq: str, msa_a3m: str) -> dict:
-    """Run Chai-1 for (candidate, PD-1) complex; return ipTM/pTM/PDB."""
+def predict_complex(
+    target_id: str, cand_seq: str, msa_pqt_bytes: bytes, msa_pqt_filename: str,
+) -> dict:
+    """Run Chai-1 for (candidate, PD-1) complex; return ipTM/pTM/PDB.
+
+    Caller pre-converts a3m -> chai_lab's .aligned.pqt format and passes bytes.
+    Worker writes pqt to a temp msa_dir + passes to run_inference.
+    """
     import os
     import tempfile
-    import shutil
     os.environ["CHAI_DOWNLOADS_DIR"] = "/weights"
     from chai_lab.chai1 import run_inference
     import gemmi
@@ -74,11 +79,11 @@ def predict_complex(target_id: str, cand_seq: str, msa_a3m: str) -> dict:
         fasta.write_text(
             f">protein|A\n{cand_seq}\n>protein|B\n{PD1_ECD_SEQ}\n"
         )
-        # MSA: chai_lab discovers per-chain .a3m by chain id naming
+        # MSA: chai_lab discovers .aligned.pqt by hash(seq.upper()) basename
         msa_dir = td / "msas"
         msa_dir.mkdir()
-        (msa_dir / "A.a3m").write_text(msa_a3m)
-        # PD-1 chain B uses chai_lab default (no MSA -> chai_lab handles)
+        (msa_dir / msa_pqt_filename).write_bytes(msa_pqt_bytes)
+        # PD-1 chain B has no MSA in dir -> chai_lab uses single-seq for B
 
         out_dir = td / "out"
         out_dir.mkdir()
@@ -136,6 +141,26 @@ def get_candidate_sequence(target_id: str, structures_dir: Path) -> str:
     raise FileNotFoundError(f"No PDB for {target_id}")
 
 
+def a3m_to_pqt_bytes(a3m_path: Path) -> tuple[bytes, str]:
+    """Convert an .a3m to chai_lab's {hash}.aligned.pqt format. Returns (bytes, filename)."""
+    import tempfile
+    from chai_lab.data.parsing.msas.aligned_pqt import merge_a3m_in_directory
+    with tempfile.TemporaryDirectory() as td:
+        td = Path(td)
+        # Place .a3m in a temp dir; chai_lab reads everything matching *.a3m
+        # Stem must be a recognized source name OR will default to UNIREF90.
+        # Our a3m is concat of uniref + bfd; treat as UNIREF90 for simplicity.
+        target_a3m = td / "uniref.a3m"
+        target_a3m.write_bytes(a3m_path.read_bytes())
+        out_dir = td / "out"
+        out_dir.mkdir()
+        merge_a3m_in_directory(td, output_directory=out_dir)
+        pqt_files = list(out_dir.glob("*.aligned.pqt"))
+        if not pqt_files:
+            raise RuntimeError(f"merge_a3m_in_directory produced no pqt for {a3m_path}")
+        return pqt_files[0].read_bytes(), pqt_files[0].name
+
+
 @APP.local_entrypoint()
 def main(config: str = "config.yaml", limit: int = 0, target_ids: str = ""):
     cfg = yaml.safe_load(Path(config).read_text())
@@ -168,14 +193,20 @@ def main(config: str = "config.yaml", limit: int = 0, target_ids: str = ""):
         except FileNotFoundError as e:
             print(f"  [SKIP] {e}")
             continue
-        jobs.append((tid, seq, msa.read_text()))
+        try:
+            pqt_bytes, pqt_filename = a3m_to_pqt_bytes(msa)
+        except Exception as e:
+            print(f"  [SKIP] {tid}: a3m->pqt failed: {e}")
+            continue
+        jobs.append((tid, seq, pqt_bytes, pqt_filename))
 
     print(f"  Dispatching {len(jobs)} Chai-1 jobs on Modal L40S...")
     rows = []
-    for (tid, _, _), result in zip(
+    for (tid, _, _, _), result in zip(
         jobs,
         predict_complex.map(
-            [j[0] for j in jobs], [j[1] for j in jobs], [j[2] for j in jobs]
+            [j[0] for j in jobs], [j[1] for j in jobs],
+            [j[2] for j in jobs], [j[3] for j in jobs],
         ),
     ):
         (pred_dir / f"{tid}.pdb").write_bytes(result["pdb_bytes"])
