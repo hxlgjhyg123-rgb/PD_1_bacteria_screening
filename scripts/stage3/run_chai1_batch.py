@@ -18,10 +18,20 @@ import pandas as pd
 import yaml
 
 if __package__ is None or __package__ == "":
-    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    # On Modal, script is mounted at /root/; parents[2] doesn't exist.
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    except IndexError:
+        pass
 
-from scripts.utils.modal_client import assert_modal_importable, get_modal_token_or_die
-from scripts.utils.pdb_io import extract_chain_residues
+# These local imports are only used in the local entrypoint; on Modal worker
+# they would fail (scripts.utils not in image). Guard imports.
+try:
+    from scripts.utils.modal_client import assert_modal_importable, get_modal_token_or_die
+    from scripts.utils.pdb_io import extract_chain_residues
+    _HAS_LOCAL_UTILS = True
+except ImportError:
+    _HAS_LOCAL_UTILS = False
 
 import modal
 
@@ -174,6 +184,7 @@ def main(config: str = "config.yaml", limit: int = 0, target_ids: str = ""):
 
 
 if __name__ == "__main__":
-    assert_modal_importable()
-    get_modal_token_or_die()
+    if _HAS_LOCAL_UTILS:
+        assert_modal_importable()
+        get_modal_token_or_die()
     print("Use `modal run scripts/stage3/run_chai1_batch.py` to dispatch.")
