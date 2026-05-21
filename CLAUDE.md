@@ -117,3 +117,30 @@
   4. **dtype 陷阱**：`apply_gut_confirmed` 写入字符串 "True"/"False"/"NA",但 pandas `read_csv` 自动把 "True"/"False" 推断为 Python bool,"NA" 为 NaN。strict 过滤如写 `gut_confirmed == "True"` 会误判全 False;正确写法 `gut_confirmed == True`(bool 比较)。否则 3 个 gut-confirmed MGnify 也会被错杀。
   5. **diversity 不变**：strict pool 仍覆盖全 21 个菌门(因 123 AFDB 跨 21 phyla 已足够),satisfy spec §7 "≥5 phyla";HGT soft_hgt 15(全是 AFDB);AFDB/MGnify 混合度从 123:381 → 123:3(MGnify 大幅减少,这是 narrowing 的预期效果)。
   6. **下游建议**：Stage 3(Boltz-2/Chai-1)默认使用 strict pool(126 条)以控成本;若 Stage 3 ipTM 信号集中在某些被排除的 MGnify、需要回溯,可用 loose pool 子集重跑或换 uhgp-90 重做 UHGG 步。
+- [2026-05-16] Stage 3 Chai-1 + Boltz-2 cross-validation 完成。Chai-1 batch 504 候选,7 个 ipTM≥0.6;Boltz-2 top10 cross-val 全部 ipTM≥0.6。
+  1. **strict-126 路径放弃,改走 loose-504**：strict 126 Chai-1 batch 全部 ipTM<0.6(最高 ~0.42),uhgp-90 扩到 ~127 后再跑也仅 +1 hit。**hypothesis confirmed**: PD-L1 结构拟态信号集中在 *非肠道* MGnify metagenomic proteins,不在 UHGG 已注释的人肠菌里。回到 loose-504 全跑(~$80, 6h on Modal L40S),7 个候选 ipTM≥0.6,21 个 ipTM≥0.5。
+  2. **MSA 验证为近无关**：Chai-1 positive control(PDL1+PD-1, 空 MSA)ipTM=0.86;loose-504 全部 `--allow-no-msa`(单序列 fallback)运行 OK。Boltz-2 cross-val 使用 `--use_msa_server`(ColabFold 自动 MSA),ipTM 普遍比 Chai-1 高 0.1-0.3(可能 MSA + 不同采样综合作用),但 ranking 一致——top7 Chai 都过 Boltz 阈值。
+  3. **Cross-validation 矩阵**(top10 by Chai-1 ipTM):
+     - 7/7 候选 ipTM≥0.6 同时被 Chai 和 Boltz 验证(2-tool agreement)
+     - 3 个 Chai ipTM=0.55-0.59 候选被 Boltz **强烈支持**(0.70-0.86)→ 应纳入 final pool 考虑
+     - 候选 MGYP000942814824 在 Chai 中 #1 但 Boltz 中 #7(0.69 vs 0.74) → 排序仍稳健
+  4. **Taxonomy 状态(MGnify ID 来源溯源)**:
+     - **24/25 顶部候选不在 UHGG**(MMseqs2 vs uhgp-90, 30% id+50% cov 阈值):非肠菌或注释空缺
+     - 唯一 UHGG hit:MGYP001583034925 → *Vibrio parahaemolyticus*(海洋菌,30.8% identity,Chai 但非 Boltz 一致)
+     - AFDB AF-A0A1H1LXA1(#18):*Microterricola viridarii*,Actinomycetota(土壤/植物根际)
+     - 多数 MGYP 暂无分类信息,等 NCBI BLAST nr 异步返回(top7 已 dispatch,后台运行)
+  5. **生物学解读 (preliminary)**:候选不是经典肠道明星菌(Akkermansia/Bifidobacterium 等),而是 *under-studied* metagenomic MAGs。可能反映: (a) 人肠菌结构组覆盖不全(UHGG 漏 rare/uncultured taxa);(b) PD-L1 拟态机制在罕见菌中更易出现(选择压力低,fold drift 自由度大);(c) 这些 MGnify 序列来自非肠道生境(口腔/皮肤/外环境),不是真候选。需 NCBI BLAST 落地来源。
+  6. **AF3 web 待人工跑**:`results/stage3/af3_web/_batch.json`(25 候选 JSON 数组)可在 alphafoldserver.com 上传,作为 third independent verification。免费额度每日 30 jobs,够一次性跑完。
+  7. **decision log 暂存**: strict-126 vs loose-504 的 ipTM 反差是 *meaningful biological signal*,不只是 narrowing/recall trade-off。下一步应该针对 top 7-10 个 candidates 做更深 *接口* 分析(extract_interface.py)和 organism trace。
+- [2026-05-16] Stage 3 taxonomy 收口 — **新陷阱**:MGnify ESM Atlas 有重大真核污染(43% top7 = 海洋无脊椎动物)。
+  1. **CN→NCBI/EBI 网络极不稳定**:NCBI BLAST nr 7/7 失败(IncompleteRead、Broken pipe);EBI 直接调用 6/7 失败(timeout、DNS)。解决方案:**通过 Modal worker 转发** (`scripts/stage3/blast_via_modal.py`),Modal 容器在美/欧有稳定 EBI 访问,6/6 retry 全部成功。Modal BLAST 单 query ~5 min,$0.01/query 级。这是从中国跑国际生物 API 的通用模式。
+  2. **EBI XML 格式不同于 NCBI**:`<EBIApplicationResult>` 根节点,Bio.Blast.NCBIXML 不能直接 parse。需自写 `scripts/stage3/parse_ebi_blast.py`:`<hit description="... Tax=Organism TaxID=N RepID=...">` 提取生物 + taxid;`<querySeq start end>` 算 qcov(EBI 无 `<alignLength>` 标签);`<identity>` 已是百分比。
+  3. **EBI BLAST API gotcha**:`exp` 参数只接受受限集合 `{1e-200, 1e-100, ..., 1e-3, ...}`,不能传 `"0.001"`。错传 → 400 Bad Request。
+  4. **真核污染谱(Top 7 EBI BLAST 结果)**:
+     - **3/7 = Eukaryote**: Crassostrea virginica(美洲牡蛎, pid 60.8% qcov 94%)、Tigriopus californicus(海洋桡足类, pid 77.1% qcov 100%)、Desmophyllum pertusum(冷水珊瑚, pid 80.2% qcov 94%)——全是海洋无脊椎动物,带 Ig-fold/B7 家族同源蛋白被 ESM Atlas mis-included
+     - **3/7 = Bacteria**: Fluviicoccus sp. (Pseudomonadota, 淡水, pid 77%)、Trebonia kvetii (Actinomycetota, 土壤, pid 34%)、Verrucomicrobiota bacterium (pid 47%)
+     - **1/7 = 无 UniRef90 hit**(MGYP000288405346, query 123 aa):novel sequence,潜在新颖候选(待 AF3 + AFDB 类比验证)
+  5. **AFDB 路径无污染**:30/30 AFDB top candidates 全部 bacterial(本地 PDB 头部 SOURCE 行解析 + UniProt taxonomy resolve), 跨 13 门含 Bacteroidota / Verrucomicrobiota / Bacillota 等关键肠菌门。但 ipTM 偏低(top=0.51)。
+  6. **最终筛过 curated_keep**:22/25(去 3 真核 confirmed + 0 unknown excluded)。`results/stage3/cross_validation.tsv` 含 `origin` 列(`afdb_bacterial` / `mgnify_blast_bacterial` / `mgnify_unknown` / `eukaryotic_contam`)和 `curated_keep` 布尔。
+  7. **生物学启示**:之前认为"高 ipTM = 强候选"是不充分的;**MGnify high-ipTM 候选必须 BLAST 落地**才能区分细菌 vs 真核。下一阶段最终 10 候选打分应:(a) 必须 `curated_keep=True`,(b) 优先 `afdb_bacterial`(分类可信),(c) `mgnify_blast_bacterial` 也保留,(d) `mgnify_unknown` 谨慎纳入(top 25 中还有 18 未 BLAST,需补打)。
+  8. **下一步可优化**:补跑 top 8-25 的 BLAST(再花 ~$0.2 + 30 min on Modal)以完整清洗 pool。

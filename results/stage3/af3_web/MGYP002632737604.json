@@ -1,0 +1,22 @@
+{
+  "name": "PDL1mimicry_MGYP002632737604",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "proteinChain": {
+        "sequence": "TAVTVNPIPVAPTAGSNSAICAGQNLNLTASTITGATYSWTGPNGFTNATQNPSITSATTAATGTYSVTATVNGCTGPAGTTAVTVNPIPVAPTAGSNSPICTGNTINLNSNTVINATYNWTGPNSFSASVQNPTISNANLSNSGTYSLSVTVNGCTSPISSTVVT",
+        "count": 1
+      }
+    },
+    {
+      "proteinChain": {
+        "sequence": "PPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDCRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKAQIKESLRAELRVTERRAE",
+        "count": 1
+      }
+    }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 1
+}

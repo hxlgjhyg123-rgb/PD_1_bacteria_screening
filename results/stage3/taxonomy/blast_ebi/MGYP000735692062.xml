@@ -1,0 +1,1589 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<EBIApplicationResult xmlns="http://www.ebi.ac.uk/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd">
+ <Header>
+  <program name="blastp" version="BLASTP 2.16.0+"/>
+  <commandLine command="singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniref90&quot; -query ncbiblast-R20260516-103028-0873-52555226-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20260516-103028-0873-52555226-p1m.archive -matrix BLOSUM62 -max_target_seqs 20 -evalue 1e-3 -seg no -comp_based_stats F"/>
+  <parameters>
+   <sequences total="1">
+    <sequence number="1" name="EMBOSS_001" type="PROTEIN" length="211"/>
+   </sequences>
+   <databases total="1" sequences="199553294" letters="68521788531">
+    <database number="1" name="uniref90" type="PROTEIN" created="2026-01-28T05:57:00+00:00"/>
+   </databases>
+   <alignments>20</alignments>
+   <expectationUpper>0.001</expectationUpper>
+   <filter>F</filter>
+   <gapExtension>1.0</gapExtension>
+   <gapOpen>11.0</gapOpen>
+   <matrix>BLOSUM62</matrix>
+   <scores>20</scores>
+  </parameters>
+  <timeInfo start="2026-05-16T10:30:28+01:00" end="2026-05-16T10:35:04+01:00" search="P0Y0M0DT0H0M276.000S"/>
+ </Header>
+ <SequenceSimilaritySearchResult>
+  <hits total="20">
+   <hit number="1" database="UR90" id="UniRef90_A0A6P2C179" ac="UniRef90_A0A6P2C179" length="595" description="Ig-like domain repeat protein n=1 Tax=Trebonia kvetii TaxID=2480626 RepID=A0A6P2C179_9ACTN">
+    <alignments total="6">
+     <alignment number="1">
+      <score>274</score>
+      <bits>110.2</bits>
+      <expectation>3.2e-24</expectation>
+      <identity>33.8</identity>
+      <positives>52.4</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV   PT+T++ +S    +YG E  E +   V     GT   +G V + SG + + +  L+ G G   L+ A LA G  ++ A Y+G +    S+S A  + + +  + +AL LS    ++G E   +FS  V V P +   P G V V +G   LCVI L   KG+C+  A+ L+AGRY I+A Y GS  +  S +  + L+I K +A+</pattern>
+      <matchSeq start="241" end="446">TVAKEPTATAVALSAAKVSYGAEQHEHISVTVKPAFGGTP--TGHVTVKSGGKTIRVIALSAGKGGYTLSAASLAGGTVTLTASYSGDADFAGSTSAAKKLAIARESSKTALLLSAAKVSYGAEHRERFS--VAVRPALGGIPAGHVTVRAGKTTLCVITLKSAKGACAPAATRLAAGRYKITASYSGSGGVNPSASAAKTLSIVKAAAT</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>270</score>
+      <bits>108.6</bits>
+      <expectation>1.1e-23</expectation>
+      <identity>33.5</identity>
+      <positives>49.3</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="208">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSA</querySeq>
+      <pattern>T+T++ +S+   +YG+E  E +   V  P  G     G+V + +GT  +C   L  G G C L    L  G   + A Y G +S  AS+S  A + V K  T +A++LS    ++G EQH   S  V V P     P G V V SG K + VI L  GKG  +L A+ L+ G  +++A Y G      S +  + L I + S+</pattern>
+      <matchSeq start="146" end="346">TTTTMQLSKAAVSYGDEQAETISVTVAAPGDGGATPGGTVTVSAGTAAICTIGLAAGAGSCVLKATALPPGTAKLTAAYPGDASFAASASAVAPLTVAKEPTATAVALSAAKVSYGAEQHEHIS--VTVKPAFGGTPTGHVTVKSGGKTIRVIALSAGKGGYTLSAASLAGGTVTLTASYSGDADFAGSTSAAKKLAIARESS</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>269</score>
+      <bits>108.2</bits>
+      <expectation>1.5e-23</expectation>
+      <identity>33.5</identity>
+      <positives>50.0</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="206">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKP</querySeq>
+      <pattern>+ T+L +S    +YG E+ E     V     G  + +G V + +G   +C+ TL    G C     +LA GR+ I A Y+G+  +  S+S A ++ + KA  T+ L+LS    T+G E   K S RV  P       GTV V +    L VI L  G GS +L A  L+AG+Y + A Y GS     + + K++LT+  P</pattern>
+      <matchSeq start="346" end="542">SKTALLLSAAKVSYGAEHRERFSVAVRPALGG--IPAGHVTVRAGKTTLCVITLKSAKGACAPAATRLAAGRYKITASYSGSGGVNPSASAAKTLSIVKAAATTTLTLSKAKVTYGSEGAEKISVRV-APQYAGMPGGTVTVRANGSTLAVIKLKSGTGSLTLSAKRLAAGQYKLVASYAGSANFGSATSAKKSLTVASP</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>248</score>
+      <bits>100.1</bits>
+      <expectation>1e-20</expectation>
+      <identity>32.7</identity>
+      <positives>47.9</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="209">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDK------ALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK-PSAS</querySeq>
+      <pattern>+ T+L ++  T  +G+E  E L   V   +AGT   +G+V +  GT+ VC   L  G G C  T  +  IG+  + A YAG    ++S S A S+ V          TT+ + LS    ++G EQ    S  V  P      P GTV V++G+  +C I L  G GSC L A+ L  G   ++A Y G      S +    LT+ K P+A+</pattern>
+      <matchSeq start="42" end="249">SQTALALTAPTVAFGDEQGETLTVTVSG-AAGTP--TGTVAISDGTDTVCTIALASGTGNCAPTAEEFPIGQVMLTATYAGDGDFLSSVSPAVSLEVTSPAPAPPPATTTTMQLSKAAVSYGDEQAETISVTVAAPGDGGATPGGTVTVSAGTAAICTIGLAAGAGSCVLKATALPPGTAKLTAAYPGDASFAASASAVAPLTVAKEPTAT</matchSeq>
+     </alignment>
+     <alignment number="5">
+      <score>131</score>
+      <bits>55.1</bits>
+      <expectation>3.1e-05</expectation>
+      <identity>29.1</identity>
+      <positives>55.3</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="103">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLV</querySeq>
+      <pattern>++  A  +T+LT+S+   TYG+E  E +  +V    AG  +  G+V + +    + +  L  G G   L+  +LA G++ +VA YAG+++  +++S   S+ V</pattern>
+      <matchSeq start="439" end="539">SIVKAAATTTLTLSKAKVTYGSEGAEKISVRVAPQYAG--MPGGTVTVRANGSTLAVIKLKSGTGSLTLSAKRLAAGQYKLVASYAGSANFGSATSAKKSLTV</matchSeq>
+     </alignment>
+     <alignment number="6">
+      <score>128</score>
+      <bits>53.9</bits>
+      <expectation>7.7e-05</expectation>
+      <identity>28.9</identity>
+      <positives>45.3</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="80" end="207">SIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPS</querySeq>
+      <pattern>S  A  AG +S    + G A  +   + T  AL+L+     FG EQ    +  V    G     GTV ++ G+  +C I L  G G+C+  A E   G+  ++A Y G      S++   +L +T P+</pattern>
+      <matchSeq start="16" end="139">SFCAAGAGVASAATPAPGPAPAVAGASQT--ALALTAPTVAFGDEQGETLTVTVSGAAGTPT--GTVAISDGTDTVCTIALASGTGNCAPTAEEFPIGQVMLTATYAGDGDFLSSVSPAVSLEVTSPA</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="2" database="UR90" id="UniRef90_A0A428WHU2" ac="UniRef90_A0A428WHU2" length="454" description="Bacterial Ig-like domain-containing protein n=1 Tax=Amycolatopsis balhimycina DSM 5908 TaxID=1081091 RepID=A0A428WHU2_AMYBA">
+    <alignments total="4">
+     <alignment number="1">
+      <score>249</score>
+      <bits>100.5</bits>
+      <expectation>4.7e-21</expectation>
+      <identity>33.8</identity>
+      <positives>51.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="203">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>T+T+LT+S  +  + +E +E L  +V     GT   +G V + +G   VC   L+ G G C  T +QL  G + + A Y G S+   SS  + +++V K  TT+AL+LS     FG E    F+  V   P +S AP G V V +G+  +C I L  G G C L  S+L  G + I+A Y G +    S +  + +T+</pattern>
+      <matchSeq start="244" end="436">TTTALTLSSPSVPFASEQNEVLTIRVTNAGGGTP--TGLVNITTGGTAVCSLFLSGGTGRCSPTGSQLRPGTYPLTATYGGDSTDTGSSDTSQTLVVAKEPTTTALTLSADTIAFGSEDVELFT--VAAVPAVSGAPTGNVTVKNGAVAVCTIVLASGDG-CFLKPSQLKVGTFQITATYNGDSTFAASTSPAQPVTV</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>209</score>
+      <bits>85.1</bits>
+      <expectation>1.3e-15</expectation>
+      <identity>31.0</identity>
+      <positives>44.9</positives>
+      <gaps>9</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="205">PTSTSLTV---------SRRTTTYGNENDEAL------IAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQG-IGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK</querySeq>
+      <pattern>PT+TS+ V               +G+E + A       I  VG    GT  +S +    SGT  +C +TLN G  G+C L  + L +G + I A YAG     ASS+     ++    TT+AL+LS     F  EQ+   + RV    G     G V +T+G   +C + L  G G CS   S+L  G Y ++A Y G +    S    + L + K</pattern>
+      <matchSeq start="128" end="340">PTTTSMQVLDPGGSMVTGDPRLVFGHEQNYAFSVNTRGIVGVGSIPHGTMTISDTTS--SGTTTLCTSTLNLGDAGLCTLDTSTLPVGTNQITATYAGDGLFAASSTTRTVTVLPVQATTTALTLSSPSVPFASEQNEVLTIRV-TNAGGGTPTGLVNITTGGTAVCSLFLSGGTGRCSPTGSQLRPGTYPLTATYGGDSTDTGSSDTSQTLVVAK</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>150</score>
+      <bits>62.4</bits>
+      <expectation>9.4e-08</expectation>
+      <identity>27.8</identity>
+      <positives>42.3</positives>
+      <gaps>14</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="207">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSL---------SDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVV----TSGSKRLCVIDLVHG-KGSCSLGASELSAGRYSISARYQGSNKLQVS-----------LARKRALTITKPS</querySeq>
+      <pattern>+STSL++   T   G E+ + +   V   SAG    SG   +  G + +C  ++N G   C +    LA G +++ A Y G     +S S   +++V    TT+++ +          D    FG EQ+  FS       G+   P GT+ +    +SG+  LC   L  G  G C+L  S L  G   I+A Y G      S            A   ALT++ PS</pattern>
+      <matchSeq start="34" end="254">SSTSLSLQSGTVFAGAEDLDVMTVTV---SAGNP--SGPFDVGGGGKTLCSGSVN-GTATCTMASQALAPGTYTLRANYYGNVDTFSSFSNPVTLVVAVQPTTTSMQVLDPGGSMVTGDPRLVFGHEQNYAFSVNTRGIVGVGSIPHGTMTISDTTSSGTTTLCTSTLNLGDAGLCTLDTSTLPVGTNQITATYAGDGLFAASSTTRTVTVLPVQATTTALTLSSPS</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>138</score>
+      <bits>57.8</bits>
+      <expectation>3.5e-06</expectation>
+      <identity>38.9</identity>
+      <positives>51.9</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="108">VESAPTSTSLTVSRRTTTYGNENDEAL-IAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALT</querySeq>
+      <pattern>V   PT+T+LT+S  T  +G+E+ E   +A V   S   T   G+V + +G   VC   L  G G C L  +QL +G   I A Y G S+  AS+S A  V V  ALT</pattern>
+      <matchSeq start="338" end="441">VAKEPTTTALTLSADTIAFGSEDVELFTVAAVPAVSGAPT---GNVTVKNGAVAVCTIVLASGDG-CFLKPSQLKVGTFQITATYNGDSTFAASTSPAQPVTVVDALT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="3" database="UR90" id="UniRef90_A0A428YWV9" ac="UniRef90_A0A428YWV9" length="455" description="Bacterial Ig-like domain-containing protein n=2 Tax=Actinoplanes sp. ATCC 53533 TaxID=1288362 RepID=A0A428YWV9_9ACTN">
+    <alignments total="4">
+     <alignment number="1">
+      <score>248</score>
+      <bits>100.1</bits>
+      <expectation>6.4e-21</expectation>
+      <identity>33.0</identity>
+      <positives>53.0</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="205">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK</querySeq>
+      <pattern>T+T+LT+S  +  +G+E  E L A+V     GT   +G+V + +G+  +C  TL+ G G C  + + L  G + + A Y G  +   SS  + +++VDK  TT+ L+ S  V  FG E    F+  V+V P +S  P G V V +G+  +C I L  G G C L  ++L  G Y I+A Y G +    S +  + +T+ +</pattern>
+      <matchSeq start="252" end="446">TTTTLTLSSPSVPFGSEQTEVLTARVTNAGGGTP--TGTVTIRTGSTPICGFTLSGGTGHCSPSASLLRPGSYPLTATYNGDVTNTPSSDISKTLVVDKQPTTTVLTASADVIAFGSEDAELFT--VEVVPAVSGTPTGNVTVKNGAVAVCTIILATGNG-CFLRPTQLRVGSYQITATYNGDSTYAASTSLAQPVTVVE</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>198</score>
+      <bits>80.9</bits>
+      <expectation>4.1e-14</expectation>
+      <identity>33.9</identity>
+      <positives>44.8</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="20" end="187">YGNENDEALIAKVGEPSAGTTLVSGSVKLV----SGTEVVCIATLNQ--GIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>+G E   +  A V    AGT    GS+ +     SGT  +C  TLN   G+  C L  + L +G H I A Y      + S +     +V    TT+ L+LS     FG EQ    +ARV    G     GTV + +GS  +C   L  G G CS  AS L  G Y ++A Y G</pattern>
+      <matchSeq start="160" end="330">FGQEQGYSFSAGVRGNVAGTP--GGSMTITDTTASGTVTLCSGTLNSIGGLASCPLGASTLPVGTHQITATYFSDGVYVGSETSRTVTVVPVQSTTTTLTLSSPSVPFGSEQTEVLTARV-TNAGGGTPTGTVTIRTGSTPICGFTLSGGTGHCSPSASLLRPGSYPLTATYNG</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>157</score>
+      <bits>65.1</bits>
+      <expectation>1.1e-08</expectation>
+      <identity>28.4</identity>
+      <positives>43.7</positives>
+      <gaps>13</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="203">TSTSLTVSRRTTTYGNENDEALIAKV--GEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVAT---------FGREQHVKFSARVDVPPGMSQAPG-----TVVVTSGSKRLC--VIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>+STSL++   T   G  + + +   V  G PS    +  G   L SG+          G+  C +T   L  G +++VA Y G      SSSG   + V    +T+++ + D   +         FG+EQ   FSA   V   ++  PG     T    SG+  LC   ++ + G  SC LGAS L  G + I+A Y  S+ + V     R +T+</pattern>
+      <matchSeq start="43" end="246">SSTSLSLQSGTAFAGALDRDVMTVGVSAGNPSGDFVVGGGGKSLCSGSI--------SGVATCTMTARALPPGTYTLVATYFGNEDTFPSSSGPVPLTVLLQPSTTSMQILDPFGSEVSGDPRLVFGQEQGYSFSA--GVRGNVAGTPGGSMTITDTTASGTVTLCSGTLNSIGGLASCPLGASTLPVGTHQITATY-FSDGVYVGSETSRTVTV</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>136</score>
+      <bits>57.0</bits>
+      <expectation>6.4e-06</expectation>
+      <identity>36.8</identity>
+      <positives>51.9</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="107">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKAL</querySeq>
+      <pattern>V+  PT+T LT S     +G+E+ E    +V    +GT   +G+V + +G   VC   L  G G C L   QL +G + I A Y G S+  AS+S A  V V +AL</pattern>
+      <matchSeq start="346" end="448">VDKQPTTTVLTASADVIAFGSEDAELFTVEVVPAVSGTP--TGNVTVKNGAVAVCTIILATGNG-CFLRPTQLRVGSYQITATYNGDSTYAASTSLAQPVTVVEAL</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="4" database="UR90" id="UniRef90_UPI001C7694FE" ac="UniRef90_UPI001C7694FE" length="447" description="Ig-like domain-containing protein n=1 Tax=Actinoplanes sp. L3-i22 TaxID=2836373 RepID=UPI001C7694FE">
+    <alignments total="2">
+     <alignment number="1">
+      <score>239</score>
+      <bits>96.7</bits>
+      <expectation>1.1e-19</expectation>
+      <identity>31.0</identity>
+      <positives>52.0</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="205">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK</querySeq>
+      <pattern>T+T+LT+S  +  + +E DE L  +V     GT   +G+V + +G+  +C   L+ G G C  T +QL  G + + A Y G ++   S+  + +++V K  TT+ L+ S  V  FG E    F+  V V P +S  P G V + +G+  LC I L +  G C L  ++L  G Y ++A Y G +    S +  + +T+ +</pattern>
+      <matchSeq start="244" end="438">TTTTLTLSSPSVPFASEQDEVLTVRVTNAGGGTP--TGTVTIKTGSTTICTFGLSGGTGHCSPTASQLRPGSYPLTATYNGDATDTPSADSSKTLVVAKEPTTTILTASADVLAFGNEDAEFFT--VQVIPAVSGIPTGNVTIKNGAVALCTILLANTDG-CFLKPTQLKLGSYQVTATYNGDSTFAGSTSAPQPITVVE</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>9.4e-05</expectation>
+      <identity>28.9</identity>
+      <positives>43.1</positives>
+      <gaps>14</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="185">TSTSLTVSRRTTTYGNENDEALIAKV--GEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVAT---------FGREQHVKFSARV-----DVPPGMSQAPGTVVVTSGSKRLC--VIDLVHGKGSCSLGASELSAGRYSISARY</querySeq>
+      <pattern>+STSL++   T   G  + + +   V  G PS GT  VSG      G + +C   ++ G   C +    LA G +S+ A Y G      S+SGA  + V    +T+++ + D   +          G+EQ    +A V       P G      T    SG+  LC   ++      +CSLGAS L AG   I+A Y</pattern>
+      <matchSeq start="35" end="221">SSTSLSLQSGTAFAGALDRDVMTVGVSAGNPS-GTFGVSG------GGKSLCFGFIS-GSATCTMPARALAPGTYSLTAVYDGNEDTFPSASGAVPLTVVLQPSTTSIQILDPFGSTVPGDPRLVLGQEQGYSINAGVRGNVAGTPTGSMTV--TAATASGTFTLCSGTLNSFGDLAACSLGASTLPAGTNQITATY</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="5" database="UR90" id="UniRef90_UPI00261DF7CF" ac="UniRef90_UPI00261DF7CF" length="676" description="Ig-like domain-containing protein n=1 Tax=Trebonia sp. TaxID=2767075 RepID=UPI00261DF7CF">
+    <alignments total="2">
+     <alignment number="1">
+      <score>239</score>
+      <bits>96.7</bits>
+      <expectation>1.8e-19</expectation>
+      <identity>31.9</identity>
+      <positives>49.0</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="3" end="205">ESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIAT-LNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK</querySeq>
+      <pattern>E  PTS+ L +     TYG E  E +   V   +  T   SG+V + +GT VVC +  L+ G   C +   +L  G   + A Y G++ L  S+S A ++ V +A     LSLS     +G+E+  + + RV        A G V V SG   +C I L  G+GSC+L A +L  G  ++ A Y GS+    + + ++ L + K</pattern>
+      <matchSeq start="476" end="676">EKPPTSSVLGLPAAKVTYGKEQTERVTITVSAAAGETP--SGTVTVNAGTAVVCGSVELSAGQASCTVAATRLPAGTWHLTASYGGSTGLAPSTSAARTLTVARAAAKVTLSLSAARVIYGQERSERLTVRVTGQYAGMPA-GKVTVKSGKVTVCTITLASGRGSCALAARKLPVGTRTLVAVYSGSSDFTGAASTRKTLKVVK</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>153</score>
+      <bits>63.5</bits>
+      <expectation>4.3e-08</expectation>
+      <identity>33.3</identity>
+      <positives>55.6</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="93" end="208">ASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLC-VIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSA</querySeq>
+      <pattern>A S+  A V+ +K  T+S L L     T+G+EQ  + +  V    G + + GTV V +G+  +C  ++L  G+ SC++ A+ L AG + ++A Y GS  L  S +  R LT+ + +A</pattern>
+      <matchSeq start="465" end="580">AGSAQLAFVVSEKPPTSSVLGLPAAKVTYGKEQTERVTITVSAAAGETPS-GTVTVNAGTAVVCGSVELSAGQASCTVAATRLPAGTWHLTASYGGSTGLAPSTSAARTLTVARAAA</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="6" database="UR90" id="UniRef90_UPI0013A57577" ac="UniRef90_UPI0013A57577" length="1163" description="Ig-like domain repeat protein n=1 Tax=Occallatibacter savannae TaxID=1002691 RepID=UPI0013A57577">
+    <alignments total="2">
+     <alignment number="1">
+      <score>226</score>
+      <bits>91.7</bits>
+      <expectation>1.1e-17</expectation>
+      <identity>30.7</identity>
+      <positives>50.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="207">PTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPS</querySeq>
+      <pattern>P++T+LT S  + T G +    L AKV  P   T + +G +  +SG+  +   TL+   G    + + LA   +S+ A Y G  +   S+S A  ++V    TT+ L++S   A+ G  Q + F+A+V    G +   GT+   +G+K+L  +  V   GS +  +S L+AG YSI+A Y G      S +    L I+ P+</pattern>
+      <matchSeq start="708" end="903">PSTTALTTSPASPTVGQQ--VTLNAKVSGPQGATVVPTGKISFLSGSTSLGTGTLDN-TGTATFSTSSLAANTYSLTASYGGDGNYSPSASSAQMLVVSPYSTTTTLTVSPTTASVG--QTIAFTAKVKASSGSAVPTGTITFLNGTKQLAAV-AVDSSGSATYTSSTLAAGSYSITAAYSGDANDASSTSSAATLVISVPA</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>175</score>
+      <bits>72.0</bits>
+      <expectation>6.1e-11</expectation>
+      <identity>27.2</identity>
+      <positives>47.5</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="208">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSA</querySeq>
+      <pattern>T+T+LTVS  T + G     A  AKV + S+G+ + +G++  ++GT+ +    ++   G    T + LA G +SI A Y+G ++  +S+S AA++++      +  SL+   +T     ++ F+A V    G     GTV    GS  L     +   G  +     LS G +S +A Y G      S +   ++ +  P A</pattern>
+      <matchSeq start="807" end="1003">TTTTLTVSPTTASVGQTI--AFTAKV-KASSGSAVPTGTITFLNGTKQLAAVAVDSS-GSATYTSSTLAAGSYSITAAYSGDANDASSTSSAATLVISVPAVGTTTSLAASASTVVSGANITFTATVSPVSGAVVPTGTVTFKDGSTSLGT-GTLDATGKATYSTKALSVGTHSTTAAYGGDAGNLTSTSSALSIVVNAPPA</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="7" database="UR90" id="UniRef90_UPI0019448783" ac="UniRef90_UPI0019448783" length="449" description="Ig-like domain-containing protein n=1 Tax=Actinoplanes humidus TaxID=113566 RepID=UPI0019448783">
+    <alignments total="3">
+     <alignment number="1">
+      <score>222</score>
+      <bits>90.1</bits>
+      <expectation>2.3e-17</expectation>
+      <identity>30.8</identity>
+      <positives>49.0</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="211">PTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAI-GRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAP-GTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSASHK</querySeq>
+      <pattern>PT+T+LT+S  +  Y  E  E   A+V   + GT   +G V + +GT  +C  TL+ G G C+ T   L   G + + A Y+G ++   S+  + +++V K  TT+ L++S      G E    F+  V++ P  +  P G V V +G+  +C I L +  G CS   S    G Y I+A Y G +    S +   + T+T     HK</pattern>
+      <matchSeq start="244" end="445">PTTTTLTLSAPSVPYDAEQTEIFTARVTPAAGGTP--TGRVTIRTGTTTICTITLSAGTGTCRTTTGNLLRPGTYPLTATYSGDATNTTSTDTSQTLIVAKEPTTTTLTMSADTIAVGAEDAEVFT--VEITPATTGTPTGNVTVKAGAVAICTIPLANNVG-CSPKPSLFRVGTYQITATYNGDSTYTPSTSTP-SQTLTVVELLHK</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>176</score>
+      <bits>72.4</bits>
+      <expectation>3.5e-11</expectation>
+      <identity>27.4</identity>
+      <positives>45.7</positives>
+      <gaps>10</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="3" end="209">ESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSL---------SDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVT----SGSKRLC--VIDLVHGKGSCSLGASELSAGRYSISARYQG-SNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>+  PTS +LT    T   G E+ + +   V   + G  L    V+L  G+  +C  ++    G C +  +QLA+G + I A Y G  +   ++SG  ++ V K  ++++L++         +D +  FG EQ   F+        +    GTV +T    SGS  +C   +D     GSC LGA+ L  G   ++A Y G SN    S+ R   +   +P+ +</pattern>
+      <matchSeq start="31" end="247">DQEPTSVALTPQSGTAYLGYEDQDQMRVDV---AGGDGLGFFGVRL--GSTWLCTGSVVNHTGTCSMPASQLAVGTYQIFAYYGGNENSAQAASGLLTLTVAKQTSSTSLTVLDPNGSTVTNDPMLVFGNEQGYSFTGTA-WASHVGTPTGTVTITDTTASGSFTICTTTLDRTGSGGSCFLGATTLPVGSSQLTAVYNGDSNFFSSSVQRTITVLAVQPTTT</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>171</score>
+      <bits>70.5</bits>
+      <expectation>1.6e-10</expectation>
+      <identity>28.8</identity>
+      <positives>43.2</positives>
+      <gaps>9</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="205">TVESAPTSTSLTV---SRRTTT------YGNEND-----EALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQ--GIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSC-SLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK</querySeq>
+      <pattern>TV    +STSLTV   +  T T      +GNE        A  + VG P+   T+   +    SG+  +C  TL++    G C L    L +G   + A Y G S+  +SS      ++    TT+ L+LS     +  EQ   F+ARV  P       G V + +G+  +C I L  G G+C +   + L  G Y ++A Y G      S    + L + K</pattern>
+      <matchSeq start="125" end="342">TVAKQTSSTSLTVLDPNGSTVTNDPMLVFGNEQGYSFTGTAWASHVGTPTGTVTITDTTA---SGSFTICTTTLDRTGSGGSCFLGATTLPVGSSQLTAVYNGDSNFFSSSVQRTITVLAVQPTTTTLTLSAPSVPYDAEQTEIFTARV-TPAAGGTPTGRVTIRTGTTTICTITLSAGTGTCRTTTGNLLRPGTYPLTATYSGDATNTTSTDTSQTLIVAK</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="8" database="UR90" id="UniRef90_A0A7V8BHD8" ac="UniRef90_A0A7V8BHD8" length="1787" description="Ig-like domain repeat protein (Fragment) n=1 Tax=Burkholderiales bacterium TaxID=1891238 RepID=A0A7V8BHD8_9BURK">
+    <alignments total="4">
+     <alignment number="1">
+      <score>222</score>
+      <bits>90.1</bits>
+      <expectation>3.8e-17</expectation>
+      <identity>35.0</identity>
+      <positives>48.1</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="206">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKP</querySeq>
+      <pattern>V +A TST LT S   + +G             P AGT   +GSV    G  ++   TLN G G+  L+ A +A+G  S+ AQYAG  + +AS+S A +  V+ A TT+ L  S   +  G    V F+A V  V PG     G+V    G   L    L +G G  +L  S LSAG +SISA Y GS     S +   +  + +P</pattern>
+      <matchSeq start="616" end="815">VNAASTSTGLTSSINPSVFGQATVLTATVAAVAPGAGTP--TGSVVFYDGATLLGSGTLNAG-GVATLSTAAMAVGSRSLTAQYAGDGNFLASTSSALTQTVNPANTTTGLVSSLNPSLLGNS--VTFTATVTAVAPGAGTPTGSVNFFDGVSSLGSASL-NGSGQAALATSALSAGGHSISATYAGSANHNGSTSGSVSQVVNQP</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>187</score>
+      <bits>76.6</bits>
+      <expectation>1.7e-12</expectation>
+      <identity>29.0</identity>
+      <positives>45.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDV-PPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>T++ A T++++T S      G        A V  P+ G    +G+V    G  ++    LN G G    + + L +G HSI  QYAG ++ +AS+S   +  V++A T++ ++     + FG  Q V F+A V V  PG     GTV    G   L    L  G G  +L  + L+AG ++I+A Y G      S +      +   S S</pattern>
+      <matchSeq start="419" end="622">TIQRATTTSTVTSSVNPAILGQS--VTFTATVTSPATGAGTPTGNVSFYDGATLLGTVALN-GSGQATYSTSALILGAHSITVQYAGDANFLASTSAVLTQNVNQAATSTVVTSGLNPSVFG--QSVTFTATVAVTAPGTGTPTGTVTFRDGVTVLGTGTLNAG-GQATLSTAALTAGAHAINAVYAGDANFSTSTSANLTENVNAASTS</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>166</score>
+      <bits>68.6</bits>
+      <expectation>9.8e-10</expectation>
+      <identity>29.2</identity>
+      <positives>44.1</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="203">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>V  A TST +T     + +G          V  P  GT   +G+V    G  V+   TLN G G   L+ A L  G H+I A YAG ++   S+S   +  V+ A T++ L+ S   + FG +  V  +    V PG     G+VV   G+  L    L  G G  +L  + ++ G  S++A+Y G      S +     T+</pattern>
+      <matchSeq start="518" end="714">VNQAATSTVVTSGLNPSVFGQSVTFTATVAVTAPGTGTP--TGTVTFRDGVTVLGTGTLNAG-GQATLSTAALTAGAHAINAVYAGDANFSTSTSANLTENVNAASTSTGLTSSINPSVFG-QATVLTATVAAVAPGAGTPTGSVVFYDGATLLGSGTLNAG-GVATLSTAAMAVGSRSLTAQYAGDGNFLASTSSALTQTV</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>125</score>
+      <bits>52.8</bits>
+      <expectation>0.00022</expectation>
+      <identity>35.1</identity>
+      <positives>48.6</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="111">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSA</querySeq>
+      <pattern>TV  A T+T L  S   +  GN            P AGT   +GSV    G   +  A+LN G G   L  + L+ G HSI A YAG+++   S+SG+ S +V++  T  A</pattern>
+      <matchSeq start="713" end="820">TVNPANTTTGLVSSLNPSLLGNSVTFTATVTAVAPGAGTP--TGSVNFFDGVSSLGSASLN-GSGQAALATSALSAGGHSISATYAGSANHNGSTSGSVSQVVNQPPTAVA</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="9" database="UR90" id="UniRef90_A0A916D0J9" ac="UniRef90_A0A916D0J9" length="2430" description="Uncharacterized protein n=1 Tax=Burkholderiales bacterium TaxID=1891238 RepID=A0A916D0J9_9BURK">
+    <alignments total="4">
+     <alignment number="1">
+      <score>222</score>
+      <bits>90.1</bits>
+      <expectation>3.8e-17</expectation>
+      <identity>35.0</identity>
+      <positives>48.1</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="206">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKP</querySeq>
+      <pattern>V +A TST LT S   + +G             P AGT   +GSV    G  ++   TLN G G+  L+ A +A+G  S+ AQYAG  + +AS+S A +  V+ A TT+ L  S   +  G    V F+A V  V PG     G+V    G   L    L +G G  +L  S LSAG +SISA Y GS     S +   +  + +P</pattern>
+      <matchSeq start="663" end="862">VNAASTSTGLTSSINPSVFGQATVLTATVAAVAPGAGTP--TGSVVFYDGATLLGSGTLNAG-GVATLSTAAMAVGSRSLTAQYAGDGNFLASTSSALTQTVNPANTTTGLVSSLNPSLLGNS--VTFTATVTAVAPGAGTPTGSVNFFDGVSSLGSASL-NGSGQAALATSALSAGGHSISATYAGSANHNGSTSGSVSQVVNQP</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>187</score>
+      <bits>76.6</bits>
+      <expectation>1.7e-12</expectation>
+      <identity>29.0</identity>
+      <positives>45.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDV-PPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>T++ A T++++T S      G        A V  P+ G    +G+V    G  ++    LN G G    + + L +G HSI  QYAG ++ +AS+S   +  V++A T++ ++     + FG  Q V F+A V V  PG     GTV    G   L    L  G G  +L  + L+AG ++I+A Y G      S +      +   S S</pattern>
+      <matchSeq start="466" end="669">TIQRATTTSTVTSSVNPAILGQS--VTFTATVTSPATGAGTPTGNVSFYDGATLLGTVALN-GSGQATYSTSALILGAHSITVQYAGDANFLASTSAVLTQNVNQAATSTVVTSGLNPSVFG--QSVTFTATVAVTAPGTGTPTGTVTFRDGVTVLGTGTLNAG-GQATLSTAALTAGAHAINAVYAGDANFSTSTSANLTENVNAASTS</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>166</score>
+      <bits>68.6</bits>
+      <expectation>1e-09</expectation>
+      <identity>29.2</identity>
+      <positives>44.1</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="203">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>V  A TST +T     + +G          V  P  GT   +G+V    G  V+   TLN G G   L+ A L  G H+I A YAG ++   S+S   +  V+ A T++ L+ S   + FG +  V  +    V PG     G+VV   G+  L    L  G G  +L  + ++ G  S++A+Y G      S +     T+</pattern>
+      <matchSeq start="565" end="761">VNQAATSTVVTSGLNPSVFGQSVTFTATVAVTAPGTGTP--TGTVTFRDGVTVLGTGTLNAG-GQATLSTAALTAGAHAINAVYAGDANFSTSTSANLTENVNAASTSTGLTSSINPSVFG-QATVLTATVAAVAPGAGTPTGSVVFYDGATLLGSGTLNAG-GVATLSTAAMAVGSRSLTAQYAGDGNFLASTSSALTQTV</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>125</score>
+      <bits>52.8</bits>
+      <expectation>0.00023</expectation>
+      <identity>35.1</identity>
+      <positives>48.6</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="111">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSA</querySeq>
+      <pattern>TV  A T+T L  S   +  GN            P AGT   +GSV    G   +  A+LN G G   L  + L+ G HSI A YAG+++   S+SG+ S +V++  T  A</pattern>
+      <matchSeq start="760" end="867">TVNPANTTTGLVSSLNPSLLGNSVTFTATVTAVAPGAGTP--TGSVNFFDGVSSLGSASLN-GSGQAALATSALSAGGHSISATYAGSANHNGSTSGSVSQVVNQPPTAVA</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="10" database="UR90" id="UniRef90_A0A8J7PWA5" ac="UniRef90_A0A8J7PWA5" length="889" description="Ig-like domain repeat protein n=1 Tax=Rudaea sp. TaxID=2136325 RepID=A0A8J7PWA5_9GAMM">
+    <alignments total="4">
+     <alignment number="1">
+      <score>216</score>
+      <bits>87.8</bits>
+      <expectation>2.2e-16</expectation>
+      <identity>33.7</identity>
+      <positives>46.1</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="194">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVS</querySeq>
+      <pattern>V  A T+T+L  S   +  G          V  P AGT   SG+V  + GT V+   TLN G G    +   L+ G H+I A Y+G+++  ASSS   + +V+ A +T  LS     +TFG  Q V F+A V    G S   GTV    G+  L     ++  G      S L AG ++ISA Y G      S</pattern>
+      <matchSeq start="539" end="725">VNQAGTTTTLASSVNPSAPGQTVTLTATVNVNAPGAGTP--SGTVTFLDGTTVLASVTLNAG-GQATFSTGALSAGSHAITASYSGSTNFSASSSSTLTQVVNHAASTMTLSSGSNPSTFG--QAVTFTATVSGSSGPSTPTGTVTFVDGTTTLGT-GALNSSGQAVFSTSTLHAGSHTISASYPGDANFAAS</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>207</score>
+      <bits>84.3</bits>
+      <expectation>3.4e-15</expectation>
+      <identity>32.5</identity>
+      <positives>47.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="194">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDV-PPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVS</querySeq>
+      <pattern>V +  T+T+LT     + +G        A V   + GT   SG+V  + GT  +   TLN G G    +   L +G HSI A Y+G ++  A +S A + +V++A TT+ L+ S   +  G  Q V  +A V+V  PG     GTV    G+  L  + L  G G  +     LSAG ++I+A Y GS     S</pattern>
+      <matchSeq start="441" end="628">VAATATTTALTSDANPSVFGQT--VTFTASVSANAPGTGTPSGTVTFLDGTTTLASVTLNSG-GQAAFSIGSLGVGSHSISASYSGDTNFSAGTSAALNQVVNQAGTTTTLASSVNPSAPG--QTVTLTATVNVNAPGAGTPSGTVTFLDGTTVLASVTLNAG-GQATFSTGALSAGSHAITASYSGSTNFSAS</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>146</score>
+      <bits>60.8</bits>
+      <expectation>3.8e-07</expectation>
+      <identity>33.3</identity>
+      <positives>44.4</positives>
+      <gaps>12</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="36" end="187">SAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDV-PPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>S GT L  G V  VSG    C             T + LA+G H+I A+Y G +   +++  AA+  V    TT+AL+     + FG  Q V F+A V    PG     GTV    G+  L  + L  G G  +     L  G +SISA Y G</pattern>
+      <matchSeq start="389" end="523">SGGTPLCGGPVN-VSGNTATC-------------TTSTLALGTHAITARYNG-AGFTSTTPSAATEQVAATATTTALTSDANPSVFG--QTVTFTASVSANAPGTGTPSGTVTFLDGTTTLASVTLNSG-GQAAFSIGSLGVGSHSISASYSG</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>133</score>
+      <bits>55.8</bits>
+      <expectation>1.9e-05</expectation>
+      <identity>24.3</identity>
+      <positives>39.8</positives>
+      <gaps>12</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="189">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPP------------------GMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSN</querySeq>
+      <pattern>V  A ++ +L+     +T+G              S+G +  +G+V  V GT  +    LN   G    + + L  G H+I A Y G ++  A+SSG  +  V+ A T+  LS S   +TFG+      S      P                   ++ A G + +  G+  L  + L    G  S   S L  G ++I+  Y G +</pattern>
+      <matchSeq start="637" end="836">VNHAASTMTLSSGSNPSTFGQA---VTFTATVSGSSGPSTPTGTVTFVDGTTTLGTGALNSS-GQAVFSTSTLHAGSHTISASYPGDANF-AASSGTLTQSVNPATTSVVLSSSSNPSTFGQAVTFGVSVNAGQAPTFARTVGAQAMPAAKMGLALASATGMLTILDGTTTLTTVAL-DSNGQASYSTSALVVGTHAITVNYSGDS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="11" database="UR90" id="UniRef90_A0A1I3MJV5" ac="UniRef90_A0A1I3MJV5" length="643" description="Ig-like domain (Group 3) n=1 Tax=Planctomicrobium piriforme TaxID=1576369 RepID=A0A1I3MJV5_9PLAN">
+    <alignments total="3">
+     <alignment number="1">
+      <score>214</score>
+      <bits>87.0</bits>
+      <expectation>3.7e-16</expectation>
+      <identity>34.3</identity>
+      <positives>47.4</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="209">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLN--QGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRL--CVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>V  A T+T+L  S  T  +G      L A +G  S G  + +G+V    G  V+   TL+   G  +   T + L IG HSI A YAG +S   S+S A S  + KA TT+ L  S   A FG  Q V  +A +  V PG     GTV    G+K L    + LV+GK   +   S LS G +SI+A + G+     S +     TI K + +</pattern>
+      <matchSeq start="339" end="547">VVKASTTTTLKSSAATAVFGQS--VTLTATLGVVSPGVGVPTGTVTFKDGATVLGTGTLSVVNGKAVATFTTSGLGIGSHSITAAYAGDASFKNSTSAAISQSIGKASTTTTLKTSLANAVFG--QSVTLTATLGVVSPGSGFPTGTVTFKDGTKVLGTGTMSLVNGKVVATFVTSSLSVGTHSITAVFAGTVAFNTSTSAVLTQTIAKANTT</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>195</score>
+      <bits>79.7</bits>
+      <expectation>1.2e-13</expectation>
+      <identity>29.7</identity>
+      <positives>48.8</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="204">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLN--QGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRL--CVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>++  A T+T+L  S     +G      L A +G  S G+   +G+V    GT+V+   T++   G  +     + L++G HSI A +AGT +   S+S   +  + KA TT+ ++ S  VA+      VK +A +  V PG+    G VV   G+K +    + +V+GK   +   S L+ G +SI+A Y G     +  +    LTIT</pattern>
+      <matchSeq start="439" end="643">SIGKASTTTTLKTSLANAVFGQS--VTLTATLGVVSPGSGFPTGTVTFKDGTKVLGTGTMSLVNGKVVATFVTSSLSVGTHSITAVFAGTVAFNTSTSAVLTQTIAKANTTAVVTSS--VASAKAGVSVKLTATIGVVSPGVGVPTGAVVFRDGTKAIGTGTLSVVNGKVIATFSISTLTVGTHSITAAYGGDASFNLKTSAAITLTIT</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>174</score>
+      <bits>71.6</bits>
+      <expectation>7.3e-11</expectation>
+      <identity>28.8</identity>
+      <positives>45.7</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="209">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLN--QGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRL--CVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>T T+L  +  +  +G +           P+ GT   +G V    GT V+   TL+   G  +   +  +L++G H+I A + G+  L+ S S   +  V KA TT+ L  S   A FG  Q V  +A +  V PG+    GTV    G+  L    + +V+GK   +   S L  G +SI+A Y G    + S +   + +I K S +</pattern>
+      <matchSeq start="243" end="446">TMTTLAATPASAAFGQKVTFTATVAALTPATGTP--TGVVTFKDGTTVLGTGTLSVVNGKAVATFSTTKLSVGSHAISAVFEGSGVLVESKSTVVTQAVVKASTTTTLKSSAATAVFG--QSVTLTATLGVVSPGVGVPTGTVTFKDGATVLGTGTLSVVNGKAVATFTTSGLGIGSHSITAAYAGDASFKNSTSAAISQSIGKASTT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="12" database="UR90" id="UniRef90_UPI002DDC06F5" ac="UniRef90_UPI002DDC06F5" length="1585" description="Ig-like domain repeat protein n=2 Tax=Streptomyces scopuliridis TaxID=452529 RepID=UPI002DDC06F5">
+    <alignments total="12">
+     <alignment number="1">
+      <score>213</score>
+      <bits>86.7</bits>
+      <expectation>5.8e-16</expectation>
+      <identity>30.6</identity>
+      <positives>49.3</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL+ G+    LT + L++G HS+ A Y G+S+  AS+S   +  V +A TT+AL+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S LS G +S++A Y GS+    S +     T+T+ + +</pattern>
+      <matchSeq start="990" end="1191">TVTQAATTTALTSAPDPSVFGQPKTLTATVTPVPPGAGTP--TGTVSFFDGATLLGTATLSGGVAT--LTTSTLSVGPHSLTAVYNGSSNFTASTSPIDTQTVTQAATTTALTSAPDPSVFGQPKTLTATVTA-VPPGAGTPTGTVSFFDGATLLGTATLT--SGIATLTTSTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>213</score>
+      <bits>86.7</bits>
+      <expectation>5.8e-16</expectation>
+      <identity>33.2</identity>
+      <positives>47.8</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="204">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARV-DVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>TV  A T+T LT +   + +G             P AGT   +G+V    G  ++  ATL  G+    LT   L++G HS+ A Y G+S+  AS+S   +  V+KA TT+AL+ +   +TFG  Q V  +A V  VPPG     GTV    G+  L    L    G  +L  + LS G +S++A Y G      S +     T+T</pattern>
+      <matchSeq start="1281" end="1477">TVTQAATTTMLTSAPDPSVFGQAKTLTATVTAVPPGAGTP--TGTVSFYDGATLLSTATLTGGVAT--LTTTTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVNKAATTTALTSAPNPSTFG--QPVTLTATVAAVPPGAGTPTGTVSFFDGATLLGTATL--SGGVATLTTTTLSIGSHSLTAVYNGDASFNTSTSPIVTQTVT</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>207</score>
+      <bits>84.3</bits>
+      <expectation>3.7e-15</expectation>
+      <identity>30.6</identity>
+      <positives>48.3</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL  GI    LT + L++G HS+ A Y G+S+  AS+S   +  V +A TT+AL+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  + LS G +S++A Y GS     S +     T+T+ + +</pattern>
+      <matchSeq start="1087" end="1288">TVTQAATTTALTSAPDPSVFGQPKTLTATVTAVPPGAGTP--TGTVSFFDGATLLGTATLTSGIAT--LTTSTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATTTALTSAPDPSVFGQPKTLTATVTA-VPPGAGTPTGTVSFFDGATLLGTATL--SGGVATLTTTTLSVGSHSLTAVYNGSPNFTGSTSPVDIQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>202</score>
+      <bits>82.4</bits>
+      <expectation>1.7e-14</expectation>
+      <identity>30.1</identity>
+      <positives>47.8</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   +  G             P AGT   +G+V    G  ++  ATL  G+     T + L++G HS+ A Y G+S+  AS+S   +  V +A TT+AL+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S LS G +S++A Y GS+    S +     T+T+ + +</pattern>
+      <matchSeq start="893" end="1094">TVTQAATTTALTSAPDPSVIGQPKTLTATVTPVPPGAGTP--TGTVSFFDGATLLGTATLTGGVAT--FTTSTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATTTALTSAPDPSVFGQPKTLTATV-TPVPPGAGTPTGTVSFFDGATLLGTATL--SGGVATLTTSTLSVGPHSLTAVYNGSSNFTASTSPIDTQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="5">
+      <score>197</score>
+      <bits>80.5</bits>
+      <expectation>7.7e-14</expectation>
+      <identity>30.1</identity>
+      <positives>47.4</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   +  G             P AGT   +G+V    G  ++  ATL  G+     T + L++G HS+ A Y G+S+  AS+S   +  V +A TT+AL+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S LS G +S++A Y GS     S +     T+T+ + +</pattern>
+      <matchSeq start="699" end="900">TVTQAATTTALTSAPDPSVIGQPKTLTATVTPVPPGAGTP--TGTVSFFDGATLLGTATLTGGVAT--FTTSTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATTTALTSAPDPSVFGQPKTLTATV-TPVPPGAGTPTGTVSFFDGATLLGTATL--SGGVATLTTSTLSVGPHSLTAVYNGSPNFTGSTSPVDVQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="6">
+      <score>195</score>
+      <bits>79.7</bits>
+      <expectation>1.4e-13</expectation>
+      <identity>28.7</identity>
+      <positives>46.4</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL+ G+    LT   L++G HS+ A Y G+ +   S+S      V +A TT+ L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  + LS G +S++A Y GS+    S +     T+ K + +</pattern>
+      <matchSeq start="1184" end="1385">TVTQAATTTALTSAPDPSVFGQPKTLTATVTAVPPGAGTP--TGTVSFFDGATLLGTATLSGGVAT--LTTTTLSVGSHSLTAVYNGSPNFTGSTSPVDIQTVTQAATTTMLTSAPDPSVFGQAKTLTATVTA-VPPGAGTPTGTVSFYDGATLLSTATLT--GGVATLTTTTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVNKAATT</matchSeq>
+     </alignment>
+     <alignment number="7">
+      <score>191</score>
+      <bits>78.2</bits>
+      <expectation>4.8e-13</expectation>
+      <identity>28.7</identity>
+      <positives>47.4</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL+ G+    LT + L++G HS+ A Y G+ +   S+S      V +A TT+AL+ +   +  G+ + +  +    VPPG     GTV    G+  L    L  G  + +   S LS G +S++A Y GS+    S +     T+T+ + +</pattern>
+      <matchSeq start="796" end="997">TVTQAATTTALTSAPDPSVFGQPKTLTATVTPVPPGAGTP--TGTVSFFDGATLLGTATLSGGVAT--LTTSTLSVGPHSLTAVYNGSPNFTGSTSPVDVQTVTQAATTTALTSAPDPSVIGQPKTLTATV-TPVPPGAGTPTGTVSFFDGATLLGTATLTGGVATFT--TSTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="8">
+      <score>190</score>
+      <bits>77.8</bits>
+      <expectation>6.6e-13</expectation>
+      <identity>29.2</identity>
+      <positives>46.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   +  G             P AGT   +G+V    G  ++  ATL  G+     T + L +G HS+ A Y G+S+  AS+S   +  V +A TT+AL+ +   + FG+ + +  +    VPPG     GTV    G+  L    L  G  + +   + LS G +S++A Y GS     S +     T+T+ + +</pattern>
+      <matchSeq start="506" end="706">TVTQAGTTTALTSAPDPSVIGQPKTLTATVTPVPPGAGTP--TGTVSFFDGATLLGTATLTGGVAT--FTTSTLGVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATTTALTSAPDPSVFGQAKTLTATVAA-VPPGAGTPTGTVSFFDGATLLGTATLTGGVATLT---TTLSVGSHSLTAVYNGSPNFTGSTSPVDVQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="9">
+      <score>186</score>
+      <bits>76.3</bits>
+      <expectation>2.2e-12</expectation>
+      <identity>28.2</identity>
+      <positives>45.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL  G+     T   L++G HS+ A Y G+ +   S+S      V +A TT+AL+ +   +  G+ + +  +    VPPG     GTV    G+  L    L  G  + +   S LS G +S++A Y GS+    S +     T+T+ + +</pattern>
+      <matchSeq start="603" end="803">TVTQAATTTALTSAPDPSVFGQAKTLTATVAAVPPGAGTP--TGTVSFFDGATLLGTATLTGGVATLTTT---LSVGSHSLTAVYNGSPNFTGSTSPVDVQTVTQAATTTALTSAPDPSVIGQPKTLTATV-TPVPPGAGTPTGTVSFFDGATLLGTATLTGGVATFT--TSTLSVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="10">
+      <score>176</score>
+      <bits>72.4</bits>
+      <expectation>4.6e-11</expectation>
+      <identity>27.3</identity>
+      <positives>45.9</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL  G+    ++   L++G HS+ A Y G+ +   S+S      V +A TT+AL+ +   +  G+ + +  +    VPPG     GTV    G+  L    L  G  + +   S L  G +S++A Y GS+    S +     T+T+ + +</pattern>
+      <matchSeq start="409" end="610">TVTQAGTTTALTSAPDPSVFGQPKTLTATVAAVPPGAGTP--TGTVSFFDGATLLGTATLTGGVATFSVST--LSVGSHSLTAVYNGSPNFTGSTSPVDVQTVTQAGTTTALTSAPDPSVIGQPKTLTATV-TPVPPGAGTPTGTVSFFDGATLLGTATLTGGVATFT--TSTLGVGSHSLTAVYNGSSNFTASTSPIDTQTVTQAATT</matchSeq>
+     </alignment>
+     <alignment number="11">
+      <score>164</score>
+      <bits>67.8</bits>
+      <expectation>1.8e-09</expectation>
+      <identity>29.2</identity>
+      <positives>44.3</positives>
+      <gaps>9</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="205">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVS-------GSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK</querySeq>
+      <pattern>TV   PT+   T    TTT  +  D ++    G+P   T  V+       G+V    G  ++  ATL  G+     T + L +G HS+ A Y G      S+S      V +A TT+AL+ +   + FG+ + +  +    VPPG     GTV    G+  L    L  G  + S+  S LS G +S++A Y GS     S +     T+T+</pattern>
+      <matchSeq start="310" end="509">TVSVTPTAPFAT----TTTLTSAPDPSVF---GQPKTLTATVTSTVGTPTGTVSFFDGATLLGTATLTGGVAT--FTTSALGVGSHSLTAVYGGDVDFTGSTSPIDVQTVTQAGTTTALTSAPDPSVFGQPKTLTATVAA-VPPGAGTPTGTVSFFDGATLLGTATLTGGVATFSV--STLSVGSHSLTAVYNGSPNFTGSTSPVDVQTVTQ</matchSeq>
+     </alignment>
+     <alignment number="12">
+      <score>132</score>
+      <bits>55.5</bits>
+      <expectation>2.7e-05</expectation>
+      <identity>29.8</identity>
+      <positives>47.0</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="147">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKAL-TTSALSLSDGVATFGREQ--HV-KFSARVDVPPGMSQAPGTVV</querySeq>
+      <pattern>TV  A T+T+LT +   +T+G             P AGT   +G+V    G  ++  ATL+ G+    LT   L+IG HS+ A Y G +S   S+S   +  V  A    + L+ +   AT G ++  H+ + SA + V    +  PG  +</pattern>
+      <matchSeq start="1378" end="1524">TVNKAATTTALTSAPNPSTFGQPVTLTATVAAVPPGAGTP--TGTVSFFDGATLLGTATLSGGVAT--LTTTTLSIGSHSLTAVYNGDASFNTSTSPIVTQTVTSAAPAPTNLTATSATATIGTDRLAHIPRLSATLTVLSSGTPVPGQTI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="13" database="UR90" id="UniRef90_A0A3N4S326" ac="UniRef90_A0A3N4S326" length="3059" description="YVTN family beta-propeller protein n=1 Tax=Streptomyces sp. Ag109_O5-1 TaxID=1938851 RepID=A0A3N4S326_9ACTN">
+    <alignments total="27">
+     <alignment number="1">
+      <score>213</score>
+      <bits>86.7</bits>
+      <expectation>6.1e-16</expectation>
+      <identity>31.9</identity>
+      <positives>50.0</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="204">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TLN G G+  L+ + L++G HS+ A YAGT+   +S+S   S  V  A TT+AL+ S   + FG+ + +  +    V PG     GTV    G   L     ++G G  +L  S LS G +S++A Y G+     S +   + T+T</pattern>
+      <matchSeq start="607" end="805">TVTAANTTTALTSSPDPSVFGQA--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGTLN-GSGVATLSVSNLSVGAHSLTAGYAGTADYNSSTSAVDSQTVTAANTTTALTSSPDPSVFGQAKVLTATVSA-VAPGAGVPTGTVTFFDGMTSLGT-GTLNGSGVATLSVSNLSVGAHSLTAGYAGTADYNSSTSAVDSQTVT</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>211</score>
+      <bits>85.9</bits>
+      <expectation>1.1e-15</expectation>
+      <identity>32.4</identity>
+      <positives>49.0</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="204">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G+   +GSV  + G  V+ I TL+ G G+   + + L+ G HS+ A YAG  S   S+S   +  V  A TT+AL+ S   + FG+ + V  +    V PG     GTV    G   L     + G G  +L  S LS G +S++A Y G+     S +   + T+T</pattern>
+      <matchSeq start="411" end="609">TVNAADTATTLTSSPDPSVFGEA--KVLTATVTAVAPGSGTPTGSVSFLDGATVIGIGTLDGG-GVATFSTSSLSAGTHSLTAVYAGDGSFNGSTSPVDTQTVTAANTTTALTSSPDPSVFGQAK-VLTATVTAVAPGAGVPTGTVTFFDGMTSLGT-GTLDGSGVATLSVSNLSVGAHSLTAGYAGTADYNSSTSAVDSQTVT</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>209</score>
+      <bits>85.1</bits>
+      <expectation>2.1e-15</expectation>
+      <identity>32.5</identity>
+      <positives>47.8</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T T+LT S   +  G    + L A V   + GT   SGSV    G   +   TL+ G G+  L+ + L++G HS+ A Y G+ S   S+S A +  V+KA TT+A+S S   + FG+  ++  +  V V PG     GTV    G         ++G G  +L  S LS G  S+ A Y GS     S +   +  ++K + S</pattern>
+      <matchSeq start="2763" end="2967">TVNPANTMTALTSSPDPSVTGQA--KVLTATVTAVAPGTGTPSGSVTFFDGMTSLGTGTLD-GSGVATLSVSNLSVGNHSLTAAYGGSGSYNGSTSSADTQTVNKANTTTAVSSSPNPSVFGQSVNLTATVAV-VAPGGGVPGGTVTFFIGGIPQTPAVPLNGSGVATLPISTLSVGTRSVRASYNGSAGYNTSTSPTISQVVSKANTS</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>208</score>
+      <bits>84.7</bits>
+      <expectation>2.8e-15</expectation>
+      <identity>34.2</identity>
+      <positives>49.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G+   +GSV  + G  V+ I TL+ G G+   T + L+ G HS+ A YAG  S   S+S   +  V+ A TT+AL+ S   + FG E  V  +    V PG     GTV    G   L     + G G  +L  S LS G ++++A Y G</pattern>
+      <matchSeq start="1097" end="1278">TVNAADTATALTSSPDPSVFGEA--KVLTATVTAVAPGSGTPTGSVSFLDGATVIGIGTLDGG-GVATFTTSSLSAGTHSLTAVYAGDGSFNGSTSPVDTQTVNAANTTTALTSSPDPSVFG-EAKVLTATVSAVAPGAGVPTGTVTFFDGMTSLGT-GTLDGSGVATLSVSNLSVGSHALTAAYGG</matchSeq>
+     </alignment>
+     <alignment number="5">
+      <score>207</score>
+      <bits>84.3</bits>
+      <expectation>3.8e-15</expectation>
+      <identity>32.5</identity>
+      <positives>47.3</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="203">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G+   +GSV  + G  V+ I TL+ G G+   T + L+ G HS+ A YAG  S   S+S   +  V+ A TT+AL+ S   + FG E  V  +    V PG     GTV    G   L     + G G  +L  S LS G + ++A Y G      S +     T+</pattern>
+      <matchSeq start="1489" end="1686">TVNAADTATALTSSPDPSVFGEA--KVLTATVTAVAPGSGTPTGSVSFLDGATVIGIGTLDGG-GVATFTTSSLSAGTHSLTAVYAGDGSFNGSTSPVDTQTVNAANTTTALTSSPDPSVFG-EAKVLTATVSAVAPGAGVPTGTVTFFDGMTSLGT-GTLDGSGVATLSVSNLSVGTHPLTAAYGGDTSYNGSTSPTDTQTV</matchSeq>
+     </alignment>
+     <alignment number="6">
+      <score>206</score>
+      <bits>84.0</bits>
+      <expectation>5.2e-15</expectation>
+      <identity>31.4</identity>
+      <positives>50.0</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="204">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TL+ G G+  L+ + L++G HS+ A YAGT+   +S+S   S  V  A TT+AL+ S   + FG+ + +  +    V PG     GTV    G   L     ++G G  +L  S LS G +S++A Y G+     S +   + T+T</pattern>
+      <matchSeq start="509" end="707">TVTAANTTTALTSSPDPSVFGQA--KVLTATVTAVAPGAGVPTGTVTFFDGMTSLGTGTLD-GSGVATLSVSNLSVGAHSLTAGYAGTADYNSSTSAVDSQTVTAANTTTALTSSPDPSVFGQAKVLTATVSA-VAPGAGVPTGTVTFFDGMTSLGT-GTLNGSGVATLSVSNLSVGAHSLTAGYAGTADYNSSTSAVDSQTVT</matchSeq>
+     </alignment>
+     <alignment number="7">
+      <score>206</score>
+      <bits>84.0</bits>
+      <expectation>5.2e-15</expectation>
+      <identity>32.5</identity>
+      <positives>48.8</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="203">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G+   +GSV  + G  V+ I TL+ G G+   T + L  G HS+ A YAG  S   S+S   +  V+ A TT+AL+ S   + FG+ + V  +    V PG     GTV    G   L     ++G G  +L  S LS G +S++A Y G +    S +     T+</pattern>
+      <matchSeq start="1979" end="2176">TVNAANTTTTLTSSPDPSVFGEA--KVLTATVTAVAPGSGTPTGSVSFLDGATVIGIGTLDGG-GVATFTTSTLGAGTHSLTAVYAGDGSFNGSTSPVDTQTVNAANTTTALTSSPDPSVFGQGK-VLTATVSPVAPGGGIPTGTVTFFDGMTSLGT-GTLNGSGVATLTVSNLSVGSHSLTATYGGDSSFNGSTSPADTQTV</matchSeq>
+     </alignment>
+     <alignment number="8">
+      <score>206</score>
+      <bits>84.0</bits>
+      <expectation>5.2e-15</expectation>
+      <identity>31.1</identity>
+      <positives>48.8</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + GT + +G+V    G   +   TLN G G+  L+ + L++G H + A Y G +S   S+S   +  V+KA TT+A+S S   + FG+  ++  +  V V PG     GTV    G         ++G G  +L  S LS G  S+ A Y GS     S +   +  ++K + S</pattern>
+      <matchSeq start="2371" end="2575">TVNAANTTTALTSSPDPSVFGQT--KVLTATVTPVAPGTGVPTGTVTFFDGMTSLGTGTLN-GSGVATLSVSNLSVGTHPLTAAYGGDTSHNGSTSPVDTQTVNKANTTTAVSSSPNPSVFGQSVNLTATVAV-VAPGGGVPGGTVTFFVGGIPQTPAVPLNGSGVATLSISTLSVGTRSVRASYNGSAGYNTSTSPTISQVVSKANTS</matchSeq>
+     </alignment>
+     <alignment number="9">
+      <score>204</score>
+      <bits>83.2</bits>
+      <expectation>9.6e-15</expectation>
+      <identity>33.7</identity>
+      <positives>50.8</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TLN G G+  L+ + L++G HS+ A YAGT+   +S+S   S  V  A TT+AL+ S   + FG+ + +  +    V PG     GTV    G   L    LV G G  +L  S LS G ++++A Y G</pattern>
+      <matchSeq start="705" end="886">TVTAANTTTALTSSPDPSVFGQA--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGTLN-GSGVATLSVSNLSVGAHSLTAGYAGTADYNSSTSAVDSQTVTAANTTTALTSSPDPSVFGQGKVLTATVSA-VAPGAGVPTGTVTFFDGMTSLGTGILV-GSGVATLSVSNLSVGSHALTAAYGG</matchSeq>
+     </alignment>
+     <alignment number="10">
+      <score>202</score>
+      <bits>82.4</bits>
+      <expectation>1.8e-14</expectation>
+      <identity>31.5</identity>
+      <positives>47.8</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="203">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TLN G G+  LT + L++G HS+ A Y G SS   S+S A +  V+ A TT+AL+ S   + FG+ + +  +    V PG     GTV    G   L     + G G  +L  S LS G + ++A Y G      S +     T+</pattern>
+      <matchSeq start="2077" end="2274">TVNAANTTTALTSSPDPSVFGQ--GKVLTATVSPVAPGGGIPTGTVTFFDGMTSLGTGTLN-GSGVATLTVSNLSVGSHSLTATYGGDSSFNGSTSPADTQTVNAADTTTALTSSPDPSVFGQTKVLTATVSA-VAPGAGVPTGTVTFFDGMTSLGT-GTLDGTGVATLSVSNLSVGTHPLTATYGGDTSYNGSTSPADTQTV</matchSeq>
+     </alignment>
+     <alignment number="11">
+      <score>190</score>
+      <bits>77.8</bits>
+      <expectation>6.9e-13</expectation>
+      <identity>30.5</identity>
+      <positives>48.3</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="203">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TL+ G G+  L+ + L++G H + A Y G SS   S+S A +  V+ A TT+AL+ S   + FG+ + V  +    V PG     GTV    G   L     + G G  +L  S LS G ++++A Y G +    S +     T+</pattern>
+      <matchSeq start="1783" end="1980">TVNAADTATTLTSSPDPSVFGQA--KVLTATVSPVAPGGGIPTGTVTFFDGMTSLGTGTLD-GTGVATLSVSNLSVGTHPLTATYGGDSSFNGSTSPADTQTVNAANTTTALTSSPDPSVFGQGK-VLTATVSPVAPGGGIPTGTVTFFDGMTSLGT-GTLDGSGVATLTVSNLSVGSHALTATYGGDSSFNGSTSPADTQTV</matchSeq>
+     </alignment>
+     <alignment number="12">
+      <score>189</score>
+      <bits>77.4</bits>
+      <expectation>9.3e-13</expectation>
+      <identity>31.4</identity>
+      <positives>48.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="194">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVS</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TL+ G G+  LT + L++G H++ A Y G SS   S+S A +  V+ A TT+ L+ S   + FG E  V  +    V PG     G+V    G+  +  I  + G G  +   S L AG +S++A Y G      S</pattern>
+      <matchSeq start="1881" end="2069">TVNAANTTTALTSSPDPSVFGQ--GKVLTATVSPVAPGGGIPTGTVTFFDGMTSLGTGTLD-GSGVATLTVSNLSVGSHALTATYGGDSSFNGSTSPADTQTVNAANTTTTLTSSPDPSVFG-EAKVLTATVTAVAPGSGTPTGSVSFLDGA-TVIGIGTLDGGGVATFTTSTLGAGTHSLTAVYAGDGSFNGS</matchSeq>
+     </alignment>
+     <alignment number="13">
+      <score>186</score>
+      <bits>76.3</bits>
+      <expectation>2.3e-12</expectation>
+      <identity>31.6</identity>
+      <positives>48.1</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +    LN G G+  L+ + L++G H++ A Y G +S   S+S   +  V+ A TT+AL+ S   + FG E  V  +    V PG     GTV    G   L     + G G  +L  S LS G + ++A Y G</pattern>
+      <matchSeq start="901" end="1082">TVNAADTATALTSSPDPSVFGEA--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGILN-GSGVATLSVSNLSVGSHALTAAYGGDTSYNGSTSPIDTQTVNAADTTTALTSSPDPSVFG-ETKVLTATVTPVAPGTGVPTGTVTFFDGMTSLGT-GTLDGSGVATLSVSNLSVGTHPLTAAYGG</matchSeq>
+     </alignment>
+     <alignment number="14">
+      <score>186</score>
+      <bits>76.3</bits>
+      <expectation>2.3e-12</expectation>
+      <identity>31.0</identity>
+      <positives>48.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TL+ G G+  L+ + L++G H + A Y G +S   S+S A +  V+ A TT+ L+ S   + FG+ + V  +    V PG     GTV    G   L     + G G  +L  S LS G + ++A Y G</pattern>
+      <matchSeq start="2175" end="2356">TVNAADTTTALTSSPDPSVFGQT--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGTLD-GTGVATLSVSNLSVGTHPLTATYGGDTSYNGSTSPADTQTVNTANTTATLTSSPDPSVFGQTK-VLTATVTPVAPGTGVPTGTVTFFDGMTSLGT-GTLDGSGVATLSVSNLSVGTHPLTAAYGG</matchSeq>
+     </alignment>
+     <alignment number="15">
+      <score>185</score>
+      <bits>75.9</bits>
+      <expectation>3.1e-12</expectation>
+      <identity>29.2</identity>
+      <positives>47.4</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV +A T+ +LT S   + +G    + L A V   + GT + +G+V    G   +   TL+ G G+  L+ + L++G H + A Y G +S   S+S   +  V+ A TT+AL+ S   + FG+ + V  +    V PG     GTV    G   L     ++G G  +L  S LS G + ++A Y G      S +     T+ K + +</pattern>
+      <matchSeq start="2273" end="2476">TVNTANTTATLTSSPDPSVFGQT--KVLTATVTPVAPGTGVPTGTVTFFDGMTSLGTGTLD-GSGVATLSVSNLSVGTHPLTAAYGGDTSHNGSTSPIDTQTVNAANTTTALTSSPDPSVFGQTK-VLTATVTPVAPGTGVPTGTVTFFDGMTSLGT-GTLNGSGVATLSVSNLSVGTHPLTAAYGGDTSHNGSTSPVDTQTVNKANTT</matchSeq>
+     </alignment>
+     <alignment number="16">
+      <score>183</score>
+      <bits>75.1</bits>
+      <expectation>5.8e-12</expectation>
+      <identity>30.9</identity>
+      <positives>48.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="194">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVS</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + GT + +G+V    G   +   TL+ G G+  L+ + L++G H + A Y G +S   S+S   +  V+ A T +AL+ S   + FG E  V  +    V PG     G+V    G+  +  I  + G G  +   S LSAG +S++A Y G      S</pattern>
+      <matchSeq start="999" end="1187">TVNAADTTTALTSSPDPSVFGET--KVLTATVTPVAPGTGVPTGTVTFFDGMTSLGTGTLD-GSGVATLSVSNLSVGTHPLTAAYGGDTSYNGSTSPVDTQTVNAADTATALTSSPDPSVFG-EAKVLTATVTAVAPGSGTPTGSVSFLDGA-TVIGIGTLDGGGVATFTTSSLSAGTHSLTAVYAGDGSFNGS</matchSeq>
+     </alignment>
+     <alignment number="17">
+      <score>182</score>
+      <bits>74.7</bits>
+      <expectation>7.8e-12</expectation>
+      <identity>30.9</identity>
+      <positives>48.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="194">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVS</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + GT + +G+V    G   +   TL+ G G+  L+ + L++G H + A Y G +S   S+S   +  V+ A T +AL+ S   + FG E  V  +    V PG     G+V    G+  +  I  + G G  +   S LSAG +S++A Y G      S</pattern>
+      <matchSeq start="1391" end="1579">TVNAANTTTALTSSPDPSVFGET--KVLTATVTPVAPGTGVPTGTVTFFDGMTSLGTGTLD-GSGVATLSVSNLSVGTHPLTAAYGGDTSYNGSTSPVDTQTVNAADTATALTSSPDPSVFG-EAKVLTATVTAVAPGSGTPTGSVSFLDGA-TVIGIGTLDGGGVATFTTSSLSAGTHSLTAVYAGDGSFNGS</matchSeq>
+     </alignment>
+     <alignment number="18">
+      <score>181</score>
+      <bits>74.3</bits>
+      <expectation>1.1e-11</expectation>
+      <identity>31.0</identity>
+      <positives>48.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TL+ G G+  L+ + L++G H++ A Y G +S   S+S   +  V+ A T +AL+ S   + FG E  V  +    V PG     GTV    G   L    ++ G G  +L  S LS G + ++A Y G</pattern>
+      <matchSeq start="1195" end="1376">TVNAANTTTALTSSPDPSVFGEA--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGTLD-GSGVATLSVSNLSVGSHALTAAYGGDTSYNGSTSPIDTQTVNAADTATALTSSPDPSVFG-EAKVLTATVSAVAPGAGVPTGTVTFFDGMTSLGT-GILDGSGVATLSVSNLSVGTHPLTAAYGG</matchSeq>
+     </alignment>
+     <alignment number="19">
+      <score>181</score>
+      <bits>74.3</bits>
+      <expectation>1.1e-11</expectation>
+      <identity>30.5</identity>
+      <positives>48.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TL+ G G+  L+ + L++G H + A Y G +S   S+S   +  V+ A TT+AL+ S   + FG+ + +  +    V PG     GTV    G   L     + G G  +L  S LS G + ++A Y G</pattern>
+      <matchSeq start="1587" end="1768">TVNAANTTTALTSSPDPSVFGEA--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGTLD-GSGVATLSVSNLSVGTHPLTAAYGGDTSYNGSTSPTDTQTVNAADTTTALTSSPDPSVFGQTKVLTATVSA-VAPGAGVPTGTVTFFDGMTSLGT-GTLDGTGVATLSVSNLSVGTHPLTATYAG</matchSeq>
+     </alignment>
+     <alignment number="20">
+      <score>180</score>
+      <bits>73.9</bits>
+      <expectation>1.4e-11</expectation>
+      <identity>31.0</identity>
+      <positives>47.6</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +    L+ G G+  L+ + L++G H + A Y G +S   S+S   +  V+ A TT+AL+ S   + FG E  V  +    V PG     GTV    G   L     + G G  +L  S LS G + ++A Y G</pattern>
+      <matchSeq start="1293" end="1474">TVNAADTATALTSSPDPSVFGEA--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGILD-GSGVATLSVSNLSVGTHPLTAAYGGDTSYNGSTSPIDTQTVNAANTTTALTSSPDPSVFG-ETKVLTATVTPVAPGTGVPTGTVTFFDGMTSLGT-GTLDGSGVATLSVSNLSVGTHPLTAAYGG</matchSeq>
+     </alignment>
+     <alignment number="21">
+      <score>176</score>
+      <bits>72.4</bits>
+      <expectation>4.9e-11</expectation>
+      <identity>29.1</identity>
+      <positives>46.8</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="203">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +   TL+ G G+  L+ + L++G H + A YAG +S   S+S   +  V+ A T + L+ S   + FG+ + V  +    V PG     GTV    G   L     + G G  +L  S LS G + ++A Y G +    S +     T+</pattern>
+      <matchSeq start="1685" end="1882">TVNAADTTTALTSSPDPSVFGQT--KVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGTLD-GTGVATLSVSNLSVGTHPLTATYAGDTSYNGSTSPIDTQTVNAADTATTLTSSPDPSVFGQAK-VLTATVSPVAPGGGIPTGTVTFFDGMTSLGT-GTLDGTGVATLSVSNLSVGTHPLTATYGGDSSFNGSTSPADTQTV</matchSeq>
+     </alignment>
+     <alignment number="22">
+      <score>176</score>
+      <bits>72.4</bits>
+      <expectation>4.9e-11</expectation>
+      <identity>28.2</identity>
+      <positives>44.5</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T LT S   +  G             P AGT   SG+V    G   +    L+ G G+  L+ + L++G H++ A Y G+++   S+S   +  V+ A T +AL+ S   +  G+ + V  +    V PG     G+V    G   L     + G G  +L  S LS G +S++A Y GS     S +     T+ K + +</pattern>
+      <matchSeq start="2665" end="2868">TVNPANTTTVLTSSPDPSVLGQAKVLTATVSATAPGAGTP--SGTVTFFDGMTSLGTGALD-GSGVATLSVSNLSVGSHTLTATYGGSANFNGSTSAVDTQTVNPANTMTALTSSPDPSVTGQAK-VLTATVTAVAPGTGTPSGSVTFFDGMTSLGT-GTLDGSGVATLSVSNLSVGNHSLTAAYGGSGSYNGSTSSADTQTVNKANTT</matchSeq>
+     </alignment>
+     <alignment number="23">
+      <score>175</score>
+      <bits>72.0</bits>
+      <expectation>6.6e-11</expectation>
+      <identity>28.4</identity>
+      <positives>43.8</positives>
+      <gaps>6</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="204">PTSTSLTVSRRTTTYGNEN--DEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>PT+T+LT +   + +G        + +  G P    T + G+  L          T+    G+  LT + LA+G HS+ A YAG  +   S+S A    V+ A T + L+ S   + FG E  V  +    V PG     G+V    G+  +  I  + G G  +   S LSAG +S++A Y G      S +     T+T</pattern>
+      <matchSeq start="322" end="511">PTTTTLTSAPDPSAFGEAKVLTATVTSSTGTPDGTVTFLDGATPL---------GTVTLAGGVATLTTSSLAVGSHSLTADYAGNVNFSVSTSAADIQTVNAADTATTLTSSPDPSVFG-EAKVLTATVTAVAPGSGTPTGSVSFLDGA-TVIGIGTLDGGGVATFSTSSLSAGTHSLTAVYAGDGSFNGSTSPVDTQTVT</matchSeq>
+     </alignment>
+     <alignment number="24">
+      <score>175</score>
+      <bits>72.0</bits>
+      <expectation>6.6e-11</expectation>
+      <identity>30.5</identity>
+      <positives>48.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV +A T+T+LT S   + +G    + L A V   + G  + +G+V    G   +    L  G G+  L+ + L++G H++ A Y G +S   S+S   +  V+ A T +AL+ S   + FG E  V  +    V PG     GTV    G   L    +++G G  +L  S LS G ++++A Y G</pattern>
+      <matchSeq start="803" end="984">TVTAANTTTALTSSPDPSVFGQ--GKVLTATVSAVAPGAGVPTGTVTFFDGMTSLGTGIL-VGSGVATLSVSNLSVGSHALTAAYGGDTSYNGSTSPIDTQTVNAADTATALTSSPDPSVFG-EAKVLTATVSAVAPGAGVPTGTVTFFDGMTSLGT-GILNGSGVATLSVSNLSVGSHALTAAYGG</matchSeq>
+     </alignment>
+     <alignment number="25">
+      <score>171</score>
+      <bits>70.5</bits>
+      <expectation>2.2e-10</expectation>
+      <identity>28.9</identity>
+      <positives>46.0</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="188">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGS</querySeq>
+      <pattern>V  A TST+LT S   + +G             P  GT +  G+V    G  ++   TL+ G+    L+ + LA+G HS+ A Y G+++   S+S   +  V+ A TT+ L+ S   +  G+ + +  +      PG     GTV    G   L     + G G  +L  S LS G ++++A Y GS</pattern>
+      <matchSeq start="2569" end="2749">VSKANTSTTLTSSPDPSVFGQTKVLTATVSPVAPGGGTPI--GTVSFFDGMTLLGTGTLSGGVAT--LSTSALALGSHSLTATYGGSANFNGSTSPVDTQTVNPANTTTVLTSSPDPSVLGQAKVLTATVSA-TAPGAGTPSGTVTFFDGMTSLGT-GALDGSGVATLSVSNLSVGSHTLTATYGGS</matchSeq>
+     </alignment>
+     <alignment number="26">
+      <score>145</score>
+      <bits>60.5</bits>
+      <expectation>5.7e-07</expectation>
+      <identity>29.3</identity>
+      <positives>46.3</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="188">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGS</querySeq>
+      <pattern>TV  A T+T+++ S   + +G   +  L A V   + G  +  G+V    G      A    G G+  L+ + L++G  S+ A Y G++    S+S   S +V KA T++ L+ S   + FG+ + V  +    V PG     GTV    G   L    L    G  +L  S L+ G +S++A Y GS</pattern>
+      <matchSeq start="2469" end="2651">TVNKANTTTAVSSSPNPSVFGQSVN--LTATVAVVAPGGGVPGGTVTFFVGGIPQTPAVPLNGSGVATLSISTLSVGTRSVRASYNGSAGYNTSTSPTISQVVSKANTSTTLTSSPDPSVFGQTK-VLTATVSPVAPGGGTPIGTVSFFDGMTLLGTGTL--SGGVATLSTSALALGSHSLTATYGGS</matchSeq>
+     </alignment>
+     <alignment number="27">
+      <score>135</score>
+      <bits>56.6</bits>
+      <expectation>1.2e-05</expectation>
+      <identity>27.8</identity>
+      <positives>43.4</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="204">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARV-DVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>TV  A T+T+++ S   + +G   +  L A V   + G  +  G+V    G      A    G G+  L  + L++G  S+ A Y G++    S+S   S +V KA T++ L  +   +  G  Q V  +A V  V PG     G+V    G   L    L    G  +   S LS G +S++A Y GS     S +     T++</pattern>
+      <matchSeq start="2861" end="3059">TVNKANTTTAVSSSPNPSVFGQSVN--LTATVAVVAPGGGVPGGTVTFFIGGIPQTPAVPLNGSGVATLPISTLSVGTRSVRASYNGSAGYNTSTSPTISQVVSKANTSTTLVSAPNPSMSG--QSVTLTATVAPVAPGGGVPTGSVSFLDGMTLLGTGTL--SGGVATFSTSSLSVGSHSLTAAYAGSGSYNGSTSPAVTQTVS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="14" database="UR90" id="UniRef90_UPI0023DB8D65" ac="UniRef90_UPI0023DB8D65" length="927" description="Ig-like domain-containing protein n=2 Tax=Streptantibioticus ferralitis TaxID=236510 RepID=UPI0023DB8D65">
+    <alignments total="9">
+     <alignment number="1">
+      <score>211</score>
+      <bits>85.9</bits>
+      <expectation>1e-15</expectation>
+      <identity>32.5</identity>
+      <positives>47.4</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV    T+TSLT S   T +G    + L A V    AGT   +G+V    G   +  ATLN G  +  L+ + L+ G HS+ A Y G ++   S+S A    V KA T++AL+ S   + FG+ + +  +    V PG     G V    G   +    L +G G  +L  S LS G +S++A Y G +    S +   A T+ K S S</pattern>
+      <matchSeq start="535" end="736">TVTRTATTTSLTSSPDPTVFGQA--KTLTATVTTSGAGTP--TGTVTFFDGGNPIGTATLN-GSSVATLSVSNLSAGSHSLTATYNGDTNFDVSTSPADPQTVTKANTSTALTSSPDPSVFGQAKTLTATVTA-VSPGAGTPTGAVTFFDGGNPIGTATL-NGSGVATLSVSNLSTGSHSLTATYAGDSNFNGSTSPSDAQTVNKASTS</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>209</score>
+      <bits>85.1</bits>
+      <expectation>1.8e-15</expectation>
+      <identity>31.2</identity>
+      <positives>46.6</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="209">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>V  A T+T LT +   + +G          V  P AGT   +GSV    G   +   TLN G G+  LT + L  G HS+ A Y G SS  +S+S   +  V+KA T++AL+ S   + FG+ + +  +    V PG     G+V    G   +     ++G G  +L  S L AG +S++A Y G +    S +     T+ K S S</pattern>
+      <matchSeq start="145" end="347">VNKADTTTGLTSAPDPSVFGQAKTLTATVTVTGPGAGTP--TGSVTFFDGGSPIGSGTLN-GSGVATLTTSALGAGPHSLTATYNGDSSFNSSTSPTDAQTVNKADTSTALTSSPDPSVFGQAKTLTATVTA-VSPGAGTPTGSVTFFDGGSPI-GSGTLNGSGVATLTTSALGAGPHSLTATYNGDSNFNTSTSPTDPQTVNKASTS</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>201</score>
+      <bits>82.0</bits>
+      <expectation>2.1e-14</expectation>
+      <identity>31.9</identity>
+      <positives>45.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A TST+LT S   + +G             P AGT   +GSV    G   +   TLN G G+  LT + L  G HS+ A Y G S+   S+S      V+KA T++A++ +   + FG  Q V  +A V   PPG     GTV    G      + L +G G  +L  S L  G  ++ A Y GS+    S +     T+ K +++</pattern>
+      <matchSeq start="242" end="445">TVNKADTSTALTSSPDPSVFGQAKTLTATVTAVSPGAGTP--TGSVTFFDGGSPIGSGTLN-GSGVATLTTSALGAGPHSLTATYNGDSNFNTSTSPTDPQTVNKASTSTAVNSAPNPSVFG--QPVTLTATVTATPPGSGTPTGTVTFFIGGIPQSPVTL-NGSGVATLTTSSLPVGTRTVRATYNGSSNYNNSTSPTINQTVKKANST</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>199</score>
+      <bits>81.3</bits>
+      <expectation>3.9e-14</expectation>
+      <identity>31.0</identity>
+      <positives>47.1</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A TST+LT S   + +G             P AGT   +G+V    G   +  ATLN G G+  L+ + L+ G HS+ A YAG S+   S+S + +  V+KA T++ ++ +   + FG  Q V  +A V    PG     GTV    G      + L +  G  +L  S +S G +++ A Y GS+    S +     T+ K + S</pattern>
+      <matchSeq start="631" end="834">TVTKANTSTALTSSPDPSVFGQAKTLTATVTAVSPGAGTP--TGAVTFFDGGNPIGTATLN-GSGVATLSVSNLSTGSHSLTATYAGDSNFNGSTSPSDAQTVNKASTSTVVNSAPNPSVFG--QPVTLTATVTATAPGSGTPTGTVTFFVGGIPQTPVAL-NSSGVATLTTSTISVGTHTVRATYNGSSNFNSSTSATINQTVGKANTS</matchSeq>
+     </alignment>
+     <alignment number="5">
+      <score>197</score>
+      <bits>80.5</bits>
+      <expectation>7.2e-14</expectation>
+      <identity>29.2</identity>
+      <positives>45.0</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV+ A ++TSLT +   + +G             P AGT   +G+V    G  ++  +TL+ G      T + L IG HS+ A Y G+ S   S+S A    V +  TT++L+ S     FG+ + +  +       G     GTV    G   +    L +G    +L  S LSAG +S++A Y G     VS +     T+TK + S</pattern>
+      <matchSeq start="438" end="638">TVKKANSTTSLTSAPDPSPFGQPKTLTATVTAAAPGAGTP--TGTVSFFDGATLLGSSTLSGGTAT--FTTSTLTIGTHSLTAVYNGSGSFNTSTSPADMQTVTRTATTTSLTSSPDPTVFGQAKTLTATVTTS---GAGTPTGTVTFFDGGNPIGTATL-NGSSVATLSVSNLSAGSHSLTATYNGDTNFDVSTSPADPQTVTKANTS</matchSeq>
+     </alignment>
+     <alignment number="6">
+      <score>187</score>
+      <bits>76.6</bits>
+      <expectation>1.5e-12</expectation>
+      <identity>28.8</identity>
+      <positives>46.2</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="209">VESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>V  A T+T LT +   + +G    + L A V   S G    +G+V    G   V  A L+ G     +T + LA+G H++ A YAG      S+S   + +V+KA TT+ L+ +   + FG+ + +  +  V   PG     G+V    G   +     ++G G  +L  S L AG +S++A Y G +    S +   A T+ K   S</pattern>
+      <matchSeq start="48" end="249">VNKADTTTGLTSAPDPSVFGQA--KTLTATVTPVSPGAGTPTGTVTFFDGGTPVGTAVLSGGTAT--VTTSSLAVGPHAVTAVYAGDGDFNGSTSAVDNQVVNKADTTTGLTSAPDPSVFGQAKTLTATVTV-TGPGAGTPTGSVTFFDGGSPI-GSGTLNGSGVATLTTSALGAGPHSLTATYNGDSSFNSSTSPTDAQTVNKADTS</matchSeq>
+     </alignment>
+     <alignment number="7">
+      <score>160</score>
+      <bits>66.2</bits>
+      <expectation>5.5e-09</expectation>
+      <identity>28.3</identity>
+      <positives>45.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="204">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTIT</querySeq>
+      <pattern>TV  A TST +  +   + +G      L A V   + G+   +G+V    G        LN   G+  LT + +++G H++ A Y G+S+  +S+S   +  V KA T++AL+ +   ++ G  Q V  +A V  V PG     GTV    G+  L    L    G+ +   S L+ G + ++A Y GS     S +     T+T</pattern>
+      <matchSeq start="729" end="926">TVNKASTSTVVNSAPNPSVFGQP--VTLTATVTATAPGSGTPTGTVTFFVGGIPQTPVALNSS-GVATLTTSTISVGTHTVRATYNGSSNFNSSTSATINQTVGKANTSTALTSAPNPSSSG--QAVTLTATVTAVSPGAGTPTGTVGFFDGATLLGTSTL--SGGTATFATSALAVGTHPLTATYNGSGNFNTSTSPTDNQTVT</matchSeq>
+     </alignment>
+     <alignment number="8">
+      <score>156</score>
+      <bits>64.7</bits>
+      <expectation>1.9e-08</expectation>
+      <identity>26.3</identity>
+      <positives>45.0</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A TST++  +   + +G             P +GT   +G+V    G       TLN G G+  LT + L +G  ++ A Y G+S+   S+S   +  V KA +T++L+ +   + FG+ + +  +      PG     GTV    G+  L    L    G+ +   S L+ G +S++A Y GS     S +     T+T+ + +</pattern>
+      <matchSeq start="340" end="542">TVNKASTSTAVNSAPNPSVFGQPVTLTATVTATPPGSGTP--TGTVTFFIGGIPQSPVTLN-GSGVATLTTSSLPVGTRTVRATYNGSSNYNNSTSPTINQTVKKANSTTSLTSAPDPSPFGQPKTLTATVTA-AAPGAGTPTGTVSFFDGATLLGSSTL--SGGTATFTTSTLTIGTHSLTAVYNGSGSFNTSTSPADMQTVTRTATT</matchSeq>
+     </alignment>
+     <alignment number="9">
+      <score>129</score>
+      <bits>54.3</bits>
+      <expectation>6.3e-05</expectation>
+      <identity>29.3</identity>
+      <positives>49.6</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="65" end="187">GMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>G   +T + LA+G H++ A YAG      S+S   + +V+KA TT+ L+ +   + FG+ + +  +    V PG     GTV    G     V   V   G+ ++  S L+ G ++++A Y G</pattern>
+      <matchSeq start="10" end="129">GTATVTTSSLAVGPHAVTAVYAGDGDFNGSTSAVDNQVVNKADTTTGLTSAPDPSVFGQAKTLTATV-TPVSPGAGTPTGTVTFFDGGTP--VGTAVLSGGTATVTTSSLAVGPHAVTAVYAG</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="15" database="UR90" id="UniRef90_UPI002E370BD4" ac="UniRef90_UPI002E370BD4" length="2074" description="Ig-like domain repeat protein n=1 Tax=Actinacidiphila glaucinigra TaxID=235986 RepID=UPI002E370BD4">
+    <alignments total="16">
+     <alignment number="1">
+      <score>210</score>
+      <bits>85.5</bits>
+      <expectation>1.5e-15</expectation>
+      <identity>32.2</identity>
+      <positives>47.6</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="207">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARV-DVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL  G+    LT + L +G H++ A Y G+++   S+S   +  V +A TT+ L+ S   +TFG  Q V  +A V  VPPG     GTV    G+  L    L    G  +L  S LS G ++++A Y GS     S +     T+T PS</pattern>
+      <matchSeq start="1770" end="1969">TVNQAATATTLTSAPDPSVFGQTKTLTATVAAVPPGAGTP--TGTVTFFDGATLLGTATLAGGVAT--LTTSTLTVGSHALTAVYNGSTNFTGSTSPIDTQTVSQAATTTTLTSSPNPSTFG--QPVVLTATVAAVPPGAGTPTGTVTFFDGATPLGTATL--AGGVATLTTSTLSVGTHALTAVYNGSTNFTGSTSPGIIQTVTNPS</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>193</score>
+      <bits>79.0</bits>
+      <expectation>2.7e-13</expectation>
+      <identity>31.0</identity>
+      <positives>48.7</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL  G+    LT + LA+G HS+ A Y G+++   S+S   +  V+KA TT+ L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S LS G ++++A Y G</pattern>
+      <matchSeq start="1576" end="1755">TVSQAATATTLTSAPDPSVFGQTKTLTATVTAVPPGAGTP--TGTVTFFDGATLLGTATLAGGVAT--LTTSTLAVGSHSLTAVYNGSTNFTGSTSPIDTQTVNKAATTTTLTSAPDPSVFGQTKTLTATVAA-VPPGAGTPTGTVTFFDGATPLGTSTL--SGGVATLTTSTLSVGTHNLTAVYNG</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>191</score>
+      <bits>78.2</bits>
+      <expectation>4.9e-13</expectation>
+      <identity>28.7</identity>
+      <positives>45.9</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL  G+    LT + LA+G HS+ A Y+G  +   S+S   +  V +A T + L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S L+ G +S++A Y GS     S +     T+ K + +</pattern>
+      <matchSeq start="1479" end="1680">TVSQAATATTLTSAPDPSVFGQTKTLTATVTAVPPGAGTP--TGTVTFFDGATLLGTATLAGGVAT--LTTSTLAVGSHSLTAVYSGDVNFTGSTSPIDTQTVSQAATATTLTSAPDPSVFGQTKTLTATVTA-VPPGAGTPTGTVTFFDGATLLGTATL--AGGVATLTTSTLAVGSHSLTAVYNGSTNFTGSTSPIDTQTVNKAATT</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>182</score>
+      <bits>74.7</bits>
+      <expectation>7.7e-12</expectation>
+      <identity>31.4</identity>
+      <positives>48.4</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGS-CSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV  A TST LT S   + +G    + L A V   S G    +G+V    G  ++   TL+ G+     T + LA+G HS+ A Y+G +    S+S   +  V++A TT+ L+ S   + FG+ + +  +    VPPG     GTV    G+  L    L    GS  ++  S L+ G +S++A Y G</pattern>
+      <matchSeq start="703" end="882">TVNQAATSTGLTSSPDPSVFGEA--KTLTATVAAVSPGGGTPTGTVDFFDGATLLGTGTLSGGVAT--FTTSTLAVGSHSLTAVYSGDADFTGSTSPVDTQTVNQAATTTGLTSSPDPSVFGQAKTLTATVTA-VPPGGGTPTGTVDFFDGATLLGTATLA---GSVATITTSTLTVGSHSLTAVYSG</matchSeq>
+     </alignment>
+     <alignment number="5">
+      <score>182</score>
+      <bits>74.7</bits>
+      <expectation>7.7e-12</expectation>
+      <identity>26.8</identity>
+      <positives>47.4</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G   +  +TL+ G+    LT + L++G H++ A Y G+++   S+S   +  V++A T + L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S L+ G +S++A Y GS     S +     T+++ + +</pattern>
+      <matchSeq start="1285" end="1486">TVNQAATATTLTSAPDPSVFGQAKTLTATVTAVPPGAGTP--TGTVTFFDGATPLGTSTLSGGVAT--LTTSTLSVGTHNLTAVYNGSTNFTGSTSPVDTQTVNQAATATTLTSAPDPSVFGQAKTLTATVTA-VPPGGGTPTGTVTFFDGATLLGTATL--AGGVATLTTSTLAVGSHSLTAVYNGSTNFTGSTSPVDTQTVSQAATA</matchSeq>
+     </alignment>
+     <alignment number="6">
+      <score>181</score>
+      <bits>74.3</bits>
+      <expectation>1e-11</expectation>
+      <identity>27.8</identity>
+      <positives>45.9</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G   +  +TL+ G+    LT + L +G HS+ A Y+G  +   S+S   +  V+KA T + L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S LS G ++++A Y GS     S +     T+ + + +</pattern>
+      <matchSeq start="994" end="1195">TVNQAATTTTLTSAPDPSVFGQTKTLTATVAAVPPGAGTP--TGTVTFFDGATPLGTSTLSGGVAT--LTTSTLTVGSHSLTAVYSGDVNFTGSTSPIDTQTVNKAATATTLTSAPDPSVFGQAKTLTATVTA-VPPGGGTPTGTVDFFDGATLLGTATL--AGGVATLTTSALSVGTHNLTAVYNGSTNFTGSTSPVDTQTVNQAATA</matchSeq>
+     </alignment>
+     <alignment number="7">
+      <score>181</score>
+      <bits>74.3</bits>
+      <expectation>1e-11</expectation>
+      <identity>29.4</identity>
+      <positives>47.1</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P  GT   +G+V    G  ++  ATL  G+    LT + LA+G HS+ A Y G+++   S+S   +  V +A T + L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S L+ G +S++A Y G</pattern>
+      <matchSeq start="1382" end="1561">TVNQAATATTLTSAPDPSVFGQAKTLTATVTAVPPGGGTP--TGTVTFFDGATLLGTATLAGGVAT--LTTSTLAVGSHSLTAVYNGSTNFTGSTSPVDTQTVSQAATATTLTSAPDPSVFGQTKTLTATVTA-VPPGAGTPTGTVTFFDGATLLGTATL--AGGVATLTTSTLAVGSHSLTAVYSG</matchSeq>
+     </alignment>
+     <alignment number="8">
+      <score>181</score>
+      <bits>74.3</bits>
+      <expectation>1e-11</expectation>
+      <identity>26.8</identity>
+      <positives>46.9</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G   +  +TL+ G+    LT + L++G H++ A Y G +S   S+S   +  V++A T + L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S L+ G ++++A Y GS     S +     T+++ + +</pattern>
+      <matchSeq start="1673" end="1874">TVNKAATTTTLTSAPDPSVFGQTKTLTATVAAVPPGAGTP--TGTVTFFDGATPLGTSTLSGGVAT--LTTSTLSVGTHNLTAVYNGDASFTGSTSPVDTQTVNQAATATTLTSAPDPSVFGQTKTLTATVAA-VPPGAGTPTGTVTFFDGATLLGTATL--AGGVATLTTSTLTVGSHALTAVYNGSTNFTGSTSPIDTQTVSQAATT</matchSeq>
+     </alignment>
+     <alignment number="9">
+      <score>178</score>
+      <bits>73.2</bits>
+      <expectation>2.6e-11</expectation>
+      <identity>27.3</identity>
+      <positives>44.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T LT S   + +G             P  GT   +G+V    G  ++  ATL   +    +T + L +G HS+ A Y+G +    S+S   +  V++A TT+ L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S L+ G +S++A Y G      S +     T+ K + +</pattern>
+      <matchSeq start="897" end="1098">TVNQAATTTGLTSSPDPSVFGQAKTLTATVTAVPPGGGTP--TGTVDFFDGATLLGTATLAGSVAT--ITTSTLTVGSHSLTAVYSGDADFTGSTSPVDTQTVNQAATTTTLTSAPDPSVFGQTKTLTATVAA-VPPGAGTPTGTVTFFDGATPLGTSTL--SGGVATLTTSTLTVGSHSLTAVYSGDVNFTGSTSPIDTQTVNKAATA</matchSeq>
+     </alignment>
+     <alignment number="10">
+      <score>176</score>
+      <bits>72.4</bits>
+      <expectation>4.7e-11</expectation>
+      <identity>26.8</identity>
+      <positives>45.0</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P AGT   +G+V    G  ++  ATL  G+     T + L +G H++ A Y G +    S+S   +  V++A T + L+ +   + FG+ + +  +    VPPG     GTV    G+  L    L    G  +L  S LS G ++++A Y GS     S +     T+ + + +</pattern>
+      <matchSeq start="1188" end="1389">TVNQAATATTLTSAPDPSVFGEAKTLTATVTAVPPGAGTP--TGTVDFFEGATLLGSATLAGGVAT--FTTSALGVGTHNLTAVYNGDADFTGSTSPVDTQTVNQAATATTLTSAPDPSVFGQAKTLTATVTA-VPPGAGTPTGTVTFFDGATPLGTSTL--SGGVATLTTSTLSVGTHNLTAVYNGSTNFTGSTSPVDTQTVNQAATA</matchSeq>
+     </alignment>
+     <alignment number="11">
+      <score>174</score>
+      <bits>71.6</bits>
+      <expectation>8.7e-11</expectation>
+      <identity>27.8</identity>
+      <positives>43.1</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A TST LT S   + +G             P  GT   +G+V    G  ++  ATL  G+     T + L +G H + A Y+G +S   S+S   +  V++A T +AL+ +   + FG  + +  +    VPPG     GTV    G+  L    L    G  +   S L  G +S++A Y G      S +     T+ + + S</pattern>
+      <matchSeq start="509" end="710">TVNQAATSTGLTSSPDPSVFGEAKTLTATVTAVPPGGGTP--TGTVDFFDGASLLGTATLAGGVAT--FTTSALGVGTHGLTAVYSGDASFTGSTSPVDTQTVNQAATVTALTSAPDPSVFGEAKTLTATVAA-VPPGAGTPTGTVDFFDGATLLGTGTL--SGGVATFTTSALGVGTHSLTAVYSGDADFTGSTSPVDTQTVNQAATS</matchSeq>
+     </alignment>
+     <alignment number="12">
+      <score>168</score>
+      <bits>69.3</bits>
+      <expectation>5.4e-10</expectation>
+      <identity>29.3</identity>
+      <positives>46.3</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGS-CSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV  A T+T LT S   + +G             P  GT   +G+V    G  ++  ATL   +    +T + L +G HS+ A Y+G +    S+S   +  V++A TT+ L+ S   + FG+ + +  +    VPPG     GTV    G+  L    L    GS  ++  S L+ G +S++A Y G</pattern>
+      <matchSeq start="800" end="979">TVNQAATTTGLTSSPDPSVFGQAKTLTATVTAVPPGGGTP--TGTVDFFDGATLLGTATLAGSVAT--ITTSTLTVGSHSLTAVYSGDADFTGSTSPVDTQTVNQAATTTGLTSSPDPSVFGQAKTLTATVTA-VPPGGGTPTGTVDFFDGATLLGTATLA---GSVATITTSTLTVGSHSLTAVYSG</matchSeq>
+     </alignment>
+     <alignment number="13">
+      <score>163</score>
+      <bits>67.4</bits>
+      <expectation>2.4e-09</expectation>
+      <identity>27.3</identity>
+      <positives>46.5</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV  A T+T+LT +   + +G             P  GT   +G+V    G  ++  ATL  G+    LT + L++G H++ A Y G+++   S+S   +  V++A T + L+ +   + FG  + +  +    VPPG     GTV    G+  L    L  G  + +   S L  G ++++A Y G</pattern>
+      <matchSeq start="1091" end="1270">TVNKAATATTLTSAPDPSVFGQAKTLTATVTAVPPGGGTP--TGTVDFFDGATLLGTATLAGGVAT--LTTSALSVGTHNLTAVYNGSTNFTGSTSPVDTQTVNQAATATTLTSAPDPSVFGEAKTLTATVTA-VPPGAGTPTGTVDFFEGATLLGSATLAGGVATFT--TSALGVGTHNLTAVYNG</matchSeq>
+     </alignment>
+     <alignment number="14">
+      <score>160</score>
+      <bits>66.2</bits>
+      <expectation>6.1e-09</expectation>
+      <identity>27.8</identity>
+      <positives>43.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV  A TST LT +   + +G             P  GT   +G+V    G  ++  A L  G+     T + L++G HS+ A Y G +    S+S   +  V++A T++ L+ S   + FG  + +  +    VPPG     GTV    G+  L    L  G  + +   S L  G + ++A Y G</pattern>
+      <matchSeq start="412" end="591">TVSQAATSTGLTSAPDPSVFGEAKTLTATVAAVPPGGGTP--TGTVDFFDGATLLGTAALAGGVAT--FTTSALSVGTHSLTAVYNGDADFTGSTSPVDTQTVNQAATSTGLTSSPDPSVFGEAKTLTATVTA-VPPGGGTPTGTVDFFDGASLLGTATLAGGVATFT--TSALGVGTHGLTAVYSG</matchSeq>
+     </alignment>
+     <alignment number="15">
+      <score>159</score>
+      <bits>65.9</bits>
+      <expectation>8.2e-09</expectation>
+      <identity>26.5</identity>
+      <positives>43.6</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="209">PTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>PT+T+LT S   + +G             P  GT   +G+V    G   +  ATL  G+    L  + L++G H++ A Y G +    S+S   +  V +A T++ L+ +   + FG  + +  +    VPPG     GTV    G+  L    L  G  + +   S LS G +S++A Y G      S +     T+ + + S</pattern>
+      <matchSeq start="320" end="516">PTTTTLTSSPDPSVFGQTKTLTATVTTDPPGLGTP--TGTVDFFDGATPLGTATLAGGVAT--LVTSTLSVGTHNLTAVYNGDADFTGSTSPVDTQTVSQAATSTGLTSAPDPSVFGEAKTLTATVAA-VPPGGGTPTGTVDFFDGATLLGTAALAGGVATFT--TSALSVGTHSLTAVYNGDADFTGSTSPVDTQTVNQAATS</matchSeq>
+     </alignment>
+     <alignment number="16">
+      <score>157</score>
+      <bits>65.1</bits>
+      <expectation>1.5e-08</expectation>
+      <identity>27.8</identity>
+      <positives>44.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="187">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG</querySeq>
+      <pattern>TV  A T T+LT +   + +G             P AGT   +G+V    G  ++   TL+ G+     T + L +G HS+ A Y+G +    S+S   +  V++A T++ L+ S   + FG  + +  +    V PG     GTV    G+  L    L    G  +   S L+ G +S++A Y G</pattern>
+      <matchSeq start="606" end="785">TVNQAATVTALTSAPDPSVFGEAKTLTATVAAVPPGAGTP--TGTVDFFDGATLLGTGTLSGGVAT--FTTSALGVGTHSLTAVYSGDADFTGSTSPVDTQTVNQAATSTGLTSSPDPSVFGEAKTLTATVAA-VSPGGGTPTGTVDFFDGATLLGTGTL--SGGVATFTTSTLAVGSHSLTAVYSG</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="16" database="UR90" id="UniRef90_A0A937NEU6" ac="UniRef90_A0A937NEU6" length="602" description="Ig-like domain repeat protein n=1 Tax=Dehalococcoidia bacterium TaxID=2026734 RepID=A0A937NEU6_9CHLR">
+    <alignments total="4">
+     <alignment number="1">
+      <score>209</score>
+      <bits>85.1</bits>
+      <expectation>1.7e-15</expectation>
+      <identity>31.9</identity>
+      <positives>45.2</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A T+T+L  +   + YG        A V   + GT   +G+V    G   +  ATL+   G    T + L++G H+I  +Y G  +  AS S   +  V KA T++AL+ S   + FG  Q V F+A V  V PG     GTV    G+  L    L    G  +L  S LS GR++I+A Y G      S +     TI   + S</pattern>
+      <matchSeq start="249" end="451">TVNKADTATTLDSNLNPSVYGEP--VTFTATVSAAAPGTGTPTGTVTFKDGGVTIDTATLDAS-GQVTFTTSDLSVGNHNITTEYGGDGNFNASISNPLTQTVGKADTSTALNSSQNPSVFG--QSVTFTATVSAVLPGAGMPSGTVTFKEGAVTLGTGTL--ASGQATLSTSNLSVGRHTITAEYGGDGNFNTSTSSPLTQTILPTTQS</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>192</score>
+      <bits>78.6</bits>
+      <expectation>3e-13</expectation>
+      <identity>30.4</identity>
+      <positives>45.4</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="205">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASS-SGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITK</querySeq>
+      <pattern>TV  A TST+L  S+  + YG   +         P AGT   +G+V    G   +    LN G G    T + L+ G H+I A+Y G  +   S+ S   +  V+KA T++ L  S   + +G  Q V F+A V  V PG   + GT     G+  L    L  G+ + +   S+LS G ++I+A Y G      S +     T+ K</pattern>
+      <matchSeq start="53" end="252">TVNKADTSTALVSSQNPSVYGQSVNFTATVSAVAPGAGTP--TGTVNFKEGAATLGTGNLN-GAGQATFTTSSLSAGDHNITAEYEGDGNFNTSAPSPPLTQTVNKADTSTTLGSSQNPSVYG--QSVTFTATVTAVLPGAGTSTGTATFKEGTTTLGTGTLASGQATFT--TSDLSVGVHNITAEYGGDGNFNTSASSPLTQTVNK</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>186</score>
+      <bits>76.3</bits>
+      <expectation>1.9e-12</expectation>
+      <identity>28.1</identity>
+      <positives>42.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>TV  A TST+L  S+  + YG             P AGT+  +G+     GT  +   TL  G      T + L++G H+I A+Y G  +   S+S   +  V+KA T + L  +   + +G  + V F+A V    PG     GTV    G   +    L    G  +   S+LS G ++I+  Y G      S++     T+ K   S</pattern>
+      <matchSeq start="152" end="354">TVNKADTSTTLGSSQNPSVYGQSVTFTATVTAVLPGAGTS--TGTATFKEGTTTLGTGTLASG--QATFTTSDLSVGVHNITAEYGGDGNFNTSASSPLTQTVNKADTATTLDSNLNPSVYG--EPVTFTATVSAAAPGTGTPTGTVTFKDGGVTIDTATL-DASGQVTFTTSDLSVGNHNITTEYGGDGNFNASISNPLTQTVGKADTS</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>159</score>
+      <bits>65.9</bits>
+      <expectation>6.8e-09</expectation>
+      <identity>34.4</identity>
+      <positives>50.4</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="65" end="194">GMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVS</querySeq>
+      <pattern>G   LT + L+IG H++ A+Y G  +   S     +  V+KA T++AL  S   + +G  Q V F+A V  V PG     GTV    G+  L   +L +G G  +   S LSAG ++I+A Y+G      S</pattern>
+      <matchSeq start="16" end="143">GQATLTTSSLSIGDHTVTAEYGGDGNFNFSPLSPLAQTVNKADTSTALVSSQNPSVYG--QSVNFTATVSAVAPGAGTPTGTVNFKEGAATLGTGNL-NGAGQATFTTSSLSAGDHNITAEYEGDGNFNTS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="17" database="UR90" id="UniRef90_A0A4Q0T010" ac="UniRef90_A0A4Q0T010" length="222" description="Fibronectin type III domain protein n=1 Tax=Granulicella sibirica TaxID=2479048 RepID=A0A4Q0T010_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>201</score>
+      <bits>82.0</bits>
+      <expectation>1.8e-15</expectation>
+      <identity>33.5</identity>
+      <positives>48.2</positives>
+      <gaps>8</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="203">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTI</querySeq>
+      <pattern>T+T++T S  T +Y    D A+       S   T   G+V    GT  +   TL+ G+    L+ + LA+G HS+ A Y G     ASSS A ++++ ++LTT+  ++S   AT      V  +A V      + A GTV+  +GS  L    L    G+ SL  S LS G YSI A Y G +    S +   ALTI</pattern>
+      <matchSeq start="24" end="205">TTTTMTASLTTASY----DTAITLTATVVSGNAT---GTVTFYDGTTSLGTGTLSSGVA--SLSVSTLAVGTHSLYAAYGGDDVYSASSSSAMTIVISESLTTTTTTVSSSDATATAGSSVTLTATV----SSTAATGTVIFYNGSTSLGSETL--SNGTASLTVSALSVGTYSIKAVYVGDSLYATSTSSAIALTI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="18" database="UR90" id="UniRef90_A0A2Z5FSJ2" ac="UniRef90_A0A2Z5FSJ2" length="1043" description="Multicopper oxidase n=2 Tax=Acidisarcina polymorpha TaxID=2211140 RepID=A0A2Z5FSJ2_9BACT">
+    <alignments total="3">
+     <alignment number="1">
+      <score>209</score>
+      <bits>85.1</bits>
+      <expectation>1.9e-15</expectation>
+      <identity>33.2</identity>
+      <positives>47.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="5" end="206">APTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKP</querySeq>
+      <pattern>A T+T+L  S  + ++G   +  L + V  P AG   VSGSV  ++G+  +  A LN   G+  L+   L  G  ++ A YAG S+  +S+S   +V V  A TT+ LS S   A FG    V F+A V  P G     G+V   +G   L    L +G G  +   + L  G  SI+A Y G      S +    +TIT P</pattern>
+      <matchSeq start="671" end="865">AATTTTLAASPTSLSFGG--NVTLTSTVTAP-AGAGTVSGSVAFLNGSTTLGTAPLNSA-GVATLSITSLPPGSAALTAAYAGNSAFASSTSAPVTVAVQAAATTTTLSASPTTALFGAS--VAFTATVAAPAGAGIPSGSVTFLNGVTALGTAPL-NGSGVATFSTTTLPVGSASITAAYAGGGNFGASTSTAIPVTITAP</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>201</score>
+      <bits>82.0</bits>
+      <expectation>2.2e-14</expectation>
+      <identity>33.9</identity>
+      <positives>49.2</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="189">TSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSN</querySeq>
+      <pattern>T+T+LT S   T+ G      L A V  PSAG    +G+V   +G   +   TLN   G+  LT   L IG +SI A Y+G SS  AS++ A ++ +  A TT+ L+ S     FG   +V  +A V  P G     G+V   +GS  L  + L +  G  +   + L  G  SI+A Y G++</pattern>
+      <matchSeq start="480" end="655">TTTTLTASPANTSAGTT--VTLTATVA-PSAGNGTPTGTVTFQNGATTLGTGTLNSA-GVATLTTTALPIGGNSITAVYSGDSSFAASTATAVAITITAAATTTTLTASPTSVQFG--ANVTLTATVTAPAGTGTLAGSVTFLNGSTTLATVPL-NAAGVATFSTTALPPGSASITATYAGNS</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>188</score>
+      <bits>77.0</bits>
+      <expectation>1.1e-12</expectation>
+      <identity>31.6</identity>
+      <positives>48.8</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="209">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQG------SNKLQVSLARKRALTITKPSAS</querySeq>
+      <pattern>T+ +A T+T+LT S  +  +G   +  L A V  P AGT  ++GSV  ++G+  +    LN   G+   +   L  G  SI A YAG S+  +S+S   +V V +A TT+ L+ S    +FG   +V  ++ V  P G     G+V   +GS  L    L +  G  +L  + L  G  +++A Y G      S    V++A + A T T  SAS</pattern>
+      <matchSeq start="571" end="777">TITAAATTTTLTASPTSVQFGA--NVTLTATVTAP-AGTGTLAGSVTFLNGSTTLATVPLNAA-GVATFSTTALPPGSASITATYAGNSAFASSTSAPVTVPV-QAATTTTLAASPTSLSFG--GNVTLTSTVTAPAGAGTVSGSVAFLNGSTTLGTAPL-NSAGVATLSITSLPPGSAALTAAYAGNSAFASSTSAPVTVAVQAAATTTTLSAS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="19" database="UR90" id="UniRef90_UPI0023D9CBC6" ac="UniRef90_UPI0023D9CBC6" length="620" description="Ig-like domain repeat protein n=1 Tax=Streptantibioticus ferralitis TaxID=236510 RepID=UPI0023D9CBC6">
+    <alignments total="1">
+     <alignment number="1">
+      <score>207</score>
+      <bits>84.3</bits>
+      <expectation>3.1e-15</expectation>
+      <identity>31.6</identity>
+      <positives>49.5</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="210">PTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVD-VPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSNKLQVSLARKRALTITKPSASH</querySeq>
+      <pattern>PTST+L  +   + +G    ++L A V   S+G+   +G+V    G   +  A LN G G+  LT + LA+G H++ A Y+G  +   S+S   +  V+KA T ++L  S   +  G  Q V  +A V  VPPG+    GTV    G+  +    L +G G  +L  S LS G ++++A Y GS     S      +  T  +A+H</pattern>
+      <matchSeq start="322" end="518">PTSTTLVSTPDPSVFGQA--KSLTATV---SSGSGTPTGTVTFFDGATPIGSAPLN-GSGVATLTSSTLAVGAHALTASYSGDVNFAGSASAVDNQSVNKANTVTSLISSPNPSMNG--QTVTLTATVTAVPPGVGVPTGTVTFLDGATPIGSAPL-NGSGVATLSTSSLSVGTHTLNANYSGSGNFNTSSGNATQVVNTASAATH</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="20" database="UR90" id="UniRef90_UPI0011168058" ac="UniRef90_UPI0011168058" length="1203" description="Ig-like domain-containing protein n=2 Tax=Agromyces laixinhei TaxID=2585717 RepID=UPI0011168058">
+    <alignments total="3">
+     <alignment number="1">
+      <score>207</score>
+      <bits>84.3</bits>
+      <expectation>3.5e-15</expectation>
+      <identity>32.3</identity>
+      <positives>49.7</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="189">TVESAPTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSN</querySeq>
+      <pattern>TV  A T+T+L+V+      G          V  P AG  +  G+V     T V+  A ++   G   LT A L++G H +VA Y+G ++L+ASSS    V V +A +TS LS S   A FG++  +  S    V PG     G+  +++G+  L  ++L    G+ SL  S L  G  +++ RY G +</pattern>
+      <matchSeq start="768" end="950">TVTKAATTTTLSVTPPAPVSGEPITLTAQVSVTAPGAGQPI--GTVTFTDATTVLGAAAVDAS-GSAALTTAALSVGEHGLVAHYSGDANLLASSSSEHEVPVIRATSTSTLSASPDAAVFGQDVTLDISVAA-VAPGRGIPSGSARISTGTIDLGTVEL--RDGAASLSTSALPVGENAVTLRYGGDD</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>168</score>
+      <bits>69.3</bits>
+      <expectation>5.1e-10</expectation>
+      <identity>29.2</identity>
+      <positives>49.2</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="5" end="188">APTSTSLTVSRRTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSGAASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDV-PPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGS</querySeq>
+      <pattern>A ++++L+ S     +G   D  L   V   + G  + SGS ++ +GT  + + T+    G   L+ + L +G +++  +Y G   +  SS+   +V+V  A T++ +S       FG  Q V  +A+V V PPG     G+V  T+GS  L    LV G G+ +L  + L  G   ++A Y GS</pattern>
+      <matchSeq start="870" end="1046">ATSTSTLSASPDAAVFGQ--DVTLDISVAAVAPGRGIPSGSARISTGT--IDLGTVELRDGAASLSTSALPVGENAVTLRYGG-DDVFTSSTDTTTVIVAPATTSTTVSAGPASTVFG--QAVTLNAQVSVVPPGAGAPSGSVEFTNGSTVLGSA-LVDGSGAATLTTTALPVGAALVNANYSGS</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>155</score>
+      <bits>64.3</bits>
+      <expectation>2.6e-08</expectation>
+      <identity>32.3</identity>
+      <positives>45.8</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="189">TVESAPTSTSLTVSR--RTTTYGNENDEALIAKVGEPSAGTTLVSGSVKLVSGTEVVCIATLNQGIGMCKLTQAQLAIGRHSIVAQYAGTSSLIASSSG-AASVLVDKALTTSALSLSDGVATFGREQHVKFSARVDVPPGMSQAPGTVVVTSGSKRLCVIDLVHGKGSCSLGASELSAGRYSISARYQGSN</querySeq>
+      <pattern>TV  AP +TS TVS    +T +G          V  P AG    SGSV+  +G+ V+  A ++ G G   LT   L +G   + A Y+G+     SSS  AA+V V +A TT+ + +    A  GR   ++      V PG     G+VV + GS  L     V   G+  +    L  G  +ISA Y G +</pattern>
+      <matchSeq start="960" end="1146">TVIVAPATTSTTVSAGPASTVFGQAVTLNAQVSVVPPGAGAP--SGSVEFTNGSTVLGSALVD-GSGAATLTTTALPVGAALVNANYSGSPDFRPSSSATAATVAVAQAGTTTDVHIDPVTALSGRAVTIRAHV-APVGPGSGTPTGSVVFSVGSTVLATA-TVSASGTAVVHTRTLPVGTSTISAAYPGDS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+  </hits>
+ </SequenceSimilaritySearchResult>
+</EBIApplicationResult>

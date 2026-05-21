@@ -1,0 +1,393 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<EBIApplicationResult xmlns="http://www.ebi.ac.uk/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd">
+ <Header>
+  <program name="blastp" version="BLASTP 2.16.0+"/>
+  <commandLine command="singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniref90&quot; -query ncbiblast-R20260516-103029-0494-79570490-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20260516-103029-0494-79570490-p1m.archive -matrix BLOSUM62 -max_target_seqs 20 -evalue 1e-3 -seg no -comp_based_stats F"/>
+  <parameters>
+   <sequences total="1">
+    <sequence number="1" name="EMBOSS_001" type="PROTEIN" length="131"/>
+   </sequences>
+   <databases total="1" sequences="199553294" letters="68521788531">
+    <database number="1" name="uniref90" type="PROTEIN" created="2026-01-28T05:57:00+00:00"/>
+   </databases>
+   <alignments>20</alignments>
+   <expectationUpper>0.001</expectationUpper>
+   <filter>F</filter>
+   <gapExtension>1.0</gapExtension>
+   <gapOpen>11.0</gapOpen>
+   <matrix>BLOSUM62</matrix>
+   <scores>20</scores>
+  </parameters>
+  <timeInfo start="2026-05-16T10:30:29+01:00" end="2026-05-16T10:33:12+01:00" search="P0Y0M0DT0H0M163.000S"/>
+ </Header>
+ <SequenceSimilaritySearchResult>
+  <hits total="20">
+   <hit number="1" database="UR90" id="UniRef90_A0A9W9ZGQ0" ac="UniRef90_A0A9W9ZGQ0" length="679" description="Neural cell adhesion molecule 1 n=3 Tax=Desmophyllum pertusum TaxID=174260 RepID=A0A9W9ZGQ0_9CNID">
+    <alignments total="1">
+     <alignment number="1">
+      <score>498</score>
+      <bits>196.4</bits>
+      <expectation>1.2e-56</expectation>
+      <identity>80.2</identity>
+      <positives>85.7</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="123">ASSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLS---TNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>ASSIQAR+SS  V EGSSF FEWD+ LQS DKGKLREIIFGLWEKGYTSSYFITV+ LG A ENP+L     NYVGRV WVGDISKSYVAF+L NI L+DNNTYGCQLDIGGFGQTIDSKI LIV+</pattern>
+      <matchSeq start="25" end="150">ASSIQARQSSAKVTEGSSFTFEWDFNLQSGDKGKLREIIFGLWEKGYTSSYFITVDKLGGADENPQLGKKHPNYVGRVYWVGDISKSYVAFRLANIKLSDNNTYGCQLDIGGFGQTIDSKISLIVE</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="2" database="UR90" id="UniRef90_A0A9W9YYT3" ac="UniRef90_A0A9W9YYT3" length="677" description="Neural cell adhesion molecule 1 n=1 Tax=Desmophyllum pertusum TaxID=174260 RepID=A0A9W9YYT3_9CNID">
+    <alignments total="1">
+     <alignment number="1">
+      <score>487</score>
+      <bits>192.2</bits>
+      <expectation>4.5e-55</expectation>
+      <identity>78.4</identity>
+      <positives>84.8</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="123">SSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLS---TNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>SSIQAR+SS  V EGSSF FEWD+ LQS DKGK REIIFGLWEKGYTSSYFITV+ LG A ENP+L     NYVGRV W+GDISKSYVAF+L NI L+DNNTYGCQLDIGGFGQTIDSKI LIV+</pattern>
+      <matchSeq start="41" end="165">SSIQARQSSAKVTEGSSFTFEWDFNLQSGDKGKFREIIFGLWEKGYTSSYFITVDKLGGADENPQLGKKHPNYVGRVYWLGDISKSYVAFRLANIKLSDNNTYGCQLDIGGFGQTIDSKISLIVE</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="3" database="UR90" id="UniRef90_UPI00333F87A1" ac="UniRef90_UPI00333F87A1" length="231" description="uncharacterized protein isoform X2 n=1 Tax=Pocillopora verrucosa TaxID=203993 RepID=UPI00333F87A1">
+    <alignments total="1">
+     <alignment number="1">
+      <score>365</score>
+      <bits>145.2</bits>
+      <expectation>6.8e-41</expectation>
+      <identity>56.3</identity>
+      <positives>72.2</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="123">ASSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLSTN---YVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>AS+IQ R+ S    EGSSF FEWD+ LQ  D+ +L   IFGLWE GYT+ Y +TV   G+   NP+LS     YVGRV WVG+ISKSY+A++L N+T +D+NTYGCQ+D+GGF +TI SKI L V+</pattern>
+      <matchSeq start="38" end="163">ASTIQPRQPSATTTEGSSFLFEWDFHLQDEDEIELTGFIFGLWENGYTTFYLMTVTKQGRVISNPQLSKTHPTYVGRVTWVGNISKSYLAYKLVNLTFSDSNTYGCQIDVGGFRRTIHSKITLHVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="4" database="UR90" id="UniRef90_A0AAU9XMJ6" ac="UniRef90_A0AAU9XMJ6" length="249" description="Uncharacterized protein n=3 Tax=Pocillopora TaxID=46730 RepID=A0AAU9XMJ6_9CNID">
+    <alignments total="1">
+     <alignment number="1">
+      <score>365</score>
+      <bits>145.2</bits>
+      <expectation>1.1e-40</expectation>
+      <identity>57.1</identity>
+      <positives>72.2</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="123">ASSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLS---TNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>AS+IQ R+SS    EGSSF FEWD+ LQ  DK +L   IFGLWE GYT+ Y +TV   G+   NP+LS     YVGRV WVG+ISKSY+A++L N+T  D+NTYGCQ+D+GGF +TI SKI + V+</pattern>
+      <matchSeq start="38" end="163">ASTIQPRQSSATRTEGSSFLFEWDFHLQDEDKIELTGFIFGLWENGYTTFYLMTVTKQGRVISNPQLSKTHPTYVGRVTWVGNISKSYLAYKLVNLTFFDSNTYGCQIDVGGFRRTIHSKITVHVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="5" database="UR90" id="UniRef90_UPI000C0482FA" ac="UniRef90_UPI000C0482FA" length="690" description="fibroblast growth factor receptor 3-like n=1 Tax=Stylophora pistillata TaxID=50429 RepID=UPI000C0482FA">
+    <alignments total="1">
+     <alignment number="1">
+      <score>367</score>
+      <bits>146.0</bits>
+      <expectation>4.9e-38</expectation>
+      <identity>57.1</identity>
+      <positives>73.0</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="123">ASSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLS---TNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>AS+I  R+SS IV EGSSF FEWD+ LQ+ DK  L E IFGLWE GYT+ Y +TV   G+   NP LS    +YVGRV W GDI +SY+A++L N+TL+D+N+YGCQ+ +GGF +TI SKI L V+</pattern>
+      <matchSeq start="22" end="147">ASTITPRQSSAIVTEGSSFLFEWDFSLQNEDKKNLEEFIFGLWENGYTTHYLMTVTKQGQVIHNPYLSKTHPSYVGRVTWAGDILQSYLAYRLVNLTLSDSNSYGCQVYVGGFRRTIHSKITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="6" database="UR90" id="UniRef90_UPI00333FE4A8" ac="UniRef90_UPI00333FE4A8" length="555" description="fibroblast growth factor receptor 1 n=1 Tax=Pocillopora verrucosa TaxID=203993 RepID=UPI00333FE4A8">
+    <alignments total="1">
+     <alignment number="1">
+      <score>346</score>
+      <bits>137.9</bits>
+      <expectation>1.7e-35</expectation>
+      <identity>54.4</identity>
+      <positives>70.4</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="123">SSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLST---NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>S+IQ R+SS    EG+SF FEWD+ LQ  DK +L   IFGLW  GYT+ Y +TV   G+   NP+LS    +YVGRV W G+ISKSY+A++L N+T  D+NTYGCQ+D+GGF +TI S I L V+</pattern>
+      <matchSeq start="23" end="147">SAIQPRQSSATRTEGASFLFEWDFHLQDEDKIELTGFIFGLWVNGYTTHYLMTVTKEGRVIHNPQLSKKLPSYVGRVTWAGNISKSYLAYKLENLTNLDSNTYGCQIDVGGFRRTIHSMITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="7" database="UR90" id="UniRef90_UPI000F54E20F" ac="UniRef90_UPI000F54E20F" length="762" description="fibroblast growth factor receptor 1-like isoform X1 n=4 Tax=Pocillopora damicornis TaxID=46731 RepID=UPI000F54E20F">
+    <alignments total="1">
+     <alignment number="1">
+      <score>349</score>
+      <bits>139.0</bits>
+      <expectation>1.8e-35</expectation>
+      <identity>54.4</identity>
+      <positives>71.2</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="123">SSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLST---NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>S+IQ R+SS    EG+SF FEWD+ LQ  DK +L   IFGLW  GYT+ Y +TV   G+   NP+LS    +YVGRV W G+ISKSY+A++L N+T +D+NTYGCQ+D+GGF +TI S I L V+</pattern>
+      <matchSeq start="98" end="222">STIQPRQSSATRTEGASFLFEWDFHLQDEDKIELTGFIFGLWVDGYTTHYLMTVTKEGRVIHNPQLSKKHPSYVGRVTWAGNISKSYLAYKLENLTYSDSNTYGCQIDVGGFRRTIHSMITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="8" database="UR90" id="UniRef90_A0AAU9XKH1" ac="UniRef90_A0AAU9XKH1" length="961" description="Uncharacterized protein n=1 Tax=Pocillopora meandrina TaxID=46732 RepID=A0AAU9XKH1_9CNID">
+    <alignments total="2">
+     <alignment number="1">
+      <score>339</score>
+      <bits>135.2</bits>
+      <expectation>4.7e-34</expectation>
+      <identity>52.4</identity>
+      <positives>70.2</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="3" end="123">SIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLST---NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>+IQ R+SS    +G+SF FEWD+ LQ  DK +L   IFGLW  GYT+ Y +TV   G+   NP+LS    +YVGRV W G+ISKSY+A++L N+  +D+NTYGCQ+D+GGF +TI S I L V+</pattern>
+      <matchSeq start="298" end="421">TIQPRQSSATTTKGASFLFEWDFHLQDEDKIELTGFIFGLWVNGYTTHYLMTVTKEGRVIHNPQLSKKLPSYVGRVTWAGNISKSYLAYKLENLIYSDSNTYGCQIDVGGFRRTIHSMITLNVQ</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>210</score>
+      <bits>85.5</bits>
+      <expectation>1.1e-16</expectation>
+      <identity>54.1</identity>
+      <positives>77.0</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="53" end="123">ITVNNLGKAFENPRLS---TNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>+TV   G+   NP+L+   ++YVGRV W G+ISKSY+A++L N+T +D+NTYGCQ+D+GGF +TI SKI L V+</pattern>
+      <matchSeq start="1" end="74">MTVTKKGRVIYNPQLNKTHSSYVGRVTWEGNISKSYLAYELVNLTFSDSNTYGCQIDVGGFRRTIHSKITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="9" database="UR90" id="UniRef90_UPI0033425002" ac="UniRef90_UPI0033425002" length="618" description="proto-oncogene tyrosine-protein kinase receptor Ret-like isoform X1 n=1 Tax=Pocillopora verrucosa TaxID=203993 RepID=UPI0033425002">
+    <alignments total="1">
+     <alignment number="1">
+      <score>326</score>
+      <bits>130.2</bits>
+      <expectation>1.7e-32</expectation>
+      <identity>50.8</identity>
+      <positives>69.8</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="123">ASSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLST---NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>AS I+ ++SS    EGSSF F+WD+ L   D+ KL   IFGLWE G T+ + +TV   G    NP+L+    +YVGRV W GDISKSY+A++L ++TL+D+NTYGC++D+G F +TI SKI L V+</pattern>
+      <matchSeq start="22" end="147">ASYIRPKQSSATRTEGSSFLFKWDFHLDKEDQRKLDAFIFGLWENGQTTYFLMTVTKQGTVIYNPKLNETHPSYVGRVTWAGDISKSYLAYKLVDLTLSDSNTYGCEIDVGAFYRTIHSKITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="10" database="UR90" id="UniRef90_A0A3M6U0G3" ac="UniRef90_A0A3M6U0G3" length="138" description="Immunoglobulin V-set domain-containing protein (Fragment) n=2 Tax=Pocillopora damicornis TaxID=46731 RepID=A0A3M6U0G3_POCDA">
+    <alignments total="1">
+     <alignment number="1">
+      <score>208</score>
+      <bits>84.7</bits>
+      <expectation>2.6e-18</expectation>
+      <identity>54.1</identity>
+      <positives>75.7</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="53" end="123">ITVNNLGKAFENPRLST---NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>+TV   G+   NP+L+    +YVGRV W G+ISKSY+A++L N+T +D+NTYGCQ+D+GGF +TI SKI L V+</pattern>
+      <matchSeq start="1" end="74">MTVTKKGRVIYNPQLNKTHLSYVGRVTWEGNISKSYLAYELVNLTFSDSNTYGCQIDVGGFRRTIHSKITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="11" database="UR90" id="UniRef90_A0A3M6V0T2" ac="UniRef90_A0A3M6V0T2" length="587" description="receptor protein-tyrosine kinase n=1 Tax=Pocillopora damicornis TaxID=46731 RepID=A0A3M6V0T2_POCDA">
+    <alignments total="1">
+     <alignment number="1">
+      <score>209</score>
+      <bits>85.1</bits>
+      <expectation>1.5e-16</expectation>
+      <identity>54.1</identity>
+      <positives>74.3</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="53" end="123">ITVNNLGKAFENPRLST---NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>+TV   G+   NP+LS    +YVGRV W G+ISKSY+A++L N+T +D+NTYGCQ+D+GGF +TI S I L V+</pattern>
+      <matchSeq start="1" end="74">MTVTKEGRVIHNPQLSKKHPSYVGRVTWAGNISKSYLAYKLENLTYSDSNTYGCQIDVGGFRRTIHSMITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="12" database="UR90" id="UniRef90_A0A9X0CQ30" ac="UniRef90_A0A9X0CQ30" length="247" description="Uncharacterized protein n=1 Tax=Desmophyllum pertusum TaxID=174260 RepID=A0A9X0CQ30_9CNID">
+    <alignments total="1">
+     <alignment number="1">
+      <score>194</score>
+      <bits>79.3</bits>
+      <expectation>3e-15</expectation>
+      <identity>33.6</identity>
+      <positives>54.7</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="129">RKSSEIVE--EGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRL---STNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVKVRLGII</querySeq>
+      <pattern>R SS+ V   EGS   F+W      + +   + ++FGLW+ GY ++Y  TV +  +   NP L   +    GRV+W GD+SKS  AFQ+++++  D   YG  L+ G + +++   + L VK R  +I</pattern>
+      <matchSeq start="28" end="155">RVSSDPVRAFEGSDALFQWTISKDLTSRPDFKGLVFGLWKNGYLATYLTTVTSTKRVILNPGLKDEAPQLDGRVQWKGDLSKSLAAFQISHVSAHDQMDYGLLLNFGPYKKSLSDSVRLEVKERSSLI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="13" database="UR90" id="UniRef90_A0A2B4SKG0" ac="UniRef90_A0A2B4SKG0" length="621" description="Tyrosine kinase receptor Cad96Ca n=1 Tax=Stylophora pistillata TaxID=50429 RepID=A0A2B4SKG0_STYPI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>195</score>
+      <bits>79.7</bits>
+      <expectation>1.1e-14</expectation>
+      <identity>52.7</identity>
+      <positives>73.0</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="53" end="123">ITVNNLGKAFENPRLST---NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>+TV   G+   NP LS    +YVGRV W GDI +SY+A++L N+TL+D+N+YGCQ+ +GGF +TI SKI L V+</pattern>
+      <matchSeq start="1" end="74">MTVTKQGQVIHNPYLSKTHPSYVGRVTWAGDILQSYLAYRLVNLTLSDSNSYGCQVYVGGFRRTIHSKITLNVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="14" database="UR90" id="UniRef90_A0A9W9ZJY4" ac="UniRef90_A0A9W9ZJY4" length="442" description="Immunoglobulin domain-containing protein n=1 Tax=Desmophyllum pertusum TaxID=174260 RepID=A0A9W9ZJY4_9CNID">
+    <alignments total="1">
+     <alignment number="1">
+      <score>194</score>
+      <bits>79.3</bits>
+      <expectation>1.4e-14</expectation>
+      <identity>33.6</identity>
+      <positives>54.7</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="129">RKSSEIVE--EGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRL---STNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVKVRLGII</querySeq>
+      <pattern>R SS+ V   EGS   F+W      + +   + ++FGLW+ GY ++Y  TV +  +   NP L   +    GRV+W GD+SKS  AFQ+++++  D   YG  L+ G + +++   + L VK R  +I</pattern>
+      <matchSeq start="94" end="221">RVSSDPVRAFEGSDALFQWTISKDLTSRPDFKGLVFGLWKNGYLATYLTTVTSTKRVILNPGLKDEAPQLDGRVQWKGDLSKSLAAFQISHVSAHDQMDYGLLLNFGPYKKSLSDSVRLEVKERSSLI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="15" database="UR90" id="UniRef90_A0A9W9ZH40" ac="UniRef90_A0A9W9ZH40" length="552" description="Ig-like domain-containing protein n=2 Tax=Desmophyllum pertusum TaxID=174260 RepID=A0A9W9ZH40_9CNID">
+    <alignments total="2">
+     <alignment number="1">
+      <score>193</score>
+      <bits>79.0</bits>
+      <expectation>2.1e-14</expectation>
+      <identity>32.8</identity>
+      <positives>55.5</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="129">RKSSEIVE--EGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRL---STNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVKVRLGII</querySeq>
+      <pattern>R SS+ V   EGS+  F+W      + +   + ++FGLW+ GY ++Y  TV +  +   NP L   +    GRV+W GD+SK+  AFQ+++++  D   YG  L+ G + +++   + L VK R  +I</pattern>
+      <matchSeq start="28" end="155">RVSSDPVRAFEGSNALFQWTISKDLTSRPDFKGLVFGLWKNGYLATYLTTVTSTKRVILNPALKDEAPQLDGRVQWKGDLSKTLAAFQISHVSAHDQMDYGLLLNFGPYKKSLSDSVRLEVKERSSLI</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>114</score>
+      <bits>48.5</bits>
+      <expectation>0.00087</expectation>
+      <identity>26.7</identity>
+      <positives>45.8</positives>
+      <gaps>8</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="13" end="123">VEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRL---STNYVGRV------KWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>V  G +  F  ++ +   DKG    +  G+WEKG  +   +TV + G    NP+L      Y+ RV            ++S ++  L ++T +   +YGC +  G F + I S + L V+</pattern>
+      <matchSeq start="165" end="284">VRPGENATFRCEFHVLEKDKGHYAGVAVGVWEKGGITLTLMTVTSEGDVIMNPKLDEEGPEYIQRVHAQLSSNKTDSDTQSILSVVLADVTESHERSYGCSMFFGPFKEPIGSFVSLDVQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="16" database="UR90" id="UniRef90_UPI0009E1D57E" ac="UniRef90_UPI0009E1D57E" length="165" description="uncharacterized protein LOC110066515 n=1 Tax=Orbicella faveolata TaxID=48498 RepID=UPI0009E1D57E">
+    <alignments total="1">
+     <alignment number="1">
+      <score>181</score>
+      <bits>74.3</bits>
+      <expectation>5.4e-14</expectation>
+      <identity>33.6</identity>
+      <positives>52.5</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="123">RKSSEIVE--EGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRL---STNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVK</querySeq>
+      <pattern>R SS+ V   EGS   F+W      + +   + ++FGLW+ GY ++Y  TV    +   NP L   + +  GRV+W GD+SKS  AFQ++ +   D   YG  L+ G +  ++   + L VK</pattern>
+      <matchSeq start="23" end="144">RVSSDPVRAFEGSDAVFQWVLSKDLTSRPDFQGLVFGLWKNGYLATYLTTVTKARRIILNPGLKDEAPHLEGRVQWRGDLSKSLAAFQISQVNAKDQMDYGLVLNFGPYRNSLSDSVRLEVK</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="17" database="UR90" id="UniRef90_UPI0009E57DB4" ac="UniRef90_UPI0009E57DB4" length="566" description="uncharacterized protein LOC110052260 n=1 Tax=Orbicella faveolata TaxID=48498 RepID=UPI0009E57DB4">
+    <alignments total="1">
+     <alignment number="1">
+      <score>174</score>
+      <bits>71.6</bits>
+      <expectation>7.5e-12</expectation>
+      <identity>32.0</identity>
+      <positives>49.2</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="4" end="128">IQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRL---STNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVKVRLGI</querySeq>
+      <pattern>IQA        EG    F+W      + +   + ++FGL+  GY ++Y ITV        NP L   + +  GRV+W GD+SKS  AFQ+++I+  D   YG  +D G    +  S + L ++ R  I</pattern>
+      <matchSeq start="27" end="154">IQASSDPVRALEGGDALFQWILNRDLTSRPDFQGLVFGLYRNGYIAAYIITVTKTKDIILNPGLKYEAPHLDGRVQWKGDLSKSLAAFQISHISQEDQMQYGLMIDFGALKDSKTSFVSLQIQARSSI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="18" database="UR90" id="UniRef90_A0AAU9Y2P9" ac="UniRef90_A0AAU9Y2P9" length="97" description="Uncharacterized protein (Fragment) n=1 Tax=Pocillopora meandrina TaxID=46732 RepID=A0AAU9Y2P9_9CNID">
+    <alignments total="1">
+     <alignment number="1">
+      <score>160</score>
+      <bits>66.2</bits>
+      <expectation>1.5e-11</expectation>
+      <identity>54.2</identity>
+      <positives>66.1</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="59">ASSIQARKSSEIVEEGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLG</querySeq>
+      <pattern>AS+IQ R+SS    EGSS  FEWD+ LQ  D+ +L   IFGLWE GYT+ Y +TV   G</pattern>
+      <matchSeq start="39" end="97">ASTIQPRQSSATTTEGSSVLFEWDFHLQDEDEIELTGFIFGLWENGYTTFYLMTVTKQG</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="19" database="UR90" id="UniRef90_UPI00207770FF" ac="UniRef90_UPI00207770FF" length="1021" description="fibroblast growth factor receptor 4 isoform X1 n=2 Tax=Nematostella vectensis TaxID=45351 RepID=UPI00207770FF">
+    <alignments total="1">
+     <alignment number="1">
+      <score>171</score>
+      <bits>70.5</bits>
+      <expectation>2e-11</expectation>
+      <identity>40.4</identity>
+      <positives>58.5</positives>
+      <gaps>6</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="15" end="106">EGSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNN-LGKAFENPRLST-NYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLD</querySeq>
+      <pattern>EGS+  F WDY+  S    +L  IIFG+WE    + Y +T+ + L K   NP +S   Y GRV+W GD+SK+  +FQL  +T  D + Y  +L+</pattern>
+      <matchSeq start="83" end="172">EGSNVTFTWDYIPTS----ELSRIIFGVWESNDITKYIMTLASPLWKPTPNPDVSVLQYFGRVRWAGDLSKNRASFQLKGVTRKDASVYAIKLE</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="20" database="UR90" id="UniRef90_A0A9W9ZH14" ac="UniRef90_A0A9W9ZH14" length="307" description="Ig-like domain-containing protein n=1 Tax=Desmophyllum pertusum TaxID=174260 RepID=A0A9W9ZH14_9CNID">
+    <alignments total="1">
+     <alignment number="1">
+      <score>160</score>
+      <bits>66.2</bits>
+      <expectation>3.9e-10</expectation>
+      <identity>31.5</identity>
+      <positives>52.3</positives>
+      <gaps>8</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="16" end="126">GSSFKFEWDYLLQSSDKGKLREIIFGLWEKGYTSSYFITVNNLGKAFENPRLSTNYVGRVKWVGDISKSYVAFQLNNITLADNNTYGCQLDIGGFGQTIDSKIILIVKVRL</querySeq>
+      <pattern>G++    W Y L  +DK   R ++FGLW  G  S+  ++V+  GK         +Y  R+ W+G  +K+  AF+L+ +T+ D   YGC+LD G        ++ +IV  R+</pattern>
+      <matchSeq start="36" end="137">GNNLTLIWRYHLSHADKPHFRWLVFGLWTNGDISTPLMSVSKNGKL-------VSYSDRIAWLG--NKTTAAFRLHGVTIQDGGVYGCKLDFGAHVVRDSVRLAIIVSPRI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+  </hits>
+ </SequenceSimilaritySearchResult>
+</EBIApplicationResult>

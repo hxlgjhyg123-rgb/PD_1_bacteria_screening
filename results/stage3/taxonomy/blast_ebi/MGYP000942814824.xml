@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<EBIApplicationResult xmlns="http://www.ebi.ac.uk/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd">
+ <Header>
+  <program name="blastp" version="BLASTP 2.16.0+"/>
+  <commandLine command="singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniref90&quot; -query ncbiblast-R20260516-103028-0642-523715-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20260516-103028-0642-523715-p1m.archive -matrix BLOSUM62 -max_target_seqs 20 -evalue 1e-3 -seg no -comp_based_stats F"/>
+  <parameters>
+   <sequences total="1">
+    <sequence number="1" name="EMBOSS_001" type="PROTEIN" length="167"/>
+   </sequences>
+   <databases total="1" sequences="199553294" letters="68521788531">
+    <database number="1" name="uniref90" type="PROTEIN" created="2026-01-28T05:57:00+00:00"/>
+   </databases>
+   <alignments>20</alignments>
+   <expectationUpper>0.001</expectationUpper>
+   <filter>F</filter>
+   <gapExtension>1.0</gapExtension>
+   <gapOpen>11.0</gapOpen>
+   <matrix>BLOSUM62</matrix>
+   <scores>20</scores>
+  </parameters>
+  <timeInfo start="2026-05-16T10:30:28+01:00" end="2026-05-16T10:34:11+01:00" search="P0Y0M0DT0H0M223.000S"/>
+ </Header>
+ <SequenceSimilaritySearchResult>
+  <hits total="20">
+   <hit number="1" database="UR90" id="UniRef90_UPI0027242DCF" ac="UniRef90_UPI0027242DCF" length="2015" description="hypothetical protein n=1 Tax=Fluviicoccus sp. TaxID=2003552 RepID=UPI0027242DCF">
+    <alignments total="1">
+     <alignment number="1">
+      <score>578</score>
+      <bits>227.3</bits>
+      <expectation>1.3e-65</expectation>
+      <identity>77.2</identity>
+      <positives>85.9</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="149">ELESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>ELESYLP ADR+ AILNL EG+ILPT Q VIQVKGTLGATM LTVN REV F RVGKRITVQD RVEGREYIGV LDPG NRI  +Q DAMGNPRGEA V+VVAPGAL+A+K+LAP K+LEA+GES + ++LILHD+DGVPVTSRT  T</pattern>
+      <matchSeq start="973" end="1121">ELESYLPGADRSAAILNLKEGDILPTTQTVIQVKGTLGATMMLTVNGREVPFKRVGKRITVQDIRVEGREYIGVQLDPGLNRIELKQVDAMGNPRGEAAVSVVAPGALYALKMLAPAKSLEANGESRLPVSLILHDKDGVPVTSRTQIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="2" database="UR90" id="UniRef90_A0A4V2G686" ac="UniRef90_A0A4V2G686" length="2042" description="Putative repeat protein (TIGR01451 family) n=1 Tax=Fluviicoccus keumensis TaxID=1435465 RepID=A0A4V2G686_9GAMM">
+    <alignments total="1">
+     <alignment number="1">
+      <score>506</score>
+      <bits>199.5</bits>
+      <expectation>6.6e-56</expectation>
+      <identity>69.8</identity>
+      <positives>78.5</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="149">ELESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>+LE YL T DR+ AILNL  GEILP+RQ VIQVKG LGAT  LTVN REV F+RVGKRITVQDTR+EGREYIGV+LD G N I  +  D MGN RGEA V+VVAPG L A+KL AP  +L ADGES + L+LILHD+DGVPVTSRT  T</pattern>
+      <matchSeq start="998" end="1146">DLEGYLTTTDRSAAILNLKGGEILPSRQTVIQVKGQLGATFQLTVNGREVPFTRVGKRITVQDTRLEGREYIGVDLDAGQNLIELKLKDPMGNSRGEASVSVVAPGELVALKLFAPGASLSADGESILTLSLILHDKDGVPVTSRTQVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="3" database="UR90" id="UniRef90_A0A2I8DQ97" ac="UniRef90_A0A2I8DQ97" length="2261" description="DUF11 domain-containing protein n=1 Tax=Achromobacter sp. AONIH1 TaxID=1758194 RepID=A0A2I8DQ97_9BURK">
+    <alignments total="1">
+     <alignment number="1">
+      <score>360</score>
+      <bits>143.3</bits>
+      <expectation>2.9e-36</expectation>
+      <identity>49.7</identity>
+      <positives>60.7</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="164">LESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTTEPLTTTREPLDATVP</querySeq>
+      <pattern>LE  LP AD  + +LNL EG+ LP  Q  I VKG LGA   L VN  EV   RVGK+  +QD  V+G EY+GVNL PG NRI+  Q D MGN RG A V+V+APG L  I+L AP++ + ADG +   L L L D DGVPV +RT  T   T  +  L+   P</pattern>
+      <matchSeq start="1162" end="1323">LEELLPEADPELGLLNLKEGQTLPIAQTSIMVKGRLGAVFRLKVNGAEVGQDRVGKKSQLQDQGVQGWEYVGVNLRPGVNRIQVEQLDGMGNARGSASVSVIAPGKLARIELSAPERPM-ADGRTPARLRLRLTDRDGVPVAARTQVTLNATIGQWQLEDLSP</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="4" database="UR90" id="UniRef90_A0A3D1LGK9" ac="UniRef90_A0A3D1LGK9" length="1453" description="DUF11 domain-containing protein n=1 Tax=Geobacter sp. TaxID=46610 RepID=A0A3D1LGK9_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>319</score>
+      <bits>127.5</bits>
+      <expectation>9.1e-31</expectation>
+      <identity>44.3</identity>
+      <positives>62.1</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="149">DRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>D     ++L +G+ILP  Q+ ++VKG  GA + L VN   V   R+GK++ V+D ++E REY+GV   PG NR+   Q+D  GNPRG   VTV+AP  L  I+L  P   L ADG++ + + + L DE GV +TSRTP T</pattern>
+      <matchSeq start="421" end="560">DSKPGFIDLKDGDILPIAQSTVRVKGASGAPLKLLVNGETVDEGRIGKKMIVEDQKLEAREYVGVAFKPGENRLELIQSDPFGNPRGRVAVTVIAPDTLAKIELQTPVGDLAADGQTPLTVRIRLTDEKGVAITSRTPVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="5" database="UR90" id="UniRef90_A0A1G0LVG6" ac="UniRef90_A0A1G0LVG6" length="1995" description="DUF11 domain-containing protein n=1 Tax=Geobacteraceae bacterium GWC2_55_20 TaxID=1798317 RepID=A0A1G0LVG6_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>319</score>
+      <bits>127.5</bits>
+      <expectation>9.3e-31</expectation>
+      <identity>44.3</identity>
+      <positives>62.1</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="149">DRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>D     ++L +G+ILP  Q+ ++VKG  GA + L VN   V   R+GK++ V+D ++E REY+GV   PG NR+   Q+D  GNPRG   VTV+AP  L  I+L  P   L ADG++ + + + L DE GV +TSRTP T</pattern>
+      <matchSeq start="963" end="1102">DSKPGFIDLKDGDILPIAQSTVRVKGASGAPLKLLVNGETVDEGRIGKKMIVEDQKLEAREYVGVAFKPGENRLELIQSDPFGNPRGRVAVTVIAPDTLAKIELQTPVGDLAADGQTPLTVRIRLTDEKGVAITSRTPVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="6" database="UR90" id="UniRef90_A0A962NXD7" ac="UniRef90_A0A962NXD7" length="1105" description="DUF11 domain-containing protein (Fragment) n=1 Tax=Pseudomonadales bacterium TaxID=1891229 RepID=A0A962NXD7_9GAMM">
+    <alignments total="1">
+     <alignment number="1">
+      <score>318</score>
+      <bits>127.1</bits>
+      <expectation>1.2e-30</expectation>
+      <identity>45.0</identity>
+      <positives>64.4</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="149">LESYLPTADRN-VAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>LESY+  A  N + ILNLT+G++LP  Q  I  KG LGAT  L+VND+ +    +  ++ + DTR E REY+G++L  G NRI  +Q DA+GNPRG  V+ V AP  L  + + + +K +EA+G + +  N+ L D+ G+PVTSRT  T</pattern>
+      <matchSeq start="581" end="729">LESYVQEAANNQLDILNLTDGQVLPYAQTRILFKGALGATFELSVNDKVLEEKSMAIKMAIPDTRTEAREYLGISLKAGENRIALKQFDALGNPRGVRVIHVKAPDNLANVSIESEQKVVEANGSNEILFNIKLTDKAGLPVTSRTAVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="7" database="UR90" id="UniRef90_A0A962PAL2" ac="UniRef90_A0A962PAL2" length="2024" description="DUF11 domain-containing protein n=2 Tax=Pseudomonadales bacterium TaxID=1891229 RepID=A0A962PAL2_9GAMM">
+    <alignments total="1">
+     <alignment number="1">
+      <score>318</score>
+      <bits>127.1</bits>
+      <expectation>1.3e-30</expectation>
+      <identity>45.0</identity>
+      <positives>64.4</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="149">LESYLPTADRN-VAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>LESY+  A  N + ILNLT+G++LP  Q  I  KG LGAT  L+VND+ +    +  ++ + DTR E REY+G++L  G NRI  +Q DA+GNPRG  V+ V AP  L  + + + +K +EA+G + +  N+ L D+ G+PVTSRT  T</pattern>
+      <matchSeq start="978" end="1126">LESYVQEAANNQLDILNLTDGQVLPYAQTRILFKGALGATFELSVNDKVLEEKSMAIKMAIPDTRTEAREYLGISLKAGENRIALKQFDALGNPRGVRVIHVKAPDNLANVSIESEQKVVEANGSNEILFNIKLTDKAGLPVTSRTAVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="8" database="UR90" id="UniRef90_A0A7Y7N909" ac="UniRef90_A0A7Y7N909" length="1993" description="DUF11 domain-containing protein n=1 Tax=Desulfuromonadales bacterium TaxID=2099678 RepID=A0A7Y7N909_DESBX">
+    <alignments total="1">
+     <alignment number="1">
+      <score>317</score>
+      <bits>126.7</bits>
+      <expectation>1.7e-30</expectation>
+      <identity>42.8</identity>
+      <positives>63.2</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="149">ELESY---LPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>+L+ Y   L   D     ++L +G++LP  Q+ ++VKG+  A+  L VN  E+  +RVGK++ V+D ++E REYIG+   PG N +   QTD+ GN RG A +TV AP AL  I++  P+  L ADG++ + L + L DE GVPVT+RTP T</pattern>
+      <matchSeq start="942" end="1093">QLQDYSERLAGMDSKPGFIDLKDGDVLPVAQSTVRVKGSSLASQKLLVNGEEINENRVGKKMIVEDQKLEAREYIGIPFKPGTNSLELIQTDSFGNRRGSARITVTAPDALAKIEIQVPQGDLAADGQTPVLLKVRLMDEKGVPVTTRTPLT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="9" database="UR90" id="UniRef90_UPI002583C3C4" ac="UniRef90_UPI002583C3C4" length="1183" description="SdrD B-like domain-containing protein n=1 Tax=uncultured Massilia sp. TaxID=169973 RepID=UPI002583C3C4">
+    <alignments total="1">
+     <alignment number="1">
+      <score>315</score>
+      <bits>125.9</bits>
+      <expectation>3.1e-30</expectation>
+      <identity>41.1</identity>
+      <positives>58.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="167">DRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTTEPLTTTR-----EPLDATVPPLK</querySeq>
+      <pattern>D ++  + L +G ++P   A I+VKGT GA   L VN + V   RVG+R TV + ++E  E++GV L+PG NR+  RQ D+ GNPRG + + V+APG    ++L   K T  ADG S   + + + D +GVPVT RTP T  L  TR     + LDA  P ++</pattern>
+      <matchSeq start="155" end="315">DNSLGFVGLQDGAVMPHALATIRVKGTAGARFELDVNGKTVGMERVGQRSTVAERQLESWEFVGVTLNPGRNRLALRQFDSFGNPRGASTLEVIAPGEAKTVRLELDKATQAADGRSLTTVRVHIEDANGVPVTERTPVT--LVATRGSWEAQDLDAREPGMQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="10" database="UR90" id="UniRef90_A0A935LB93" ac="UniRef90_A0A935LB93" length="3289" description="DUF11 domain-containing protein n=1 Tax=Betaproteobacteria bacterium TaxID=1891241 RepID=A0A935LB93_9PROT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>314</score>
+      <bits>125.6</bits>
+      <expectation>4.5e-30</expectation>
+      <identity>44.6</identity>
+      <positives>61.5</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="149">LESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>LES +P  D+++  + L +G+ LP  QA ++VKGT GA+  L+VN  EV  +RVGKR T+ + +V+  EYIGV   PGAN +   Q D  GNPRG   + VVAPG    + L  PK    ADG++   + + + DE+GV VTSRT  T</pattern>
+      <matchSeq start="1200" end="1347">LESLVPDLDKSLGFVGLADGDTLPYAQATVRVKGTAGASFRLSVNGVEVPEARVGKRATLAEKQVQAWEYIGVAFKPGANELSVSQVDGFGNPRGTVAIRVVAPGVAAKLALELPKGGAIADGKTPARVVVKILDENGVAVTSRTAVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="11" database="UR90" id="UniRef90_UPI00045E8B8A" ac="UniRef90_UPI00045E8B8A" length="2091" description="DUF11 domain-containing protein n=2 Tax=Methylomicrobium lacus TaxID=136992 RepID=UPI00045E8B8A">
+    <alignments total="1">
+     <alignment number="1">
+      <score>313</score>
+      <bits>125.2</bits>
+      <expectation>6e-30</expectation>
+      <identity>45.0</identity>
+      <positives>62.4</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="149">ELESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>+LE  +   D N+  ++L + + LP  QA I+VKG LGAT  LTVN+RE++  RVGKR  + D ++E  E+IGV L PG N ++  Q D  GNPRGE  +T+ AP AL  ++L  P   + ADG + + + L L D+ GVPVT RT  T</pattern>
+      <matchSeq start="1035" end="1182">KLEDQIAKLDNNLDFVDLKDKDTLPIDQANIRVKGALGATFRLTVNNREISDKRVGKRSRLADKQMEAWEFIGVGLHPGRNTLKLEQIDIAGNPRGEKTITLTAPDALGRLELDLPAVAI-ADGNTPIRMKLRLTDDKGVPVTVRTQVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="12" database="UR90" id="UniRef90_A0A6M4GUP8" ac="UniRef90_A0A6M4GUP8" length="2263" description="Repeat protein (TIGR01451 family) n=1 Tax=Usitatibacter rugosus TaxID=2732067 RepID=A0A6M4GUP8_9PROT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>313</score>
+      <bits>125.2</bits>
+      <expectation>6e-30</expectation>
+      <identity>39.2</identity>
+      <positives>60.1</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="149">LESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>LE+ +P  D  +  + L +G+ LPT QA ++VKGT+G+   L VN  E++  R+GKR T+ + +V+  EY+G+ + PG N +     D  GN RG   + V APG L  I+++ P     ADG +   + + ++D DGVPVT+RTP T</pattern>
+      <matchSeq start="1220" end="1367">LETLVPNLDNKLGFVGLADGDTLPTAQATLRVKGTMGSNFKLVVNGAEISEKRIGKRATLAEKQVQAWEYVGIEMKPGVNELTVSMIDGFGNARGSETIRVRAPGKLGKIEIVLPAGGAVADGRTPAKVTVKVYDVDGVPVTTRTPVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="13" database="UR90" id="UniRef90_UPI001E64A039" ac="UniRef90_UPI001E64A039" length="1630" description="SdrD B-like domain-containing protein n=1 Tax=Massilia phyllostachyos TaxID=2898585 RepID=UPI001E64A039">
+    <alignments total="1">
+     <alignment number="1">
+      <score>312</score>
+      <bits>124.8</bits>
+      <expectation>8e-30</expectation>
+      <identity>42.1</identity>
+      <positives>59.9</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="161">DRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTTEPLTTTREPLDA</querySeq>
+      <pattern>D ++  + L +G ++P   A I+VKGT GA   L VN + V   RVG+R TV + ++E  E++GV L+PG NR+  RQ D+ GNPRG + + V+APG    ++L   K T  ADG S   + + + D +GVPVT RTP T  L  TR   +A</pattern>
+      <matchSeq start="602" end="751">DNSLGFVGLQDGAVMPHALATIRVKGTAGARFELDVNGKTVGMERVGQRSTVAERQLESWEFVGVTLNPGRNRLALRQFDSFGNPRGASTLEVIAPGEAKTVRLELDKATQAADGRSLTTVRVHIEDANGVPVTERTPVT--LVATRGSWEA</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="14" database="UR90" id="UniRef90_UPI00055B32F4" ac="UniRef90_UPI00055B32F4" length="1630" description="DUF11 domain-containing protein n=1 Tax=Massilia sp. 9096 TaxID=1500894 RepID=UPI00055B32F4">
+    <alignments total="1">
+     <alignment number="1">
+      <score>306</score>
+      <bits>122.5</bits>
+      <expectation>5.1e-29</expectation>
+      <identity>44.4</identity>
+      <positives>61.8</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="149">LPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>L   D  +  ++L +G ILP  QA I+VKGT+G+T  L VN   VA +R+G+R  V   ++E  E++GV L PG+N +  RQ D  GNPRG   + V APGAL  I++   K T+ ADG++T  L + L D +G+ VT RTP T</pattern>
+      <matchSeq start="597" end="740">LAALDNTLGFVDLEDGAILPRAQATIRVKGTVGSTFALIVNGEAVAETRIGRRSKVDARQLESWEFVGVALRPGSNVLEVRQIDQFGNPRGSRRIDVKAPGALKRIRIDLDKTTVPADGKATAMLRVRLEDVNGLAVTERTPLT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="15" database="UR90" id="UniRef90_A0A6I1JWD0" ac="UniRef90_A0A6I1JWD0" length="2008" description="DUF11 domain-containing protein n=1 Tax=Limisphaerales bacterium TaxID=2052186 RepID=A0A6I1JWD0_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>303</score>
+      <bits>121.3</bits>
+      <expectation>1.3e-28</expectation>
+      <identity>42.9</identity>
+      <positives>59.2</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="3" end="149">ESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>+S     D  +  L+L +G+ LP  QA ++VKG LGAT  L VN + V  SR+G+R T++  R++  E+IGV+  PG N +   Q D+ GN RG   +TV AP  L   ++L PK    ADG +   + + L D DGVPVTSRTP T</pattern>
+      <matchSeq start="975" end="1121">QSLTNLTDNALGFLDLKDGDTLPMAQANVRVKGVLGATFVLRVNGQAVPDSRIGRRATLEAKRLQAWEFIGVSFQPGTNALELLQQDSFGNARGSVSITVRAPNKLGRTQILLPKSEQPADGVTPARITVRLTDADGVPVTSRTPLT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="16" database="UR90" id="UniRef90_UPI0025B71C81" ac="UniRef90_UPI0025B71C81" length="1637" description="hypothetical protein n=1 Tax=Massilia sp. YIM B02763 TaxID=3050130 RepID=UPI0025B71C81">
+    <alignments total="1">
+     <alignment number="1">
+      <score>302</score>
+      <bits>120.9</bits>
+      <expectation>1.8e-28</expectation>
+      <identity>42.4</identity>
+      <positives>59.0</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="149">LPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>L T D ++  + L +G +L   QA ++VKGT G+T TL  N  EV  +R+G+R TV   R++  E++GV+L PG N +  RQ D  GN RG   + V APGAL  I++   +  + ADG S   L + + DE GVPV  RTP T</pattern>
+      <matchSeq start="612" end="755">LDTLDNSLGFIGLEDGAVLARAQATVRVKGTAGSTFTLLANGEEVGETRIGERNTVAANRMQSWEFVGVDLRPGRNVLELRQKDQFGNDRGSKSIAVTAPGALGRIRMELDRSQVAADGRSLAMLRVHVEDEHGVPVAERTPLT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="17" database="UR90" id="UniRef90_A0A534J5X8" ac="UniRef90_A0A534J5X8" length="1934" description="DUF11 domain-containing protein n=2 Tax=Gammaproteobacteria bacterium TaxID=1913989 RepID=A0A534J5X8_9GAMM">
+    <alignments total="1">
+     <alignment number="1">
+      <score>302</score>
+      <bits>120.9</bits>
+      <expectation>1.8e-28</expectation>
+      <identity>44.2</identity>
+      <positives>61.7</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="155">LESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTTEPLTTT</querySeq>
+      <pattern>LE  LP  D +VA +NL++GE+L   Q  +QVKG LG    LTVN   V  ++VGK  +++ T+V   EYIGVNL PG NR+  R  D  G  RG A +TV+APG L  I + AP + + AD  + + + + L D + +PV++RTP T  L+TT</pattern>
+      <matchSeq start="867" end="1017">LEQKLPALDASVAFVNLSDGEVLGIAQTPVQVKGPLGTHFELTVNGTAVPRAQVGKMSSLEKTQVVAWEYIGVNLAPGRNRLAVRALDEFGTERGSAAITVLAPGELAHILIEAPPQAV-ADAATAVTVTIRLRDANDLPVSARTPVT--LSTT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="18" database="UR90" id="UniRef90_A0A534IKC8" ac="UniRef90_A0A534IKC8" length="712" description="SD-repeat containing protein B domain-containing protein (Fragment) n=1 Tax=Gammaproteobacteria bacterium TaxID=1913989 RepID=A0A534IKC8_9GAMM">
+    <alignments total="1">
+     <alignment number="1">
+      <score>301</score>
+      <bits>120.6</bits>
+      <expectation>2.1e-28</expectation>
+      <identity>44.2</identity>
+      <positives>61.7</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="155">LESYLPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTTEPLTTT</querySeq>
+      <pattern>LE  LP  D +VA +NL++GE+L   Q  +QVKG LG    LTVN   V  ++VGK  +++ T+V   EYIGVNL PG NR+  R  D  G  RG A +TV+APG L  I + AP + + AD  + + + + L D + +PV++RTP T  L+TT</pattern>
+      <matchSeq start="303" end="453">LEQKLPALDASVAFVNLSDGEVLGIAQTPVQVKGPLGTHFELTVNGTAVPRAQVGKMSSLEKTQVVAWEYIGVNLAPGRNRLAVRALDEFGTERGSAAITVLAPGELAHILIEAPPQAV-ADAATAVTVTIRLRDVNDLPVSARTPVT--LSTT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="19" database="UR90" id="UniRef90_UPI0028A21981" ac="UniRef90_UPI0028A21981" length="1646" description="SdrD B-like domain-containing protein n=1 Tax=Massilia sp. TaxID=1882437 RepID=UPI0028A21981">
+    <alignments total="1">
+     <alignment number="1">
+      <score>301</score>
+      <bits>120.6</bits>
+      <expectation>2.4e-28</expectation>
+      <identity>41.7</identity>
+      <positives>61.8</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="6" end="149">LPTADRNVAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>L   D ++  ++L +G +L + QA ++VKGT  +T+ L+VN +EVA S VG+R  + + ++E R+Y+GV L PG N +   Q DA GN RG   + VVAPGAL  + +    +T  ADG+  +A+ + L D  GVPVT RT  T</pattern>
+      <matchSeq start="616" end="759">LAAMDNSLGFVDLVDGAVLSSTQATVRVKGTAESTVVLSVNGQEVADSHVGQRAVLAERQIEVRDYVGVTLQPGRNVLEVAQRDAFGNARGSKKIEVVAPGALARLHVAPQSETAPADGQRQVAIRVTLEDAAGVPVTERTAVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="20" database="UR90" id="UniRef90_UPI001CC57BED" ac="UniRef90_UPI001CC57BED" length="2010" description="SdrD B-like domain-containing protein n=1 Tax=Moraxella osloensis TaxID=34062 RepID=UPI001CC57BED">
+    <alignments total="1">
+     <alignment number="1">
+      <score>301</score>
+      <bits>120.6</bits>
+      <expectation>2.4e-28</expectation>
+      <identity>45.0</identity>
+      <positives>61.7</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="149">LESYLPTADRN-VAILNLTEGEILPTRQAVIQVKGTLGATMTLTVNDREVAFSRVGKRITVQDTRVEGREYIGVNLDPGANRIRFRQTDAMGNPRGEAVVTVVAPGALHAIKLLAPKKTLEADGESTMALNLILHDEDGVPVTSRTPTT</querySeq>
+      <pattern>LE  L  A  N + ILNLT+G+ILP  QA IQ+KG  GA + L VN ++V  SR+GK+  + D++V G +YIGV L  G N+I  RQ D MGN R    +TV+AP  L  I + +PK+ + A+G       + + D+ G PV+SRTP T</pattern>
+      <matchSeq start="948" end="1096">LEQTLEEATNNSLQILNLTDGQILPINQATIQIKGMAGAQLQLWVNGQQVPESRIGKKAVLPDSQVAGFDYIGVPLAIGKNQIEVRQLDMMGNIRATRAITVIAPDNLSKISIDSPKQDVAANGSDVYQAVVKVVDQFGTPVSSRTPVT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+  </hits>
+ </SequenceSimilaritySearchResult>
+</EBIApplicationResult>

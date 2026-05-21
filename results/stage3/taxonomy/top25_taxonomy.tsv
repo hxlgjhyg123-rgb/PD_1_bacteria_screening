@@ -1,0 +1,26 @@
+target_id	has_uhgg_hit	best_hit_protein	pident	qcov	evalue	bits	mgyg_genome	lineage	domain	phylum	class	genus	species
+MGYP000942814824	False												
+MGYP000735692062	False												
+MGYP000334548624	False												
+MGYP000288405346	False												
+MGYP000654304025	False												
+MGYP000658859588	False												
+MGYP003596135904	False												
+MGYP001583034925	True	MGYG000119079_01056	30.8	0.932	1.696e-08	65.0	MGYG000119079	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Vibrionaceae;g__Vibrio;s__Vibrio parahaemolyticus	Bacteria	Proteobacteria	Gammaproteobacteria	Vibrio	Vibrio parahaemolyticus
+MGYP000464232814	False												
+MGYP002714340710	False												
+MGYP000261976167	False												
+MGYP000535429661	False												
+MGYP003687346099	False												
+MGYP002632737604	False												
+MGYP000063983271	False												
+MGYP000564356502	False												
+MGYP000099686589	False												
+AF-A0A1H1LXA1-F1-model_v6	False	A0A1H1LXA1 (UniProt direct)						Bacteria;Bacillati;Actinomycetota;Actinomycetes;Micrococcales;Microbacteriaceae;Microterricola;Microterricola viridarii	Bacteria	Actinomycetota	Actinomycetes	Microterricola	Microterricola viridarii
+MGYP001393551922	False												
+MGYP003590408300	False												
+MGYP000341890852	False												
+MGYP000208781171	False												
+MGYP002789225930	False												
+MGYP001770659187	False												
+MGYP003572519545	False												

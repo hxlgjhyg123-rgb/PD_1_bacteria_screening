@@ -1,0 +1,471 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<EBIApplicationResult xmlns="http://www.ebi.ac.uk/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd">
+ <Header>
+  <program name="blastp" version="BLASTP 2.16.0+"/>
+  <commandLine command="singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniref90&quot; -query ncbiblast-R20260516-095821-0803-78360102-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20260516-095821-0803-78360102-p1m.archive -matrix BLOSUM62 -max_target_seqs 20 -evalue 1e-3 -seg no -comp_based_stats F"/>
+  <parameters>
+   <sequences total="1">
+    <sequence number="1" name="EMBOSS_001" type="PROTEIN" length="175"/>
+   </sequences>
+   <databases total="1" sequences="199553294" letters="68521788531">
+    <database number="1" name="uniref90" type="PROTEIN" created="2026-01-28T05:57:00+00:00"/>
+   </databases>
+   <alignments>20</alignments>
+   <expectationUpper>0.001</expectationUpper>
+   <filter>F</filter>
+   <gapExtension>1.0</gapExtension>
+   <gapOpen>11.0</gapOpen>
+   <matrix>BLOSUM62</matrix>
+   <scores>20</scores>
+  </parameters>
+  <timeInfo start="2026-05-16T09:58:21+01:00" end="2026-05-16T10:02:44+01:00" search="P0Y0M0DT0H0M263.000S"/>
+ </Header>
+ <SequenceSimilaritySearchResult>
+  <hits total="20">
+   <hit number="1" database="UR90" id="UniRef90_A0A9E2PRW5" ac="UniRef90_A0A9E2PRW5" length="645" description="VCBS repeat-containing protein (Fragment) n=1 Tax=Verrucomicrobiota bacterium TaxID=2026799 RepID=A0A9E2PRW5_UNCVE">
+    <alignments total="2">
+     <alignment number="1">
+      <score>377</score>
+      <bits>149.8</bits>
+      <expectation>7.8e-39</expectation>
+      <identity>46.8</identity>
+      <positives>63.0</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="169">LQTDVDSIRGSVLQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQG--LAAGTYSGILTVNANEAGTGQKL--ASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEELGSGMNY</querySeq>
+      <pattern>L+TDV S+  +VL+++ GTN F VW+ G EP  G+ YT++       WV VSPA+G V NN N+++V+W + G  L  G YSG L V+A +A T  +   A   I L L V  R P N+ELP + G + IGQTVEA+ GLW    RLTF Y+W+RA+N  GGG E LG  ++Y</pattern>
+      <matchSeq start="150" end="319">LKTDVTSLSQTVLENHTGTNSFLVWNEGREPHGGMRYTVTPDVS---WVTVSPATGVVTNNVNSVQVVWGTTGTTLPPGVYSGNLVVDAFDAQTSVRAGGAPLTIPLTLTVTVRTPLNMELPTVVGTMYIGQTVEANVGLWQNQARLTFGYQWERASNKAGGGWEALGGKVSY</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>126</score>
+      <bits>53.1</bits>
+      <expectation>6.9e-05</expectation>
+      <identity>30.6</identity>
+      <positives>47.2</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="24" end="129">VWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNI--RLELAVNSRIPENVELPGIKGKVMIGQT</querySeq>
+      <pattern>VW+  A PR  ++Y +S+     GWV VSPASG    +     V + + GL AG Y+  L V   +A TG+   +  +   L+L VN       ++  +   V+   T</pattern>
+      <matchSeq start="59" end="166">VWNASATPRGHMNYQLSVLNDSFGWVSVSPASGVSTGDHQVATVSYTTTGLVAGVYTAQLKVAGVDAATGEATTNGPLIMGLQLTVNGTPALKTDVTSLSQTVLENHT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="2" database="UR90" id="UniRef90_A0A947KRS3" ac="UniRef90_A0A947KRS3" length="855" description="VCBS repeat-containing protein n=1 Tax=Verrucomicrobiota bacterium TaxID=2026799 RepID=A0A947KRS3_UNCVE">
+    <alignments total="1">
+     <alignment number="1">
+      <score>369</score>
+      <bits>146.7</bits>
+      <expectation>2.1e-37</expectation>
+      <identity>44.7</identity>
+      <positives>60.9</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="175">LQTDVDSIRGSVLQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKL--ASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEELGS--GMNYVVRTAD</querySeq>
+      <pattern>L+TDV S+  +VL+++ GTN   +W+ G EP  G+ YT++       WV V PA+G V N   T +V+W +  L+ G YSG L V+A +A T  +   A   I L L V +R P N+ELP + G + +GQTVEA+ GLW    RLTFSY+W+RA+N  G G E L    G NYV+ TAD</pattern>
+      <matchSeq start="362" end="537">LKTDVTSLSQTVLENHSGTNSCLIWNDGQEPHGGMRYTVTPDVS---WVTVIPATGVVTNEVTTNQVLWNAGTLSTGVYSGNLVVDAFDAQTSARAEGAPITITLTLTVTARTPLNMELPTVAGIMYVGQTVEANVGLWQNQARLTFSYQWERASNKAGDGREVLSGAVGTNYVITTAD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="3" database="UR90" id="UniRef90_A0A931V9J1" ac="UniRef90_A0A931V9J1" length="852" description="BACON domain-containing protein n=1 Tax=Lentisphaerota bacterium TaxID=1932692 RepID=A0A931V9J1_9BACT">
+    <alignments total="3">
+     <alignment number="1">
+      <score>366</score>
+      <bits>145.6</bits>
+      <expectation>5.3e-37</expectation>
+      <identity>45.3</identity>
+      <positives>59.8</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="175">LQTDVDSIRGSVLQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKL--ASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEELGSGMN--YVVRTAD</querySeq>
+      <pattern>LQ D  S+  ++LQ YG T+   +W+GG  PR G+ Y+I+       WV +SPA G V N TN++ VIW +  LAAGT SG L V+A +A TG +   A   I + L +  R P N+ELP + G + +GQTV A  GLW   +R+TFSY+W+RAA   GG  E L    N  YVV TAD</pattern>
+      <matchSeq start="361" end="536">LQADKASLSQTILQGYGVTSTIAIWNGGDPPRGGMQYSITPDVS---WVSLSPAVGVVTNATNSVAVIWATGSLAAGTNSGNLVVDAIDAQTGTRAGNAPLTIPVTLIITRRTPLNLELPTVTGTLYVGQTVGAKPGLWLNQQRITFSYQWERAATRAGGSREVLSGATNSTYVVTTAD</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>132</score>
+      <bits>55.5</bits>
+      <expectation>1.2e-05</expectation>
+      <identity>26.5</identity>
+      <positives>48.7</positives>
+      <gaps>13</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="23" end="139">KVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSR</querySeq>
+      <pattern>+VW+  A P   ++Y +S  +   GWV VSP++G    +     V + + GL+ G Y+G L ++  +  TG+   +  +R+               G++  +  GQT++ADK   S+</pattern>
+      <matchSeq start="269" end="370">EVWNSSAAPVGQMNYLLSANSEPLGWVSVSPSNGVSTGDHQVATVSYATAGLSPGVYTGELVLSGTDVATGEATTNGPLRV---------------GLQLTIEAGQTLQADKASLSQ</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>119</score>
+      <bits>50.4</bits>
+      <expectation>0.0006</expectation>
+      <identity>34.4</identity>
+      <positives>51.6</positives>
+      <gaps>13</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="24" end="110">VWD------GGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSR</querySeq>
+      <pattern>VWD       GA P   LSYT++  +    W+  SP +G V + TN I V +   GL+AG Y+G +TV A        L ++ + + L VN++</pattern>
+      <matchSeq start="155" end="241">VWDILRVANTGALPHASLSYTVTATSTPTAWLSASPTNGVVQDATNEITVGYTPAGLSAGWYTGTVTVVA------LNLTTQVVEVVLRVNNK</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="4" database="UR90" id="UniRef90_A0A7X6ZJ82" ac="UniRef90_A0A7X6ZJ82" length="528" description="BACON domain-containing protein (Fragment) n=1 Tax=Lentisphaerota bacterium TaxID=1932692 RepID=A0A7X6ZJ82_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>302</score>
+      <bits>120.9</bits>
+      <expectation>1.1e-28</expectation>
+      <identity>37.4</identity>
+      <positives>57.0</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="170">LQTDVDSIRGSVLQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKL--ASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVE-------ELGSGMNYV</querySeq>
+      <pattern>L T  D ++ ++  +   T+ F++W+G   P+  + Y I   A    W+ V+P +G + + TNTI V +    +A GTYSG LT++A +  +GQ+   A K I L L + SR P N ELP ++G+  +GQT+ A  GLW    RLTF+Y+WQ A N +G G++        L +G NYV</pattern>
+      <matchSeq start="353" end="528">LSTSTDHLQQALPANAVATDTFQLWNGSLSPKNRMFYNI---APNTPWLSVTPNNGVIDDATNTISVTYNPGAMAPGTYSGTLTIDALDTLSGQRALGAPKTIALTLTILSRAPINYELPEVRGRPYVGQTLSAQPGLWQNQSRLTFAYQWQIANNKRGAGLQNARDAEGRLATGSNYV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="5" database="UR90" id="UniRef90_A0A7X7J7G0" ac="UniRef90_A0A7X7J7G0" length="1418" description="Right handed beta helix domain-containing protein n=1 Tax=Lentisphaerota bacterium TaxID=1932692 RepID=A0A7X7J7G0_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>234</score>
+      <bits>94.7</bits>
+      <expectation>3.1e-19</expectation>
+      <identity>32.8</identity>
+      <positives>50.0</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="175">LQTDVDSIRGSVLQDYGGTNE-FKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLE--LAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEEL--GSGMNYVVRTAD</querySeq>
+      <pattern>L   V  +  SVLQD   + + F +W+    P   +SY I   A  + W+  SP+SG    N + I + + + GL AGT +G +T++A +  TG +     + L   L V SR P N E+P I G   IGQT  + KG W+    + F+Y+WQ A +  G    ++   +   YVV+  D</pattern>
+      <matchSeq start="928" end="1104">LTCSVSRVEHSVLQDEPPSKQSFSIWNAAKAPPGPMSYEI---ASDSAWLSPSPSSGITTGNVDVIELNFNTAGLPAGTRTGKVTIHAFDPNTGDRALHSPLTLPVVLTVTSRKPANHEIPTISGLPYIGQTFTSHKGFWTPTNAMEFTYQWQTADSLSGINTNDIPGATSTTYVVQPGD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="6" database="UR90" id="UniRef90_A0A7V9PZN0" ac="UniRef90_A0A7V9PZN0" length="874" description="Fibronectin type-III domain-containing protein (Fragment) n=1 Tax=Actinomycetes bacterium TaxID=1883427 RepID=A0A7V9PZN0_UNCAC">
+    <alignments total="1">
+     <alignment number="1">
+      <score>138</score>
+      <bits>57.8</bits>
+      <expectation>1.9e-06</expectation>
+      <identity>28.5</identity>
+      <positives>45.4</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="48" end="175">WVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEEL--GSGMNYVVRTAD</querySeq>
+      <pattern>W R + A  S VN + ++   +   G  AG    +L   +N AG+  + AS      +A     P N   P I G    GQ + A  G W+  + L+++Y+W RA N+ G G  ++   +   Y +  AD</pattern>
+      <matchSeq start="326" end="452">WQRCNAAGSSCVNVSGSVGKTYALTGADAGATIRVLVTGSNVAGS--ETASSATTAVVAAAGTPPANTSPPTISGLAQDGQVLTAQDGTWTGTQPLSYAYQW-RACNSSGSGCADVVGATASTYTLAAAD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="7" database="UR90" id="UniRef90_A4AFT8" ac="UniRef90_A4AFT8" length="1422" description="Probable 5'-nucleotidase n=1 Tax=marine actinobacterium PHSC20C1 TaxID=312284 RepID=A4AFT8_9ACTN">
+    <alignments total="1">
+     <alignment number="1">
+      <score>138</score>
+      <bits>57.8</bits>
+      <expectation>2e-06</expectation>
+      <identity>33.3</identity>
+      <positives>48.4</positives>
+      <gaps>12</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="36" end="151">SYTISLGAGMAGWVRVSPASGSVVNNTNTIRVI----------WLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQR</querySeq>
+      <pattern>S T S G   A  V VS A+G V+ +    R I           ++  + AG  SG L +  +  GT   +A   + +E+   +   EN   PGI+GKV +G+TV+A  G WS +    FSY+W R</pattern>
+      <matchSeq start="1158" end="1278">SLTFSRGGSNATTVEVS-ANGEVLGSATIDRTIVDTTDEQGRATVTVTIPAGAPSGTLALTVSIPGTSTSIA---VPIEVTTTAEAIENTRAPGIRGKVEVGKTVKAQPGSWS-VRSPEFSYQWLR</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="8" database="UR90" id="UniRef90_A0A7K0R6Q0" ac="UniRef90_A0A7K0R6Q0" length="646" description="Fibronectin type-III domain-containing protein n=2 Tax=root TaxID=1 RepID=A0A7K0R6Q0_UNCAC">
+    <alignments total="1">
+     <alignment number="1">
+      <score>136</score>
+      <bits>57.0</bits>
+      <expectation>3.3e-06</expectation>
+      <identity>27.3</identity>
+      <positives>41.8</positives>
+      <gaps>10</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="25" end="175">WDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQG--------LAAGTYSGILTVNA---NEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRM-ERLTFSYRWQRAANAQGGGVEEL--GSGMNYVVRTAD</querySeq>
+      <pattern>W     P +G SY++++GAG    V V   +G       TI V     G        L AG     + V     N +G+    +     +    +   P N  LP + G   + +T+ AD G W+   E +T++Y WQR  + QG G  ++    G  YV  +AD</pattern>
+      <matchSeq start="334" end="495">WTAQTTPNLG-SYSVAIGAGTT--VAVGDPTGGAAGAIATIEVTCTDIGGATNATYQLQAGDQGKQIKVKVTATNGSGSANATSGATEAVGAEPSPYAPVNTALPTLSGLAEVDKTLTADPGTWNAYPEAITYTYTWQRCDDDQGNGCVDISGADGSTYVTGSAD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="9" database="UR90" id="UniRef90_A0A3A4NNG4" ac="UniRef90_A0A3A4NNG4" length="1697" description="BACON domain-containing protein n=1 Tax=Candidatus Abyssubacteria bacterium SURF_5 TaxID=2093360 RepID=A0A3A4NNG4_9BACT">
+    <alignments total="6">
+     <alignment number="1">
+      <score>131</score>
+      <bits>55.1</bits>
+      <expectation>1.7e-05</expectation>
+      <identity>25.8</identity>
+      <positives>43.7</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="13" end="162">LQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRME-RLTFSYRWQRAANAQGGGVEE</querySeq>
+      <pattern>L +   +  F+VW+ G      LSY I+     A W+  SPASG+     + I V + +  L AG YS I+T+    A    +  S ++ L +   SR P+++    ++G+  + Q+ E        +   +T S  W   +   G    E</pattern>
+      <matchSeq start="393" end="537">LSENASSQSFEVWNSGGG---ALSYEIT---DDADWLSCSPASGASTGEHDPITVTYNTSALPAGNYSAIITITDPAASNSPQTVSVSLTLGMPTISRAPDSLVNSCLQGQNAVSQSFEVWNSAGGTLSYTMTDSVTWLSLSPTNGSSTGE</matchSeq>
+     </alignment>
+     <alignment number="2">
+      <score>130</score>
+      <bits>54.7</bits>
+      <expectation>2.3e-05</expectation>
+      <identity>32.7</identity>
+      <positives>50.9</positives>
+      <gaps>6</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="115">SIRGSVLQDYGG-TNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENV</querySeq>
+      <pattern>S+  S LQ     T  F+VW+ G      LSY++   A    W+ +SP SGS     +TI VI+ +  LAAG YS  +T+NA  A    ++ + ++ +     SR P ++</pattern>
+      <matchSeq start="900" end="1003">SLANSCLQGQNAPTQSFEVWNSGGGT---LSYSM---ADNVSWLSLSPTSGSSTGEHDTINVIYTTSALAAGNYSATITINATGATNTPQMIAVSLTVGQPSISRNPASL</matchSeq>
+     </alignment>
+     <alignment number="3">
+      <score>129</score>
+      <bits>54.3</bits>
+      <expectation>3.1e-05</expectation>
+      <identity>31.0</identity>
+      <positives>51.3</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="19" end="131">TNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVE</querySeq>
+      <pattern>+  F+VW+ G      LSYTI+       W+  SPASGS     + I V++ +  L+ G YS  +TV+   A    +  + ++R+ LA  SRIP ++    ++G+    Q+ E</pattern>
+      <matchSeq start="811" end="917">SQSFEVWNSGGS---ALSYTIT---DDVDWLSCSPASGSSTGEHDIIAVVYDTSSLSPGNYSATITVSDPAASNSPQTIAVSLRVGLATISRIPVSLANSCLQGQNAPTQSFE</matchSeq>
+     </alignment>
+     <alignment number="4">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>5.7e-05</expectation>
+      <identity>30.1</identity>
+      <positives>52.2</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="19" end="131">TNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVE</querySeq>
+      <pattern>+  F+VW+ G      LSYTI+     A W+  SPA+G+  +  + I V++ +  L AG YS  +TV+   A    +  + ++R+ LA  SR P ++    ++G+    Q+ E</pattern>
+      <matchSeq start="1015" end="1121">SQSFEVWNSGGG---ALSYTIT---DDADWLSCSPANGTSTSEHDAITVVYDTSSLPAGNYSATITVSDPAASNNPQAVAVSLRVGLATISRAPASLANSCLQGQNAPTQSFE</matchSeq>
+     </alignment>
+     <alignment number="5">
+      <score>123</score>
+      <bits>52.0</bits>
+      <expectation>0.00019</expectation>
+      <identity>27.2</identity>
+      <positives>43.7</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="7" end="162">SIRGSVLQDYGGTNE-FKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEA-DKGLWSRMERLTFSYRWQRAANAQGGGVEE</querySeq>
+      <pattern>S+  S LQ     ++ F VW+ G      LSYT++       W+ +SP SGS     +TI VI+ +  LAAG YS  +T+NA  A    +    ++ +     SR P ++       +  + Q+ E  + G  +    +T    W   + A G    E</pattern>
+      <matchSeq start="696" end="847">SLSNSCLQGQNAPSQSFAVWNSGGGT---LSYTMT---DNVSWLSLSPTSGSSTGEHDTISVIYSTSSLAAGNYSATITINATGATNTPQTIPVSLTVGQPAISRSPTSLSSVCQLSEDALSQSFEVWNSGGSALSYTITDDVDWLSCSPASGSSTGE</matchSeq>
+     </alignment>
+     <alignment number="6">
+      <score>122</score>
+      <bits>51.6</bits>
+      <expectation>0.00026</expectation>
+      <identity>33.0</identity>
+      <positives>49.5</positives>
+      <gaps>6</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="13" end="115">LQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENV</querySeq>
+      <pattern>L +   T  F+VW+ G      LSYTI+     A W+  SPASG+     +TI VI+ +  L AG +S  +T++   AG   +     + L L   SR P ++</pattern>
+      <matchSeq start="187" end="283">LSEDAPTQSFEVWNSGGG---ALSYTIT---DDADWLSCSPASGTSTGEHDTIAVIYDTSELPAGNHSATITISDPAAGNSPQTIPVTLTLGLPAVSRSPASL</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="10" database="UR90" id="UniRef90_UPI0003B6C984" ac="UniRef90_UPI0003B6C984" length="470" description="hypothetical protein n=1 Tax=Microbacterium sp. B19 TaxID=96765 RepID=UPI0003B6C984">
+    <alignments total="1">
+     <alignment number="1">
+      <score>129</score>
+      <bits>54.3</bits>
+      <expectation>2.6e-05</expectation>
+      <identity>29.8</identity>
+      <positives>42.2</positives>
+      <gaps>14</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="29" end="175">AEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQG------------LAAGTYSG--ILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEELGSGMNYVVRTAD</querySeq>
+      <pattern>A P    + TIS  A +   +   P   S  N T   +  W  +G            LA G Y    I+TV A+ AG     A+      +A  +  P     P I GK ++GQT+ A +G WS M  LT++Y+W R  +   G  +       YV+ TAD</pattern>
+      <matchSeq start="287" end="438">APPTATTAPTISGTAAVGRTLTADPGGWSRTNLTFAYK--WTREGSATVLGSAKSYVLAPGDYGAKIIVTVTASAAGAADGAATSLPTAAVAAGAA-PTATASPVITGKTVVGQTLTATRGSWS-MSNLTYTYQWTRDGSVISGATK-----TTYVLTTAD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="11" database="UR90" id="UniRef90_A0A7M2YV29" ac="UniRef90_A0A7M2YV29" length="474" description="Fibronectin type-III domain-containing protein n=1 Tax=Gaiella occulta TaxID=1002870 RepID=A0A7M2YV29_9ACTN">
+    <alignments total="1">
+     <alignment number="1">
+      <score>129</score>
+      <bits>54.3</bits>
+      <expectation>2.6e-05</expectation>
+      <identity>26.6</identity>
+      <positives>40.7</positives>
+      <gaps>11</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="3" end="175">TDVDSIRGSVLQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPAS---GSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQR-AANAQGGGVEELGSGMNYVVRTAD</querySeq>
+      <pattern>T   +I G+  Q    T    VW+G       +SYT         W R   A    GS+   T   RV+    G   GT   ++T   N +GT    A+     ++A     P   + P   G   IGQT+  D G W+    +TF ++WQR ++N    G     +G ++++   D</pattern>
+      <matchSeq start="48" end="208">TSSPTITGTAQQGQTLTATTGVWNGDTP----ISYTFQ-------WQRCDSAGAACGSIAGATAQSRVV--EAGDVGGTLRVVVTAT-NASGTSS--AASGPTAKIAAPGSAPSPTKQPDPHGSYQIGQTINVDTGTWTGTAPITFGFQWQRCSSNGSSCGNISGATGQSFLLSAVD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="12" database="UR90" id="UniRef90_X0YC42" ac="UniRef90_X0YC42" length="249" description="Ig-like domain-containing protein (Fragment) n=1 Tax=marine sediment metagenome TaxID=412755 RepID=X0YC42_9ZZZZ">
+    <alignments total="1">
+     <alignment number="1">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>3e-05</expectation>
+      <identity>35.4</identity>
+      <positives>59.5</positives>
+      <gaps>8</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="88">GSVLQDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNAN</querySeq>
+      <pattern>GSV + Y G+  F+VW+ G      LSY++S G G   W+ +SP SG+     +TI+V   + GL+ G++S  +++ +N</pattern>
+      <matchSeq start="176" end="248">GSVRKGYKGSRTFEVWNSGGG---SLSYSLSEGYG---WLSLSPTSGTSTGEHDTIKVYINTSGLSVGSHSATISITSN</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="13" database="UR90" id="UniRef90_A0A7W0PZ03" ac="UniRef90_A0A7W0PZ03" length="370" description="Uncharacterized protein n=1 Tax=Actinomycetes bacterium TaxID=1883427 RepID=A0A7W0PZ03_UNCAC">
+    <alignments total="1">
+     <alignment number="1">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>4.3e-05</expectation>
+      <identity>27.9</identity>
+      <positives>41.2</positives>
+      <gaps>9</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="20" end="175">NEFKVWDGGAEPRVGLSYTISLGAGMAG--------WVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRA-ANAQGGGVEELGSGMNYVVRTAD</querySeq>
+      <pattern>NE K    G  PRVG + T + G             WVR +    +  N   + R I L  G        ++T   N  GTGQ   S      +   +  P N  +P I G +  G+T+ A+ G+W   + + F+Y+WQR  +N    G     +   Y+V  AD</pattern>
+      <matchSeq start="42" end="200">NESKPTISG-NPRVGGALTANPGTWSGTLPITYSYQWVRCNAQMANCTNRARS-RTIRLVDGDLGRRLLVVVTAR-NSDGTGQASVSTGT---IGARAAAPRNTSIPTISGTLREGETLTANPGVWEGTQPIAFTYQWQRCDSNGGNCGSVTGATSRTYLVTPAD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="14" database="UR90" id="UniRef90_A0A7V9EIB9" ac="UniRef90_A0A7V9EIB9" length="384" description="Fibronectin type-III domain-containing protein n=4 Tax=Actinomycetes bacterium TaxID=1883427 RepID=A0A7V9EIB9_UNCAC">
+    <alignments total="1">
+     <alignment number="1">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>4.4e-05</expectation>
+      <identity>36.5</identity>
+      <positives>52.9</positives>
+      <gaps>6</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="93" end="175">GQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEEL--GSGMNYVVRTAD</querySeq>
+      <pattern>GQ  A+ N   E  + S  P N   P I G   +G T++A++G WS  + +T++Y WQR  NAQG    E+   +   Y VR +D</pattern>
+      <matchSeq start="139" end="220">GQDTATSNPTAE--ITSAGPNNRTEPSITGTATVGSTLQANRGEWSGQQPITYTYAWQR-CNAQGDNCSEIQGANDTEYEVRDSD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="15" database="UR90" id="UniRef90_UPI000288BEF5" ac="UniRef90_UPI000288BEF5" length="674" description="5'-nucleotidase C-terminal domain-containing protein n=1 Tax=Salinibacterium sp. PAMC 21357 TaxID=1112215 RepID=UPI000288BEF5">
+    <alignments total="1">
+     <alignment number="1">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>5.1e-05</expectation>
+      <identity>33.3</identity>
+      <positives>49.2</positives>
+      <gaps>12</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="36" end="151">SYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLS---QGLA-------AGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQR</querySeq>
+      <pattern>S T S G   A  V VS A G+V+ +    R I  +   QG A       AGT +G L +     GT   +    + +E+   +   EN + PGI+G V +G+TV+A  G WS ++   +SY+W R</pattern>
+      <matchSeq start="410" end="530">SLTFSRGGSDATTVEVS-ADGTVLGSATIDRTIVDTTDEQGRASVTVTIPAGTAAGTLALTVTVPGTDTAIV---VPIEVVTTAEAIENTKAPGIRGNVQVGKTVKATHGNWS-VKSPDYSYQWLR</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="16" database="UR90" id="UniRef90_A0A7L4QKH3" ac="UniRef90_A0A7L4QKH3" length="1320" description="Choice-of-anchor D domain-containing protein n=1 Tax=Methanomassiliicoccales archaeon TaxID=1906667 RepID=A0A7L4QKH3_9ARCH">
+    <alignments total="1">
+     <alignment number="1">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>5.6e-05</expectation>
+      <identity>31.6</identity>
+      <positives>50.4</positives>
+      <gaps>11</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="141">GSVLQDYGGTNEFKVW-DGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRME</querySeq>
+      <pattern>G+V   Y G+  F++W DGG      L YTI+ G G   W  VSP SG+     +TI V   + GL+ GTYS  +++++N  G+G    S ++ +   + S  P +++     G V +G T      +W+  E</pattern>
+      <matchSeq start="45" end="163">GTVAIGYIGSQTFEIWNDGGGT----LDYTIAAGCG---WRTVSPMSGTSTGEHDTITVTVNTGGLSGGTYSCTISISSN-GGSGS--VSVHVIVLKPILSYSPTSLDF----GSVALGYTGSKTFEMWNSGE</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="17" database="UR90" id="UniRef90_A0A8H2PYY7" ac="UniRef90_A0A8H2PYY7" length="1426" description="5'-nucleotidase n=1 Tax=Rhodoglobus vestalii TaxID=193384 RepID=A0A8H2PYY7_9MICO">
+    <alignments total="1">
+     <alignment number="1">
+      <score>127</score>
+      <bits>53.5</bits>
+      <expectation>5.6e-05</expectation>
+      <identity>33.9</identity>
+      <positives>48.4</positives>
+      <gaps>12</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="36" end="149">SYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLS---QGLAA-------GTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRW</querySeq>
+      <pattern>S T S G   A  V VS   G+V+ +    R I  +   QG AA       G+ SG+L +     GT   +    + +E+A  +   EN + PGI+G V +G+TV+A  G WS      FSY+W</pattern>
+      <matchSeq start="1162" end="1280">SLTFSRGGSDAATVEVS-VDGTVLGSATIDRTIVDTTDEQGRAAVTITIPDGSPSGVLALTVTVPGTETSIV---VPIEVAATAEAIENTQAPGIRGTVEVGKTVKAMPGRWSE-RGAEFSYQW</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="18" database="UR90" id="UniRef90_UPI001B7ECECD" ac="UniRef90_UPI001B7ECECD" length="366" description="phosphodiester glycosidase family protein n=1 Tax=Candidatus Competibacter phosphatis TaxID=221280 RepID=UPI001B7ECECD">
+    <alignments total="1">
+     <alignment number="1">
+      <score>125</score>
+      <bits>52.8</bits>
+      <expectation>8e-05</expectation>
+      <identity>34.9</identity>
+      <positives>56.6</positives>
+      <gaps>8</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="14" end="96">QDYGGTNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKL</querySeq>
+      <pattern>QD  G   F+VW+ G      LSY+I+  AG   W+ + PASG+ +   +T++V++ +  L AGTY   +T+ A EA    ++</pattern>
+      <matchSeq start="282" end="357">QDAAG-QRFEVWNAGGST---LSYSITADAG---WLSIHPASGNSIEERDTVQVVYHTAALDAGTYHATITLTAPEAARSPQM</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="19" database="UR90" id="UniRef90_A0A7W1H2Q7" ac="UniRef90_A0A7W1H2Q7" length="368" description="Fibronectin type-III domain-containing protein (Fragment) n=1 Tax=Actinomycetes bacterium TaxID=1883427 RepID=A0A7W1H2Q7_UNCAC">
+    <alignments total="1">
+     <alignment number="1">
+      <score>125</score>
+      <bits>52.8</bits>
+      <expectation>8e-05</expectation>
+      <identity>38.4</identity>
+      <positives>53.5</positives>
+      <gaps>8</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="93" end="175">GQKLASKNIRLELAVNSRIPENVELPGIKGKVMIGQTVEADKGLWSRMERLTFSYRWQRAANAQGGGVEELGSGMN---YVVRTAD</querySeq>
+      <pattern>GQ  A+ N   E  + S  P N   P I G   +G T++A++G W+  E +T+SY+WQR   AQG    E+  G N   Y VR +D</pattern>
+      <matchSeq start="124" end="205">GQDTATSNPTAE--ITSAGPRNRTEPSITGTATVGSTLQANRGQWTGSEPITYSYQWQR-CTAQGDNCSEI-QGANDTAYEVRDSD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="20" database="UR90" id="UniRef90_A0A847DPG9" ac="UniRef90_A0A847DPG9" length="873" description="BACON domain-containing protein n=1 Tax=Candidatus Sumerlaeota bacterium TaxID=2107588 RepID=A0A847DPG9_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>125</score>
+      <bits>52.8</bits>
+      <expectation>9.8e-05</expectation>
+      <identity>33.0</identity>
+      <positives>47.0</positives>
+      <gaps>5</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="19" end="118">TNEFKVWDGGAEPRVGLSYTISLGAGMAGWVRVSPASGSVVNNTNTIRVIWLSQGLAAGTYSGILTVNANEAGTGQKLASKNIRLELAVNSRIPENVELP</querySeq>
+      <pattern>TN+F +W+        + YTIS  A    WV VSP+SG+      TI V + +  L  GTY  +LT+ AN A    +  +  I L +      PE   +P</pattern>
+      <matchSeq start="371" end="465">TNQFSLWNKTYGVSPAMPYTISSNAS---WVTVSPSSGTATAEKRTITVAYNTTTLKTGTYKAVLTITANGAKNSPR--TMPINLTITPGGGTPEIAVVP</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+  </hits>
+ </SequenceSimilaritySearchResult>
+</EBIApplicationResult>

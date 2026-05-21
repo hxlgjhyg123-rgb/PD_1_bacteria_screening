@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<EBIApplicationResult xmlns="http://www.ebi.ac.uk/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd">
+ <Header>
+  <program name="blastp" version="BLASTP 2.16.0+"/>
+  <commandLine command="singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniref90&quot; -query ncbiblast-R20260516-103029-0571-78551498-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20260516-103029-0571-78551498-p1m.archive -matrix BLOSUM62 -max_target_seqs 20 -evalue 1e-3 -seg no -comp_based_stats F"/>
+  <parameters>
+   <sequences total="1">
+    <sequence number="1" name="EMBOSS_001" type="PROTEIN" length="140"/>
+   </sequences>
+   <databases total="1" sequences="199553294" letters="68521788531">
+    <database number="1" name="uniref90" type="PROTEIN" created="2026-01-28T05:57:00+00:00"/>
+   </databases>
+   <alignments>20</alignments>
+   <expectationUpper>0.001</expectationUpper>
+   <filter>F</filter>
+   <gapExtension>1.0</gapExtension>
+   <gapOpen>11.0</gapOpen>
+   <matrix>BLOSUM62</matrix>
+   <scores>20</scores>
+  </parameters>
+  <timeInfo start="2026-05-16T10:30:29+01:00" end="2026-05-16T10:34:36+01:00" search="P0Y0M0DT0H0M247.000S"/>
+ </Header>
+ <SequenceSimilaritySearchResult>
+  <hits total="20">
+   <hit number="1" database="UR90" id="UniRef90_A0A553PNM6" ac="UniRef90_A0A553PNM6" length="159" description="Ig-like domain-containing protein n=1 Tax=Tigriopus californicus TaxID=6832 RepID=A0A553PNM6_TIGCA">
+    <alignments total="1">
+     <alignment number="1">
+      <score>590</score>
+      <bits>231.9</bits>
+      <expectation>7e-76</expectation>
+      <identity>77.1</identity>
+      <positives>84.0</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="140">KLRVGE---KPIGRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>KLRVG+   KPIGRYTPYSQVR+PPT  F   EG++YYRH KGARITKASHFD+EY LGHKI FICVA GKPRP I WFKDG ELY H +LHI+E+  GK R+KSKMEIDPATQGDAG YECHANNKWSVDMRSFRTDY+I  D</pattern>
+      <matchSeq start="16" end="159">KLRVGDVGIKPIGRYTPYSQVRIPPTANFKSGEGERYYRHAKGARITKASHFDHEYQLGHKITFICVARGKPRPKITWFKDGAELYYHNFLHITEYQFGKGRIKSKMEIDPATQGDAGIYECHANNKWSVDMRSFRTDYSILLD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="2" database="UR90" id="UniRef90_UPI0027DA44FD" ac="UniRef90_UPI0027DA44FD" length="200" description="uncharacterized protein LOC131882441 n=1 Tax=Tigriopus californicus TaxID=6832 RepID=UPI0027DA44FD">
+    <alignments total="1">
+     <alignment number="1">
+      <score>590</score>
+      <bits>231.9</bits>
+      <expectation>2.8e-75</expectation>
+      <identity>77.1</identity>
+      <positives>84.0</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="140">KLRVGE---KPIGRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>KLRVG+   KPIGRYTPYSQVR+PPT  F   EG++YYRH KGARITKASHFD+EY LGHKI FICVA GKPRP I WFKDG ELY H +LHI+E+  GK R+KSKMEIDPATQGDAG YECHANNKWSVDMRSFRTDY+I  D</pattern>
+      <matchSeq start="57" end="200">KLRVGDVGIKPIGRYTPYSQVRIPPTANFKSGEGERYYRHAKGARITKASHFDHEYQLGHKITFICVARGKPRPKITWFKDGAELYYHNFLHITEYQFGKGRIKSKMEIDPATQGDAGIYECHANNKWSVDMRSFRTDYSILLD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="3" database="UR90" id="UniRef90_A0A7R8CJX7" ac="UniRef90_A0A7R8CJX7" length="128" description="(salmon louse) hypothetical protein n=1 Tax=Lepeophtheirus salmonis TaxID=72036 RepID=A0A7R8CJX7_LEPSM">
+    <alignments total="1">
+     <alignment number="1">
+      <score>464</score>
+      <bits>183.3</bits>
+      <expectation>4e-57</expectation>
+      <identity>82.1</identity>
+      <positives>86.8</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="105">KLRVGEKPIGRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEI</querySeq>
+      <pattern>KLRVGE+ +GRYTPYSQVRLP T E+   E + YY+H KGARITKASHFDYEYVLGHK VFICVA GKPRP I WFKDGRELYDH YLHISEWYKGKRRLKSKMEI</pattern>
+      <matchSeq start="23" end="128">KLRVGEQRVGRYTPYSQVRLPSTGEYPYGEAENYYKHAKGARITKASHFDYEYVLGHKFVFICVAKGKPRPKIIWFKDGRELYDHGYLHISEWYKGKRRLKSKMEI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="4" database="UR90" id="UniRef90_A0A0K2TCC4" ac="UniRef90_A0A0K2TCC4" length="150" description="Ig-like domain-containing protein (Fragment) n=5 Tax=Lepeophtheirus salmonis TaxID=72036 RepID=A0A0K2TCC4_LEPSM">
+    <alignments total="1">
+     <alignment number="1">
+      <score>464</score>
+      <bits>183.3</bits>
+      <expectation>8.1e-57</expectation>
+      <identity>82.9</identity>
+      <positives>87.6</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="104">KLRVGEKPIGRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKME</querySeq>
+      <pattern>KLRVGE+ +GRYTPYSQVRLP T E+   E + YY+H KGARITKASHFDYEYVLGHKIVFICVA GKPRP I WFKDGRELYDH YLHISEWYKGKRRLKSKME</pattern>
+      <matchSeq start="46" end="150">KLRVGEQRVGRYTPYSQVRLPSTGEYPYGEAENYYKHAKGARITKASHFDYEYVLGHKIVFICVAKGKPRPKIIWFKDGRELYDHGYLHISEWYKGKRRLKSKME</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="5" database="UR90" id="UniRef90_UPI000B98190B" ac="UniRef90_UPI000B98190B" length="162" description="immunoglobulin domain-containing protein oig-4 n=1 Tax=Nilaparvata lugens TaxID=108931 RepID=UPI000B98190B">
+    <alignments total="1">
+     <alignment number="1">
+      <score>434</score>
+      <bits>171.8</bits>
+      <expectation>4.3e-52</expectation>
+      <identity>59.8</identity>
+      <positives>75.8</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+I +ASHFDYEYVLGHKI F+CVA G PRP+I W+KDG ELY H YLH+ EW  GK R+KSK+EIDPATQ DAG YEC+A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="31" end="162">GRTKSRVQIGLPITGKYRDPESDQYYNNNNGAKILEASHFDYEYVLGHKIAFLCVARGSPRPHITWYKDGTELYSHLYLHVHEWPIGKDRVKSKLEIDPATQMDAGVYECYADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="6" database="UR90" id="UniRef90_B0WXT6" ac="UniRef90_B0WXT6" length="163" description="Ig-like domain-containing protein n=13 Tax=Culicidae TaxID=7157 RepID=B0WXT6_CULQU">
+    <alignments total="1">
+     <alignment number="1">
+      <score>433</score>
+      <bits>171.4</bits>
+      <expectation>6.3e-52</expectation>
+      <identity>59.8</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKI F+CVA G PRP I WFKDG E++ H YLH+ EWY GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="32" end="163">GRTKSRMQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIAFLCVARGTPRPTITWFKDGVEIFSHLYLHVHEWYIGKDKVKSKIEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="7" database="UR90" id="UniRef90_UPI0024798AAD" ac="UniRef90_UPI0024798AAD" length="164" description="immunoglobulin domain-containing protein oig-4-like n=2 Tax=Culicinae TaxID=43817 RepID=UPI0024798AAD">
+    <alignments total="1">
+     <alignment number="1">
+      <score>433</score>
+      <bits>171.4</bits>
+      <expectation>6.5e-52</expectation>
+      <identity>59.8</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKI F+CVA G PRP I WFKDG E++ H YLH+ EWY GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="33" end="164">GRTKSRMQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIAFLCVARGTPRPTITWFKDGVEIFSHLYLHVHEWYIGKDKVKSKIEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="8" database="UR90" id="UniRef90_A0A182MR08" ac="UniRef90_A0A182MR08" length="169" description="Ig-like domain-containing protein n=10 Tax=Cellia TaxID=44534 RepID=A0A182MR08_9DIPT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>433</score>
+      <bits>171.4</bits>
+      <expectation>7.6e-52</expectation>
+      <identity>59.8</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKI F+CVA G PRP I WFKDG E++ H YLH+ EWY GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="38" end="169">GRTKSRMQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIAFLCVARGTPRPTITWFKDGVEIFSHLYLHVHEWYIGKDKVKSKIEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="9" database="UR90" id="UniRef90_Q7PKQ6" ac="UniRef90_Q7PKQ6" length="169" description="AGAP001504-PA n=6 Tax=Culicidae TaxID=7157 RepID=Q7PKQ6_ANOGA">
+    <alignments total="1">
+     <alignment number="1">
+      <score>433</score>
+      <bits>171.4</bits>
+      <expectation>7.6e-52</expectation>
+      <identity>59.8</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKI F+CVA G PRP I WFKDG E++ H YLH+ EWY GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="38" end="169">GRTKSRMQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIAFLCVARGTPRPTITWFKDGVEIFSHLYLHVHEWYIGKDKVKSKIEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="10" database="UR90" id="UniRef90_UPI00216501A9" ac="UniRef90_UPI00216501A9" length="162" description="immunoglobulin domain-containing protein oig-4-like n=1 Tax=Anthonomus grandis grandis TaxID=2921223 RepID=UPI00216501A9">
+    <alignments total="1">
+     <alignment number="1">
+      <score>430</score>
+      <bits>170.2</bits>
+      <expectation>1.8e-51</expectation>
+      <identity>62.4</identity>
+      <positives>77.6</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="17" end="140">QVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>Q+ LP T ++ + E  KYY +  GA+IT ASHFDYEYVLGHKI FICVA G PRP+I W+KDG E++ H YLHI EW  GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="38" end="162">QIGLPITGKYRDPESDKYYNNNNGAKITLASHFDYEYVLGHKIAFICVARGNPRPHITWYKDGSEIFTHQYLHIHEWQIGKDKIKSKLEIDPATQMDAGLYECTADNMYSIDRRSFKTDFSITFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="11" database="UR90" id="UniRef90_UPI0012D4A379" ac="UniRef90_UPI0012D4A379" length="170" description="immunoglobulin domain-containing protein oig-4-like n=1 Tax=Contarinia nasturtii TaxID=265458 RepID=UPI0012D4A379">
+    <alignments total="1">
+     <alignment number="1">
+      <score>429</score>
+      <bits>169.9</bits>
+      <expectation>3.2e-51</expectation>
+      <identity>56.8</identity>
+      <positives>73.4</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="3" end="140">RVGEKPIGRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>R G +  GR     Q+ LP T ++ + E  +YY H  GA+IT+ASHFDYEYVLGHKI F+CVATG PRP I W KDG EL+ H Y+H++EW  G  ++KSK+EIDPATQ DAG YEC ++N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="32" end="170">RRGGRGRGRTKSRVQIGLPITGKYRDPESDQYYNHEHGAKITQASHFDYEYVLGHKIAFLCVATGTPRPEITWLKDGAELFQHPYMHVNEWRIGDDKIKSKIEIDPATQMDAGVYECVSDNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="12" database="UR90" id="UniRef90_A0A1J1IBG4" ac="UniRef90_A0A1J1IBG4" length="162" description="CLUMA_CG011007, isoform A n=1 Tax=Clunio marinus TaxID=568069 RepID=A0A1J1IBG4_9DIPT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>428</score>
+      <bits>169.5</bits>
+      <expectation>3.5e-51</expectation>
+      <identity>57.6</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY H  GA+I  ASHFDYEYVLGHKI F+C+A G PRP+I W+KDG E++ H Y+H+ EW+ GK  +KSK+EIDPATQ DAG YEC A+N++SVD RSF+TD++I FD</pattern>
+      <matchSeq start="31" end="162">GRTKSRMQIGLPITGKYRDPESDQYYNHNDGAKILMASHFDYEYVLGHKIAFLCIARGNPRPHITWYKDGAEIFSHLYMHVHEWFIGKDTVKSKIEIDPATQMDAGIYECTADNQYSVDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="13" database="UR90" id="UniRef90_UPI0020C7240E" ac="UniRef90_UPI0020C7240E" length="225" description="immunoglobulin domain-containing protein oig-4-like isoform X1 n=2 Tax=Anopheles funestus TaxID=62324 RepID=UPI0020C7240E">
+    <alignments total="1">
+     <alignment number="1">
+      <score>433</score>
+      <bits>171.4</bits>
+      <expectation>4.3e-51</expectation>
+      <identity>59.8</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKI F+CVA G PRP I WFKDG E++ H YLH+ EWY GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="94" end="225">GRTKSRMQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIAFLCVARGTPRPTITWFKDGVEIFSHLYLHVHEWYIGKDKVKSKIEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="14" database="UR90" id="UniRef90_A0AAD7ZPQ5" ac="UniRef90_A0AAD7ZPQ5" length="157" description="Ig-like domain-containing protein (Fragment) n=1 Tax=Diploptera punctata TaxID=6984 RepID=A0AAD7ZPQ5_DIPPU">
+    <alignments total="1">
+     <alignment number="1">
+      <score>427</score>
+      <bits>169.1</bits>
+      <expectation>4.3e-51</expectation>
+      <identity>60.6</identity>
+      <positives>73.5</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+I +ASHFDYEY+LGHKI F+CVA G PRP I WFKDG ELY H YLH+ EW  G  RLKSK+EIDPATQ DAG YEC A+N +SVD RSF+TD++I FD</pattern>
+      <matchSeq start="26" end="157">GRTKSRVQIGLPVTGKYRDPESDQYYNNSNGAKILQASHFDYEYMLGHKIAFVCVAKGNPRPQITWFKDGIELYAHSYLHVHEWKIGDDRLKSKLEIDPATQMDAGLYECSADNMYSVDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="15" database="UR90" id="UniRef90_A0AAV8ZCA0" ac="UniRef90_A0AAV8ZCA0" length="158" description="Uncharacterized protein n=1 Tax=Aromia moschata TaxID=1265417 RepID=A0AAV8ZCA0_9CUCU">
+    <alignments total="1">
+     <alignment number="1">
+      <score>426</score>
+      <bits>168.7</bits>
+      <expectation>6.3e-51</expectation>
+      <identity>59.1</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKIVF+C+A G PRP+I W+KDG E++ H YLHI EW  G  R+KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="27" end="158">GRTKSKFQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIVFLCLARGNPRPHITWYKDGNEIFTHQYLHIHEWQLGVDRIKSKLEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="16" database="UR90" id="UniRef90_UPI0006D4E3AD" ac="UniRef90_UPI0006D4E3AD" length="178" description="immunoglobulin domain-containing protein oig-4 n=1 Tax=Halyomorpha halys TaxID=286706 RepID=UPI0006D4E3AD">
+    <alignments total="1">
+     <alignment number="1">
+      <score>427</score>
+      <bits>169.1</bits>
+      <expectation>8.3e-51</expectation>
+      <identity>61.9</identity>
+      <positives>77.8</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="16" end="140">SQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>+Q+ LP T ++ + E  +YY +  GA+I +ASHFDYEYVLGHKIVFICVA G PRP+I WFKDG EL  H YLH+ EW  GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="53" end="178">TQLGLPVTGKYRDPESDQYYNNNNGAKILEASHFDYEYVLGHKIVFICVARGTPRPHITWFKDGTELLSHMYLHVHEWRMGKDKVKSKLEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="17" database="UR90" id="UniRef90_A0A8J2J3F9" ac="UniRef90_A0A8J2J3F9" length="127" description="Ig-like domain-containing protein n=1 Tax=Allacma fusca TaxID=39272 RepID=A0A8J2J3F9_9HEXA">
+    <alignments total="1">
+     <alignment number="1">
+      <score>422</score>
+      <bits>167.2</bits>
+      <expectation>9.6e-51</expectation>
+      <identity>63.4</identity>
+      <positives>75.6</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="19" end="140">RLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>+LPP  ++N  E  KYY H  GA+I K+SHFD EY+LGHKI FICVATG PRP I WFKDG ELY H    I EWY+ K ++KSKMEIDPATQ DAG YEC+A+NK++VD R+FRTD+   FD</pattern>
+      <matchSeq start="5" end="127">QLPPEGKWNNPEAAKYYTHSSGAKIIKSSHFDLEYILGHKINFICVATGSPRPEITWFKDGVELYAHSNFQIHEWYQSKEKIKSKMEIDPATQMDAGIYECYADNKYAVDKRTFRTDFVTNFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="18" database="UR90" id="UniRef90_A0A8I6SGK3" ac="UniRef90_A0A8I6SGK3" length="160" description="Ig-like domain-containing protein n=1 Tax=Cimex lectularius TaxID=79782 RepID=A0A8I6SGK3_CIMLE">
+    <alignments total="1">
+     <alignment number="1">
+      <score>424</score>
+      <bits>167.9</bits>
+      <expectation>1.3e-50</expectation>
+      <identity>57.6</identity>
+      <positives>71.2</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="3" end="140">RVGEKPIGRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>R G +   R     Q+ LP T ++ + E  +YY +  GA+I  ASHFDYEYVLGHKI F+CVA G PRP+I WFKDG ELY H Y H+ EW  GK R+KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="22" end="160">RGGGRGTRRSKSKMQLGLPVTGKYRDPESDRYYNNNNGAKIITASHFDYEYVLGHKIAFLCVARGNPRPHITWFKDGVELYSHLYFHVHEWKIGKDRVKSKLEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="19" database="UR90" id="UniRef90_A0AAG5D1Z0" ac="UniRef90_A0AAG5D1Z0" length="169" description="Ig-like domain-containing protein n=7 Tax=Anopheles TaxID=7164 RepID=A0AAG5D1Z0_ANOAO">
+    <alignments total="1">
+     <alignment number="1">
+      <score>424</score>
+      <bits>167.9</bits>
+      <expectation>1.8e-50</expectation>
+      <identity>59.1</identity>
+      <positives>74.2</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKI F+CVA G PRP I WFKDG E++ H YLH+ EW  GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="38" end="169">GRTKSRMQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIAFLCVARGTPRPQITWFKDGVEIFSHLYLHVHEWNIGKDKVKSKIEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="20" database="UR90" id="UniRef90_A0A1Y9G869" ac="UniRef90_A0A1Y9G869" length="169" description="Ig-like domain-containing protein n=5 Tax=Anopheles TaxID=7164 RepID=A0A1Y9G869_ANOAL">
+    <alignments total="1">
+     <alignment number="1">
+      <score>424</score>
+      <bits>167.9</bits>
+      <expectation>1.8e-50</expectation>
+      <identity>59.1</identity>
+      <positives>74.2</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="10" end="140">GRYTPYSQVRLPPTDEFNE-EGKKYYRHPKGARITKASHFDYEYVLGHKIVFICVATGKPRPNIKWFKDGRELYDHYYLHISEWYKGKRRLKSKMEIDPATQGDAGNYECHANNKWSVDMRSFRTDYNIFFD</querySeq>
+      <pattern>GR     Q+ LP T ++ + E  +YY +  GA+IT ASHFDYEYVLGHKI F+CVA G PRP I WFKDG E++ H YLH+ EW  GK ++KSK+EIDPATQ DAG YEC A+N +S+D RSF+TD++I FD</pattern>
+      <matchSeq start="38" end="169">GRTKSRMQIGLPITGKYRDPESDQYYNNNNGAKITLASHFDYEYVLGHKIAFLCVARGTPRPTITWFKDGVEIFSHLYLHVHEWNIGKDKVKSKIEIDPATQMDAGVYECTADNMYSIDRRSFKTDFSIAFD</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+  </hits>
+ </SequenceSimilaritySearchResult>
+</EBIApplicationResult>

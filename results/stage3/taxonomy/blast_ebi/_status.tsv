@@ -1,0 +1,8 @@
+target_id	status
+MGYP000735692062	ERROR: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)
+MGYP000334548624	ERROR: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)
+MGYP000942814824	ERROR: ('Connection aborted.', BrokenPipeError(32, 'Broken pipe'))
+MGYP000654304025	ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+MGYP000288405346	"ERROR: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Max retries exceeded with url: /Tools/services/rest/ncbiblast/result/ncbiblast-R20260516-102303-0595-67748472-p1m/xml (Caused by NameResolutionError(""HTTPSConnection(host='www.ebi.ac.uk', port=443): Failed to resolve 'www.ebi.ac.uk' ([Errno -3] Temporary failure in name resolution)""))"
+MGYP003596135904	CACHED
+MGYP000658859588	ERROR: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)

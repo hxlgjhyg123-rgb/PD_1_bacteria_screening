@@ -1,0 +1,8 @@
+target_id	status	query_len	top_hit_accession	top_hit_title	top_hit_organism	top_hit_taxon_id	top_hit_domain	top_hit_pident	top_hit_qcov	top_hit_evalue	top_hit_bits	is_eukaryotic_contam
+MGYP000288405346	NO_HITS	123										
+MGYP000334548624	OK	128	UniRef90_A0A8B8B7Y3	Uncharacterized protein LOC111108048 isoform X1 n=2 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8B7Y3_CRAVI	Crassostrea virginica	6565	Eukaryota	60.8	93.8	1.4e-40	143.3	True
+MGYP000654304025	OK	140	UniRef90_A0A553PNM6	Ig-like domain-containing protein n=1 Tax=Tigriopus californicus TaxID=6832 RepID=A0A553PNM6_TIGCA	Tigriopus californicus	6832	Eukaryota	77.1	100.0	7e-76	231.9	True
+MGYP000658859588	OK	131	UniRef90_A0A9W9ZGQ0	Neural cell adhesion molecule 1 n=3 Tax=Desmophyllum pertusum TaxID=174260 RepID=A0A9W9ZGQ0_9CNID	Desmophyllum pertusum	174260	Eukaryota	80.2	93.9	1.2e-56	196.4	True
+MGYP000735692062	OK	211	UniRef90_A0A6P2C179	Ig-like domain repeat protein n=1 Tax=Trebonia kvetii TaxID=2480626 RepID=A0A6P2C179_9ACTN	Trebonia kvetii	2480626	Bacteria	33.8	99.1	3.2e-24	110.2	False
+MGYP000942814824	OK	167	UniRef90_UPI0027242DCF	hypothetical protein n=1 Tax=Fluviicoccus sp. TaxID=2003552 RepID=UPI0027242DCF	Fluviicoccus sp.	2003552	Bacteria	77.2	89.2	1.3e-65	227.3	False
+MGYP003596135904	OK	175	UniRef90_A0A9E2PRW5	VCBS repeat-containing protein (Fragment) n=1 Tax=Verrucomicrobiota bacterium TaxID=2026799 RepID=A0A9E2PRW5_UNCVE	Verrucomicrobiota bacterium	2026799	Bacteria	46.8	96.6	7.8e-39	149.8	False

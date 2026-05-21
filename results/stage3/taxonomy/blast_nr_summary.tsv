@@ -1,0 +1,8 @@
+target_id	status	top_hit_title	top_hit_accession	top_hit_pident	top_hit_qcov	top_hit_evalue	n_hits
+MGYP000735692062	ERROR: IncompleteRead(19960 bytes read)						0
+MGYP000334548624	CACHED	ref|XP_078309941.1| uncharacterized protein LOC111109484 isoform X4 [Crassostrea virginica]	XP_078309941	57.5	93.75	4.53776e-39	5
+MGYP000942814824	ERROR: IncompleteRead(28344 bytes read)						0
+MGYP000288405346	ERROR: IncompleteRead(8192 bytes read)						0
+MGYP000654304025	ERROR: [Errno 32] Broken pipe						0
+MGYP003596135904	ERROR: IncompleteRead(28344 bytes read)						0
+MGYP000658859588	ERROR: <urlopen error [Errno -3] Temporary failure in name resolution>						0

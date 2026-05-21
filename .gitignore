@@ -20,3 +20,8 @@ results/stage2/**/tmp_*/
 results/stage2/**/candidates_all.fasta
 results/stage2/**/mgnify_candidates.fasta
 results/stage3/msa/*.a3m
+
+# Stage 3: bulk predicted structures from the 504-candidate Chai-1 screen
+# (126M, rebuildable on Modal). boltz2 top-10 predictions are small and kept.
+results/stage3/chai1_batch/predictions/
+results/stage3/taxonomy/mmseqs_tmp/

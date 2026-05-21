@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<EBIApplicationResult xmlns="http://www.ebi.ac.uk/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd">
+ <Header>
+  <program name="blastp" version="BLASTP 2.16.0+"/>
+  <commandLine command="singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniref90&quot; -query ncbiblast-R20260516-103029-0000-24956037-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20260516-103029-0000-24956037-p1m.archive -matrix BLOSUM62 -max_target_seqs 20 -evalue 1e-3 -seg no -comp_based_stats F"/>
+  <parameters>
+   <sequences total="1">
+    <sequence number="1" name="EMBOSS_001" type="PROTEIN" length="128"/>
+   </sequences>
+   <databases total="1" sequences="199553294" letters="68521788531">
+    <database number="1" name="uniref90" type="PROTEIN" created="2026-01-28T05:57:00+00:00"/>
+   </databases>
+   <alignments>20</alignments>
+   <expectationUpper>0.001</expectationUpper>
+   <filter>F</filter>
+   <gapExtension>1.0</gapExtension>
+   <gapOpen>11.0</gapOpen>
+   <matrix>BLOSUM62</matrix>
+   <scores>20</scores>
+  </parameters>
+  <timeInfo start="2026-05-16T10:30:29+01:00" end="2026-05-16T10:33:22+01:00" search="P0Y0M0DT0H0M173.000S"/>
+ </Header>
+ <SequenceSimilaritySearchResult>
+  <hits total="20">
+   <hit number="1" database="UR90" id="UniRef90_A0A8B8B7Y3" ac="UniRef90_A0A8B8B7Y3" length="200" description="Uncharacterized protein LOC111108048 isoform X1 n=2 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8B7Y3_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>360</score>
+      <bits>143.3</bits>
+      <expectation>1.4e-40</expectation>
+      <identity>60.8</identity>
+      <positives>75.0</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="120">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNIT</querySeq>
+      <pattern>+ SI+V+  + +L KTDI IRCLVNDS IES+ +IQLLK D N  SV   GV WQD+EL+RRAVADG+V N TSSYL M +DK+NVT +DGG Y C S AQYRN+SIL + +  + LNIT</pattern>
+      <matchSeq start="49" end="167">LTSIQVQNPV-QLRKTDIDIRCLVNDSNIESVLIIQLLKFDENIASVRETGVFWQDEELQRRAVADGSVINATSSYLHMTVDKRNVTSSDGGIYSCISSAQYRNRSILSENTGNIFLNIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="2" database="UR90" id="UniRef90_A0A8B8B939" ac="UniRef90_A0A8B8B939" length="192" description="Uncharacterized protein LOC111108046 isoform X1 n=3 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8B939_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>339</score>
+      <bits>135.2</bits>
+      <expectation>1.7e-37</expectation>
+      <identity>56.7</identity>
+      <positives>77.5</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="120">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNIT</querySeq>
+      <pattern>+ SI+V+ + I+LGKTD+ IRCLVN+   E I VIQL++++ N +SVT  GV +QDKEL++RAVA+G+V N TSS+L M ID++NVT+NDGGTYFCKS A  R+    P+ES++  LNIT</pattern>
+      <matchSeq start="43" end="158">LTSIQVQNSTIQLGKTDVDIRCLVNEREDERIRVIQLIRSNANIVSVTVTGVLFQDKELQKRAVAEGSVMNTTSSFLHMTIDRQNVTKNDGGTYFCKSFAANRD----PEESKKPFLNIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="3" database="UR90" id="UniRef90_A0A8B8B4A2" ac="UniRef90_A0A8B8B4A2" length="179" description="Uncharacterized protein LOC111106900 isoform X1 n=3 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8B4A2_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>331</score>
+      <bits>132.1</bits>
+      <expectation>1.9e-36</expectation>
+      <identity>54.2</identity>
+      <positives>72.5</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="120">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNIT</querySeq>
+      <pattern>MISI V+ T+IELG  +I IRCL+NDS IES+ VIQL +++   +SV   GV WQD+EL+ RA ADG+V N TSSYL M ID++NVT+ND G YFC S AQ ++K  +  ++ +  L+IT</pattern>
+      <matchSeq start="18" end="137">MISIHVQHTLIELGSMNIDIRCLINDSEIESVIVIQLSRSNAPIVSVRKAGVSWQDEELQHRAFADGSVINATSSYLHMTIDRQNVTKNDSGEYFCTSSAQDKSKEYIAGQTPKTFLSIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="4" database="UR90" id="UniRef90_A0A8B8BD43" ac="UniRef90_A0A8B8BD43" length="167" description="Uncharacterized protein LOC111109484 isoform X1 n=2 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8BD43_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>329</score>
+      <bits>131.3</bits>
+      <expectation>2.8e-36</expectation>
+      <identity>57.9</identity>
+      <positives>73.6</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="120">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVG-VKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNIT</querySeq>
+      <pattern>+ SI+V+ + I+LGKTD+ IRCLVNDS  E IT IQL+++D N +SVT    V WQD+EL+ RAVADG+V N TSSYL M I ++NVT+ DGGTYFCKS A+ RN      +SQ+  LNIT</pattern>
+      <matchSeq start="17" end="133">LTSIKVQNSCIQLGKTDVDIRCLVNDSEDEHITGIQLIRSDKNIVSVTETETVFWQDEELQERAVADGSVMNATSSYLHMTIVRQNVTKKDGGTYFCKSFAESRNH----QDSQKTFLNIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="5" database="UR90" id="UniRef90_A0A8B8B1K2" ac="UniRef90_A0A8B8B1K2" length="177" description="Uncharacterized protein LOC111106212 isoform X1 n=1 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8B1K2_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>297</score>
+      <bits>119.0</bits>
+      <expectation>2.5e-31</expectation>
+      <identity>50.8</identity>
+      <positives>70.8</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="120">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNIT</querySeq>
+      <pattern>+ SI+V+   I+LG+ ++ I C VND+    I VIQL++++ N + V   GV WQD+EL++RAVA+G+V N TSSYL M I ++NVT+NDGGTYFCKS  +Y     +P ESQ+  LNIT</pattern>
+      <matchSeq start="28" end="143">LTSIQVQDHFIQLGQKNVNITCFVNDTENGRIRVIQLIRSNANIVFVAENGVFWQDEELQQRAVAEGSVMNATSSYLHMVIVRQNVTKNDGGTYFCKSSDKYG----IPHESQKTFLNIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="6" database="UR90" id="UniRef90_A0A8B8BDE6" ac="UniRef90_A0A8B8BDE6" length="166" description="Uncharacterized protein LOC111109547 isoform X1 n=2 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8BDE6_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>293</score>
+      <bits>117.5</bits>
+      <expectation>7.5e-31</expectation>
+      <identity>51.6</identity>
+      <positives>65.9</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="126">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITGNYIFQ</querySeq>
+      <pattern>MISI+V+ T I+LG+TDI I+CLVNDS I SI  IQL ++ TN +SV      WQD +L++RA A G+V N T SYL M ID + VT ND  +Y CK+  QYRNK+    E+  + LNIT    FQ</pattern>
+      <matchSeq start="20" end="145">MISIQVQNTFIKLGRTDIDIKCLVNDSEIASIKNIQLRRSSTNIVSVKESLPFWQDVKLQQRANAYGSVINATFSYLHMMIDSQKVTTNDEASYSCKTTVQYRNKTFASLETGNVYLNITDVSGFQ</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="7" database="UR90" id="UniRef90_A0A8W8LZX7" ac="UniRef90_A0A8W8LZX7" length="234" description="Ig-like domain-containing protein n=1 Tax=Crassostrea gigas TaxID=29159 RepID=A0A8W8LZX7_MAGGI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>241</score>
+      <bits>97.4</bits>
+      <expectation>2.6e-22</expectation>
+      <identity>42.1</identity>
+      <positives>62.8</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="121">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITG</querySeq>
+      <pattern>+I+I+V   IIE G TDI I C+VN + ++    IQ+ +++ + +S+T  GV WQDK LE R+  + T+ N  SSYL +KI   NVT+ D  TYFC   A   + S +  +S+++ LNITG</pattern>
+      <matchSeq start="32" end="152">IITIQVPDNIIEYGNTDINILCIVNGTSLKGAGSIQMKRSNKDIVSITDYGVFWQDKNLETRSKINATIENVRSSYLYLKILACNVTQTDEATYFCDLSAINEDFSQVLAQSEKISLNITG</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="8" database="UR90" id="UniRef90_A0A8B8AXG4" ac="UniRef90_A0A8B8AXG4" length="182" description="Uncharacterized protein LOC111105801 isoform X2 n=1 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8AXG4_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>234</score>
+      <bits>94.7</bits>
+      <expectation>8.8e-22</expectation>
+      <identity>41.1</identity>
+      <positives>62.1</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="123">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVG-VKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITGNY</querySeq>
+      <pattern>+I+IEV    +EL +T++ I CLV+D+ + S+ VIQL +  TN +S T  G V WQDK LE R+  + ++ N  +S L + I K NV + D G Y C+  A+ R+ S+  D+S E+ +NIT  Y</pattern>
+      <matchSeq start="18" end="141">IITIEVSSKFVELDRTNLKISCLVSDNSLNSLDVIQLTREGTNIVSATMDGKVFWQDKMLETRSDCNASLINVLASCLNLTIPKTNVIKGDMGVYRCELSAEKRDSSLYLDKSGEIFINITEKY</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="9" database="UR90" id="UniRef90_UPI0022B12968" ac="UniRef90_UPI0022B12968" length="174" description="uncharacterized protein LOC128159410 n=1 Tax=Magallana angulata TaxID=2784310 RepID=UPI0022B12968">
+    <alignments total="1">
+     <alignment number="1">
+      <score>233</score>
+      <bits>94.4</bits>
+      <expectation>1e-21</expectation>
+      <identity>41.0</identity>
+      <positives>62.3</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="122">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTEN-DGGTYFCKSIAQYRNKSILPDESQELILNITGN</querySeq>
+      <pattern>ISI+V+ T+I+ G+TDI I C VN + IESI +IQL ++D N +S++  GV WQD EL+ R+  + ++ N  SSYL +K+   +V    D G+Y C  +A      ++   S  + LNITG+</pattern>
+      <matchSeq start="18" end="139">ISIQVQNTLIDYGRTDIDISCRVNGTSIESIDIIQLKRSDANIVSISDDGVSWQDTELQTRSKINASIINILSSYLDVKVMACDVNSTIDEGSYECAVLATGNENPLIQRVSNIVNLNITGS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="10" database="UR90" id="UniRef90_A0A8B8AXN5" ac="UniRef90_A0A8B8AXN5" length="208" description="Uncharacterized protein LOC111105801 isoform X1 n=1 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8AXN5_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>234</score>
+      <bits>94.7</bits>
+      <expectation>1.6e-21</expectation>
+      <identity>41.1</identity>
+      <positives>62.1</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="123">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVG-VKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITGNY</querySeq>
+      <pattern>+I+IEV    +EL +T++ I CLV+D+ + S+ VIQL +  TN +S T  G V WQDK LE R+  + ++ N  +S L + I K NV + D G Y C+  A+ R+ S+  D+S E+ +NIT  Y</pattern>
+      <matchSeq start="18" end="141">IITIEVSSKFVELDRTNLKISCLVSDNSLNSLDVIQLTREGTNIVSATMDGKVFWQDKMLETRSDCNASLINVLASCLNLTIPKTNVIKGDMGVYRCELSAEKRDSSLYLDKSGEIFINITEKY</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="11" database="UR90" id="UniRef90_A0A8W8LW43" ac="UniRef90_A0A8W8LW43" length="197" description="Ig-like domain-containing protein n=1 Tax=Crassostrea gigas TaxID=29159 RepID=A0A8W8LW43_MAGGI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>225</score>
+      <bits>91.3</bits>
+      <expectation>2.8e-20</expectation>
+      <identity>43.3</identity>
+      <positives>57.5</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="121">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITG</querySeq>
+      <pattern>ISI+V   +I  GKTDI I C+VN + +ES   IQL K++TNT+S++  G  WQDK LE R+  + ++ N   SYL++ I   NV   D  TY C   A   + S     S E  LNITG</pattern>
+      <matchSeq start="38" end="157">ISIQVTDRVIIYGKTDIDILCIVNGTSLESTDGIQLKKSNTNTVSISEFGTIWQDKILETRSQINASIKNVQLSYLRLTILACNVERTDEATYSCDLTATKEDFSNYYSNSTETSLNITG</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="12" database="UR90" id="UniRef90_UPI002A835FE8" ac="UniRef90_UPI002A835FE8" length="185" description="uncharacterized protein LOC133203659 isoform X2 n=2 Tax=Saccostrea echinata TaxID=191078 RepID=UPI002A835FE8">
+    <alignments total="1">
+     <alignment number="1">
+      <score>220</score>
+      <bits>89.4</bits>
+      <expectation>1.2e-19</expectation>
+      <identity>40.0</identity>
+      <positives>60.8</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="121">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLS-VTSVGVKWQDKELERR--AVADGTVSNPTSSYLQMKIDKKNVT-ENDGGTYFCKSIAQYRNKSILPDESQELILNITG</querySeq>
+      <pattern>+ISI+ + T +E G TDI I C+VN + +  +  IQ+ ++DTN ++ V   GV WQDKEL+ R     + ++SN TSSYL++ + K  V   +D G+Y C   A     S+  +ES +L +NITG</pattern>
+      <matchSeq start="17" end="141">LISIKAQNTTVEYGGTDIDISCVVNGTSLAKVIAIQMKRSDTNIVAIVMDKGVSWQDKELQNRNGVSVNASISNVTSSYLRLMVLKSAVRYPSDMGSYHCSLSAHGDRYSLKTEESSKLFVNITG</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="13" database="UR90" id="UniRef90_UPI002A81C01B" ac="UniRef90_UPI002A81C01B" length="193" description="uncharacterized protein LOC133203659 isoform X1 n=1 Tax=Saccostrea echinata TaxID=191078 RepID=UPI002A81C01B">
+    <alignments total="1">
+     <alignment number="1">
+      <score>220</score>
+      <bits>89.4</bits>
+      <expectation>1.4e-19</expectation>
+      <identity>40.0</identity>
+      <positives>60.8</positives>
+      <gaps>3</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="121">MISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLS-VTSVGVKWQDKELERR--AVADGTVSNPTSSYLQMKIDKKNVT-ENDGGTYFCKSIAQYRNKSILPDESQELILNITG</querySeq>
+      <pattern>+ISI+ + T +E G TDI I C+VN + +  +  IQ+ ++DTN ++ V   GV WQDKEL+ R     + ++SN TSSYL++ + K  V   +D G+Y C   A     S+  +ES +L +NITG</pattern>
+      <matchSeq start="17" end="141">LISIKAQNTTVEYGGTDIDISCVVNGTSLAKVIAIQMKRSDTNIVAIVMDKGVSWQDKELQNRNGVSVNASISNVTSSYLRLMVLKSAVRYPSDMGSYHCSLSAHGDRYSLKTEESSKLFVNITG</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="14" database="UR90" id="UniRef90_UPI0033424F7C" ac="UniRef90_UPI0033424F7C" length="171" description="uncharacterized protein n=1 Tax=Crassostrea gigas TaxID=29159 RepID=UPI0033424F7C">
+    <alignments total="1">
+     <alignment number="1">
+      <score>218</score>
+      <bits>88.6</bits>
+      <expectation>1.7e-19</expectation>
+      <identity>38.8</identity>
+      <positives>58.7</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="122">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITGN</querySeq>
+      <pattern>ISI+V   +I+ GKTDI I C+VN + ++    IQL K++T+ +S++  G+ WQDK LE R+  + ++ N   SYL + I   NV   D   YFC   A   + +    +S E+ LNITG+</pattern>
+      <matchSeq start="34" end="154">ISIQVTHNVIKYGKTDIDILCIVNGTSLKKTDGIQLKKSNTSIVSISKFGIFWQDKILETRSKINASIENVQLSYLHLAIFACNVERTDEAIYFCDISATREDFTSHQPKSAEIYLNITGS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="15" database="UR90" id="UniRef90_UPI0022B1B898" ac="UniRef90_UPI0022B1B898" length="195" description="uncharacterized protein LOC128158001 isoform X1 n=1 Tax=Magallana angulata TaxID=2784310 RepID=UPI0022B1B898">
+    <alignments total="1">
+     <alignment number="1">
+      <score>218</score>
+      <bits>88.6</bits>
+      <expectation>2.9e-19</expectation>
+      <identity>38.8</identity>
+      <positives>59.5</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="122">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITGN</querySeq>
+      <pattern>ISI+V  ++   GKTDI I C+VN + +E+I  IQL K++ + +S++  G+ WQDK LE R+  + ++ N  SSYL + I   NV   D   YFC   A   + +     S+++ LNITG+</pattern>
+      <matchSeq start="40" end="160">ISIQVTDSVNIYGKTDIDILCIVNGTSLENIDGIQLKKSNASIVSISYFGIIWQDKVLETRSKINASIKNVQSSYLHLTILACNVERGDDAIYFCDLSATREDITPYQSRSEQISLNITGS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="16" database="UR90" id="UniRef90_UPI0022B196C2" ac="UniRef90_UPI0022B196C2" length="189" description="uncharacterized protein LOC128158001 isoform X2 n=1 Tax=Magallana angulata TaxID=2784310 RepID=UPI0022B196C2">
+    <alignments total="1">
+     <alignment number="1">
+      <score>216</score>
+      <bits>87.8</bits>
+      <expectation>5.1e-19</expectation>
+      <identity>38.8</identity>
+      <positives>58.7</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="122">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNITGN</querySeq>
+      <pattern>ISI V   +I  GKT+  I C+VN + ++SI  IQL K++T+ +S++  G+ WQDK LE R+  + ++ N  SSYL + I   NV   D   YFC   A   + +     S+++ LNITG+</pattern>
+      <matchSeq start="34" end="154">ISIRVTDNVIIYGKTNFDILCIVNGTSLKSIDGIQLKKSNTSIVSISYFGIIWQDKVLETRSKINASIENVQSSYLHLTILACNVERGDDAIYFCDLRATREDITPYKSRSEQISLNITGS</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="17" database="UR90" id="UniRef90_A0A8B8AZF8" ac="UniRef90_A0A8B8AZF8" length="127" description="Uncharacterized protein LOC111106212 isoform X2 n=1 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8AZF8_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>211</score>
+      <bits>85.9</bits>
+      <expectation>6.2e-19</expectation>
+      <identity>61.4</identity>
+      <positives>77.1</positives>
+      <gaps>6</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="51" end="120">GVKWQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNIT</querySeq>
+      <pattern>GV WQD+EL++RAVA+G+V N TSSYL M I ++NVT+NDGGTYFCKS  +Y     +P ESQ+  LNIT</pattern>
+      <matchSeq start="28" end="93">GVFWQDEELQQRAVAEGSVMNATSSYLHMVIVRQNVTKNDGGTYFCKSSDKYG----IPHESQKTFLNIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="18" database="UR90" id="UniRef90_A0A8B8BI74" ac="UniRef90_A0A8B8BI74" length="182" description="Uncharacterized protein LOC111110663 n=1 Tax=Crassostrea virginica TaxID=6565 RepID=A0A8B8BI74_CRAVI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>213</score>
+      <bits>86.7</bits>
+      <expectation>1.2e-18</expectation>
+      <identity>40.0</identity>
+      <positives>59.2</positives>
+      <gaps>1</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="120">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVK-WQDKELERRAVADGTVSNPTSSYLQMKIDKKNVTENDGGTYFCKSIAQYRNKSILPDESQELILNIT</querySeq>
+      <pattern>ISIEV  T IEL KTDI ++CLVN + ++ I  + L ++D   +S  + G + WQDKEL +R   + +++N  SSYL + I K  V   D GTY C+  A  RN   +  +S ++ + IT</pattern>
+      <matchSeq start="21" end="140">ISIEVLNTFIELKKTDIEVKCLVNGTSLKKIVSLHLKRSDQYVVSKRAGGSENWQDKELVKRGEVNVSLTNVLSSYLILTIPKSKVATKDMGTYGCELTADRRNGLFIHQKSDQIFIEIT</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="19" database="UR90" id="UniRef90_K1QVC8" ac="UniRef90_K1QVC8" length="151" description="Ig-like domain-containing protein n=1 Tax=Crassostrea gigas TaxID=29159 RepID=K1QVC8_MAGGI">
+    <alignments total="1">
+     <alignment number="1">
+      <score>203</score>
+      <bits>82.8</bits>
+      <expectation>1.8e-17</expectation>
+      <identity>38.8</identity>
+      <positives>62.0</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="119">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERR--AVADGTVSNPTSSYLQMKIDKKNVT-ENDGGTYFCKSIAQYRNKSILPDESQELILNI</querySeq>
+      <pattern>ISIEVE  +IE GK+ + I C+VND+ +  IT+IQL ++++  ++VT     WQDK LE +     +G+++N  +SYL+++I +  V    D GTY C  IA + N+  L + S + I+ I</pattern>
+      <matchSeq start="20" end="138">ISIEVEPLLIEFGKSGVDISCVVNDTNLIGITIIQLKRSESYVIAVTKFKKAWQDKALENKTGVTVNGSINNTMTSYLRLEISRTAVRYPEDVGTYQCILIASFWNR--LQNYSPQQIIKI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="20" database="UR90" id="UniRef90_UPI0022B1713B" ac="UniRef90_UPI0022B1713B" length="162" description="uncharacterized protein LOC128160714 n=1 Tax=Magallana angulata TaxID=2784310 RepID=UPI0022B1713B">
+    <alignments total="1">
+     <alignment number="1">
+      <score>201</score>
+      <bits>82.0</bits>
+      <expectation>4.7e-17</expectation>
+      <identity>46.1</identity>
+      <positives>69.7</positives>
+      <gaps>4</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="2" end="86">ISIEVEKTIIELGKTDIGIRCLVNDSGIESITVIQLLKNDTNTLSVTSVGVKWQDKELERRAVADGTVSNPTSSYLQ----MKIDKKNV</querySeq>
+      <pattern>ISI+V+ T+I+ G+TDI I C V+ + IESI +IQL ++DTN +S++  G+ WQD EL+ R+  D ++ N  SS+L     +K +KKNV</pattern>
+      <matchSeq start="66" end="154">ISIQVQNTLIDYGRTDIDISCRVDGTSIESIDIIQLKRSDTNIVSISDDGISWQDTELQTRSKIDASILNILSSHLDVMDLLKENKKNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+  </hits>
+ </SequenceSimilaritySearchResult>
+</EBIApplicationResult>
