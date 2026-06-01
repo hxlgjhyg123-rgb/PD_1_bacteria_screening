@@ -82,6 +82,18 @@ def test_gate_fails_no_site_evidence():
 
 
 def test_gate_handles_missing_keys():
-    """Missing one tool's score -> fail-closed."""
+    """Missing Boltz score -> fail-closed (Boltz is required at Tier 1)."""
     row = {"af2_iptm": 0.85, "boltz_iptm": None, "canonical_hits": 7, "spatial_overlap_pct": 89}
     assert tier2_gate(row) is False
+
+
+def test_gate_plan_b_af2_optional():
+    """Plan B: AF2 dropped at Tier 1. With af2_iptm absent, Boltz + site is enough."""
+    row = {"af2_iptm": None, "boltz_iptm": 0.7, "canonical_hits": 5, "spatial_overlap_pct": 60}
+    assert tier2_gate(row) is True
+    # Same row without the af2_iptm key entirely
+    row2 = {"boltz_iptm": 0.7, "canonical_hits": 5, "spatial_overlap_pct": 60}
+    assert tier2_gate(row2) is True
+    # But if AF2 IS provided and fails, still gate it (back-compat)
+    row3 = {"af2_iptm": 0.4, "boltz_iptm": 0.7, "canonical_hits": 5, "spatial_overlap_pct": 60}
+    assert tier2_gate(row3) is False

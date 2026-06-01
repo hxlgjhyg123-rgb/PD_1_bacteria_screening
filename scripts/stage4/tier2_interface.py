@@ -133,20 +133,32 @@ def spatial_overlap_with_pdl1(
 def tier2_gate(row: dict, iptm_threshold: float = 0.6,
                canonical_hit_min: int = 3,
                spatial_overlap_min: float = 50.0) -> bool:
-    """Spec 4.2 combined gate.
+    """Spec 4.2 combined gate (Plan B variant).
 
-    Pass = (af2_iptm >= 0.6 AND boltz_iptm >= 0.6)
+    Pass = boltz_iptm >= iptm_threshold
+           AND (af2_iptm absent OR af2_iptm >= iptm_threshold)
            AND (canonical_hits >= 3 OR spatial_overlap_pct >= 50)
+
+    AF2 became optional at Tier 1 after AF2-Multimer on Modal A10G was found
+    unworkable (subprocess timeouts even with 1 model × 3 recycles). The
+    cross-tool consensus is recovered via AF3 web at Tier 3. When af2_iptm is
+    provided AND non-None it must still meet the threshold (back-compat).
     """
-    af2 = row.get("af2_iptm")
     bz = row.get("boltz_iptm")
-    if af2 is None or bz is None:
+    if bz is None:
         return False
     try:
-        if not (float(af2) >= iptm_threshold and float(bz) >= iptm_threshold):
+        if float(bz) < iptm_threshold:
             return False
     except (TypeError, ValueError):
         return False
+    af2 = row.get("af2_iptm")
+    if af2 is not None:
+        try:
+            if float(af2) < iptm_threshold:
+                return False
+        except (TypeError, ValueError):
+            return False
     ch = row.get("canonical_hits", 0) or 0
     so = row.get("spatial_overlap_pct", 0) or 0
     return (ch >= canonical_hit_min) or (so >= spatial_overlap_min)
