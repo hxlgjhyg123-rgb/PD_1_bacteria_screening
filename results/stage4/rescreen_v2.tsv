@@ -1,0 +1,4 @@
+target_id	source	boltz_iptm	boltz_ptm	boltz_ab_iptm	boltz_plddt	canonical_hits	canonical_residues	broad_hits	spatial_overlap_pct	tier2_pass	af3_iptm	tier3_pass	blast_organism	blast_domain	blast_pident	curated_keep
+AF-A0A7W6HUA9-F1-model_v6_ctrl	control_positive	0.8474555015563965	0.8860073685646057	0.8474555015563965	0.787679135799408	7	68,78,85,86,132,134,136	19	24.822695035460992	True						True
+AF-A0A7W6HUA9-F1-model_v6	afdb_stage2_strict	0.6944363713264465	0.7752275466918945	0.6944363713264465	0.7880803942680359	8	66,68,85,86,131,132,134,136	17	51.773049645390074	True						True
+MGYP000942814824	control_positive	0.661461591720581	0.7443875670433044	0.661461591720581	0.7766091823577881	8	66,68,78,85,131,132,134,136	18	38.32335329341317	True						True
