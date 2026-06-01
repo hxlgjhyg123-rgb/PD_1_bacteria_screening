@@ -1,0 +1,8 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/hxlgjhyg123-rgb/main/ap-zFtE5wYFvTT8uNglqNNmez
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/brook/projects/PD_1_bacteria_screening/scripts/stage4/run_boltz2_rescr
+│   een.py
+└── 🔨 Created function predict_boltz.

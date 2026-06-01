@@ -38,3 +38,8 @@ results/stage3/adhoc/**/*_scores_rank_00[2-9]_*.json
 results/stage3/adhoc/**/*_scores_rank_0[1-9][0-9]_*.json
 results/stage3/adhoc/**/*_unrelaxed_rank_00[2-9]_*.pdb
 results/stage3/adhoc/**/*_unrelaxed_rank_0[1-9][0-9]_*.pdb
+
+# Stage 4 rescreen: bulk Boltz predicted structures (~2013 × ~150KB = ~600MB).
+# rescreen_v2.tsv carries all the scores + interface metrics; PDBs are
+# rebuildable on Modal. Keep only the predictor scripts and rescreen_v2.tsv.
+results/stage4/structures/
