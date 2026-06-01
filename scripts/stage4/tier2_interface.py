@@ -128,3 +128,25 @@ def spatial_overlap_with_pdl1(
         return 0.0
     dists = [min(np.linalg.norm(q - p) for p in pdl1_ca) for q in query_ca]
     return 100.0 * sum(1 for d in dists if d < cutoff_A) / len(dists)
+
+
+def tier2_gate(row: dict, iptm_threshold: float = 0.6,
+               canonical_hit_min: int = 3,
+               spatial_overlap_min: float = 50.0) -> bool:
+    """Spec 4.2 combined gate.
+
+    Pass = (af2_iptm >= 0.6 AND boltz_iptm >= 0.6)
+           AND (canonical_hits >= 3 OR spatial_overlap_pct >= 50)
+    """
+    af2 = row.get("af2_iptm")
+    bz = row.get("boltz_iptm")
+    if af2 is None or bz is None:
+        return False
+    try:
+        if not (float(af2) >= iptm_threshold and float(bz) >= iptm_threshold):
+            return False
+    except (TypeError, ValueError):
+        return False
+    ch = row.get("canonical_hits", 0) or 0
+    so = row.get("spatial_overlap_pct", 0) or 0
+    return (ch >= canonical_hit_min) or (so >= spatial_overlap_min)

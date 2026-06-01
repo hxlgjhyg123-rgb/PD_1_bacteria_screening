@@ -54,3 +54,34 @@ def test_spatial_overlap_a0a7w6hua9():
         cutoff_A=5.0,
     )
     assert 80 <= pct <= 95, f"expected 80-95% overlap, got {pct:.1f}%"
+
+
+from scripts.stage4.tier2_interface import tier2_gate
+
+
+def test_gate_passes_when_both_tools_and_canonical():
+    row = {"af2_iptm": 0.85, "boltz_iptm": 0.62, "canonical_hits": 7, "spatial_overlap_pct": 89}
+    assert tier2_gate(row) is True
+
+
+def test_gate_passes_with_spatial_only():
+    """Canonical < 3 but spatial overlap >=50% and both ipTM >=0.6 -> pass."""
+    row = {"af2_iptm": 0.7, "boltz_iptm": 0.62, "canonical_hits": 2, "spatial_overlap_pct": 65}
+    assert tier2_gate(row) is True
+
+
+def test_gate_fails_low_iptm():
+    row = {"af2_iptm": 0.55, "boltz_iptm": 0.7, "canonical_hits": 5, "spatial_overlap_pct": 60}
+    assert tier2_gate(row) is False
+
+
+def test_gate_fails_no_site_evidence():
+    """Both ipTM >=0.6 but no canonical hits and low spatial -> off-target dock, fail."""
+    row = {"af2_iptm": 0.92, "boltz_iptm": 0.65, "canonical_hits": 0, "spatial_overlap_pct": 15}
+    assert tier2_gate(row) is False
+
+
+def test_gate_handles_missing_keys():
+    """Missing one tool's score -> fail-closed."""
+    row = {"af2_iptm": 0.85, "boltz_iptm": None, "canonical_hits": 7, "spatial_overlap_pct": 89}
+    assert tier2_gate(row) is False
