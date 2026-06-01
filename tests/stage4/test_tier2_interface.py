@@ -37,3 +37,20 @@ def test_interface_returns_sorted_lists():
     assert pd1 == sorted(pd1)
     assert q == sorted(q)
     assert len(pd1) > 0 and len(q) > 0
+
+
+from scripts.stage4.tier2_interface import spatial_overlap_with_pdl1
+
+
+def test_spatial_overlap_a0a7w6hua9():
+    """A0A7W6HUA9: 89% of query Cα within 5A of PD-L1 Cα in 4ZQK frame."""
+    pct = spatial_overlap_with_pdl1(
+        pred_pdb=A0A7W6HUA9_PDB,
+        pred_pd1_chain="A",
+        pred_query_chain="B",
+        ref_4zqk="data/refs/4ZQK_complex.pdb",
+        ref_pd1_chain="B",
+        ref_pdl1_chain="A",
+        cutoff_A=5.0,
+    )
+    assert 80 <= pct <= 95, f"expected 80-95% overlap, got {pct:.1f}%"

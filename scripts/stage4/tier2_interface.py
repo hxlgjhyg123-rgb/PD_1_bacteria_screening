@@ -7,7 +7,8 @@ This module exposes three functions (added incrementally across tasks):
 """
 from __future__ import annotations
 from typing import Tuple
-from Bio.PDB import PDBParser, NeighborSearch
+import numpy as np
+from Bio.PDB import PDBParser, NeighborSearch, Superimposer
 
 CANONICAL_PD1_TO_PDL1 = {66, 68, 78, 85, 86, 131, 132, 134, 136}
 BROAD_PD1_TO_PDL1 = {64, 66, 68, 74, 75, 76, 77, 78, 84, 85, 86, 87, 88,
@@ -70,3 +71,60 @@ def interface_pd1_residues(
         sorted(i + pd1_uniprot_offset for i in pd1_iface),
         sorted(q_iface),
     )
+
+
+_AA3to1 = {"ALA": "A", "ARG": "R", "ASN": "N", "ASP": "D", "CYS": "C",
+           "GLU": "E", "GLN": "Q", "GLY": "G", "HIS": "H", "ILE": "I",
+           "LEU": "L", "LYS": "K", "MET": "M", "PHE": "F", "PRO": "P",
+           "SER": "S", "THR": "T", "TRP": "W", "TYR": "Y", "VAL": "V"}
+
+
+def _seq_of(chain) -> str:
+    return "".join(_AA3to1.get(r.resname, "X") for r in chain if r.id[0] == " ")
+
+
+def spatial_overlap_with_pdl1(
+    pred_pdb: str,
+    pred_pd1_chain: str,
+    pred_query_chain: str,
+    ref_4zqk: str,
+    ref_pd1_chain: str,
+    ref_pdl1_chain: str,
+    cutoff_A: float = 5.0,
+) -> float:
+    """% of pred-query Cα within cutoff_A of any 4ZQK PD-L1 Cα,
+    after superposing pred PD-1 chain onto 4ZQK PD-1 chain."""
+    pred = _parser.get_structure("p", pred_pdb)[0]
+    ref = _parser.get_structure("r", ref_4zqk)[0]
+    rs = _seq_of(ref[ref_pd1_chain])
+    ps = _seq_of(pred[pred_pd1_chain])
+    # sequence alignment by sliding window (PD-1 is short, exact substring match likely)
+    best_k, best_m = -1, 0
+    for k in range(-5, len(ps) - len(rs) + 5):
+        m = sum(1 for i, c in enumerate(rs)
+                if 0 <= k + i < len(ps) and ps[k + i] == c)
+        if m > best_m:
+            best_m, best_k = m, k
+    if best_m / len(rs) < 0.4:
+        raise ValueError(f"poor PD-1 alignment: {best_m}/{len(rs)} matches")
+    # build Cα pairs
+    ref_res = list(ref[ref_pd1_chain])
+    pred_res = list(pred[pred_pd1_chain])
+    pairs = []
+    for i, c in enumerate(rs):
+        j = best_k + i
+        if not (0 <= j < len(pred_res)) or ps[j] != c:
+            continue
+        if "CA" in ref_res[i] and "CA" in pred_res[j]:
+            pairs.append((ref_res[i]["CA"], pred_res[j]["CA"]))
+    sup = Superimposer()
+    sup.set_atoms([a for a, _ in pairs], [b for _, b in pairs])
+    # apply transform to ALL pred atoms
+    sup.apply([a for c in pred for r in c for a in r])
+    # nearest-distance from each query Cα to nearest PD-L1 Cα
+    query_ca = [r["CA"].coord for r in pred[pred_query_chain] if "CA" in r]
+    pdl1_ca = [r["CA"].coord for r in ref[ref_pdl1_chain] if "CA" in r]
+    if not query_ca or not pdl1_ca:
+        return 0.0
+    dists = [min(np.linalg.norm(q - p) for p in pdl1_ca) for q in query_ca]
+    return 100.0 * sum(1 for d in dists if d < cutoff_A) / len(dists)
