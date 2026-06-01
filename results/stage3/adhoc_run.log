@@ -1,0 +1,9 @@
+Query A0A316RCM8_564_650  len=89
+[Chai-1] dispatching (no-MSA single-seq, matches 504 batch)...
+[Chai-1] iptm=0.240 ptm=0.639 ab_iptm=0.234
+[Boltz-2] dispatching (--use_msa_server)...
+[Boltz-2] iptm=0.480 ptm=0.733 ab_iptm=0.480 conf=0.802
+
+[DONE] -> results/stage3/adhoc/adhoc_result.json
+  Chai-1  ipTM = 0.240
+  Boltz-2 ipTM = 0.480

@@ -1,0 +1,4 @@
+nvidia-smi: GPU 0: NVIDIA A10 (UUID: GPU-c1a8cd2b-0bd5-5401-7b4d-33dd94646aed)
+bench_out: DEV [CudaDevice(id=0)]
+MATMUL_5x4096_sec 2.29
+bench_err: 

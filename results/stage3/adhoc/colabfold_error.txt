@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/root/run_colabfold_adhoc.py", line 94, in predict_colabfold
+    r = subprocess.run(
+  File "/usr/local/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/local/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/local/lib/python3.10/subprocess.py", line 2022, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/local/lib/python3.10/subprocess.py", line 1198, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/opt/cf/localcolabfold/colabfold-conda/bin/colabfold_batch', '--num-recycle', '1', '--num-models', '1', '--model-type', 'alphafold2_multimer_v3', '--msa-mode', 'single_sequence', '/tmp/tmppt3ygspa/in.fasta', '/tmp/tmppt3ygspa/out']' timed out after 3000 seconds

@@ -1,0 +1,7 @@
+job	n	iptm_mean	iptm_min	iptm_max	rank1_iptm	verdict
+ORIG	20	0.877	0.790	0.920	0.920	baseline (off-site, robust 0.79-0.92)
+REF	40	0.885	0.790	0.930	0.930	reproduces ORIG; batch valid
+scram1	20	0.208	0.150	0.470	0.470	FAILS (mean 0.21, max 0.47<0.6) — sequence specificity required
+scram2	40	0.147	0.090	0.340	0.340	FAILS (mean 0.15) — sequence specificity required
+KtoA	40	0.182	0.140	0.250	0.250	FAILS (mean 0.18) — Lys/charge required
+CD2igv	40	0.175	0.060	0.750	0.750	mostly low (mean 0.18) but 1 seed hits 0.75 at CD2 N-term — partial IgV-A-strand promiscuity

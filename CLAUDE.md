@@ -144,3 +144,17 @@
   6. **最终筛过 curated_keep**:22/25(去 3 真核 confirmed + 0 unknown excluded)。`results/stage3/cross_validation.tsv` 含 `origin` 列(`afdb_bacterial` / `mgnify_blast_bacterial` / `mgnify_unknown` / `eukaryotic_contam`)和 `curated_keep` 布尔。
   7. **生物学启示**:之前认为"高 ipTM = 强候选"是不充分的;**MGnify high-ipTM 候选必须 BLAST 落地**才能区分细菌 vs 真核。下一阶段最终 10 候选打分应:(a) 必须 `curated_keep=True`,(b) 优先 `afdb_bacterial`(分类可信),(c) `mgnify_blast_bacterial` 也保留,(d) `mgnify_unknown` 谨慎纳入(top 25 中还有 18 未 BLAST,需补打)。
   8. **下一步可优化**:补跑 top 8-25 的 BLAST(再花 ~$0.2 + 30 min on Modal)以完整清洗 pool。
+- [2026-05-31] Ad-hoc 阴性对照案例:A0A316RCM8(564-650) 89-aa 碱性肽 vs PD-1 — "高 ipTM 但脱靶 + 对照证伪 artifact" 完整案例。
+  1. **跨工具 ipTM 反差**:Chai-1(no MSA,3 recycles)0.24、Boltz-2(MSA,3 recycles)0.48、用户 ColabFold(AF2-Multimer + MSA + 12 recycles + 8 seeds)**0.92**(40/40 模型 0.79-0.93,稳健)。界面分析显示肽贴 PD-1 残基 39-51 + 100-107(N端 A 链区/D-E 环),**0/17 与经典 PD-L1 竞争位点(4ZQK 残基集)重叠**。
+  2. **对照面板(7 jobs)定性**:打乱肽 ×2(保组成)0.15/0.21、K→A 0.18 — **全部崩** → 原序列高 ipTM 是**序列特异**,不是 AF2 对碱性肽的过度对接 artifact。CD2 IgV 诱饵(无关 Ig 折叠)+ 原肽:均值 0.18 但 1 个 seed 跑到 0.75,接触 **CD2 的 N端 A 链区**(与 PD-1 39-51 结构等价位置)→ 肽识别"IgV N端 A 链区"这一**结构特征**,PD-1 受偏好但不绝对独占。
+  3. **结论**:**不是 PD-L1 分子拟态**(off-site,不竞争 PD-L1 位点);**不是 strong 湿实验候选**(对项目主假设阴性);但作为"序列特异 + 非经典位点"案例,对方法学和打分标准有重要启示(见 5)。
+  4. **方法学陷阱(均归档,后续 ad-hoc 必检)**:
+     a. **localcolabfold on L40S/Ada(sm_89)**:bundled jaxlib 缺 Ada 原生 cubins,PTX 回退使 AF2 编译/推理病态慢(>50 min/模型,屡次超时)。**Modal 跑 jax/AF2 必须用 Ampere(A10G/A100)**;Chai/Boltz(PyTorch)在 L40S 无此问题。
+     b. **AF2-Multimer 需 7-10 轮 recycle 才"咬合"进高 ipTM**;Chai/Boltz 默认 3 轮不会到达。**"3 vs 12 recycles" 是真实方法学变量**,可独立解释跨工具差异——不能仅凭 Chai/Boltz 低就否定 AF2 高,需用对照而非默认值差异判定。
+     c. **Modal Volume 竞态**:overlapping detached run 共用 Volume 互相覆盖标记文件,导致轮询读到旧 run 的结果。每个 ad-hoc run 用唯一 Volume 名或不同标记前缀。
+     d. **CN→Modal 长连接断**:同步 `.remote()` 等长连接易在国内被中断。改用 `modal run --detach` + Volume 持久化 + 短连接轮询拿结果(模板:`scripts/stage3/run_colabfold_adhoc.py`)。
+  5. **Stage 4 打分修正(重要,需采纳)**:经此案例,**"不在经典 PD-L1 位点"不应作为硬过滤**——对照证伪 artifact 后,可能是真特异的非经典 PD-1 binder(可能的变构/聚集机制)。建议二维分类:
+     - 经典位点 + 特异稳健 → **经典 PD-L1 拟态**(最高优先)
+     - 非经典位点 + 对照验证特异 + 折叠 → **"非经典 PD-1 调节剂"候选**(保留,湿实验余力探索)
+     - 任意位点 + 对照崩(scramble/decoy 复现)→ **淘汰**(真 artifact)
+  6. **产物**:`results/stage3/adhoc/`(6 个 ColabFold ZIP 提取、对照面板、汇总 TSV);[scripts/stage3/run_adhoc_query.py](scripts/stage3/run_adhoc_query.py);[scripts/stage3/run_colabfold_adhoc.py](scripts/stage3/run_colabfold_adhoc.py);[results/stage3/adhoc/controls_summary.tsv](results/stage3/adhoc/controls_summary.tsv);[results/stage3/adhoc/controls_verdict.tsv](results/stage3/adhoc/controls_verdict.tsv)。

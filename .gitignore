@@ -25,3 +25,16 @@ results/stage3/msa/*.a3m
 # (126M, rebuildable on Modal). boltz2 top-10 predictions are small and kept.
 results/stage3/chai1_batch/predictions/
 results/stage3/taxonomy/mmseqs_tmp/
+
+# Stage 3 ad-hoc ColabFold raw bulk (MSA + per-prediction bundles, rebuildable).
+# Summaries (controls_*.tsv) carry all the ipTM/pTM data; rank_001 kept for
+# interface inspection. Everything else excluded.
+results/stage3/adhoc/**/*_env/
+results/stage3/adhoc/**/*_pairgreedy/
+results/stage3/adhoc/**/*.a3m
+results/stage3/adhoc/**/*_predicted_aligned_error_v1.json
+results/stage3/adhoc/**/*_pae.png
+results/stage3/adhoc/**/*_scores_rank_00[2-9]_*.json
+results/stage3/adhoc/**/*_scores_rank_0[1-9][0-9]_*.json
+results/stage3/adhoc/**/*_unrelaxed_rank_00[2-9]_*.pdb
+results/stage3/adhoc/**/*_unrelaxed_rank_0[1-9][0-9]_*.pdb

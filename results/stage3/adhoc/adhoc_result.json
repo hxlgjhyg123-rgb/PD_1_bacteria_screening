@@ -1,0 +1,20 @@
+{
+  "target_id": "A0A316RCM8_564_650",
+  "sequence": "NPAKKIVAAKKKINTKKGKTVKIVIKVAAKNPKKVTTDAVKVSGKKIKVKKITKKAGKITIKVKALKKGKRIVKIKVGKASTKVTLNVR",
+  "len": 89,
+  "chai": {
+    "target_id": "A0A316RCM8_564_650",
+    "iptm": 0.24031125009059906,
+    "ptm": 0.6387909650802612,
+    "ab_iptm": 0.2341955006122589,
+    "aggregate_score": 0.32000720500946045
+  },
+  "boltz": {
+    "target_id": "A0A316RCM8_564_650",
+    "iptm": 0.4798022210597992,
+    "ptm": 0.7333502173423767,
+    "ab_iptm": 0.4798022210597992,
+    "confidence_score": 0.8015432357788086,
+    "complex_plddt": 0.881978452205658
+  }
+}

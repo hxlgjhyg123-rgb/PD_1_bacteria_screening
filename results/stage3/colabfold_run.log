@@ -1,0 +1,154 @@
+Query A0A316RCM8_564_650 len=89  vs PD-1 ECD len=117
+[ColabFold/AF2-Multimer] dispatching (mmseqs2 MSA, multimer_v3)...
+[modal-client] 2026-05-22T09:36:23+0800 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 369, in recv_initial_metadata
+    headers = await self._stream.recv_headers()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/protocol.py", line 342, in recv_headers
+    await self.headers_received.wait()
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/asyncio/locks.py", line 212, in wait
+    await fut
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_grpc_client.py", line 158, in direct
+    return await self.client._call_unary(self.wrapped_method, req, timeout=timeout, metadata=metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/client.py", line 347, in _call_unary
+    return await self._call_safely(coro, grpclib_method.name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/client.py", line 304, in _call_safely
+    return await request_task
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 913, in __call__
+    reply = await stream.recv_message()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 426, in recv_message
+    await self.recv_initial_metadata()
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 368, in recv_initial_metadata
+    with self._wrapper:
+         ^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/utils.py", line 70, in __exit__
+    raise self._error
+TimeoutError: Deadline exceeded
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConnectionError: Deadline exceeded
+[modal-client] 2026-05-22T09:37:45+0800 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 369, in recv_initial_metadata
+    headers = await self._stream.recv_headers()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/protocol.py", line 342, in recv_headers
+    await self.headers_received.wait()
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/asyncio/locks.py", line 212, in wait
+    await fut
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_grpc_client.py", line 158, in direct
+    return await self.client._call_unary(self.wrapped_method, req, timeout=timeout, metadata=metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/client.py", line 347, in _call_unary
+    return await self._call_safely(coro, grpclib_method.name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/client.py", line 304, in _call_safely
+    return await request_task
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 913, in __call__
+    reply = await stream.recv_message()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 426, in recv_message
+    await self.recv_initial_metadata()
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 368, in recv_initial_metadata
+    with self._wrapper:
+         ^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/utils.py", line 70, in __exit__
+    raise self._error
+TimeoutError: Deadline exceeded
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConnectionError: Deadline exceeded
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 369, in recv_initial_metadata
+    headers = await self._stream.recv_headers()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/protocol.py", line 342, in recv_headers
+    await self.headers_received.wait()
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/asyncio/locks.py", line 212, in wait
+    await fut
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_grpc_client.py", line 158, in direct
+    return await self.client._call_unary(self.wrapped_method, req, timeout=timeout, metadata=metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/client.py", line 347, in _call_unary
+    return await self._call_safely(coro, grpclib_method.name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/client.py", line 304, in _call_safely
+    return await request_task
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 913, in __call__
+    reply = await stream.recv_message()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 426, in recv_message
+    await self.recv_initial_metadata()
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/client.py", line 368, in recv_initial_metadata
+    with self._wrapper:
+         ^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/grpclib/utils.py", line 70, in __exit__
+    raise self._error
+TimeoutError: Deadline exceeded
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage3/run_colabfold_adhoc.py", line 127, in <module>
+    main()
+  File "/home/brook/projects/PD_1_bacteria_screening/scripts/stage3/run_colabfold_adhoc.py", line 116, in main
+    res = predict_colabfold.remote(TID, SEQ, PD1_ECD_SEQ)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_object.py", line 46, in wrapped
+    return await method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_functions.py", line 1699, in remote
+    return await self._call_function(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_functions.py", line 1643, in _call_function
+    return await invocation.run_function()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_functions.py", line 290, in run_function
+    item = await self._get_single_output()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_functions.py", line 271, in _get_single_output
+    await self.pop_function_call_outputs(
+  File "/home/brook/miniconda3/envs/pdl1/lib/python3.12/site-packages/modal/_functions.py", line 244, in pop_function_call_outputs
+    response: api_pb2.FunctionGetOutputsResponse = await self.stub.FunctionGetOutputs(
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+modal.exception.ConnectionError: Deadline exceeded

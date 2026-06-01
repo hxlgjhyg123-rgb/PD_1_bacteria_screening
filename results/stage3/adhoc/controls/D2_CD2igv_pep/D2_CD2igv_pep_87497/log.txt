@@ -1,0 +1,416 @@
+2026-05-25 16:24:00,718 Running on GPU
+2026-05-25 16:24:01,074 Found 5 citations for tools or databases
+2026-05-25 16:24:01,075 Query 1/1: D2_CD2igv_pep_87497 (length 193)
+2026-05-25 16:24:01,418 Sleeping for 5s. Reason: PENDING
+2026-05-25 16:24:06,723 Sleeping for 9s. Reason: RUNNING
+2026-05-25 16:24:16,003 Sleeping for 5s. Reason: RUNNING
+2026-05-25 16:24:21,287 Sleeping for 9s. Reason: RUNNING
+2026-05-25 16:24:31,301 Sleeping for 8s. Reason: PENDING
+2026-05-25 16:24:39,598 Sleeping for 5s. Reason: RUNNING
+2026-05-25 16:24:46,055 Setting max_seq=508, max_extra_seq=960
+2026-05-25 16:25:44,996 alphafold2_multimer_v3_model_1_seed_000 recycle=0 pLDDT=83.4 pTM=0.492 ipTM=0.0772
+2026-05-25 16:26:30,007 alphafold2_multimer_v3_model_1_seed_000 recycle=1 pLDDT=83.1 pTM=0.543 ipTM=0.198 tol=10.1
+2026-05-25 16:26:42,398 alphafold2_multimer_v3_model_1_seed_000 recycle=2 pLDDT=81.4 pTM=0.541 ipTM=0.168 tol=2.64
+2026-05-25 16:26:54,929 alphafold2_multimer_v3_model_1_seed_000 recycle=3 pLDDT=82.9 pTM=0.503 ipTM=0.107 tol=1.21
+2026-05-25 16:27:07,566 alphafold2_multimer_v3_model_1_seed_000 recycle=4 pLDDT=82.9 pTM=0.497 ipTM=0.0922 tol=0.284
+2026-05-25 16:27:07,567 alphafold2_multimer_v3_model_1_seed_000 took 134.2s (4 recycles)
+2026-05-25 16:27:20,533 alphafold2_multimer_v3_model_2_seed_000 recycle=0 pLDDT=82 pTM=0.486 ipTM=0.0633
+2026-05-25 16:27:33,483 alphafold2_multimer_v3_model_2_seed_000 recycle=1 pLDDT=84.5 pTM=0.482 ipTM=0.0637 tol=5.3
+2026-05-25 16:27:46,558 alphafold2_multimer_v3_model_2_seed_000 recycle=2 pLDDT=84.5 pTM=0.484 ipTM=0.0603 tol=2.13
+2026-05-25 16:27:59,795 alphafold2_multimer_v3_model_2_seed_000 recycle=3 pLDDT=84.9 pTM=0.481 ipTM=0.0566 tol=2
+2026-05-25 16:28:13,211 alphafold2_multimer_v3_model_2_seed_000 recycle=4 pLDDT=84.5 pTM=0.484 ipTM=0.0609 tol=1.25
+2026-05-25 16:28:26,778 alphafold2_multimer_v3_model_2_seed_000 recycle=5 pLDDT=84.5 pTM=0.479 ipTM=0.0554 tol=0.705
+2026-05-25 16:28:40,328 alphafold2_multimer_v3_model_2_seed_000 recycle=6 pLDDT=85.2 pTM=0.479 ipTM=0.058 tol=0.851
+2026-05-25 16:28:53,800 alphafold2_multimer_v3_model_2_seed_000 recycle=7 pLDDT=84.6 pTM=0.479 ipTM=0.0583 tol=0.606
+2026-05-25 16:29:07,194 alphafold2_multimer_v3_model_2_seed_000 recycle=8 pLDDT=84.6 pTM=0.481 ipTM=0.0565 tol=1.11
+2026-05-25 16:29:20,553 alphafold2_multimer_v3_model_2_seed_000 recycle=9 pLDDT=84.1 pTM=0.482 ipTM=0.0574 tol=0.507
+2026-05-25 16:29:33,922 alphafold2_multimer_v3_model_2_seed_000 recycle=10 pLDDT=84.4 pTM=0.484 ipTM=0.0604 tol=1.22
+2026-05-25 16:29:47,303 alphafold2_multimer_v3_model_2_seed_000 recycle=11 pLDDT=84.2 pTM=0.48 ipTM=0.0569 tol=1.34
+2026-05-25 16:30:00,702 alphafold2_multimer_v3_model_2_seed_000 recycle=12 pLDDT=84.8 pTM=0.479 ipTM=0.0568 tol=2.61
+2026-05-25 16:30:00,702 alphafold2_multimer_v3_model_2_seed_000 took 173.0s (12 recycles)
+2026-05-25 16:30:14,265 alphafold2_multimer_v3_model_3_seed_000 recycle=0 pLDDT=81.9 pTM=0.478 ipTM=0.0593
+2026-05-25 16:30:27,705 alphafold2_multimer_v3_model_3_seed_000 recycle=1 pLDDT=86.7 pTM=0.493 ipTM=0.057 tol=4.12
+2026-05-25 16:30:41,181 alphafold2_multimer_v3_model_3_seed_000 recycle=2 pLDDT=87.7 pTM=0.499 ipTM=0.0612 tol=1.96
+2026-05-25 16:30:54,610 alphafold2_multimer_v3_model_3_seed_000 recycle=3 pLDDT=88.2 pTM=0.499 ipTM=0.0613 tol=1.05
+2026-05-25 16:31:08,106 alphafold2_multimer_v3_model_3_seed_000 recycle=4 pLDDT=87.6 pTM=0.5 ipTM=0.0659 tol=0.872
+2026-05-25 16:31:21,568 alphafold2_multimer_v3_model_3_seed_000 recycle=5 pLDDT=87.9 pTM=0.503 ipTM=0.0676 tol=0.828
+2026-05-25 16:31:34,991 alphafold2_multimer_v3_model_3_seed_000 recycle=6 pLDDT=87.5 pTM=0.504 ipTM=0.0703 tol=0.484
+2026-05-25 16:31:34,992 alphafold2_multimer_v3_model_3_seed_000 took 94.2s (6 recycles)
+2026-05-25 16:31:48,548 alphafold2_multimer_v3_model_4_seed_000 recycle=0 pLDDT=82.5 pTM=0.523 ipTM=0.151
+2026-05-25 16:32:01,952 alphafold2_multimer_v3_model_4_seed_000 recycle=1 pLDDT=89 pTM=0.772 ipTM=0.67 tol=1.97
+2026-05-25 16:32:15,351 alphafold2_multimer_v3_model_4_seed_000 recycle=2 pLDDT=90.4 pTM=0.812 ipTM=0.75 tol=0.456
+2026-05-25 16:32:15,352 alphafold2_multimer_v3_model_4_seed_000 took 40.2s (2 recycles)
+2026-05-25 16:32:28,885 alphafold2_multimer_v3_model_5_seed_000 recycle=0 pLDDT=82 pTM=0.494 ipTM=0.0721
+2026-05-25 16:32:42,296 alphafold2_multimer_v3_model_5_seed_000 recycle=1 pLDDT=81.8 pTM=0.489 ipTM=0.0753 tol=2.69
+2026-05-25 16:32:55,686 alphafold2_multimer_v3_model_5_seed_000 recycle=2 pLDDT=82.6 pTM=0.499 ipTM=0.0798 tol=2.57
+2026-05-25 16:33:09,103 alphafold2_multimer_v3_model_5_seed_000 recycle=3 pLDDT=84.3 pTM=0.504 ipTM=0.0784 tol=0.566
+2026-05-25 16:33:22,492 alphafold2_multimer_v3_model_5_seed_000 recycle=4 pLDDT=83.4 pTM=0.507 ipTM=0.0843 tol=0.538
+2026-05-25 16:33:35,900 alphafold2_multimer_v3_model_5_seed_000 recycle=5 pLDDT=84.1 pTM=0.509 ipTM=0.0861 tol=0.353
+2026-05-25 16:33:35,900 alphafold2_multimer_v3_model_5_seed_000 took 80.4s (5 recycles)
+2026-05-25 16:33:49,508 alphafold2_multimer_v3_model_1_seed_001 recycle=0 pLDDT=83.2 pTM=0.496 ipTM=0.101
+2026-05-25 16:34:02,988 alphafold2_multimer_v3_model_1_seed_001 recycle=1 pLDDT=83.1 pTM=0.541 ipTM=0.187 tol=2.09
+2026-05-25 16:34:16,424 alphafold2_multimer_v3_model_1_seed_001 recycle=2 pLDDT=83.1 pTM=0.547 ipTM=0.167 tol=1.82
+2026-05-25 16:34:29,868 alphafold2_multimer_v3_model_1_seed_001 recycle=3 pLDDT=85 pTM=0.51 ipTM=0.0885 tol=1.23
+2026-05-25 16:34:43,307 alphafold2_multimer_v3_model_1_seed_001 recycle=4 pLDDT=86.6 pTM=0.502 ipTM=0.071 tol=0.96
+2026-05-25 16:34:56,723 alphafold2_multimer_v3_model_1_seed_001 recycle=5 pLDDT=84.6 pTM=0.496 ipTM=0.0703 tol=6.29
+2026-05-25 16:35:10,145 alphafold2_multimer_v3_model_1_seed_001 recycle=6 pLDDT=88.7 pTM=0.501 ipTM=0.0569 tol=7.91
+2026-05-25 16:35:23,570 alphafold2_multimer_v3_model_1_seed_001 recycle=7 pLDDT=87.4 pTM=0.499 ipTM=0.0611 tol=1.11
+2026-05-25 16:35:37,002 alphafold2_multimer_v3_model_1_seed_001 recycle=8 pLDDT=87.7 pTM=0.498 ipTM=0.0571 tol=1.05
+2026-05-25 16:35:50,448 alphafold2_multimer_v3_model_1_seed_001 recycle=9 pLDDT=87.6 pTM=0.5 ipTM=0.0557 tol=1.18
+2026-05-25 16:36:03,907 alphafold2_multimer_v3_model_1_seed_001 recycle=10 pLDDT=86.8 pTM=0.499 ipTM=0.0638 tol=8.93
+2026-05-25 16:36:17,329 alphafold2_multimer_v3_model_1_seed_001 recycle=11 pLDDT=86.7 pTM=0.5 ipTM=0.0676 tol=1.92
+2026-05-25 16:36:30,797 alphafold2_multimer_v3_model_1_seed_001 recycle=12 pLDDT=85.6 pTM=0.497 ipTM=0.0569 tol=7.79
+2026-05-25 16:36:30,797 alphafold2_multimer_v3_model_1_seed_001 took 174.8s (12 recycles)
+2026-05-25 16:36:44,439 alphafold2_multimer_v3_model_2_seed_001 recycle=0 pLDDT=80.8 pTM=0.488 ipTM=0.0735
+2026-05-25 16:36:57,857 alphafold2_multimer_v3_model_2_seed_001 recycle=1 pLDDT=84.9 pTM=0.482 ipTM=0.0618 tol=5.39
+2026-05-25 16:37:11,263 alphafold2_multimer_v3_model_2_seed_001 recycle=2 pLDDT=84.8 pTM=0.484 ipTM=0.0616 tol=1.94
+2026-05-25 16:37:24,660 alphafold2_multimer_v3_model_2_seed_001 recycle=3 pLDDT=84.6 pTM=0.482 ipTM=0.0593 tol=0.412
+2026-05-25 16:37:24,661 alphafold2_multimer_v3_model_2_seed_001 took 53.7s (3 recycles)
+2026-05-25 16:37:38,178 alphafold2_multimer_v3_model_3_seed_001 recycle=0 pLDDT=81.4 pTM=0.475 ipTM=0.0668
+2026-05-25 16:37:51,623 alphafold2_multimer_v3_model_3_seed_001 recycle=1 pLDDT=85 pTM=0.483 ipTM=0.0645 tol=2.88
+2026-05-25 16:38:05,027 alphafold2_multimer_v3_model_3_seed_001 recycle=2 pLDDT=85.9 pTM=0.49 ipTM=0.0678 tol=2.2
+2026-05-25 16:38:18,430 alphafold2_multimer_v3_model_3_seed_001 recycle=3 pLDDT=86.8 pTM=0.493 ipTM=0.0682 tol=1.13
+2026-05-25 16:38:31,812 alphafold2_multimer_v3_model_3_seed_001 recycle=4 pLDDT=86.4 pTM=0.49 ipTM=0.0698 tol=0.788
+2026-05-25 16:38:45,211 alphafold2_multimer_v3_model_3_seed_001 recycle=5 pLDDT=86.1 pTM=0.492 ipTM=0.07 tol=0.532
+2026-05-25 16:38:58,619 alphafold2_multimer_v3_model_3_seed_001 recycle=6 pLDDT=86.9 pTM=0.495 ipTM=0.0704 tol=0.675
+2026-05-25 16:39:12,062 alphafold2_multimer_v3_model_3_seed_001 recycle=7 pLDDT=86.1 pTM=0.492 ipTM=0.0706 tol=0.716
+2026-05-25 16:39:25,527 alphafold2_multimer_v3_model_3_seed_001 recycle=8 pLDDT=86.7 pTM=0.497 ipTM=0.071 tol=0.556
+2026-05-25 16:39:38,970 alphafold2_multimer_v3_model_3_seed_001 recycle=9 pLDDT=86.1 pTM=0.493 ipTM=0.0717 tol=0.557
+2026-05-25 16:39:52,405 alphafold2_multimer_v3_model_3_seed_001 recycle=10 pLDDT=87.1 pTM=0.498 ipTM=0.071 tol=0.699
+2026-05-25 16:40:05,854 alphafold2_multimer_v3_model_3_seed_001 recycle=11 pLDDT=87 pTM=0.495 ipTM=0.0663 tol=0.323
+2026-05-25 16:40:05,855 alphafold2_multimer_v3_model_3_seed_001 took 161.1s (11 recycles)
+2026-05-25 16:40:19,424 alphafold2_multimer_v3_model_4_seed_001 recycle=0 pLDDT=81.2 pTM=0.5 ipTM=0.0992
+2026-05-25 16:40:32,879 alphafold2_multimer_v3_model_4_seed_001 recycle=1 pLDDT=88.8 pTM=0.79 ipTM=0.729 tol=2.65
+2026-05-25 16:40:46,284 alphafold2_multimer_v3_model_4_seed_001 recycle=2 pLDDT=86.9 pTM=0.708 ipTM=0.55 tol=0.853
+2026-05-25 16:40:59,710 alphafold2_multimer_v3_model_4_seed_001 recycle=3 pLDDT=89.6 pTM=0.786 ipTM=0.708 tol=0.3
+2026-05-25 16:40:59,711 alphafold2_multimer_v3_model_4_seed_001 took 53.7s (3 recycles)
+2026-05-25 16:41:13,263 alphafold2_multimer_v3_model_5_seed_001 recycle=0 pLDDT=81.8 pTM=0.495 ipTM=0.0713
+2026-05-25 16:41:26,680 alphafold2_multimer_v3_model_5_seed_001 recycle=1 pLDDT=82.6 pTM=0.49 ipTM=0.0643 tol=3.58
+2026-05-25 16:41:40,072 alphafold2_multimer_v3_model_5_seed_001 recycle=2 pLDDT=82.4 pTM=0.488 ipTM=0.0713 tol=3.66
+2026-05-25 16:41:53,511 alphafold2_multimer_v3_model_5_seed_001 recycle=3 pLDDT=82.6 pTM=0.499 ipTM=0.0798 tol=2.4
+2026-05-25 16:42:06,945 alphafold2_multimer_v3_model_5_seed_001 recycle=4 pLDDT=83.6 pTM=0.507 ipTM=0.0836 tol=2.43
+2026-05-25 16:42:20,366 alphafold2_multimer_v3_model_5_seed_001 recycle=5 pLDDT=83.8 pTM=0.504 ipTM=0.0834 tol=1.01
+2026-05-25 16:42:33,768 alphafold2_multimer_v3_model_5_seed_001 recycle=6 pLDDT=84.4 pTM=0.508 ipTM=0.0859 tol=0.477
+2026-05-25 16:42:33,769 alphafold2_multimer_v3_model_5_seed_001 took 93.9s (6 recycles)
+2026-05-25 16:42:47,313 alphafold2_multimer_v3_model_1_seed_002 recycle=0 pLDDT=82.7 pTM=0.503 ipTM=0.0998
+2026-05-25 16:43:00,718 alphafold2_multimer_v3_model_1_seed_002 recycle=1 pLDDT=82.2 pTM=0.5 ipTM=0.11 tol=3.67
+2026-05-25 16:43:14,106 alphafold2_multimer_v3_model_1_seed_002 recycle=2 pLDDT=87.1 pTM=0.718 ipTM=0.562 tol=2.65
+2026-05-25 16:43:27,517 alphafold2_multimer_v3_model_1_seed_002 recycle=3 pLDDT=84.7 pTM=0.633 ipTM=0.365 tol=0.614
+2026-05-25 16:43:40,914 alphafold2_multimer_v3_model_1_seed_002 recycle=4 pLDDT=82.6 pTM=0.526 ipTM=0.144 tol=0.619
+2026-05-25 16:43:54,304 alphafold2_multimer_v3_model_1_seed_002 recycle=5 pLDDT=82.3 pTM=0.513 ipTM=0.121 tol=0.732
+2026-05-25 16:44:07,717 alphafold2_multimer_v3_model_1_seed_002 recycle=6 pLDDT=83.9 pTM=0.498 ipTM=0.0884 tol=0.396
+2026-05-25 16:44:07,718 alphafold2_multimer_v3_model_1_seed_002 took 93.8s (6 recycles)
+2026-05-25 16:44:21,288 alphafold2_multimer_v3_model_2_seed_002 recycle=0 pLDDT=80.4 pTM=0.491 ipTM=0.0774
+2026-05-25 16:44:34,766 alphafold2_multimer_v3_model_2_seed_002 recycle=1 pLDDT=82.9 pTM=0.482 ipTM=0.0598 tol=3.88
+2026-05-25 16:44:48,242 alphafold2_multimer_v3_model_2_seed_002 recycle=2 pLDDT=85.1 pTM=0.483 ipTM=0.0597 tol=4.06
+2026-05-25 16:45:01,731 alphafold2_multimer_v3_model_2_seed_002 recycle=3 pLDDT=84.8 pTM=0.481 ipTM=0.0588 tol=0.902
+2026-05-25 16:45:15,165 alphafold2_multimer_v3_model_2_seed_002 recycle=4 pLDDT=85.2 pTM=0.483 ipTM=0.0563 tol=0.569
+2026-05-25 16:45:28,610 alphafold2_multimer_v3_model_2_seed_002 recycle=5 pLDDT=85.3 pTM=0.481 ipTM=0.0559 tol=0.776
+2026-05-25 16:45:42,050 alphafold2_multimer_v3_model_2_seed_002 recycle=6 pLDDT=85.1 pTM=0.481 ipTM=0.0566 tol=0.932
+2026-05-25 16:45:55,462 alphafold2_multimer_v3_model_2_seed_002 recycle=7 pLDDT=84.2 pTM=0.478 ipTM=0.06 tol=0.486
+2026-05-25 16:45:55,463 alphafold2_multimer_v3_model_2_seed_002 took 107.6s (7 recycles)
+2026-05-25 16:46:09,023 alphafold2_multimer_v3_model_3_seed_002 recycle=0 pLDDT=80.8 pTM=0.476 ipTM=0.069
+2026-05-25 16:46:22,472 alphafold2_multimer_v3_model_3_seed_002 recycle=1 pLDDT=87.1 pTM=0.494 ipTM=0.0612 tol=4.23
+2026-05-25 16:46:35,885 alphafold2_multimer_v3_model_3_seed_002 recycle=2 pLDDT=87.4 pTM=0.499 ipTM=0.0642 tol=1.7
+2026-05-25 16:46:49,298 alphafold2_multimer_v3_model_3_seed_002 recycle=3 pLDDT=88.6 pTM=0.505 ipTM=0.0703 tol=1.59
+2026-05-25 16:47:02,712 alphafold2_multimer_v3_model_3_seed_002 recycle=4 pLDDT=87.8 pTM=0.501 ipTM=0.0662 tol=1.03
+2026-05-25 16:47:16,158 alphafold2_multimer_v3_model_3_seed_002 recycle=5 pLDDT=87.9 pTM=0.503 ipTM=0.067 tol=0.592
+2026-05-25 16:47:29,613 alphafold2_multimer_v3_model_3_seed_002 recycle=6 pLDDT=88 pTM=0.503 ipTM=0.0707 tol=0.188
+2026-05-25 16:47:29,614 alphafold2_multimer_v3_model_3_seed_002 took 94.0s (6 recycles)
+2026-05-25 16:47:43,270 alphafold2_multimer_v3_model_4_seed_002 recycle=0 pLDDT=81.8 pTM=0.513 ipTM=0.137
+2026-05-25 16:47:56,686 alphafold2_multimer_v3_model_4_seed_002 recycle=1 pLDDT=88.8 pTM=0.771 ipTM=0.684 tol=2.2
+2026-05-25 16:48:10,081 alphafold2_multimer_v3_model_4_seed_002 recycle=2 pLDDT=86.9 pTM=0.711 ipTM=0.561 tol=0.555
+2026-05-25 16:48:23,477 alphafold2_multimer_v3_model_4_seed_002 recycle=3 pLDDT=88.8 pTM=0.761 ipTM=0.656 tol=0.141
+2026-05-25 16:48:23,478 alphafold2_multimer_v3_model_4_seed_002 took 53.7s (3 recycles)
+2026-05-25 16:48:37,031 alphafold2_multimer_v3_model_5_seed_002 recycle=0 pLDDT=81.2 pTM=0.493 ipTM=0.0712
+2026-05-25 16:48:50,450 alphafold2_multimer_v3_model_5_seed_002 recycle=1 pLDDT=82.9 pTM=0.494 ipTM=0.0593 tol=3.71
+2026-05-25 16:49:03,865 alphafold2_multimer_v3_model_5_seed_002 recycle=2 pLDDT=84.1 pTM=0.498 ipTM=0.0685 tol=1.96
+2026-05-25 16:49:17,298 alphafold2_multimer_v3_model_5_seed_002 recycle=3 pLDDT=84.7 pTM=0.503 ipTM=0.0737 tol=1.35
+2026-05-25 16:49:30,750 alphafold2_multimer_v3_model_5_seed_002 recycle=4 pLDDT=84.6 pTM=0.509 ipTM=0.0806 tol=3
+2026-05-25 16:49:44,199 alphafold2_multimer_v3_model_5_seed_002 recycle=5 pLDDT=84.2 pTM=0.508 ipTM=0.0861 tol=2.17
+2026-05-25 16:49:57,682 alphafold2_multimer_v3_model_5_seed_002 recycle=6 pLDDT=84.5 pTM=0.508 ipTM=0.0858 tol=0.771
+2026-05-25 16:50:11,160 alphafold2_multimer_v3_model_5_seed_002 recycle=7 pLDDT=84.6 pTM=0.509 ipTM=0.0882 tol=0.991
+2026-05-25 16:50:24,639 alphafold2_multimer_v3_model_5_seed_002 recycle=8 pLDDT=84.2 pTM=0.508 ipTM=0.0898 tol=1.27
+2026-05-25 16:50:38,066 alphafold2_multimer_v3_model_5_seed_002 recycle=9 pLDDT=84.2 pTM=0.509 ipTM=0.0897 tol=0.528
+2026-05-25 16:50:51,494 alphafold2_multimer_v3_model_5_seed_002 recycle=10 pLDDT=84.7 pTM=0.51 ipTM=0.0873 tol=0.436
+2026-05-25 16:50:51,495 alphafold2_multimer_v3_model_5_seed_002 took 147.9s (10 recycles)
+2026-05-25 16:51:05,081 alphafold2_multimer_v3_model_1_seed_003 recycle=0 pLDDT=84.2 pTM=0.496 ipTM=0.0642
+2026-05-25 16:51:18,526 alphafold2_multimer_v3_model_1_seed_003 recycle=1 pLDDT=83.6 pTM=0.506 ipTM=0.118 tol=9.76
+2026-05-25 16:51:31,945 alphafold2_multimer_v3_model_1_seed_003 recycle=2 pLDDT=80.3 pTM=0.534 ipTM=0.16 tol=4.07
+2026-05-25 16:51:45,373 alphafold2_multimer_v3_model_1_seed_003 recycle=3 pLDDT=82.1 pTM=0.504 ipTM=0.104 tol=0.966
+2026-05-25 16:51:58,816 alphafold2_multimer_v3_model_1_seed_003 recycle=4 pLDDT=85.4 pTM=0.493 ipTM=0.0685 tol=2.35
+2026-05-25 16:52:12,259 alphafold2_multimer_v3_model_1_seed_003 recycle=5 pLDDT=85.7 pTM=0.496 ipTM=0.064 tol=5.12
+2026-05-25 16:52:25,700 alphafold2_multimer_v3_model_1_seed_003 recycle=6 pLDDT=87.3 pTM=0.494 ipTM=0.0537 tol=7.22
+2026-05-25 16:52:39,131 alphafold2_multimer_v3_model_1_seed_003 recycle=7 pLDDT=87.4 pTM=0.494 ipTM=0.0508 tol=2.5
+2026-05-25 16:52:52,607 alphafold2_multimer_v3_model_1_seed_003 recycle=8 pLDDT=87.4 pTM=0.495 ipTM=0.0531 tol=1.16
+2026-05-25 16:53:06,086 alphafold2_multimer_v3_model_1_seed_003 recycle=9 pLDDT=87.3 pTM=0.496 ipTM=0.0528 tol=1.19
+2026-05-25 16:53:19,545 alphafold2_multimer_v3_model_1_seed_003 recycle=10 pLDDT=87.1 pTM=0.495 ipTM=0.0554 tol=0.303
+2026-05-25 16:53:19,546 alphafold2_multimer_v3_model_1_seed_003 took 147.9s (10 recycles)
+2026-05-25 16:53:33,138 alphafold2_multimer_v3_model_2_seed_003 recycle=0 pLDDT=78.6 pTM=0.485 ipTM=0.0661
+2026-05-25 16:53:46,583 alphafold2_multimer_v3_model_2_seed_003 recycle=1 pLDDT=84.2 pTM=0.486 ipTM=0.0689 tol=6.88
+2026-05-25 16:54:00,000 alphafold2_multimer_v3_model_2_seed_003 recycle=2 pLDDT=83.4 pTM=0.481 ipTM=0.0643 tol=1.75
+2026-05-25 16:54:13,376 alphafold2_multimer_v3_model_2_seed_003 recycle=3 pLDDT=84.1 pTM=0.481 ipTM=0.0601 tol=0.776
+2026-05-25 16:54:26,734 alphafold2_multimer_v3_model_2_seed_003 recycle=4 pLDDT=84.3 pTM=0.479 ipTM=0.0604 tol=0.526
+2026-05-25 16:54:40,146 alphafold2_multimer_v3_model_2_seed_003 recycle=5 pLDDT=84.9 pTM=0.482 ipTM=0.0603 tol=0.554
+2026-05-25 16:54:53,580 alphafold2_multimer_v3_model_2_seed_003 recycle=6 pLDDT=84.3 pTM=0.479 ipTM=0.0576 tol=0.541
+2026-05-25 16:55:07,032 alphafold2_multimer_v3_model_2_seed_003 recycle=7 pLDDT=84.2 pTM=0.479 ipTM=0.0587 tol=0.528
+2026-05-25 16:55:20,502 alphafold2_multimer_v3_model_2_seed_003 recycle=8 pLDDT=84.8 pTM=0.479 ipTM=0.0597 tol=1.02
+2026-05-25 16:55:33,952 alphafold2_multimer_v3_model_2_seed_003 recycle=9 pLDDT=84.8 pTM=0.482 ipTM=0.0611 tol=0.698
+2026-05-25 16:55:47,427 alphafold2_multimer_v3_model_2_seed_003 recycle=10 pLDDT=83.5 pTM=0.479 ipTM=0.0594 tol=0.611
+2026-05-25 16:56:00,896 alphafold2_multimer_v3_model_2_seed_003 recycle=11 pLDDT=84.2 pTM=0.482 ipTM=0.0609 tol=0.597
+2026-05-25 16:56:14,333 alphafold2_multimer_v3_model_2_seed_003 recycle=12 pLDDT=84.7 pTM=0.482 ipTM=0.0584 tol=0.393
+2026-05-25 16:56:14,334 alphafold2_multimer_v3_model_2_seed_003 took 174.7s (12 recycles)
+2026-05-25 16:56:27,913 alphafold2_multimer_v3_model_3_seed_003 recycle=0 pLDDT=83.4 pTM=0.486 ipTM=0.0624
+2026-05-25 16:56:41,366 alphafold2_multimer_v3_model_3_seed_003 recycle=1 pLDDT=86.1 pTM=0.489 ipTM=0.0632 tol=3.53
+2026-05-25 16:56:54,820 alphafold2_multimer_v3_model_3_seed_003 recycle=2 pLDDT=86 pTM=0.488 ipTM=0.0621 tol=1.36
+2026-05-25 16:57:08,232 alphafold2_multimer_v3_model_3_seed_003 recycle=3 pLDDT=86.3 pTM=0.491 ipTM=0.066 tol=1.41
+2026-05-25 16:57:21,637 alphafold2_multimer_v3_model_3_seed_003 recycle=4 pLDDT=86.4 pTM=0.493 ipTM=0.0697 tol=1.17
+2026-05-25 16:57:35,058 alphafold2_multimer_v3_model_3_seed_003 recycle=5 pLDDT=86.5 pTM=0.494 ipTM=0.0739 tol=0.717
+2026-05-25 16:57:48,482 alphafold2_multimer_v3_model_3_seed_003 recycle=6 pLDDT=86.1 pTM=0.494 ipTM=0.0778 tol=0.57
+2026-05-25 16:58:01,915 alphafold2_multimer_v3_model_3_seed_003 recycle=7 pLDDT=86.5 pTM=0.494 ipTM=0.0725 tol=0.528
+2026-05-25 16:58:15,330 alphafold2_multimer_v3_model_3_seed_003 recycle=8 pLDDT=87 pTM=0.496 ipTM=0.0696 tol=0.572
+2026-05-25 16:58:28,758 alphafold2_multimer_v3_model_3_seed_003 recycle=9 pLDDT=86.4 pTM=0.497 ipTM=0.0756 tol=0.604
+2026-05-25 16:58:42,219 alphafold2_multimer_v3_model_3_seed_003 recycle=10 pLDDT=85.9 pTM=0.493 ipTM=0.076 tol=0.356
+2026-05-25 16:58:42,220 alphafold2_multimer_v3_model_3_seed_003 took 147.8s (10 recycles)
+2026-05-25 16:58:55,928 alphafold2_multimer_v3_model_4_seed_003 recycle=0 pLDDT=80.8 pTM=0.491 ipTM=0.0733
+2026-05-25 16:59:09,387 alphafold2_multimer_v3_model_4_seed_003 recycle=1 pLDDT=82.2 pTM=0.609 ipTM=0.349 tol=3.6
+2026-05-25 16:59:22,813 alphafold2_multimer_v3_model_4_seed_003 recycle=2 pLDDT=82.4 pTM=0.581 ipTM=0.263 tol=2.57
+2026-05-25 16:59:36,224 alphafold2_multimer_v3_model_4_seed_003 recycle=3 pLDDT=82.5 pTM=0.596 ipTM=0.305 tol=0.54
+2026-05-25 16:59:49,622 alphafold2_multimer_v3_model_4_seed_003 recycle=4 pLDDT=82.5 pTM=0.565 ipTM=0.235 tol=0.617
+2026-05-25 17:00:03,005 alphafold2_multimer_v3_model_4_seed_003 recycle=5 pLDDT=82.3 pTM=0.536 ipTM=0.192 tol=0.335
+2026-05-25 17:00:03,006 alphafold2_multimer_v3_model_4_seed_003 took 80.6s (5 recycles)
+2026-05-25 17:00:16,530 alphafold2_multimer_v3_model_5_seed_003 recycle=0 pLDDT=81.1 pTM=0.493 ipTM=0.0717
+2026-05-25 17:00:29,922 alphafold2_multimer_v3_model_5_seed_003 recycle=1 pLDDT=82.8 pTM=0.49 ipTM=0.061 tol=4.54
+2026-05-25 17:00:43,322 alphafold2_multimer_v3_model_5_seed_003 recycle=2 pLDDT=82.8 pTM=0.491 ipTM=0.0703 tol=3.46
+2026-05-25 17:00:56,720 alphafold2_multimer_v3_model_5_seed_003 recycle=3 pLDDT=82.6 pTM=0.498 ipTM=0.0804 tol=1.91
+2026-05-25 17:01:10,120 alphafold2_multimer_v3_model_5_seed_003 recycle=4 pLDDT=81.8 pTM=0.496 ipTM=0.0896 tol=1.28
+2026-05-25 17:01:23,539 alphafold2_multimer_v3_model_5_seed_003 recycle=5 pLDDT=82.9 pTM=0.5 ipTM=0.0887 tol=0.812
+2026-05-25 17:01:36,986 alphafold2_multimer_v3_model_5_seed_003 recycle=6 pLDDT=82.1 pTM=0.496 ipTM=0.0869 tol=0.503
+2026-05-25 17:01:50,407 alphafold2_multimer_v3_model_5_seed_003 recycle=7 pLDDT=81.4 pTM=0.5 ipTM=0.0921 tol=1.15
+2026-05-25 17:02:03,812 alphafold2_multimer_v3_model_5_seed_003 recycle=8 pLDDT=81.8 pTM=0.498 ipTM=0.0908 tol=0.738
+2026-05-25 17:02:17,209 alphafold2_multimer_v3_model_5_seed_003 recycle=9 pLDDT=81.6 pTM=0.496 ipTM=0.0867 tol=0.437
+2026-05-25 17:02:17,210 alphafold2_multimer_v3_model_5_seed_003 took 134.1s (9 recycles)
+2026-05-25 17:02:30,766 alphafold2_multimer_v3_model_1_seed_004 recycle=0 pLDDT=83.6 pTM=0.495 ipTM=0.0721
+2026-05-25 17:02:44,157 alphafold2_multimer_v3_model_1_seed_004 recycle=1 pLDDT=83.4 pTM=0.501 ipTM=0.112 tol=9.34
+2026-05-25 17:02:57,575 alphafold2_multimer_v3_model_1_seed_004 recycle=2 pLDDT=82.9 pTM=0.532 ipTM=0.142 tol=3.49
+2026-05-25 17:03:10,983 alphafold2_multimer_v3_model_1_seed_004 recycle=3 pLDDT=85 pTM=0.506 ipTM=0.0895 tol=1.44
+2026-05-25 17:03:24,384 alphafold2_multimer_v3_model_1_seed_004 recycle=4 pLDDT=86.8 pTM=0.5 ipTM=0.0649 tol=1.43
+2026-05-25 17:03:37,804 alphafold2_multimer_v3_model_1_seed_004 recycle=5 pLDDT=86.2 pTM=0.502 ipTM=0.0656 tol=0.587
+2026-05-25 17:03:51,208 alphafold2_multimer_v3_model_1_seed_004 recycle=6 pLDDT=83.2 pTM=0.496 ipTM=0.0555 tol=5.36
+2026-05-25 17:04:04,614 alphafold2_multimer_v3_model_1_seed_004 recycle=7 pLDDT=87.2 pTM=0.502 ipTM=0.0532 tol=8.88
+2026-05-25 17:04:18,051 alphafold2_multimer_v3_model_1_seed_004 recycle=8 pLDDT=88.6 pTM=0.504 ipTM=0.0557 tol=0.99
+2026-05-25 17:04:31,521 alphafold2_multimer_v3_model_1_seed_004 recycle=9 pLDDT=87.5 pTM=0.499 ipTM=0.0511 tol=1.6
+2026-05-25 17:04:44,988 alphafold2_multimer_v3_model_1_seed_004 recycle=10 pLDDT=86.6 pTM=0.499 ipTM=0.0535 tol=1.02
+2026-05-25 17:04:58,421 alphafold2_multimer_v3_model_1_seed_004 recycle=11 pLDDT=87.3 pTM=0.5 ipTM=0.0554 tol=1.47
+2026-05-25 17:05:11,872 alphafold2_multimer_v3_model_1_seed_004 recycle=12 pLDDT=86.5 pTM=0.497 ipTM=0.059 tol=1.47
+2026-05-25 17:05:11,873 alphafold2_multimer_v3_model_1_seed_004 took 174.5s (12 recycles)
+2026-05-25 17:05:25,461 alphafold2_multimer_v3_model_2_seed_004 recycle=0 pLDDT=80.8 pTM=0.479 ipTM=0.0587
+2026-05-25 17:05:38,904 alphafold2_multimer_v3_model_2_seed_004 recycle=1 pLDDT=84.9 pTM=0.483 ipTM=0.059 tol=5.91
+2026-05-25 17:05:52,333 alphafold2_multimer_v3_model_2_seed_004 recycle=2 pLDDT=84.9 pTM=0.483 ipTM=0.0603 tol=2.51
+2026-05-25 17:06:05,775 alphafold2_multimer_v3_model_2_seed_004 recycle=3 pLDDT=84.6 pTM=0.482 ipTM=0.0598 tol=0.729
+2026-05-25 17:06:19,212 alphafold2_multimer_v3_model_2_seed_004 recycle=4 pLDDT=84.2 pTM=0.483 ipTM=0.0598 tol=0.678
+2026-05-25 17:06:32,633 alphafold2_multimer_v3_model_2_seed_004 recycle=5 pLDDT=84.1 pTM=0.482 ipTM=0.0601 tol=0.385
+2026-05-25 17:06:32,633 alphafold2_multimer_v3_model_2_seed_004 took 80.6s (5 recycles)
+2026-05-25 17:06:46,177 alphafold2_multimer_v3_model_3_seed_004 recycle=0 pLDDT=81 pTM=0.468 ipTM=0.0617
+2026-05-25 17:06:59,585 alphafold2_multimer_v3_model_3_seed_004 recycle=1 pLDDT=85.7 pTM=0.486 ipTM=0.059 tol=2.83
+2026-05-25 17:07:13,018 alphafold2_multimer_v3_model_3_seed_004 recycle=2 pLDDT=86.8 pTM=0.491 ipTM=0.0652 tol=1.84
+2026-05-25 17:07:26,484 alphafold2_multimer_v3_model_3_seed_004 recycle=3 pLDDT=85.9 pTM=0.489 ipTM=0.0676 tol=1.43
+2026-05-25 17:07:39,913 alphafold2_multimer_v3_model_3_seed_004 recycle=4 pLDDT=85.6 pTM=0.49 ipTM=0.0695 tol=0.661
+2026-05-25 17:07:53,306 alphafold2_multimer_v3_model_3_seed_004 recycle=5 pLDDT=86.1 pTM=0.493 ipTM=0.0739 tol=0.7
+2026-05-25 17:08:06,727 alphafold2_multimer_v3_model_3_seed_004 recycle=6 pLDDT=86.3 pTM=0.497 ipTM=0.0753 tol=0.468
+2026-05-25 17:08:06,728 alphafold2_multimer_v3_model_3_seed_004 took 94.0s (6 recycles)
+2026-05-25 17:08:20,300 alphafold2_multimer_v3_model_4_seed_004 recycle=0 pLDDT=79.2 pTM=0.494 ipTM=0.0923
+2026-05-25 17:08:33,699 alphafold2_multimer_v3_model_4_seed_004 recycle=1 pLDDT=87.6 pTM=0.763 ipTM=0.669 tol=2.92
+2026-05-25 17:08:47,093 alphafold2_multimer_v3_model_4_seed_004 recycle=2 pLDDT=84.2 pTM=0.656 ipTM=0.45 tol=0.947
+2026-05-25 17:09:00,492 alphafold2_multimer_v3_model_4_seed_004 recycle=3 pLDDT=86.4 pTM=0.708 ipTM=0.538 tol=0.758
+2026-05-25 17:09:13,894 alphafold2_multimer_v3_model_4_seed_004 recycle=4 pLDDT=86.6 pTM=0.697 ipTM=0.519 tol=0.66
+2026-05-25 17:09:27,295 alphafold2_multimer_v3_model_4_seed_004 recycle=5 pLDDT=89.2 pTM=0.772 ipTM=0.683 tol=0.223
+2026-05-25 17:09:27,296 alphafold2_multimer_v3_model_4_seed_004 took 80.4s (5 recycles)
+2026-05-25 17:09:40,838 alphafold2_multimer_v3_model_5_seed_004 recycle=0 pLDDT=82.5 pTM=0.496 ipTM=0.0696
+2026-05-25 17:09:54,278 alphafold2_multimer_v3_model_5_seed_004 recycle=1 pLDDT=81.8 pTM=0.487 ipTM=0.0603 tol=3.22
+2026-05-25 17:10:07,716 alphafold2_multimer_v3_model_5_seed_004 recycle=2 pLDDT=81.9 pTM=0.486 ipTM=0.0725 tol=3.02
+2026-05-25 17:10:21,153 alphafold2_multimer_v3_model_5_seed_004 recycle=3 pLDDT=81.6 pTM=0.49 ipTM=0.0783 tol=2.84
+2026-05-25 17:10:34,547 alphafold2_multimer_v3_model_5_seed_004 recycle=4 pLDDT=81.4 pTM=0.493 ipTM=0.0812 tol=2.22
+2026-05-25 17:10:47,933 alphafold2_multimer_v3_model_5_seed_004 recycle=5 pLDDT=82.2 pTM=0.496 ipTM=0.087 tol=1.35
+2026-05-25 17:11:01,327 alphafold2_multimer_v3_model_5_seed_004 recycle=6 pLDDT=81.9 pTM=0.496 ipTM=0.0851 tol=1.06
+2026-05-25 17:11:14,732 alphafold2_multimer_v3_model_5_seed_004 recycle=7 pLDDT=82.6 pTM=0.498 ipTM=0.0884 tol=1.17
+2026-05-25 17:11:28,126 alphafold2_multimer_v3_model_5_seed_004 recycle=8 pLDDT=81.8 pTM=0.497 ipTM=0.0891 tol=1.25
+2026-05-25 17:11:41,531 alphafold2_multimer_v3_model_5_seed_004 recycle=9 pLDDT=82.1 pTM=0.498 ipTM=0.0877 tol=0.236
+2026-05-25 17:11:41,532 alphafold2_multimer_v3_model_5_seed_004 took 134.1s (9 recycles)
+2026-05-25 17:11:55,090 alphafold2_multimer_v3_model_1_seed_005 recycle=0 pLDDT=84.1 pTM=0.492 ipTM=0.0682
+2026-05-25 17:12:08,509 alphafold2_multimer_v3_model_1_seed_005 recycle=1 pLDDT=83.8 pTM=0.506 ipTM=0.11 tol=10.9
+2026-05-25 17:12:21,910 alphafold2_multimer_v3_model_1_seed_005 recycle=2 pLDDT=83.2 pTM=0.494 ipTM=0.0886 tol=1.17
+2026-05-25 17:12:35,318 alphafold2_multimer_v3_model_1_seed_005 recycle=3 pLDDT=84.3 pTM=0.486 ipTM=0.0706 tol=8.43
+2026-05-25 17:12:48,764 alphafold2_multimer_v3_model_1_seed_005 recycle=4 pLDDT=85.8 pTM=0.489 ipTM=0.0696 tol=2.98
+2026-05-25 17:13:02,187 alphafold2_multimer_v3_model_1_seed_005 recycle=5 pLDDT=84.2 pTM=0.484 ipTM=0.0674 tol=1.38
+2026-05-25 17:13:15,597 alphafold2_multimer_v3_model_1_seed_005 recycle=6 pLDDT=84.4 pTM=0.485 ipTM=0.0681 tol=0.936
+2026-05-25 17:13:29,012 alphafold2_multimer_v3_model_1_seed_005 recycle=7 pLDDT=84.9 pTM=0.487 ipTM=0.0675 tol=0.976
+2026-05-25 17:13:42,419 alphafold2_multimer_v3_model_1_seed_005 recycle=8 pLDDT=84.8 pTM=0.488 ipTM=0.0734 tol=0.745
+2026-05-25 17:13:55,859 alphafold2_multimer_v3_model_1_seed_005 recycle=9 pLDDT=84.4 pTM=0.488 ipTM=0.0757 tol=0.425
+2026-05-25 17:13:55,860 alphafold2_multimer_v3_model_1_seed_005 took 134.2s (9 recycles)
+2026-05-25 17:14:09,442 alphafold2_multimer_v3_model_2_seed_005 recycle=0 pLDDT=80.4 pTM=0.484 ipTM=0.0692
+2026-05-25 17:14:22,877 alphafold2_multimer_v3_model_2_seed_005 recycle=1 pLDDT=83.6 pTM=0.487 ipTM=0.0707 tol=5.37
+2026-05-25 17:14:36,284 alphafold2_multimer_v3_model_2_seed_005 recycle=2 pLDDT=85 pTM=0.482 ipTM=0.0657 tol=1.14
+2026-05-25 17:14:49,704 alphafold2_multimer_v3_model_2_seed_005 recycle=3 pLDDT=85.6 pTM=0.485 ipTM=0.0613 tol=0.458
+2026-05-25 17:14:49,705 alphafold2_multimer_v3_model_2_seed_005 took 53.7s (3 recycles)
+2026-05-25 17:15:03,260 alphafold2_multimer_v3_model_3_seed_005 recycle=0 pLDDT=81 pTM=0.468 ipTM=0.0612
+2026-05-25 17:15:16,699 alphafold2_multimer_v3_model_3_seed_005 recycle=1 pLDDT=85.8 pTM=0.488 ipTM=0.0634 tol=3.29
+2026-05-25 17:15:30,179 alphafold2_multimer_v3_model_3_seed_005 recycle=2 pLDDT=86.6 pTM=0.489 ipTM=0.063 tol=1.89
+2026-05-25 17:15:43,669 alphafold2_multimer_v3_model_3_seed_005 recycle=3 pLDDT=86.9 pTM=0.494 ipTM=0.0677 tol=1.14
+2026-05-25 17:15:57,146 alphafold2_multimer_v3_model_3_seed_005 recycle=4 pLDDT=85.9 pTM=0.492 ipTM=0.0692 tol=0.968
+2026-05-25 17:16:10,581 alphafold2_multimer_v3_model_3_seed_005 recycle=5 pLDDT=86.6 pTM=0.496 ipTM=0.075 tol=0.64
+2026-05-25 17:16:23,990 alphafold2_multimer_v3_model_3_seed_005 recycle=6 pLDDT=86.7 pTM=0.496 ipTM=0.0734 tol=0.598
+2026-05-25 17:16:37,426 alphafold2_multimer_v3_model_3_seed_005 recycle=7 pLDDT=85.7 pTM=0.493 ipTM=0.0755 tol=0.74
+2026-05-25 17:16:50,856 alphafold2_multimer_v3_model_3_seed_005 recycle=8 pLDDT=85.6 pTM=0.493 ipTM=0.076 tol=0.646
+2026-05-25 17:17:04,301 alphafold2_multimer_v3_model_3_seed_005 recycle=9 pLDDT=86.1 pTM=0.496 ipTM=0.0795 tol=0.583
+2026-05-25 17:17:17,755 alphafold2_multimer_v3_model_3_seed_005 recycle=10 pLDDT=86.6 pTM=0.499 ipTM=0.0826 tol=0.695
+2026-05-25 17:17:31,195 alphafold2_multimer_v3_model_3_seed_005 recycle=11 pLDDT=85.9 pTM=0.498 ipTM=0.08 tol=0.778
+2026-05-25 17:17:44,636 alphafold2_multimer_v3_model_3_seed_005 recycle=12 pLDDT=85.8 pTM=0.496 ipTM=0.0813 tol=0.318
+2026-05-25 17:17:44,637 alphafold2_multimer_v3_model_3_seed_005 took 174.8s (12 recycles)
+2026-05-25 17:17:58,223 alphafold2_multimer_v3_model_4_seed_005 recycle=0 pLDDT=81.9 pTM=0.5 ipTM=0.0974
+2026-05-25 17:18:11,674 alphafold2_multimer_v3_model_4_seed_005 recycle=1 pLDDT=87.1 pTM=0.752 ipTM=0.638 tol=3
+2026-05-25 17:18:25,134 alphafold2_multimer_v3_model_4_seed_005 recycle=2 pLDDT=88.3 pTM=0.756 ipTM=0.644 tol=0.976
+2026-05-25 17:18:38,623 alphafold2_multimer_v3_model_4_seed_005 recycle=3 pLDDT=90.1 pTM=0.795 ipTM=0.725 tol=0.268
+2026-05-25 17:18:38,623 alphafold2_multimer_v3_model_4_seed_005 took 53.8s (3 recycles)
+2026-05-25 17:18:52,311 alphafold2_multimer_v3_model_5_seed_005 recycle=0 pLDDT=82.9 pTM=0.5 ipTM=0.0757
+2026-05-25 17:19:05,765 alphafold2_multimer_v3_model_5_seed_005 recycle=1 pLDDT=82.9 pTM=0.495 ipTM=0.0657 tol=3.65
+2026-05-25 17:19:19,194 alphafold2_multimer_v3_model_5_seed_005 recycle=2 pLDDT=82.8 pTM=0.489 ipTM=0.0743 tol=3.74
+2026-05-25 17:19:32,645 alphafold2_multimer_v3_model_5_seed_005 recycle=3 pLDDT=82.1 pTM=0.495 ipTM=0.0818 tol=1.99
+2026-05-25 17:19:46,065 alphafold2_multimer_v3_model_5_seed_005 recycle=4 pLDDT=82.1 pTM=0.495 ipTM=0.0824 tol=0.998
+2026-05-25 17:19:59,489 alphafold2_multimer_v3_model_5_seed_005 recycle=5 pLDDT=82.3 pTM=0.494 ipTM=0.082 tol=0.786
+2026-05-25 17:20:12,890 alphafold2_multimer_v3_model_5_seed_005 recycle=6 pLDDT=82.2 pTM=0.495 ipTM=0.085 tol=0.639
+2026-05-25 17:20:26,294 alphafold2_multimer_v3_model_5_seed_005 recycle=7 pLDDT=82.1 pTM=0.498 ipTM=0.0875 tol=0.634
+2026-05-25 17:20:39,697 alphafold2_multimer_v3_model_5_seed_005 recycle=8 pLDDT=81.9 pTM=0.498 ipTM=0.0906 tol=0.462
+2026-05-25 17:20:39,698 alphafold2_multimer_v3_model_5_seed_005 took 120.9s (8 recycles)
+2026-05-25 17:20:53,248 alphafold2_multimer_v3_model_1_seed_006 recycle=0 pLDDT=83.2 pTM=0.494 ipTM=0.067
+2026-05-25 17:21:06,713 alphafold2_multimer_v3_model_1_seed_006 recycle=1 pLDDT=83.2 pTM=0.497 ipTM=0.0959 tol=10.2
+2026-05-25 17:21:20,144 alphafold2_multimer_v3_model_1_seed_006 recycle=2 pLDDT=82.7 pTM=0.496 ipTM=0.0877 tol=1.93
+2026-05-25 17:21:33,547 alphafold2_multimer_v3_model_1_seed_006 recycle=3 pLDDT=82.9 pTM=0.485 ipTM=0.0635 tol=7.25
+2026-05-25 17:21:46,944 alphafold2_multimer_v3_model_1_seed_006 recycle=4 pLDDT=85.2 pTM=0.488 ipTM=0.0625 tol=4.17
+2026-05-25 17:22:00,343 alphafold2_multimer_v3_model_1_seed_006 recycle=5 pLDDT=84.5 pTM=0.487 ipTM=0.0659 tol=0.973
+2026-05-25 17:22:13,756 alphafold2_multimer_v3_model_1_seed_006 recycle=6 pLDDT=85.9 pTM=0.49 ipTM=0.0622 tol=2.06
+2026-05-25 17:22:27,198 alphafold2_multimer_v3_model_1_seed_006 recycle=7 pLDDT=84.8 pTM=0.488 ipTM=0.0709 tol=1.25
+2026-05-25 17:22:40,627 alphafold2_multimer_v3_model_1_seed_006 recycle=8 pLDDT=84.7 pTM=0.489 ipTM=0.0734 tol=0.613
+2026-05-25 17:22:54,083 alphafold2_multimer_v3_model_1_seed_006 recycle=9 pLDDT=85.1 pTM=0.491 ipTM=0.0724 tol=0.847
+2026-05-25 17:23:07,532 alphafold2_multimer_v3_model_1_seed_006 recycle=10 pLDDT=85.6 pTM=0.49 ipTM=0.0609 tol=0.726
+2026-05-25 17:23:20,999 alphafold2_multimer_v3_model_1_seed_006 recycle=11 pLDDT=84.3 pTM=0.489 ipTM=0.0648 tol=1.44
+2026-05-25 17:23:34,457 alphafold2_multimer_v3_model_1_seed_006 recycle=12 pLDDT=85.2 pTM=0.487 ipTM=0.0602 tol=1.11
+2026-05-25 17:23:34,458 alphafold2_multimer_v3_model_1_seed_006 took 174.6s (12 recycles)
+2026-05-25 17:23:48,062 alphafold2_multimer_v3_model_2_seed_006 recycle=0 pLDDT=80.7 pTM=0.479 ipTM=0.0628
+2026-05-25 17:24:01,525 alphafold2_multimer_v3_model_2_seed_006 recycle=1 pLDDT=84.5 pTM=0.483 ipTM=0.063 tol=3.89
+2026-05-25 17:24:14,956 alphafold2_multimer_v3_model_2_seed_006 recycle=2 pLDDT=84.9 pTM=0.482 ipTM=0.0581 tol=1.89
+2026-05-25 17:24:28,364 alphafold2_multimer_v3_model_2_seed_006 recycle=3 pLDDT=84.8 pTM=0.484 ipTM=0.0591 tol=1.14
+2026-05-25 17:24:41,761 alphafold2_multimer_v3_model_2_seed_006 recycle=4 pLDDT=85.1 pTM=0.484 ipTM=0.0598 tol=0.849
+2026-05-25 17:24:55,172 alphafold2_multimer_v3_model_2_seed_006 recycle=5 pLDDT=84.3 pTM=0.482 ipTM=0.0586 tol=0.663
+2026-05-25 17:25:08,575 alphafold2_multimer_v3_model_2_seed_006 recycle=6 pLDDT=84.4 pTM=0.482 ipTM=0.0609 tol=0.663
+2026-05-25 17:25:22,002 alphafold2_multimer_v3_model_2_seed_006 recycle=7 pLDDT=84.9 pTM=0.483 ipTM=0.0581 tol=0.663
+2026-05-25 17:25:35,432 alphafold2_multimer_v3_model_2_seed_006 recycle=8 pLDDT=84.6 pTM=0.479 ipTM=0.0591 tol=1.13
+2026-05-25 17:25:48,878 alphafold2_multimer_v3_model_2_seed_006 recycle=9 pLDDT=84.9 pTM=0.48 ipTM=0.0573 tol=0.659
+2026-05-25 17:26:02,318 alphafold2_multimer_v3_model_2_seed_006 recycle=10 pLDDT=83.6 pTM=0.482 ipTM=0.0609 tol=1.92
+2026-05-25 17:26:15,738 alphafold2_multimer_v3_model_2_seed_006 recycle=11 pLDDT=84.3 pTM=0.485 ipTM=0.0621 tol=0.472
+2026-05-25 17:26:15,739 alphafold2_multimer_v3_model_2_seed_006 took 161.1s (11 recycles)
+2026-05-25 17:26:29,381 alphafold2_multimer_v3_model_3_seed_006 recycle=0 pLDDT=80.8 pTM=0.467 ipTM=0.0617
+2026-05-25 17:26:42,881 alphafold2_multimer_v3_model_3_seed_006 recycle=1 pLDDT=85.7 pTM=0.486 ipTM=0.0614 tol=3.26
+2026-05-25 17:26:56,359 alphafold2_multimer_v3_model_3_seed_006 recycle=2 pLDDT=86.3 pTM=0.488 ipTM=0.0624 tol=1.34
+2026-05-25 17:27:09,807 alphafold2_multimer_v3_model_3_seed_006 recycle=3 pLDDT=86.1 pTM=0.49 ipTM=0.0638 tol=1.17
+2026-05-25 17:27:23,234 alphafold2_multimer_v3_model_3_seed_006 recycle=4 pLDDT=85.6 pTM=0.49 ipTM=0.0689 tol=0.875
+2026-05-25 17:27:36,675 alphafold2_multimer_v3_model_3_seed_006 recycle=5 pLDDT=85.4 pTM=0.49 ipTM=0.0724 tol=0.675
+2026-05-25 17:27:50,133 alphafold2_multimer_v3_model_3_seed_006 recycle=6 pLDDT=86.1 pTM=0.496 ipTM=0.0787 tol=0.467
+2026-05-25 17:27:50,133 alphafold2_multimer_v3_model_3_seed_006 took 94.3s (6 recycles)
+2026-05-25 17:28:03,684 alphafold2_multimer_v3_model_4_seed_006 recycle=0 pLDDT=80.9 pTM=0.498 ipTM=0.112
+2026-05-25 17:28:17,114 alphafold2_multimer_v3_model_4_seed_006 recycle=1 pLDDT=88.5 pTM=0.786 ipTM=0.72 tol=2.72
+2026-05-25 17:28:30,520 alphafold2_multimer_v3_model_4_seed_006 recycle=2 pLDDT=86.9 pTM=0.748 ipTM=0.657 tol=0.394
+2026-05-25 17:28:30,521 alphafold2_multimer_v3_model_4_seed_006 took 40.3s (2 recycles)
+2026-05-25 17:28:44,079 alphafold2_multimer_v3_model_5_seed_006 recycle=0 pLDDT=80.2 pTM=0.486 ipTM=0.0666
+2026-05-25 17:28:57,495 alphafold2_multimer_v3_model_5_seed_006 recycle=1 pLDDT=81.9 pTM=0.488 ipTM=0.0659 tol=4.09
+2026-05-25 17:29:10,924 alphafold2_multimer_v3_model_5_seed_006 recycle=2 pLDDT=81.5 pTM=0.486 ipTM=0.0728 tol=1.72
+2026-05-25 17:29:24,385 alphafold2_multimer_v3_model_5_seed_006 recycle=3 pLDDT=81.8 pTM=0.493 ipTM=0.0785 tol=0.997
+2026-05-25 17:29:37,825 alphafold2_multimer_v3_model_5_seed_006 recycle=4 pLDDT=82 pTM=0.492 ipTM=0.0792 tol=0.771
+2026-05-25 17:29:51,236 alphafold2_multimer_v3_model_5_seed_006 recycle=5 pLDDT=81.9 pTM=0.495 ipTM=0.0848 tol=0.654
+2026-05-25 17:30:04,648 alphafold2_multimer_v3_model_5_seed_006 recycle=6 pLDDT=82.3 pTM=0.497 ipTM=0.0857 tol=0.442
+2026-05-25 17:30:04,649 alphafold2_multimer_v3_model_5_seed_006 took 94.0s (6 recycles)
+2026-05-25 17:30:18,227 alphafold2_multimer_v3_model_1_seed_007 recycle=0 pLDDT=83.4 pTM=0.499 ipTM=0.0829
+2026-05-25 17:30:31,659 alphafold2_multimer_v3_model_1_seed_007 recycle=1 pLDDT=84.8 pTM=0.631 ipTM=0.372 tol=8.95
+2026-05-25 17:30:45,093 alphafold2_multimer_v3_model_1_seed_007 recycle=2 pLDDT=83.4 pTM=0.596 ipTM=0.295 tol=1.83
+2026-05-25 17:30:58,540 alphafold2_multimer_v3_model_1_seed_007 recycle=3 pLDDT=82.5 pTM=0.51 ipTM=0.104 tol=0.965
+2026-05-25 17:31:11,978 alphafold2_multimer_v3_model_1_seed_007 recycle=4 pLDDT=83.6 pTM=0.486 ipTM=0.077 tol=0.999
+2026-05-25 17:31:25,404 alphafold2_multimer_v3_model_1_seed_007 recycle=5 pLDDT=83.4 pTM=0.484 ipTM=0.0693 tol=6.62
+2026-05-25 17:31:38,841 alphafold2_multimer_v3_model_1_seed_007 recycle=6 pLDDT=85.5 pTM=0.486 ipTM=0.061 tol=1.7
+2026-05-25 17:31:52,257 alphafold2_multimer_v3_model_1_seed_007 recycle=7 pLDDT=85.4 pTM=0.485 ipTM=0.0611 tol=4.54
+2026-05-25 17:32:05,711 alphafold2_multimer_v3_model_1_seed_007 recycle=8 pLDDT=85.6 pTM=0.487 ipTM=0.0637 tol=1.65
+2026-05-25 17:32:19,164 alphafold2_multimer_v3_model_1_seed_007 recycle=9 pLDDT=84.6 pTM=0.488 ipTM=0.0658 tol=0.588
+2026-05-25 17:32:32,605 alphafold2_multimer_v3_model_1_seed_007 recycle=10 pLDDT=85.4 pTM=0.489 ipTM=0.0643 tol=0.747
+2026-05-25 17:32:46,010 alphafold2_multimer_v3_model_1_seed_007 recycle=11 pLDDT=85.8 pTM=0.49 ipTM=0.0596 tol=0.709
+2026-05-25 17:32:59,440 alphafold2_multimer_v3_model_1_seed_007 recycle=12 pLDDT=85.2 pTM=0.489 ipTM=0.0682 tol=0.441
+2026-05-25 17:32:59,441 alphafold2_multimer_v3_model_1_seed_007 took 174.7s (12 recycles)
+2026-05-25 17:33:12,977 alphafold2_multimer_v3_model_2_seed_007 recycle=0 pLDDT=82 pTM=0.484 ipTM=0.0635
+2026-05-25 17:33:26,364 alphafold2_multimer_v3_model_2_seed_007 recycle=1 pLDDT=84.1 pTM=0.479 ipTM=0.0625 tol=4.97
+2026-05-25 17:33:39,733 alphafold2_multimer_v3_model_2_seed_007 recycle=2 pLDDT=84.6 pTM=0.484 ipTM=0.063 tol=2.45
+2026-05-25 17:33:53,106 alphafold2_multimer_v3_model_2_seed_007 recycle=3 pLDDT=84.8 pTM=0.481 ipTM=0.0597 tol=0.692
+2026-05-25 17:34:06,508 alphafold2_multimer_v3_model_2_seed_007 recycle=4 pLDDT=84.7 pTM=0.482 ipTM=0.0581 tol=0.756
+2026-05-25 17:34:19,902 alphafold2_multimer_v3_model_2_seed_007 recycle=5 pLDDT=83.9 pTM=0.479 ipTM=0.056 tol=0.488
+2026-05-25 17:34:19,902 alphafold2_multimer_v3_model_2_seed_007 took 80.3s (5 recycles)
+2026-05-25 17:34:33,441 alphafold2_multimer_v3_model_3_seed_007 recycle=0 pLDDT=81.5 pTM=0.477 ipTM=0.0649
+2026-05-25 17:34:46,831 alphafold2_multimer_v3_model_3_seed_007 recycle=1 pLDDT=84.1 pTM=0.479 ipTM=0.0642 tol=5.17
+2026-05-25 17:35:00,265 alphafold2_multimer_v3_model_3_seed_007 recycle=2 pLDDT=85.9 pTM=0.486 ipTM=0.0637 tol=1.83
+2026-05-25 17:35:13,715 alphafold2_multimer_v3_model_3_seed_007 recycle=3 pLDDT=85.8 pTM=0.489 ipTM=0.0679 tol=1.01
+2026-05-25 17:35:27,181 alphafold2_multimer_v3_model_3_seed_007 recycle=4 pLDDT=86.4 pTM=0.492 ipTM=0.0719 tol=0.776
+2026-05-25 17:35:40,613 alphafold2_multimer_v3_model_3_seed_007 recycle=5 pLDDT=86.6 pTM=0.495 ipTM=0.0718 tol=0.613
+2026-05-25 17:35:54,040 alphafold2_multimer_v3_model_3_seed_007 recycle=6 pLDDT=87.1 pTM=0.496 ipTM=0.069 tol=0.622
+2026-05-25 17:36:07,463 alphafold2_multimer_v3_model_3_seed_007 recycle=7 pLDDT=86.4 pTM=0.495 ipTM=0.0696 tol=0.605
+2026-05-25 17:36:20,872 alphafold2_multimer_v3_model_3_seed_007 recycle=8 pLDDT=86.3 pTM=0.492 ipTM=0.0695 tol=0.165
+2026-05-25 17:36:20,873 alphafold2_multimer_v3_model_3_seed_007 took 120.8s (8 recycles)
+2026-05-25 17:36:34,424 alphafold2_multimer_v3_model_4_seed_007 recycle=0 pLDDT=80.9 pTM=0.497 ipTM=0.0911
+2026-05-25 17:36:47,843 alphafold2_multimer_v3_model_4_seed_007 recycle=1 pLDDT=86.6 pTM=0.734 ipTM=0.616 tol=3.27
+2026-05-25 17:37:01,260 alphafold2_multimer_v3_model_4_seed_007 recycle=2 pLDDT=83.8 pTM=0.611 ipTM=0.344 tol=1.38
+2026-05-25 17:37:14,670 alphafold2_multimer_v3_model_4_seed_007 recycle=3 pLDDT=83.1 pTM=0.598 ipTM=0.303 tol=0.908
+2026-05-25 17:37:28,094 alphafold2_multimer_v3_model_4_seed_007 recycle=4 pLDDT=82.4 pTM=0.581 ipTM=0.276 tol=0.241
+2026-05-25 17:37:28,095 alphafold2_multimer_v3_model_4_seed_007 took 67.1s (4 recycles)
+2026-05-25 17:37:41,677 alphafold2_multimer_v3_model_5_seed_007 recycle=0 pLDDT=82 pTM=0.495 ipTM=0.0713
+2026-05-25 17:37:55,144 alphafold2_multimer_v3_model_5_seed_007 recycle=1 pLDDT=82.1 pTM=0.49 ipTM=0.0717 tol=3.34
+2026-05-25 17:38:08,619 alphafold2_multimer_v3_model_5_seed_007 recycle=2 pLDDT=82.5 pTM=0.492 ipTM=0.0773 tol=2.76
+2026-05-25 17:38:22,051 alphafold2_multimer_v3_model_5_seed_007 recycle=3 pLDDT=82.1 pTM=0.495 ipTM=0.0837 tol=1.05
+2026-05-25 17:38:35,486 alphafold2_multimer_v3_model_5_seed_007 recycle=4 pLDDT=82.1 pTM=0.493 ipTM=0.085 tol=0.312
+2026-05-25 17:38:35,487 alphafold2_multimer_v3_model_5_seed_007 took 67.3s (4 recycles)
+2026-05-25 17:38:35,617 reranking models by 'multimer' metric
+2026-05-25 17:38:35,617 rank_001_alphafold2_multimer_v3_model_4_seed_000 pLDDT=90.4 pTM=0.812 ipTM=0.75
+2026-05-25 17:38:35,618 rank_002_alphafold2_multimer_v3_model_4_seed_005 pLDDT=90.1 pTM=0.795 ipTM=0.725
+2026-05-25 17:38:35,618 rank_003_alphafold2_multimer_v3_model_4_seed_001 pLDDT=89.6 pTM=0.786 ipTM=0.708
+2026-05-25 17:38:35,618 rank_004_alphafold2_multimer_v3_model_4_seed_004 pLDDT=89.2 pTM=0.772 ipTM=0.683
+2026-05-25 17:38:35,618 rank_005_alphafold2_multimer_v3_model_4_seed_002 pLDDT=88.8 pTM=0.761 ipTM=0.656
+2026-05-25 17:38:35,619 rank_006_alphafold2_multimer_v3_model_4_seed_006 pLDDT=86.9 pTM=0.748 ipTM=0.657
+2026-05-25 17:38:35,619 rank_007_alphafold2_multimer_v3_model_4_seed_007 pLDDT=82.4 pTM=0.581 ipTM=0.276
+2026-05-25 17:38:35,619 rank_008_alphafold2_multimer_v3_model_4_seed_003 pLDDT=82.3 pTM=0.536 ipTM=0.192
+2026-05-25 17:38:35,619 rank_009_alphafold2_multimer_v3_model_1_seed_000 pLDDT=82.9 pTM=0.497 ipTM=0.0922
+2026-05-25 17:38:35,619 rank_010_alphafold2_multimer_v3_model_5_seed_005 pLDDT=81.9 pTM=0.498 ipTM=0.0906
+2026-05-25 17:38:35,620 rank_011_alphafold2_multimer_v3_model_5_seed_002 pLDDT=84.7 pTM=0.51 ipTM=0.0873
+2026-05-25 17:38:35,620 rank_012_alphafold2_multimer_v3_model_5_seed_000 pLDDT=84.1 pTM=0.509 ipTM=0.0861
+2026-05-25 17:38:35,620 rank_013_alphafold2_multimer_v3_model_5_seed_001 pLDDT=84.4 pTM=0.508 ipTM=0.0859
+2026-05-25 17:38:35,620 rank_014_alphafold2_multimer_v3_model_1_seed_002 pLDDT=83.9 pTM=0.498 ipTM=0.0884
+2026-05-25 17:38:35,620 rank_015_alphafold2_multimer_v3_model_5_seed_004 pLDDT=82.1 pTM=0.498 ipTM=0.0877
+2026-05-25 17:38:35,621 rank_016_alphafold2_multimer_v3_model_5_seed_003 pLDDT=81.6 pTM=0.496 ipTM=0.0867
+2026-05-25 17:38:35,621 rank_017_alphafold2_multimer_v3_model_5_seed_006 pLDDT=82.3 pTM=0.497 ipTM=0.0857
+2026-05-25 17:38:35,621 rank_018_alphafold2_multimer_v3_model_5_seed_007 pLDDT=82.1 pTM=0.493 ipTM=0.085
+2026-05-25 17:38:35,621 rank_019_alphafold2_multimer_v3_model_3_seed_005 pLDDT=85.8 pTM=0.496 ipTM=0.0813
+2026-05-25 17:38:35,621 rank_020_alphafold2_multimer_v3_model_3_seed_006 pLDDT=86.1 pTM=0.496 ipTM=0.0787
+2026-05-25 17:38:35,622 rank_021_alphafold2_multimer_v3_model_3_seed_004 pLDDT=86.3 pTM=0.497 ipTM=0.0753
+2026-05-25 17:38:35,622 rank_022_alphafold2_multimer_v3_model_3_seed_003 pLDDT=85.9 pTM=0.493 ipTM=0.076
+2026-05-25 17:38:35,622 rank_023_alphafold2_multimer_v3_model_1_seed_005 pLDDT=84.4 pTM=0.488 ipTM=0.0757
+2026-05-25 17:38:35,622 rank_024_alphafold2_multimer_v3_model_3_seed_002 pLDDT=88 pTM=0.503 ipTM=0.0707
+2026-05-25 17:38:35,622 rank_025_alphafold2_multimer_v3_model_3_seed_000 pLDDT=87.5 pTM=0.504 ipTM=0.0703
+2026-05-25 17:38:35,623 rank_026_alphafold2_multimer_v3_model_3_seed_007 pLDDT=86.3 pTM=0.492 ipTM=0.0695
+2026-05-25 17:38:35,623 rank_027_alphafold2_multimer_v3_model_1_seed_007 pLDDT=85.2 pTM=0.489 ipTM=0.0682
+2026-05-25 17:38:35,623 rank_028_alphafold2_multimer_v3_model_3_seed_001 pLDDT=87 pTM=0.495 ipTM=0.0663
+2026-05-25 17:38:35,623 rank_029_alphafold2_multimer_v3_model_2_seed_006 pLDDT=84.3 pTM=0.485 ipTM=0.0621
+2026-05-25 17:38:35,623 rank_030_alphafold2_multimer_v3_model_1_seed_004 pLDDT=86.5 pTM=0.497 ipTM=0.059
+2026-05-25 17:38:35,624 rank_031_alphafold2_multimer_v3_model_2_seed_005 pLDDT=85.6 pTM=0.485 ipTM=0.0613
+2026-05-25 17:38:35,624 rank_032_alphafold2_multimer_v3_model_1_seed_006 pLDDT=85.2 pTM=0.487 ipTM=0.0602
+2026-05-25 17:38:35,624 rank_033_alphafold2_multimer_v3_model_1_seed_001 pLDDT=85.6 pTM=0.497 ipTM=0.0569
+2026-05-25 17:38:35,624 rank_034_alphafold2_multimer_v3_model_2_seed_004 pLDDT=84.1 pTM=0.482 ipTM=0.0601
+2026-05-25 17:38:35,624 rank_035_alphafold2_multimer_v3_model_2_seed_001 pLDDT=84.6 pTM=0.482 ipTM=0.0593
+2026-05-25 17:38:35,625 rank_036_alphafold2_multimer_v3_model_2_seed_002 pLDDT=84.2 pTM=0.478 ipTM=0.06
+2026-05-25 17:38:35,625 rank_037_alphafold2_multimer_v3_model_1_seed_003 pLDDT=87.1 pTM=0.495 ipTM=0.0554
+2026-05-25 17:38:35,625 rank_038_alphafold2_multimer_v3_model_2_seed_003 pLDDT=84.7 pTM=0.482 ipTM=0.0584
+2026-05-25 17:38:35,625 rank_039_alphafold2_multimer_v3_model_2_seed_000 pLDDT=84.8 pTM=0.479 ipTM=0.0568
+2026-05-25 17:38:35,625 rank_040_alphafold2_multimer_v3_model_2_seed_007 pLDDT=83.9 pTM=0.479 ipTM=0.056
+2026-05-25 17:38:36,811 Done
