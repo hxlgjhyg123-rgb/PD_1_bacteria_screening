@@ -46,9 +46,11 @@ def main():
             if i % 50 == 0:
                 print(f"  [{i}/{len(need)}] {results}")
     print(f"\n[DONE] {results}")
-    # update manifest has_local_pdb flag
-    df["has_local_pdb"] = df["target_id"].apply(
-        lambda t: (out_dir / f"{t}.pdb").exists() if str(t).startswith("AF-") else df.loc[df["target_id"]==t, "has_local_pdb"].iloc[0]
+    # update manifest has_local_pdb flag for real AFDB rows only;
+    # synthetic '_ctrl' alias (has no matching file) and non-AF rows are left untouched
+    af_real = df["target_id"].str.startswith("AF-") & ~df["target_id"].str.endswith("_ctrl")
+    df.loc[af_real, "has_local_pdb"] = df.loc[af_real, "target_id"].apply(
+        lambda t: (out_dir / f"{t}.pdb").exists()
     )
     df.to_csv("results/stage4/rescreen_manifest.tsv", sep="\t", index=False)
     n_with = (df["has_local_pdb"] == True).sum()
