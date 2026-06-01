@@ -1,7 +1,6 @@
 """Build the rescreen manifest: candidate_id, source tag, sequence, local-PDB flag."""
 from __future__ import annotations
 from pathlib import Path
-import sys
 import pandas as pd
 
 A0A316RCM8_SEQ = (
@@ -39,7 +38,8 @@ def build_manifest(
     # Added first so drop_duplicates(keep="first") preserves the control_positive label
     # when a chai_pass candidate also appears in mgnify_unknown.
     pos = cv[cv["chai_pass"] == True]["target_id"].tolist()
-    for tid in pos[:7]:
+    assert len(pos) == 7, f"expected 7 chai_pass candidates, got {len(pos)}"
+    for tid in pos:
         pdb_dir = "afdb" if str(tid).startswith("AF-") else "mgnify"
         pdb = structures_root / pdb_dir / f"{tid}.pdb"
         rows.append({"target_id": tid, "source": "control_positive",
@@ -60,7 +60,7 @@ def build_manifest(
         rows.append({"target_id": tid, "source": "afdb_stage2_strict",
                      "sequence": _extract_seq(pdb), "has_local_pdb": pdb.exists()})
 
-    # mgnify_unknown (18)
+    # mgnify_unknown (up to 18; 1 may be pre-empted by control_positive via dedup)
     mgu = cv[cv["origin"] == "mgnify_unknown"]["target_id"].tolist()
     for tid in mgu:
         pdb = structures_root / "mgnify" / f"{tid}.pdb"

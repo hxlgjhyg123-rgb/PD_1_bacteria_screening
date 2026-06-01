@@ -4,7 +4,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from scripts.stage4.build_rescreen_manifest import build_manifest
 
-def test_manifest_has_required_columns(tmp_path):
+def test_manifest_has_required_columns():
     df = build_manifest(
         stage2_strict="results/stage2/stage2_pool_gut_strict.tsv",
         cross_val="results/stage3/cross_validation.tsv",
