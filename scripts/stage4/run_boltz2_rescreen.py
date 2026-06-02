@@ -11,6 +11,7 @@ PD1_ECD_SEQ = (
     "RFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKAQIKESLRAELRVTERRAE"
 )
 APP = modal.App("pdl1-stage4-boltz-rescreen")
+app = APP  # `modal deploy` CLI looks for lowercase `app`
 IMAGE = (
     modal.Image.debian_slim(python_version="3.12")
     .apt_install("git", "wget")
