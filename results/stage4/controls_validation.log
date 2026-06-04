@@ -1,0 +1,19 @@
+=== POSITIVE controls ===
+  MGYP000942814824: boltz=0.66 canon=8 spatial=38% pass=True
+  MGYP000735692062: boltz=0.71 canon=8 spatial=43% pass=True
+  MGYP000334548624: boltz=0.78 canon=8 spatial=45% pass=True
+  MGYP000288405346: boltz=0.74 canon=5 spatial=59% pass=True
+  MGYP000654304025: boltz=0.59 canon=9 spatial=39% pass=False
+  MGYP000658859588: boltz=0.69 canon=7 spatial=70% pass=True
+  MGYP003596135904: boltz=0.28 canon=8 spatial=45% pass=False
+  AF-A0A7W6HUA9-F1-model_v6_ctrl: boltz=0.85 canon=7 spatial=25% pass=True
+
+=== NEGATIVE controls ===
+  A0A316RCM8_564_650: boltz=0.84 canon=0 spatial=0% pass=False
+
+--- Summary ---
+Positive controls seen: 8/8 (missing: 0)
+Positive reproducibility: 6/8 (success criterion: >=7/8)
+Negative rejection: 1/1
+
+[FAIL] only 6/8 positives passed Tier 2 -- pipeline issue, do not proceed to Tier 3

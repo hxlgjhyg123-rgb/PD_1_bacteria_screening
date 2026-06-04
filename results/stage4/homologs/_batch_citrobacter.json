@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Citrobacter_Ig_1126_1248",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "PPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDCRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKAQIKESLRAELRVTERRAE",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "STPASFALTIDTTPPAAPIIVAGEGLIGGATLPLANGGSTKSTTPVLSGTGEPGATITVADNGTTLGRTTVQPDGTWTFTPPNALPEGPHKFTATATDAAGNTGIPSASFTLTVDNTPPVQPG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

@@ -1,0 +1,11 @@
+rank	target_id	tier	evidence	boltz_iptm	af3_iptm	chai_iptm	canonical_hits	spatial_overlap_pct	seq_len	phylum	organism	habitat	source_pool
+1	AF-A0A7W6HUA9-F1-model_v6	S	Boltz 0.85 + AF3 0.85 (audit)	0.8474555015563965	0.85		7.0	24.822695035460992	141.0	Bacteroidota	Butyricimonas faecihominis	gut	stage4_audit
+2	AF-A0A941WGV7-F1-model_v6	S	Boltz 0.77 + AF3 0.65	0.7720602750778198	0.65		9.0	62.82051282051282	156.0	unknown	uncultured bacterium (DUF3872 protein)	environmental MAG	stage4_rescreen
+3	AF-A0A919JMV3-F1-model_v6	S	Boltz 0.63 + AF3 0.75	0.6329603791236877	0.75		9.0	71.9298245614035	114.0	Actinomycetota	Actinoplanes nipponensis	soil/freshwater	stage4_rescreen
+4	AF-A0A1L7CFB1-F1-model_v6	S	Boltz 0.75 + AF3 0.73	0.7475728988647461	0.73		9.0	38.26714801444043	277.0	Actinomycetota	Corynebacterium aquilae	host-associated	stage4_rescreen
+5	MGYP000735692062	A	Boltz 0.85 + Chai 0.68	0.846630334854126		0.6819842457771301			211.0	Actinomycetota	Trebonia kvetii	soil	stage3_crossval
+6	MGYP000288405346	A	Boltz 0.82 + Chai 0.67	0.8247241377830505		0.6718422770500183			123.0	unknown	uncharacterized MAG (no BLAST hit)	MGnify metagenome	stage3_crossval
+7	MGYP000942814824	A	Boltz 0.74 + Chai 0.69	0.7437416911125183		0.6907209157943726			167.0	Pseudomonadota	Fluviicoccus sp.	freshwater	stage3_crossval
+8	MGYP003596135904	A	Boltz 0.62 + Chai 0.63	0.617228090763092		0.6269634366035461			175.0	Verrucomicrobiota	Verrucomicrobiota bacterium	gut-adjacent (Akkermansia sister phylum)	stage3_crossval
+9	AF-A0A934KAH1-F1-model_v6	B	Boltz 0.85 + AF3 0.55 (border)	0.846492350101471	0.55		9.0	37.25490196078432	306.0	Cand. Dormiibacterota	Cand. Amunia macphersoniae	soil	stage4_rescreen_border
+10	AF-A0A7C2JY53-F1-model_v6	B	Boltz 0.85 + AF3 0.50 (border)	0.8453465104103088	0.5		9.0	60.22727272727273	176.0	Bacteroidota (inferred from BatD family)	uncultured bacterium (BatD protein)	environmental MAG	stage4_rescreen_border

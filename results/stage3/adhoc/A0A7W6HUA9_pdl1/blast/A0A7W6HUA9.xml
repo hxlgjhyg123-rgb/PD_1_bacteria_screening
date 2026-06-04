@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<EBIApplicationResult xmlns="http://www.ebi.ac.uk/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd">
+ <Header>
+  <program name="blastp" version="BLASTP 2.16.0+"/>
+  <commandLine command="singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db &quot;uniref90&quot; -query ncbiblast-R20260601-075225-0326-18503709-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20260601-075225-0326-18503709-p1m.archive -matrix BLOSUM62 -max_target_seqs 20 -evalue 1e-3 -seg no -comp_based_stats F"/>
+  <parameters>
+   <sequences total="1">
+    <sequence number="1" name="EMBOSS_001" type="PROTEIN" length="141"/>
+   </sequences>
+   <databases total="1" sequences="199553294" letters="68521788531">
+    <database number="1" name="uniref90" type="PROTEIN" created="2026-01-28T05:57:00+00:00"/>
+   </databases>
+   <alignments>20</alignments>
+   <expectationUpper>0.001</expectationUpper>
+   <filter>F</filter>
+   <gapExtension>1.0</gapExtension>
+   <gapOpen>11.0</gapOpen>
+   <matrix>BLOSUM62</matrix>
+   <scores>20</scores>
+  </parameters>
+  <timeInfo start="2026-06-01T07:52:25+01:00" end="2026-06-01T07:55:35+01:00" search="P0Y0M0DT0H0M190.000S"/>
+ </Header>
+ <SequenceSimilaritySearchResult>
+  <hits total="13">
+   <hit number="1" database="UR90" id="UniRef90_A0A7W6HUA9" ac="UniRef90_A0A7W6HUA9" length="141" description="Immunoglobulin I-set domain-containing protein n=1 Tax=Butyricimonas faecihominis TaxID=1472416 RepID=A0A7W6HUA9_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>703</score>
+      <bits>275.4</bits>
+      <expectation>2.4e-93</expectation>
+      <identity>100.0</identity>
+      <positives>100.0</positives>
+      <gaps>0</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="1" end="141">MKKHLLLIFALISLISLMSFTVDYGQKPKEQTQKVGMLSDIVGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITLDEVREADEGEYDLEIFNRKGSVSVRFKLNIILY</querySeq>
+      <pattern>MKKHLLLIFALISLISLMSFTVDYGQKPKEQTQKVGMLSDIVGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITLDEVREADEGEYDLEIFNRKGSVSVRFKLNIILY</pattern>
+      <matchSeq start="1" end="141">MKKHLLLIFALISLISLMSFTVDYGQKPKEQTQKVGMLSDIVGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITLDEVREADEGEYDLEIFNRKGSVSVRFKLNIILY</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="2" database="UR90" id="UniRef90_A0A416W8Q2" ac="UniRef90_A0A416W8Q2" length="130" description="Uncharacterized protein n=2 Tax=Bacteroidales TaxID=171549 RepID=A0A416W8Q2_9BACT">
+    <alignments total="1">
+     <alignment number="1">
+      <score>239</score>
+      <bits>96.7</bits>
+      <expectation>6.3e-23</expectation>
+      <identity>40.2</identity>
+      <positives>64.6</positives>
+      <gaps>2</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="14" end="139">LISLMSFTVDYGQKPKEQTQKVGMLSDIVGAP-IIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITLDEVREADEGEYDLEIFNRKGSVSVRFKLNII</querySeq>
+      <pattern>+I LMSFTVDY QK +E T+K+  L+  V  P +I+  PP+ I +  G+ +   VTF S+ Q + VL +    G + R++RDY+L +  + +IIT+ +++ +DEG+Y +EIFN +G+V   F L +I</pattern>
+      <matchSeq start="1" end="126">MIGLMSFTVDYDQKIRENTEKLVELAGSVNTPPVILTQPPAEIIIHEGNTLEVWVTFASESQANAVLVRDTDEGIR-RVERDYSLWVRESKVIITMSDIKVSDEGDYLVEIFNNRGNVFAAFTLVVI</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="3" database="UR90" id="UniRef90_UPI0031F7C70B" ac="UniRef90_UPI0031F7C70B" length="7902" description="twitchin isoform X25 n=2 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F7C70B">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6277" end="6394">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="4" database="UR90" id="UniRef90_UPI0031F9ADC2" ac="UniRef90_UPI0031F9ADC2" length="7987" description="twitchin isoform X23 n=1 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F9ADC2">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6362" end="6479">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="5" database="UR90" id="UniRef90_UPI0031F87B7E" ac="UniRef90_UPI0031F87B7E" length="8010" description="twitchin isoform X22 n=2 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F87B7E">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6385" end="6502">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="6" database="UR90" id="UniRef90_UPI0031F82F99" ac="UniRef90_UPI0031F82F99" length="8055" description="twitchin isoform X19 n=1 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F82F99">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6430" end="6547">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="7" database="UR90" id="UniRef90_UPI0031F9EA13" ac="UniRef90_UPI0031F9EA13" length="8097" description="twitchin isoform X18 n=1 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F9EA13">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6472" end="6589">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="8" database="UR90" id="UniRef90_UPI0031F82E69" ac="UniRef90_UPI0031F82E69" length="8141" description="twitchin isoform X17 n=1 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F82E69">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6516" end="6633">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="9" database="UR90" id="UniRef90_UPI0031F9BED3" ac="UniRef90_UPI0031F9BED3" length="8151" description="twitchin isoform X16 n=1 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F9BED3">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6526" end="6643">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="10" database="UR90" id="UniRef90_UPI0031FA3CFB" ac="UniRef90_UPI0031FA3CFB" length="8186" description="twitchin isoform X14 n=2 Tax=Planococcus citri TaxID=170843 RepID=UPI0031FA3CFB">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6561" end="6678">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="11" database="UR90" id="UniRef90_UPI0031F91681" ac="UniRef90_UPI0031F91681" length="8210" description="twitchin isoform X12 n=1 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F91681">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6585" end="6702">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="12" database="UR90" id="UniRef90_UPI0031F7B2BE" ac="UniRef90_UPI0031F7B2BE" length="8242" description="twitchin isoform X6 n=3 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F7B2BE">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6617" end="6734">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+   <hit number="13" database="UR90" id="UniRef90_UPI0031F93F31" ac="UniRef90_UPI0031F93F31" length="8262" description="twitchin isoform X1 n=12 Tax=Planococcus citri TaxID=170843 RepID=UPI0031F93F31">
+    <alignments total="1">
+     <alignment number="1">
+      <score>118</score>
+      <bits>50.1</bits>
+      <expectation>0.00039</expectation>
+      <identity>32.8</identity>
+      <positives>48.4</positives>
+      <gaps>7</gaps>
+      <strand>none/none</strand>
+      <frame>0/0</frame>
+      <querySeq start="22" end="138">VDYGQKPKEQTQKVGMLSDI----VGAPIIIAPPPSTITVFRGSNVSFKVTFISDLQVDGVLTKINKYGAKERLQRDYTLHIIGNDMIITL-DEVREADEGEYDLEIFNRKGSVSVRFKLNI</querySeq>
+      <pattern>+D G+   E    VG ++      +G P  I   P+ I V  G N   KV +  D  ++  L+K    G K+    D+  + + +D II L  EV + DEG Y+L + N  GSVS  F LN+</pattern>
+      <matchSeq start="6637" end="6754">IDEGEYTCEAINPVGFVTTSARIKIGTPPRIDRMPAAIYVPEGDNTKIKVFYGGDQPMEVSLSK----GEKDIPASDHVRYTVFDDYIIILMKEVGKNDEGIYNLTLKNPSGSVSGTFTLNV</matchSeq>
+     </alignment>
+    </alignments>
+   </hit>
+  </hits>
+ </SequenceSimilaritySearchResult>
+</EBIApplicationResult>

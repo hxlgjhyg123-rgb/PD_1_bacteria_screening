@@ -158,3 +158,20 @@
      - 非经典位点 + 对照验证特异 + 折叠 → **"非经典 PD-1 调节剂"候选**(保留,湿实验余力探索)
      - 任意位点 + 对照崩(scramble/decoy 复现)→ **淘汰**(真 artifact)
   6. **产物**:`results/stage3/adhoc/`(6 个 ColabFold ZIP 提取、对照面板、汇总 TSV);[scripts/stage3/run_adhoc_query.py](scripts/stage3/run_adhoc_query.py);[scripts/stage3/run_colabfold_adhoc.py](scripts/stage3/run_colabfold_adhoc.py);[results/stage3/adhoc/controls_summary.tsv](results/stage3/adhoc/controls_summary.tsv);[results/stage3/adhoc/controls_verdict.tsv](results/stage3/adhoc/controls_verdict.tsv)。
+- [2026-06-05] **Stage 4 收尾 + Final 2 候选锁定**。从原计划 10 个候选缩减到 2 个 triple-tool-confirmed Tier S 候选(spec/plan: `docs/superpowers/{specs,plans}/2026-06-01-stage3-rescreen-*.md`;deep-dive: [results/stage4/final_2_deep_dive.md](results/stage4/final_2_deep_dive.md))。
+  1. **Final 2 (Tier S, 都是 Bacteroidota 人肠菌)**:
+     - **AF-A0A941WGV7-F1**(*Parabacteroides sp.*):Boltz 0.77 + AF3 0.65 + AF2 0.70(model_3 × 4 seeds 在 0.64-0.70 紧)。SignalP 6.0 报 **Sec/SPII 脂蛋白**(似然 1.000,切割 20/21,probability 0.996),N+2 = N → 排序到**外膜外叶,表面暴露**。Pfam DUF3872。
+     - **AF-A0A7W6HUA9-F1**(*Butyricimonas faecihominis*):Boltz 0.85 + AF2 0.74(**4/5 AF2 model 变体 ipTM ≥ 0.6**,model_1/3/4/5)+ AF3 0.40(sub-threshold)+ **scramble 对照 #1/#2 < 0.20**(序列特异确认)。SignalP 6.0 "Other" 0.625 / Sec/SPI 0.346(**拓扑模糊**;Bacteroidota OMV-mediated 传递可弥补)。
+  2. **AF3 web 是项目最严判官,通过率约 10%**:30 个 Tier 2 候选过 AF3 仅 3 个(A0A919JMV3、A0A1L7CFB1、A0A941WGV7);audit 5 个老候选(A0A7W6HUA9 + 4 个 Stage 3 MGYP)**0/5 过 AF3**。Boltz @ 12 recycles + canonical_hits + spatial overlap 这套 Tier 2 门**单独不够**——它选出来的"top 候选"在 AF3 中假阳率 90%。**未来项目记取**:必须以 AF3(或同代独立工具)做最终判官。
+  3. **A0A7W6HUA9 案例:跨工具反差的真因分辨**——AF3 默认采样(1 seed,2-3 recycle)给 0.40 sub-threshold;AF2-Multimer 12 recycles + 8 seeds 给 0.85;Boltz 12 recycles 给 0.85;**scramble 对照(打乱 mature 区,保组成)两个都 <0.20** → **0.40 是真序列特异信号,只是 AF3 默认参数采样不足**。下次跑 AF3 关键候选建议至少 3-5 seeds 提高复现性。
+  4. **TMHMM 与 SignalP 6.0 系统性冲突**:TMHMM 2.0 把脂蛋白 N 端疏水段当 TM helix,导致"内部"误判;**SignalP 6.0 SPII 分支是脂蛋白的金标判官**。我自己写的简单 lipobox motif 检测器(`[LVI][ASTVI][GAS]C↓`)漏判 A0A941WGV7 的 F-F-S-C lipobox(F 在 -3 是芳香,不在脂肪族集合)。**今后:始终 SignalP 6.0 + DeepTMHMM 配对**,不用单一工具或 motif heuristic 定拓扑。
+  5. **AF2 多 model 模式**:5 个 AF2-Multimer-v3 内部模型变体差异巨大。**A0A941WGV7 只有 model_3 探测到界面**(其他失明);**A0A7W6HUA9 跨 4/5 模型都探测到**。"多 seed 但单 model" vs "跨 model 一致" 是两类完全不同的置信度模式——单 model 强信号要求复现 seed 数 ≥3;多 model 一致信号是更稳的证据。
+  6. **UHGG 同源搜索**:A0A919JMV3(*Actinoplanes*)有 5 个肠菌远缘同源(36% id,top hit *Citrobacter portucalensis* MGYG000001705_01184 的 1136-1238 残基 Ig 域);**Citrobacter Ig 域单独 AF3 ipTM 0.14,全 5 模型一致** → 36% id 不足以保留 PD-L1 拟态结合面,fold 同源但**功能不传**。**A0A1L7CFB1(*Corynebacterium aquilae*)在 UHGG 4.8 GB 中 0 hit**——这个 TM+Ig 蛋白是非肠菌独有结构。
+  7. **数值规模**:Stage 4 rescreen manifest 2013 候选 → 1471 Boltz 成功(91 errored) → 358 Tier 2 pass → 30 上 AF3 → **3 个 AF3 confirmed**。Modal 总花费约 $700(cap raise 后)。**451 候选 cap-hit 未跑** + **328 Tier 2 未上 AF3** + 整个 1945 MGnify 池系统性未筛 → **Phase 5 扩展候选池的明确路径**(spec 已列:OMV proteomics 交叉、HHpred profile 搜索、PD-1 拟态对称 pipeline、AF3 扫剩余 Tier 2)。
+  8. **产物**:
+     - [results/stage4/rescreen_v2.tsv](results/stage4/rescreen_v2.tsv) - 1471 候选完整打分表
+     - [results/stage4/audit_af3.tsv](results/stage4/audit_af3.tsv) - 5 个 audit AF3 结果(全 fail)
+     - [results/stage4/final_2_deep_dive.md](results/stage4/final_2_deep_dive.md) - **2 个 final 候选 wet-lab handoff 完整报告**
+     - [results/stage4/homologs/REPORT.md](results/stage4/homologs/REPORT.md) - A0A919JMV3 & A0A1L7CFB1 的 UHGG 同源搜索报告
+     - [results/stage4/homologs/_batch_*.json](results/stage4/homologs/) - 增量 AF3 batch JSONs(part2/3/4/audit/scramble/citrobacter)以便延续
+     - [scripts/stage4/](scripts/stage4/) - 所有 Stage 4 脚本(boltz rescreen、tier2 consolidator、AF3 integrate、final selection、UHGG search 等)

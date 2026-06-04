@@ -43,3 +43,13 @@ results/stage3/adhoc/**/*_unrelaxed_rank_0[1-9][0-9]_*.pdb
 # rescreen_v2.tsv carries all the scores + interface metrics; PDBs are
 # rebuildable on Modal. Keep only the predictor scripts and rescreen_v2.tsv.
 results/stage4/structures/
+
+# Stage 4 AF3 web result ZIPs (~70MB total, rebuildable by re-uploading the
+# batch JSONs to alphafoldserver.com). rescreen_v2.tsv + audit_af3.tsv carry
+# parsed af3_iptm/af3_ptm/tier3_pass.
+results/stage4/tier3_af3/downloads/
+
+# Stage 4 homologs ad-hoc bundles (mmseqs work dirs + downloaded AF2/AF3
+# ZIPs). Summary numbers are in final_2_deep_dive.md + audit_af3.tsv.
+results/stage4/homologs/tmp_mmseqs*/
+results/stage4/homologs/*.zip

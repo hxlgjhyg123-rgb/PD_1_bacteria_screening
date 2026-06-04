@@ -28,31 +28,57 @@ def gather_zips() -> list[Path]:
     return sorted(LOCAL_DL.glob("*.zip"))
 
 
-def extract_iptm(zip_path: Path) -> tuple[str, float, float]:
-    """Return (job_name, iptm, ptm) from an AF3 result ZIP."""
+def extract_iptm(zip_path: Path) -> tuple[str, float, float, float]:
+    """Return (job_name, iptm, ptm, ranking_score) of the best-ranked model."""
     with zipfile.ZipFile(zip_path) as zf:
         names = zf.namelist()
-        candidates = [n for n in names
-                      if "summary_confidences" in n.lower() and n.endswith(".json")]
-        if not candidates:
-            candidates = [n for n in names
-                          if n.endswith("summary.json") or "confidences" in n.lower()]
-        if not candidates:
+        summaries = [n for n in names
+                     if "summary_confidences" in n.lower() and n.endswith(".json")]
+        if not summaries:
+            summaries = [n for n in names
+                         if n.endswith("summary.json") or "confidences" in n.lower()]
+        if not summaries:
             raise FileNotFoundError(f"no AF3 summary in {zip_path}")
-        with zf.open(candidates[0]) as f:
-            d = json.load(f)
-    return (zip_path.stem.replace("Rescreen_", ""),
+        best = None
+        for s in summaries:
+            with zf.open(s) as f:
+                d = json.load(f)
+            score = float(d.get("ranking_score", d.get("iptm", 0)))
+            if best is None or score > best[0]:
+                best = (score, d)
+    d = best[1]
+    return (zip_path.stem,
             float(d.get("iptm", 0.0)),
-            float(d.get("ptm", 0.0)))
+            float(d.get("ptm", 0.0)),
+            float(d.get("ranking_score", 0.0)))
 
 
 def map_zip_name_to_target_id(name: str, target_ids: set[str]) -> str | None:
-    """The AF3 job name normalized '-' '.' to '_'; recover the original target_id."""
-    # try exact, then '-' -> '_', then '_' -> '-' (covers e.g. AF_X_F1 vs AF-X-F1)
-    candidates = [name,
-                  re.sub(r"_F1_model_v(\d+)", r"-F1-model-v\1", name).replace("AF_", "AF-"),
-                  name.replace("_", "-")]
-    for c in candidates:
+    """Map AF3 ZIP stem to original target_id.
+
+    AF3 server formats: 'fold_rescreen_af_<uniprot>_f1_model_v6' (lowercase, new)
+    or 'Rescreen_AF_<UNIPROT>_F1_model_v6' (legacy). Original target_id is
+    'AF-<UNIPROT>-F1-model_v6'.
+    """
+    n = name
+    for prefix in ("fold_rescreen_", "fold_audit_", "Rescreen_", "Audit_", "fold_"):
+        if n.lower().startswith(prefix.lower()):
+            n = n[len(prefix):]
+            break
+    # n now e.g. 'af_a0a061p1j9_f1_model_v6' or 'mgyp000288405346'
+    m = re.match(r"af_([a-z0-9]+)_f1_model_v(\d+)", n, re.IGNORECASE)
+    if m:
+        rebuilt = f"AF-{m.group(1).upper()}-F1-model_v{m.group(2)}"
+        if rebuilt in target_ids:
+            return rebuilt
+    # MGYP ids: bare lowercase mgyp followed by digits
+    m2 = re.match(r"(mgyp\d+)$", n, re.IGNORECASE)
+    if m2:
+        rebuilt = m2.group(1).upper()
+        if rebuilt in target_ids:
+            return rebuilt
+    for c in (n, n.upper(), n.replace("_", "-"),
+              re.sub(r"_F1_model_v(\d+)", r"-F1-model-v\1", n).replace("AF_", "AF-")):
         if c in target_ids:
             return c
     return None
@@ -72,14 +98,18 @@ def main():
     parsed = 0
     for z in zips:
         try:
-            name, iptm, ptm = extract_iptm(z)
+            name, iptm, ptm, rscore = extract_iptm(z)
             tid = map_zip_name_to_target_id(name, tid_set)
             if tid is None:
                 print(f"  [skip] {z.name}: cannot map '{name}' to any target_id")
                 continue
+            prev = df.loc[df["target_id"] == tid, "af3_iptm"]
+            if prev.notna().any() and float(prev.iloc[0]) >= iptm:
+                continue
             df.loc[df["target_id"] == tid, "af3_iptm"] = iptm
+            df.loc[df["target_id"] == tid, "af3_ptm"] = ptm
             df.loc[df["target_id"] == tid, "tier3_pass"] = iptm >= 0.6
-            print(f"  {z.name}: {tid} ipTM={iptm:.3f} pTM={ptm:.3f}")
+            print(f"  {tid}: ipTM={iptm:.3f} pTM={ptm:.3f} (rank={rscore:.2f})")
             parsed += 1
         except Exception as e:
             print(f"  [err] {z.name}: {e}")

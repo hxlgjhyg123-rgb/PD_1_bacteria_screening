@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Control_A0A7W6HUA9_scramble1_s42",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "PPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDCRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKAQIKESLRAELRVTERRAE",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MKKHLLLIFALISLISLMSFTQIGLAPDDESFGETLKMYLRENDVKDIQINGQVDKSETIGKGHAYAPNLFIPVRDSLSYNDYFTRTTMTKIKVKIIVYEITFRVVNKLKVSVIEIRFIGPAGIQDLQLRLVISPSVEGGD",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "Control_A0A7W6HUA9_scramble2_s137",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "PPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDCRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKAQIKESLRAELRVTERRAE",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MKKHLLLIFALISLISLMSFTKTIYVITLYTLILYDVGGIEGIRFIGDTVQVKREPFVLINERHRYMVYGNERAVGFSNPTLGILADLKPQDQDLGKIMVVEFSRNSSKSFATNDETGIVSIKDSIEDIALKDKKPIVQPQ",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]
