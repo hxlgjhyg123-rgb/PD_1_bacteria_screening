@@ -1,0 +1,77 @@
+protein_id	organism	protein_len	pfam_id	pfam_name	pfam_desc	start	end	domain_len	evalue	extract_start	extract_end	extract_len	af3_job_name
+MGYG000001445_03342	Cedecea davisae	1706	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	49	117	69	4.8E-12	39	127	89	IgRpt_MGYG000001445_03342_39_127
+MGYG000001445_03342	Cedecea davisae	1706	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	152	220	69	5.3E-13	142	230	89	IgRpt_MGYG000001445_03342_142_230
+MGYG000001445_03342	Cedecea davisae	1706	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	259	324	66	3.0E-11	249	334	86	IgRpt_MGYG000001445_03342_249_334
+MGYG000001445_03342	Cedecea davisae	1706	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	362	430	69	5.6E-7	352	440	89	IgRpt_MGYG000001445_03342_352_440
+MGYG000001445_03342	Cedecea davisae	1706	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	469	533	65	2.8E-10	459	543	85	IgRpt_MGYG000001445_03342_459_543
+MGYG000001445_03342	Cedecea davisae	1706	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	546	626	81	5.6E-23	536	636	101	IgRpt_MGYG000001445_03342_536_636
+MGYG000001445_03342	Cedecea davisae	1706	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	736	812	77	1.1E-19	726	822	97	IgRpt_MGYG000001445_03342_726_822
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	200	265	66	1.3E-6	190	275	86	IgRpt_MGYG000001705_01184_190_275
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	303	374	72	1.2E-10	293	384	92	IgRpt_MGYG000001705_01184_293_384
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	384	464	81	5.3E-17	374	474	101	IgRpt_MGYG000001705_01184_374_474
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	572	653	82	1.9E-24	562	663	102	IgRpt_MGYG000001705_01184_562_663
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	656	738	83	2.6E-22	646	748	103	IgRpt_MGYG000001705_01184_646_748
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	741	823	83	1.2E-25	731	833	103	IgRpt_MGYG000001705_01184_731_833
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	853	920	68	5.7E-11	843	930	88	IgRpt_MGYG000001705_01184_843_930
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1066	1131	66	3.4E-11	1056	1141	86	IgRpt_MGYG000001705_01184_1056_1141
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1168	1233	66	1.6E-11	1158	1243	86	IgRpt_MGYG000001705_01184_1158_1243
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1552	1633	82	1.9E-18	1542	1643	102	IgRpt_MGYG000001705_01184_1542_1643
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1768	1834	67	3.2E-11	1758	1844	87	IgRpt_MGYG000001705_01184_1758_1844
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1868	1937	70	9.5E-12	1858	1947	90	IgRpt_MGYG000001705_01184_1858_1947
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1974	2041	68	1.4E-11	1964	2051	88	IgRpt_MGYG000001705_01184_1964_2051
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2081	2143	63	1.1E-10	2071	2153	83	IgRpt_MGYG000001705_01184_2071_2153
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2187	2247	61	6.4E-11	2177	2257	81	IgRpt_MGYG000001705_01184_2177_2257
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2287	2349	63	8.1E-8	2277	2359	83	IgRpt_MGYG000001705_01184_2277_2359
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2389	2457	69	2.2E-10	2379	2467	89	IgRpt_MGYG000001705_01184_2379_2467
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2495	2562	68	1.5E-8	2485	2572	88	IgRpt_MGYG000001705_01184_2485_2572
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2572	2653	82	1.2E-22	2562	2663	102	IgRpt_MGYG000001705_01184_2562_2663
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2761	2839	79	2.1E-17	2751	2849	99	IgRpt_MGYG000001705_01184_2751_2849
+MGYG000001705_01184	Citrobacter portucalensis	3729	PF17963	Bacterial Ig domain	Bacterial Ig domain	3246	3337	92	6.2E-5	3236	3347	112	IgRpt_MGYG000001705_01184_3236_3347
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	206	269	64	1.6E-6	196	279	84	IgRpt_MGYG000045925_02455_196_279
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	307	378	72	1.2E-10	297	388	92	IgRpt_MGYG000045925_02455_297_388
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	388	468	81	5.3E-17	378	478	101	IgRpt_MGYG000045925_02455_378_478
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	576	657	82	1.9E-24	566	667	102	IgRpt_MGYG000045925_02455_566_667
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	660	742	83	2.6E-22	650	752	103	IgRpt_MGYG000045925_02455_650_752
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	745	827	83	5.8E-25	735	837	103	IgRpt_MGYG000045925_02455_735_837
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	857	924	68	1.0E-9	847	934	88	IgRpt_MGYG000045925_02455_847_934
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	961	1032	72	2.0E-6	951	1042	92	IgRpt_MGYG000045925_02455_951_1042
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1061	1135	75	1.1E-11	1051	1145	95	IgRpt_MGYG000045925_02455_1051_1145
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1172	1237	66	1.6E-11	1162	1247	86	IgRpt_MGYG000045925_02455_1162_1247
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1378	1445	68	7.6E-7	1368	1455	88	IgRpt_MGYG000045925_02455_1368_1455
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1486	1544	59	2.5E-7	1476	1554	79	IgRpt_MGYG000045925_02455_1476_1554
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1559	1639	81	1.9E-18	1549	1649	101	IgRpt_MGYG000045925_02455_1549_1649
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1775	1841	67	3.3E-11	1765	1851	87	IgRpt_MGYG000045925_02455_1765_1851
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1875	1944	70	3.7E-12	1865	1954	90	IgRpt_MGYG000045925_02455_1865_1954
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1981	2048	68	9.1E-12	1971	2058	88	IgRpt_MGYG000045925_02455_1971_2058
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2088	2150	63	1.1E-10	2078	2160	83	IgRpt_MGYG000045925_02455_2078_2160
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2194	2254	61	3.6E-10	2184	2264	81	IgRpt_MGYG000045925_02455_2184_2264
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2294	2356	63	1.3E-8	2284	2366	83	IgRpt_MGYG000045925_02455_2284_2366
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2396	2464	69	2.2E-10	2386	2474	89	IgRpt_MGYG000045925_02455_2386_2474
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2502	2569	68	4.2E-8	2492	2579	88	IgRpt_MGYG000045925_02455_2492_2579
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2579	2660	82	1.2E-22	2569	2670	102	IgRpt_MGYG000045925_02455_2569_2670
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2768	2846	79	1.1E-17	2758	2856	99	IgRpt_MGYG000045925_02455_2758_2856
+MGYG000045925_02455	Citrobacter portucalensis (sister)	3736	PF17963	Bacterial Ig domain	Bacterial Ig domain	3253	3344	92	6.2E-5	3243	3354	112	IgRpt_MGYG000045925_02455_3243_3354
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	169	250	82	7.6E-25	159	260	102	IgRpt_MGYG000104746_03321_159_260
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	280	347	68	7.4E-13	270	357	88	IgRpt_MGYG000104746_03321_270_357
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	384	450	67	1.6E-9	374	460	87	IgRpt_MGYG000104746_03321_374_460
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	492	553	62	6.2E-7	482	563	82	IgRpt_MGYG000104746_03321_482_563
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	596	658	63	1.4E-7	586	668	83	IgRpt_MGYG000104746_03321_586_668
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	670	749	80	7.0E-18	660	759	100	IgRpt_MGYG000104746_03321_660_759
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	856	937	82	2.6E-25	846	947	102	IgRpt_MGYG000104746_03321_846_947
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	940	1022	83	1.0E-25	930	1032	103	IgRpt_MGYG000104746_03321_930_1032
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1025	1106	82	7.7E-24	1015	1116	102	IgRpt_MGYG000104746_03321_1015_1116
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1133	1199	67	5.8E-9	1123	1209	87	IgRpt_MGYG000104746_03321_1123_1209
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1236	1304	69	4.3E-10	1226	1314	89	IgRpt_MGYG000104746_03321_1226_1314
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1337	1410	74	9.9E-7	1327	1420	94	IgRpt_MGYG000104746_03321_1327_1420
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1752	1822	71	8.7E-11	1742	1832	91	IgRpt_MGYG000104746_03321_1742_1832
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	1830	1910	81	4.3E-23	1820	1920	101	IgRpt_MGYG000104746_03321_1820_1920
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2039	2109	71	1.6E-9	2029	2119	91	IgRpt_MGYG000104746_03321_2029_2119
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2140	2212	73	2.3E-9	2130	2222	93	IgRpt_MGYG000104746_03321_2130_2222
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2246	2318	73	6.7E-8	2236	2328	93	IgRpt_MGYG000104746_03321_2236_2328
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2351	2423	73	2.8E-9	2341	2433	93	IgRpt_MGYG000104746_03321_2341_2433
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2457	2524	68	2.2E-9	2447	2534	88	IgRpt_MGYG000104746_03321_2447_2534
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2566	2626	61	3.2E-10	2556	2636	81	IgRpt_MGYG000104746_03321_2556_2636
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2658	2730	73	6.4E-10	2648	2740	93	IgRpt_MGYG000104746_03321_2648_2740
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2767	2838	72	1.4E-9	2757	2848	92	IgRpt_MGYG000104746_03321_2757_2848
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	2846	2926	81	3.9E-23	2836	2936	101	IgRpt_MGYG000104746_03321_2836_2936
+MGYG000104746_03321	Enterobacter cancerogenus	4010	PF17936	Bacterial Ig domain (Big-like)	Bacterial Ig domain	3032	3110	79	1.2E-18	3022	3120	99	IgRpt_MGYG000104746_03321_3022_3120
