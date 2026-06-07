@@ -22,37 +22,75 @@ import requests
 
 WIN_DOWNLOADS = Path("/mnt/c/Users/30766/Downloads")
 OUT_DIR = Path("results/phase5/tracks_A_omv")
-PRIDE_API = "https://www.ebi.ac.uk/pride/ws/archive/v3/files/byProject"
+PRIDE_API = "https://www.ebi.ac.uk/pride/ws/archive/v2"
 
 
-def list_pride_files(project_id: str) -> list[dict]:
-    """Return PRIDE file metadata for a project."""
-    r = requests.get(f"{PRIDE_API}?accession={project_id}",
-                     headers={"Accept": "application/json"}, timeout=60)
-    r.raise_for_status()
-    return r.json()
+def list_pride_files(project_id: str, page_size: int = 100) -> list[dict]:
+    """Return PRIDE file metadata for a project (v2 API, paginated)."""
+    all_files = []
+    page = 0
+    while True:
+        url = f"{PRIDE_API}/projects/{project_id}/files"
+        params = {"pageSize": page_size, "page": page}
+        r = requests.get(url, params=params,
+                         headers={"Accept": "application/json"}, timeout=60)
+        r.raise_for_status()
+        d = r.json()
+        files = d.get("_embedded", {}).get("files") or d.get("files") or []
+        if not files:
+            break
+        all_files.extend(files)
+        # check pagination
+        page_info = d.get("page", {})
+        total_pages = page_info.get("totalPages", 1)
+        if page + 1 >= total_pages:
+            break
+        page += 1
+    return all_files
 
 
-def download_pride_fasta(project_id: str, dest: Path) -> Optional[Path]:
-    """Try to download a *.fasta or *.fasta.gz from the project."""
-    dest.mkdir(parents=True, exist_ok=True)
-    files = list_pride_files(project_id)
-    fastas = [f for f in files
-              if any(f.get("fileName","").lower().endswith(ext)
-                     for ext in (".fasta", ".fasta.gz", ".fas", ".faa"))]
-    if not fastas:
-        print(f"[!] No FASTA in PRIDE {project_id}. Available file types:")
-        types = {f.get("fileName","").split(".")[-1] for f in files}
-        print(f"    {types}")
-        return None
-    f = fastas[0]
-    url = (f.get("publicFileLocations", [{}])[0]
-              .get("value") or f.get("downloadLink"))
+def pick_fasta_or_results(files: list[dict]) -> tuple[Optional[dict], str]:
+    """Pick the best file to extract protein IDs from.
+
+    Order of preference:
+    1. *.fasta / *.fas / *.faa — protein sequence database
+    2. proteinGroups*.txt — MaxQuant output (best for our use case)
+    3. *.csv / *.xlsx supplementary results table
+    4. *.mzid — protein identifications (parse-friendly)
+    """
+    exts_by_priority = [
+        (".fasta", "fasta"), (".fas", "fasta"), (".faa", "fasta"),
+        (".fasta.gz", "fasta"),
+        ("proteingroups", "proteinGroups"),
+        ("_proteins.txt", "proteins"), ("_proteins.csv", "proteins"),
+        (".mzid", "mzid"), (".mzid.gz", "mzid"),
+        (".xlsx", "supplementary"), (".xls", "supplementary"),
+        (".csv", "supplementary"), (".tsv", "supplementary"),
+    ]
+    for ext_substr, kind in exts_by_priority:
+        for f in files:
+            name = (f.get("fileName") or f.get("name") or "").lower()
+            if ext_substr in name:
+                return f, kind
+    return None, ""
+
+
+def download_pride_file(file_meta: dict, dest: Path) -> Optional[Path]:
+    name = file_meta.get("fileName") or file_meta.get("name")
+    # v2 API stores download URL in publicFileLocations[].value
+    url = None
+    for loc in file_meta.get("publicFileLocations") or []:
+        if "ftp" in (loc.get("name", "").lower()) or "http" in (loc.get("value", "")).lower():
+            url = loc.get("value")
+            break
     if not url:
-        print(f"[!] No download URL in metadata")
+        url = file_meta.get("downloadLink") or file_meta.get("publicURL")
+    if not url:
+        print(f"[!] No download URL in metadata for {name}")
         return None
-    print(f"[*] Downloading {f['fileName']} ({f.get('fileSizeBytes',0)/1e6:.1f} MB)")
-    out = dest / f["fileName"]
+    size_mb = (file_meta.get("fileSizeBytes") or 0) / 1e6
+    print(f"[*] Downloading {name} ({size_mb:.1f} MB) from {url}")
+    out = dest / name
     with requests.get(url, stream=True, timeout=600) as resp:
         resp.raise_for_status()
         with open(out, "wb") as fh:
@@ -60,6 +98,31 @@ def download_pride_fasta(project_id: str, dest: Path) -> Optional[Path]:
                 fh.write(chunk)
     print(f"[OK] -> {out}")
     return out
+
+
+def download_pride_fasta(project_id: str, dest: Path) -> Optional[Path]:
+    """Try to download a FASTA-equivalent from the project.
+
+    Returns the file path; caller is responsible for parsing protein IDs.
+    """
+    dest.mkdir(parents=True, exist_ok=True)
+    files = list_pride_files(project_id)
+    print(f"[*] PRIDE {project_id} has {len(files)} files")
+    if not files:
+        return None
+    pick, kind = pick_fasta_or_results(files)
+    if not pick:
+        print(f"[!] No FASTA/proteinGroups/results file in PRIDE {project_id}.")
+        print(f"    Available file extensions:")
+        exts = {}
+        for f in files:
+            n = (f.get("fileName") or "").split(".")[-1].lower()
+            exts[n] = exts.get(n, 0) + 1
+        for k, v in sorted(exts.items(), key=lambda x: -x[1]):
+            print(f"      .{k}: {v} file(s)")
+        return None
+    print(f"[*] Selected {pick.get('fileName')} (kind={kind})")
+    return download_pride_file(pick, dest)
 
 
 def build_query_fasta() -> Path:

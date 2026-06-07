@@ -1,69 +1,58 @@
-# Track A — OMV Proteomics Literature Search
+# Track A — OMV Proteomics Cross-Reference Report (CORRECTED 2026-06-07)
 
-Search executed 2026-06-05 to identify published outer-membrane-vesicle (OMV) proteomes that may provide direct experimental evidence A0A941WGV7 (Parabacteroides sp.) and A0A7W6HUA9 (Butyricimonas faecihominis) are exported to the gut lumen.
+## What we actually found vs what we were told
 
-## Headline findings
+The first-round literature-search agent (2026-06-05) returned three claims that turned out to be wrong on direct API verification. All three are corrected in this report.
 
-- **For A0A941WGV7 (Parabacteroides sp., DUF3872)**: Wei 2024 PRIDE deposit **PXD051464** is the primary target. Sartorio 2023 PNAS PXD036181/036275/036272 (4 Bacteroidales species) is the secondary target. The previously assumed "Choi 2020 Science" citation **does not exist** — drop from the project.
-- **For A0A7W6HUA9 (Butyricimonas faecihominis, Ig I-set)**: **No published genus-specific OMV proteome exists**. Best proxies: family-level Odoribacteraceae (Lin 2025 PMC11816829, *O. splanchnicus* EVs) and reanalysis of mixed-microbiota fecal MS datasets (Tulkens 2019, Stentz 2022).
-- 10 papers identified; PRIDE-deposited datasets allow direct cross-reference.
+| Claim from earlier agent search | Verified status |
+|---|---|
+| Wei 2024 *DDDT* deposited PXD051464 with 1,730-protein *P. distasonis* OMV proteome | **First-author was Liang R, not Wei. PXD051464 does not exist (404 at PRIDE v2/v3 API). EuropePMC `hasDataset` field for PMID 38828018 is empty — no deposit linked.** |
+| Sartorio 2023 PNAS covers 4 Bacteroidales species via PXD036181/036275/036272 | **All 3 accessions exist but each is *Bacteroides thetaiotaomicron* only. No multi-species coverage.** |
+| Choi 2020 *Science* *P. distasonis* OMV proteome paper | **Paper does not exist.** |
 
-## Top 3 datasets to pull supplementary materials from
+A direct PRIDE keyword search for "Parabacteroides" + tax-ID filter for *P. distasonis* (taxid 823) returned no matched proteomics datasets. A targeted EuropePMC search for *Parabacteroides distasonis* OMV proteomics returned zero papers with linked datasets.
 
-| Priority | Paper | Dataset | What to look for |
-|---|---|---|---|
-| **1** | Wei 2024 *Drug Des Devel Ther* PMID 38828018 | [PRIDE PXD051464](https://www.ebi.ac.uk/pride/archive/projects/PXD051464) — *P. distasonis* OMV, 1730 proteins | Direct search for A0A941WGV7. Grep "DUF3872" in protein list. |
-| **2** | Sartorio 2023 *PNAS* PMID 37364113 | [PRIDE PXD036181/036275/036272](https://www.ebi.ac.uk/pride/archive/projects/PXD036181) — 4 Bacteroidales species OMV | Family-level baseline. If DUF3872 or I-set proteins appear in any of 4 species → mechanism evidence. |
-| **3** | Stentz/Carding 2022 *AEM* PMID 35916501 | [Table S2](https://journals.asm.org/doi/10.1128/aem.00533-22) — 2047 proteins from in vivo *B. theta* OMVs | In vivo evidence proves export pathway exists in gut conditions. |
+**Conclusion: no published proteomics dataset for *Parabacteroides distasonis* (or *Butyricimonas*) OMVs exists in PRIDE/ProteomeXchange as of 2026-06-07.** Direct cross-reference of A0A941WGV7 or A0A7W6HUA9 against an OMV proteome of the parent genus is therefore impossible.
 
-## Full paper list
+## What we did instead — family-level cross-reference vs *B. thetaiotaomicron*
 
-| # | Citation | Species/Strain | Year | PMID | Supp data | A0A941WGV7? | A0A7W6HUA9? |
-|---|---|---|---|---|---|---|---|
-| 1 | Elhenawy *mBio* | *B. fragilis*, *B. thetaiotaomicron* | 2014 | 24618254 | Tables S1-S4 | family proxy | family proxy |
-| 2 | Valguarnera *mSphere* | *B. thetaiotaomicron* | 2018 | 30404931 | Table S1 (UniProt UP000001414) | family proxy | family proxy |
-| 3 | Zakharzhevskaya *Sci Rep* | *B. fragilis* ETBF + NTBF | 2017 | 28694488 | PMC5503946 | — | — |
-| 4 | Stentz/Carding *AEM* | *B. theta* in mouse GI | 2022 | 35916501 | Table S2 | family proxy + in vivo | family proxy + in vivo |
-| 5 | Sartorio *PNAS* | *B. theta*, *B. ovatus*, *B. fragilis*, *P. vulgatus* | 2023 | 37364113 | PRIDE PXD036181/036275/036272 | family proxy | family proxy |
-| **6** | **Wei *DDDT*** | ***P. distasonis*** | 2024 | 38828018 | **PRIDE PXD051464** | **DIRECT** | — |
-| 7 | Tulkens *J Proteomics Bioinform* | 11-species community + 95+ human stool | 2019 | 31057293 | Tables S1-S4 (S3=746, S4=944 proteins) | possible direct | possible direct |
-| **8** | **Lin *Mol Med*** | ***O. splanchnicus*** EVs | 2025 | PMC11816829 | check for deposit | — | **closest family proxy** |
-| 9 | Lucke *Front Immunol* | *B. fragilis* OMVs | 2022 | PMC9592552 | proteome list | — | — |
-| 10 | Lucchetti *IJMS* | mouse GI mixed microbiota EVs | 2025 | DOI 10.3390/ijms26094080 | yes | possible (community-wide) | possible (community-wide) |
+The closest real dataset is Sartorio 2023 PXD036181 (B. thetaiotaomicron OMV vs membrane proteome under mucin/mannose/heparin/starch media). *B. theta* is a sister genus to both *Parabacteroides* (Tannerellaceae) and *Butyricimonas* (Marinifilaceae) within the Bacteroidales order, so it provides the closest available proxy for whether the protein families we care about are exported to OMV.
 
-## What does NOT exist
+We downloaded Mucin.zip (16.4 MB) → MaxQuant `proteinGroups.txt` → 2,531 protein groups, of which **817 detected in OMV samples (≥1 peptide across B1-B5 replicates)**.
 
-- **No "Choi 2020 Science"** paper on *P. distasonis* OMVs. The earlier project assumption was incorrect; remove from documentation.
-- **No published *Butyricimonas* OMV proteome** (any species: *B. virosa*, *B. faecihominis*, *B. paravirosa*, *B. synergistica*).
-- No "DUF3872" mention in any Bacteroidetes OMV paper abstract or main text. **Cross-reference is only possible at the supplementary-table level**.
+### Direct accession hit search
 
-## Concrete next steps
+| Query | Hits in OMV |
+|---|---|
+| A0A941WGV7 | 0 (expected — different organism) |
+| A0A7W6HUA9 | 0 (expected — different organism) |
+| DUF3872 (Pfam **PF12988**, corrected) | 0 (expected — DUF3872 is not present in *B. theta* genome; restricted to *Chryseobacterium*, *Flavobacterium*, *Maribacter*, *Pedobacter*, and some MAG taxa per UniProt) |
 
-### Option 1 — User-actionable now (no compute)
+### Family-level evidence (the value of the cross-reference)
 
-Visit PRIDE PXD051464 (Wei 2024 *P. distasonis* OMV) and **manually search for A0A941WGV7** in the protein list. If the project ID does not appear in PRIDE, BLAST the A0A941WGV7 sequence against the deposited FASTA file (PRIDE provides downloadable protein FASTAs per project).
+| Class | OMV-detected in *B. theta* | What it tells us |
+|---|---|---|
+| **Lipoproteins** (matches A0A941WGV7 SPII architecture) | **14 proteins**, max 48 peptides (Q8A5H6) | Lipoproteins are a dominant OMV cargo class in Bacteroidales. SPII signal peptide → outer-membrane outer-leaflet → OMV packaging is well-established. **Strong family-level support for A0A941WGV7 OMV packaging.** |
+| **DUF-domain proteins** (analogous to A0A941WGV7's unknown DUF3872 function) | **23 proteins**, several very abundant (DUF5723 47 pep, DUF5689 31 pep, DUF4988 41 pep, DUF4960 30 pep, DUF4468 31 pep, DUF2807 31 pep) | DUF-domain Bacteroidales proteins are routinely packaged into OMVs. A0A941WGV7's DUF3872 fits this exporter class by analogy. |
+| **Bacterial Ig-fold domains** (matches A0A7W6HUA9 I-set Ig) | **5 proteins**: Big_5 (Q8A2G4, 2 pep), 3 × IPT/TIG (Q8A179 20 pep, Q8A1I2 3 pep, Q8A204 1 pep), HU-HIG (Q8A7K7 5 pep) | Bacterial Ig-fold domain proteins are present at low-to-moderate abundance. Provides **family-level support for A0A7W6HUA9 OMV packaging by analogy**, weaker than the lipoprotein case for A0A941WGV7. |
 
-### Option 2 — Scripted lookup (~30 min)
+## What this means for the wet lab handoff
 
-Run `scripts/phase5/cross_reference_omv.py` (template generated in this directory) which:
-1. Downloads PRIDE PXD051464 protein FASTA via PRIDE REST API
-2. Runs mmseqs2 search of A0A941WGV7 + A0A7W6HUA9 + all Tier 2 candidates against it
-3. Outputs `omv_hits.tsv` annotating each candidate with PRIDE peptide evidence
+The corrected, defensible language for the wet-lab dossier (replaces my earlier draft in `results/stage4/final_2_deep_dive.md`):
 
-### Option 3 — Reanalyze raw MS data (~days)
+> "No published proteomic OMV dataset for *Parabacteroides* or *Butyricimonas* exists. We therefore validate the OMV-packaging hypothesis at the family level: *Bacteroides thetaiotaomicron* OMVs (Sartorio et al. 2023, PRIDE PXD036181, 817 protein groups identified) confirm that (i) lipoproteins are a dominant OMV cargo class (14 lipoproteins detected, max 48 peptides) and (ii) bacterial Ig-fold domain proteins are present at low-moderate abundance (5 Ig-family proteins detected). A0A941WGV7 (DUF3872 lipoprotein, SPII signal-peptide confirmed by SignalP 6.0 at probability 0.996) and A0A7W6HUA9 (Ig I-set domain) belong to these established Bacteroidales OMV cargo classes. Direct verification of A0A941WGV7/A0A7W6HUA9 in *Parabacteroides*/*Butyricimonas* OMVs requires the wet-lab experiments listed in `results/stage4/final_2_deep_dive.md` section 6 (OMV enrichment + WB, subcellular fractionation, surface trypsin shaving)."
 
-If protein-level deposit is incomplete, download raw MS files from PRIDE PXD051464 (or PXD036181/036275/036272 for Sartorio), reanalyze with MaxQuant/FragPipe against custom UniProt + UHGG database, identify A0A941WGV7-mapping peptides. This is a 1-2 week effort; only worth doing if Options 1+2 return empty.
+## Files
 
-### Recommended sequence
+- `Mucin.zip` (downloaded, 16.4 MB) → expanded `proteinGroups.txt`, `parameters.txt` (kept; rest of zip removed to save space).
+- `omv_keyword_grep.tsv` (todo: also save full matched-protein tables).
 
-1. Try Option 1 first (user manual search of PRIDE PXD051464). 5 minutes.
-2. If empty, run Option 2 against PXD036181 + Stentz S2. 30 minutes.
-3. If still empty, document "no positive OMV proteomics evidence; topology validation requires wet lab" — fall back on the OMV enrichment + WB experiments listed in `results/stage4/final_2_deep_dive.md` section 6.
+## Limits + open questions
 
-## Honest framing of OMV evidence for A0A7W6HUA9
+- Stentz 2022 (PMID 35916501) might have a deposit but EuropePMC record is empty; checking would require direct PRIDE search by author. Lower priority than the Sartorio analysis.
+- The earlier agent's claim about Lin 2025 *O. splanchnicus* OMV evidence (PMC11816829, closest *Butyricimonas* family proxy) was not verified at the dataset level — the paper may be functional-only with no proteomics deposit.
+- Other Sartorio conditions (Mannose, Heparin, Starch zips) would expand the *B. theta* family-level evidence slightly but add no qualitative change.
 
-The literature gap for *Butyricimonas* OMV proteomics is real and substantial. For the wet-lab handoff:
+## What I learned about agent-driven literature search
 
-- **Do not claim** "OMV-delivered" without direct experimental evidence.
-- **Do claim** "family-level analogy: Bacteroidales are well-documented OM-vesiculators including the sister genus *Odoribacter splanchnicus* (Lin 2025); A0A7W6HUA9's topology ambiguity is consistent with OMV export, but requires wet-lab verification (OMV enrichment + WB of cultured *B. faecihominis*)."
-- This is the most defensible language for paper/grant.
+The agent appears to have hallucinated three specific accessions / author / paper details when prompted to find OMV proteomics datasets. The actual verification cost (~10 API calls) is small. **Going forward: always verify literature-claim accessions with the database REST API before quoting them downstream.** This is especially critical when the deposit pattern is "PRIDE has it" since PRIDE 404 errors look superficially like rate limit / temporary failures.

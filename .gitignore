@@ -53,3 +53,14 @@ results/stage4/tier3_af3/downloads/
 # ZIPs). Summary numbers are in final_2_deep_dive.md + audit_af3.tsv.
 results/stage4/homologs/tmp_mmseqs*/
 results/stage4/homologs/*.zip
+
+# Phase 5 Track A: downloaded PRIDE OMV bundles (rebuildable from PRIDE FTP).
+# Extracted proteinGroups.txt + parameters.txt are kept (small; carry the
+# analysis-ready data).
+results/phase5/tracks_A_omv/*/Mucin.zip
+results/phase5/tracks_A_omv/*/Mannose.zip
+results/phase5/tracks_A_omv/*/Heprin.zip
+results/phase5/tracks_A_omv/*/strach.zip
+results/phase5/tracks_A_omv/*/*.raw
+results/phase5/tracks_A_omv/*/*.mzML
+results/phase5/tracks_A_omv/*/*.mzXML
