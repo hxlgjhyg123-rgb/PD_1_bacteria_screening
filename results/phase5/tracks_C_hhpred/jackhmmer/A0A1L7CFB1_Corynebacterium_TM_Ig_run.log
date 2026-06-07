@@ -1,0 +1,320 @@
+# jackhmmer :: iteratively search a protein sequence against a protein database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query sequence file:             results/phase5/tracks_C_hhpred/A0A1L7CFB1_Corynebacterium_TM_Ig.fasta
+# target sequence database:        data/dbs/uhgp-90/uhgp-90.faa
+# maximum iterations set to:       3
+# MSA of hits saved to file:       results/phase5/tracks_C_hhpred/jackhmmer/A0A1L7CFB1_Corynebacterium_TM_Ig_alignment.sto
+# per-seq hits tabular output:     results/phase5/tracks_C_hhpred/jackhmmer/A0A1L7CFB1_Corynebacterium_TM_Ig_hits.tbl
+# number of worker threads:        6
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       A0A1L7CFB1_Corynebacterium_TM_Ig  [L=277]
+
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence            Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------            -----------
+  ------ inclusion threshold ------
+       0.17   21.0   0.0       0.21   20.6   0.0    1.2  1  MGYG000174683_00734  Inorganic triphosphatase
+       0.37   19.8   1.1       0.99   18.4   1.1    1.7  1  MGYG000003808_00158  hypothetical protein
+       0.48   19.4   0.0       0.82   18.7   0.0    1.4  1  MGYG000146167_00819  Inorganic triphosphatase
+       0.52   19.3   0.0        0.8   18.7   0.0    1.2  1  MGYG000004414_01159  Inorganic triphosphatase
+       0.56   19.2   0.2         30   13.5   0.0    2.0  2  MGYG000228441_02536  hypothetical protein
+        1.6   17.7   0.2        2.7   17.0   0.2    1.3  1  MGYG000216068_01105  hypothetical protein
+        3.3   16.7   2.5        3.9   16.5   2.5    1.1  1  MGYG000230225_00985  hypothetical protein
+        3.7   16.5   0.0        5.5   16.0   0.0    1.1  1  MGYG000210143_00727  hypothetical protein
+        4.5   16.3   0.0        5.3   16.0   0.0    1.2  1  MGYG000002626_00521  Inorganic triphosphatase
+        4.7   16.2   0.0        5.5   16.0   0.0    1.2  1  MGYG000166581_01514  Inorganic triphosphatase
+        5.2   16.0   0.1         12   14.9   0.0    1.5  2  MGYG000150523_01120  50S ribosomal protein L1
+        5.9   15.9   0.0        8.6   15.3   0.0    1.2  1  MGYG000237253_01587  Methionine aminopeptidase 1
+        6.1   15.8   0.0        8.4   15.4   0.0    1.2  1  MGYG000080315_01429  Inorganic triphosphatase
+        6.5   15.7   0.0          9   15.3   0.0    1.2  1  MGYG000220715_00305  hypothetical protein
+        7.9   15.5   0.0          9   15.3   0.0    1.1  1  MGYG000257982_02148  hypothetical protein
+        8.2   15.4   1.9        9.4   15.2   1.9    1.1  1  MGYG000025645_00708  hypothetical protein
+          9   15.3   0.0         10   15.1   0.0    1.1  1  MGYG000004273_01822  Inorganic triphosphatase
+         10   15.1   0.0         13   14.7   0.0    1.3  1  MGYG000139963_01963  Inorganic triphosphatase
+
+
+Domain annotation for each sequence (and alignments):
+>> MGYG000174683_00734  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   20.6   0.0   2.8e-07      0.21     157     212 ..      65     120 ..      36     128 .. 0.83
+
+  Alignments for each domain:
+  == domain 1  score: 20.6 bits;  conditional E-value: 2.8e-07
+  A0A1L7CFB1_Corynebacterium_TM_Ig 157 peqyg.cplaqpgiptpcesrflvpadvelpatleiyrgtrqgssvievtlesvekt 212
+                                        e+y+   l   g p  c+ r+lvp +  l a ++iy+g  qg    ev + sve  
+               MGYG000174683_00734  65 EEEYNrLSLKTEGTPV-CKKRYLVPIEGNLTAEVDIYEGELQGLMTTEVEFSSVEAA 120
+                                       4555424566677774.**********************************999975 PP
+
+>> MGYG000003808_00158  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   18.4   1.1   1.3e-06      0.99      67     119 ..       8      60 ..       2     188 .. 0.71
+
+  Alignments for each domain:
+  == domain 1  score: 18.4 bits;  conditional E-value: 1.3e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig  67 gvlalvyvlaamavgsialgalpspaeiatrpfvsqdssaqlgsfsidkaslt 119
+                                       g l  v v+a +a+gs    alps +++ t+pfv +     l  +   + + t
+               MGYG000003808_00158   8 GALTAVVVIAGLAIGSAINKALPSTSDVLTEPFVHEAGVGDLVDLRTGEVAAT 60 
+                                       7788899***************************9987777766655555444 PP
+
+>> MGYG000146167_00819  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   18.7   0.0   1.1e-06      0.82     146     212 ..      45     121 ..      25     128 .. 0.72
+
+  Alignments for each domain:
+  == domain 1  score: 18.7 bits;  conditional E-value: 1.1e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig 146 lllhsgdstfapeqygcplaqpg....iptp.....cesrflvpadve.lpatleiyrgtrqgssvievtlesvekt 212
+                                       +l + g   +a e+y+ pl + +    +p        + r+++p d e l a l+i++g ++g  ++ev +es e+ 
+               MGYG000146167_00819  45 ILTYKGSGMMAREEYNLPLTRESyghlLPKAdgiiiTKKRYVIPLDTEnLKAELDIFEGRHEGLRIVEVEFESEEQA 121
+                                       566666666666777666665431122222122222689*******98799**********************9976 PP
+
+>> MGYG000004414_01159  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   18.7   0.0     1e-06       0.8     146     216 ..      45     124 ..      27     128 .. 0.76
+
+  Alignments for each domain:
+  == domain 1  score: 18.7 bits;  conditional E-value: 1e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig 146 lllhsgdstfapeqygcplaq.......pgip..tpcesrflvpadvelpatleiyrgtrqgssvievtlesvektt 213
+                                        + + gd  +  e+y+ pl +       p i      ++r+l+p d +l a l+i++   +g  ++ev ++s+e+  
+               MGYG000004414_01159  45 YMTYKGDGLMVREEYNLPLTEeaythlrPKIDglLISKTRYLIPLDDKLTAELDIFEEDLKGLVIVEVEFDSIEEAN 121
+                                       567889999999999999876222222233331123679***********************************987 PP
+
+  A0A1L7CFB1_Corynebacterium_TM_Ig 214 pvt 216
+                                         t
+               MGYG000004414_01159 122 TFT 124
+                                       766 PP
+
+>> MGYG000228441_02536  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    3.8   0.3     0.037   2.8e+04     250     268 ..      10      28 ..       3      35 .. 0.83
+   2 ?   13.5   0.0     4e-05        30     138     188 ..      76     128 ..      47     147 .. 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 3.8 bits;  conditional E-value: 0.037
+  A0A1L7CFB1_Corynebacterium_TM_Ig 250 appdpappidgeqpneqhq 268
+                                       a p+p ppi  e+pn ++ 
+               MGYG000228441_02536  10 AAPEPYPPIRVERPNPRYA 28 
+                                       789************9875 PP
+
+  == domain 2  score: 13.5 bits;  conditional E-value: 4e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig 138 arepfgpqlllhsgdstfapeqygcplaqpgiptpces..rflvpadvelpat 188
+                                         + fg  +ll  gd  +   + gcp+a  g    c +  r  v +d+ l  t
+               MGYG000228441_02536  76 HLDIFGRLILLLGGDPRYCSRRQGCPVAWNGNMVTCHAdlREAVRSDISLEQT 128
+                                       34679**************************9999965337789999998776 PP
+
+>> MGYG000216068_01105  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   17.0   0.2   3.5e-06       2.7       8      97 ..      98     177 ..      91     195 .. 0.69
+
+  Alignments for each domain:
+  == domain 1  score: 17.0 bits;  conditional E-value: 3.5e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig   8 spqmgddrpagrfrgragrkdsarrvvsaathqarqrahnlgnevrevvdaqpettgrggvlalvyvlaamavgsia 84 
+                                       s q g d   ++     gr + a+++  a  +q +  ah  g+e re        t r+g + l+ vlaamavg +a
+               MGYG000216068_01105  98 SQQAGTDSSYAQQ-TAQGRSN-AEQLY-ADAQQDEAMAHGNGHEEREEH---KSHTLRNGCIGLILVLAAMAVGLVA 168
+                                       5566666554443.3345554.44443.445677789*******99954...4567899***************998 PP
+
+  A0A1L7CFB1_Corynebacterium_TM_Ig  85 lgalpspaeiatr 97 
+                                             p e a r
+               MGYG000216068_01105 169 T----CPTEQAHR 177
+                                       5....34455555 PP
+
+>> MGYG000230225_00985  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   16.5   2.5   5.1e-06       3.9     197     252 ..      71     126 ..      43     130 .. 0.81
+
+  Alignments for each domain:
+  == domain 1  score: 16.5 bits;  conditional E-value: 5.1e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig 197 qgssvievtlesvekttpvtqsptpqppvpalqppapple.lgddleptqddllapp 252
+                                        g  vi v + s e +  v + p p pp p   pp pp +  g d      d  app
+               MGYG000230225_00985  71 IGEDVILVEIGSTESSCAVDRPPCPPPPPPPCPPPCPPKDdCGCDTC-NPCDTCAPP 126
+                                       58999*********************************852555432.223445555 PP
+
+>> MGYG000210143_00727  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   16.0   0.0   7.2e-06       5.5      11     125 ..     110     226 ..     103     228 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 16.0 bits;  conditional E-value: 7.2e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig  11 mgddrpagrfrgragrkd..sarrvvsaathqarqrahnlgnevrevvdaqpettgrggvlalvyvlaamavgsial 85 
+                                        gd +pa +f+g+ g  +   a r +s a h    +a   +   ++ +d       r  +++  + + a+ vg   l
+               MGYG000210143_00727 110 HGDRQPAFEFHGHRGLLNqlMATRTLSNAQHYPLSHAKVQAQPAKKGMDNARARLPREWIISRFWPIPALKVGDYPL 186
+                                       59999*********976622689**************************99999*********************** PP
+
+  A0A1L7CFB1_Corynebacterium_TM_Ig  86 galpspaeiatrpfvsqdssaqlgsfsidkasltptsder 125
+                                       ++   p  +a  pf s    ++l    +d a++ p   +r
+               MGYG000210143_00727 187 SSSKRPKILARGPFSSVPERSKLVYRMVDAAAVRPCHTQR 226
+                                       ***********************9999****999987665 PP
+
+>> MGYG000002626_00521  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   16.0   0.0   6.9e-06       5.3     155     213 ..      63     121 ..       4     127 .. 0.80
+
+  Alignments for each domain:
+  == domain 1  score: 16.0 bits;  conditional E-value: 6.9e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig 155 fapeqygcplaqpgiptpcesrflvpadvelpatleiyrgtrqgssvievtlesvektt 213
+                                       ++ eqy+  + +   p   ++r+++p    l a l++y+g   g   +ev ++s++ ++
+               MGYG000002626_00521  63 LSFEQYSSLMKKAETPPVIKTRYFIPLPGGLTAELDVYHGGLDGLLTVEVEFDSLDSSS 121
+                                       345899999999999999***********************************998765 PP
+
+>> MGYG000166581_01514  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   16.0   0.0   7.2e-06       5.5     157     205 ..      65     113 ..      32     123 .. 0.80
+
+  Alignments for each domain:
+  == domain 1  score: 16.0 bits;  conditional E-value: 7.2e-06
+  A0A1L7CFB1_Corynebacterium_TM_Ig 157 peqyg.cplaqpgiptpcesrflvpadvelpatleiyrgtrqgssvievt 205
+                                        e+y+   l   g p  c+ r+lvp +  l a ++iy+g  qg    e  
+               MGYG000166581_01514  65 EEEYNrLSLKTEGTPV-CKKRYLVPIEGNLTAEVDIYEGKLQGLMTTEAA 113
+                                       4555424566677774.**************************8766654 PP
+
+>> MGYG000150523_01120  50S ribosomal protein L1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   -2.4   0.0       2.9   2.2e+06      84     121 ..      79     119 ..      56     127 .. 0.53
+   2 ?   14.9   0.0   1.5e-05        12      11      82 ..     152     222 ..     147     231 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: -2.4 bits;  conditional E-value: 2.9
+  A0A1L7CFB1_Corynebacterium_TM_Ig  84 algalpspaeiatrpfvsqds...saqlgsfsidkasltpt 121
+                                       a g     ae a   ++  d      q g +++d a  tp 
+               MGYG000150523_01120  79 AEGEKAREAEAAGADIIGSDElvaQIQKGEINFDAAIATPN 119
+                                       33333344444444444444211123445666666666665 PP
+
+  == domain 2  score: 14.9 bits;  conditional E-value: 1.5e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig  11 mgddrpagrfrgragrkdsarrvvsaathqarqrahnlgnevrevvdaqpettgrggvlalvyvlaamavgs 82 
+                                       m  +  agr + ra r   a+ ++  a+  a+q a+n g    e+v  +p  +++g  +  + v + m vg 
+               MGYG000150523_01120 152 MVSELKAGRVEYRADRYGIAHVIIGKASFTAEQLAQNYGTVYDEIVRMKPS-SAKGKYIKSITVSSTMGVGI 222
+                                       566788*****************************************9996.57999999999999999984 PP
+
+>> MGYG000237253_01587  Methionine aminopeptidase 1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   15.3   0.0   1.1e-05       8.6      23     138 ..      20     135 ..       8     142 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 15.3 bits;  conditional E-value: 1.1e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig  23 ragrkdsarrvvsaathqarqrahnlgnevrevvd...aqpettgrggvlalvyvlaamavgsialgalpspaeiat 96 
+                                       +agr  +  r ++ +  +     h +   vr  ++   a+p   g gg        a ++v+ + +  +psp ++  
+               MGYG000237253_01587  20 KAGRLTAQARALAGSMVRPGVTTHEIDTAVRRFIEshgAKPSFLGYGGFPG----SACISVNDVVIHGIPSPLKLKE 92 
+                                       78998888888888888889999*******998874447899999999876....57889***************** PP
+
+  A0A1L7CFB1_Corynebacterium_TM_Ig  97 rpfvsqdssaqlgsfsidkasltptsder.vavllvqatmtsa 138
+                                         +vs d  a +  f  d a+  p  +    a+ l+q t+ s 
+               MGYG000237253_01587  93 GDIVSVDVGAYVDGFHGDCAATYPCGEVSpEAMKLIQVTQQSF 135
+                                       **********************9*9885416788999998775 PP
+
+>> MGYG000080315_01429  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   15.4   0.0   1.1e-05       8.4     145     211 ..      47     122 ..      30     130 .. 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 15.4 bits;  conditional E-value: 1.1e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig 145 qlllhsgdstfapeqygcplaqpgipt..pc.......esrflvpadvelpatleiyrgtrqgssvievtlesvek 211
+                                         l + g   +a e+y+ pl q g     p        +sr+l+p + +l a l+i++g      ++ev ++s++ 
+               MGYG000080315_01429  47 YYLTYKGKGLMAREEYNLPLTQEGYEHmlPKidgrlieKSRYLIPLEGKLTAELDIFEGDLAPLIIVEVEFDSLDA 122
+                                       5678999999************996431121222233369*****************************9999876 PP
+
+>> MGYG000220715_00305  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   15.3   0.0   1.2e-05         9      20      73 ..      65     119 ..      55     126 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 15.3 bits;  conditional E-value: 1.2e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig  20 frgragrkdsarr.vvsaathqarqrahnlgnevrevvdaqpettgrggvlalvy 73 
+                                       f gr+g  +s  r    +a ++  qra++lg      +d   et g+gg + +v 
+               MGYG000220715_00305  65 FGGRSGTYESVLReAKDSAMREMAQRAESLGCNAIVGIDLDYETVGQGGSMLMVT 119
+                                       889****999755166789999*********999999************988774 PP
+
+>> MGYG000257982_02148  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   15.3   0.0   1.2e-05         9      55     132 ..      18      97 ..      11     114 .. 0.78
+
+  Alignments for each domain:
+  == domain 1  score: 15.3 bits;  conditional E-value: 1.2e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig  55 vvdaqpettgrggvlalvy....vlaamavgsialgalpspaeiatrpfvsqdssaqlgsfsidkasltptsderva 127
+                                       vvd+q       +  al y    v aa a g++++g  p  a +  r   sq ++ + + f+ d   lt  s  rva
+               MGYG000257982_02148  18 VVDSQTRNR--EARAALSYlaarVHAADAAGAVSVGEGPEGAALLLRMAASQLNAREQADFAADMEKLTDDSLSRVA 92 
+                                       677765443..33333333111266899***********************************************99 PP
+
+  A0A1L7CFB1_Corynebacterium_TM_Ig 128 vllvq 132
+                                         l  
+               MGYG000257982_02148  93 GELEW 97 
+                                       76655 PP
+
+>> MGYG000025645_00708  hypothetical protein
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   15.2   1.9   1.2e-05       9.4     198     247 ..      51     100 ..      30     103 .. 0.83
+
+  Alignments for each domain:
+  == domain 1  score: 15.2 bits;  conditional E-value: 1.2e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig 198 gssvievtlesvekttpvtqsptpqppvpalqppapplelgddleptqdd 247
+                                       g    +v    +ek+ pv q     pp+p    p pp   + dl p+  d
+               MGYG000025645_00708  51 GRWYTDVRAWKIEKSAPVAQGVPDMPPMPNDIAPFPPAPAAPDLAPSPTD 100
+                                       55566778889**********************************98755 PP
+
+>> MGYG000004273_01822  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   15.1   0.0   1.3e-05        10     155     212 ..      63     120 ..      25     127 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 15.1 bits;  conditional E-value: 1.3e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig 155 fapeqygcplaqpgiptpcesrflvpadvelpatleiyrgtrqgssvievtlesvekt 212
+                                       +  +qy   + +   p+  ++r+l+p    l a l++y+    g   +ev ++s+++ 
+               MGYG000004273_01822  63 LTKDQYDSLMKKAETPSVSKTRYLIPLGGSLTAELDVYHKNLMGLLTVEVEFKSIDEA 120
+                                       567899999999999**************************************99875 PP
+
+>> MGYG000139963_01963  Inorganic triphosphatase
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   14.7   0.0   1.7e-05        13     146     212 ..      45     120 ..      15     127 .. 0.78
+
+  Alignments for each domain:
+  == domain 1  score: 14.7 bits;  conditional E-value: 1.7e-05
+  A0A1L7CFB1_Corynebacterium_TM_Ig 146 lllhsgdstfapeqygcplaq.......pgip..tpcesrflvpadvelpatleiyrgtrqgssvievtlesvekt 212
+                                        + + gd  +  e+y+ pl +       p i     +++r+l+p d +l a l++++    g  ++ev + +ve+ 
+               MGYG000139963_01963  45 YMTYKGDGLMVREEYNLPLTKeayehlrPKIDglLIAKTRYLIPLDNKLTAELDVFEEDLNGLVIVEVEFNTVEEA 120
+                                       567788888888888888875111112243432134789*********************************9986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (277 nodes)
+Target sequences:                   13811247  (4371663365 residues searched)
+Passed MSV filter:                    427065  (0.0309215); expected 276224.9 (0.02)
+Passed bias filter:                   214524  (0.0155326); expected 276224.9 (0.02)
+Passed Vit filter:                     15741  (0.00113972); expected 13811.2 (0.001)
+Passed Fwd filter:                       196  (1.41913e-05); expected 138.1 (1e-05)
+Initial search space (Z):           13811247  [actual number of targets]
+Domain search space  (domZ):              18  [number of targets reported over threshold]
+# CPU time: 38.29u 3.33s 00:00:41.62 Elapsed: 00:00:12.07
+# Mc/sec: 100299.93
+
+@@ New targets included:   0
+@@ New alignment includes: 1 subseqs (was 1), including original query
+@@
+@@ CONVERGED (in 1 rounds). 
+@@
+
+# Alignment of 1 hits satisfying inclusion thresholds saved to: results/phase5/tracks_C_hhpred/jackhmmer/A0A1L7CFB1_Corynebacterium_TM_Ig_alignment.sto
+//
+[ok]

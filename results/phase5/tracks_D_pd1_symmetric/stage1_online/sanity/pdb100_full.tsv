@@ -1,0 +1,614 @@
+query	target	prob	seqid	alnlen	taxname	eval	score
+job_A	3tyf-assembly2.cif.gz_C	1	19.4	113	Escherichia coli	1.369e-07	311
+job_A	3tyf-assembly1.cif.gz_A	1	19.2	114	Escherichia coli	3.241e-07	296
+job_A	4h1l-assembly2.cif.gz_G	1	16.9	112	Escherichia coli	1.916e-06	268
+job_A	4h1l-assembly2.cif.gz_H	1	21	119	Escherichia coli	4.724e-07	254
+job_A	8kgz-assembly1.cif.gz_B	1	17	117	Escherichia coli K-12	5.051e-06	250
+job_A	7t3m-assembly1.cif.gz_J	1	17.5	114	Escherichia coli	1.816e-06	240
+job_A	8cni-assembly1.cif.gz_C	1	16.6	126	Escherichia coli	3.465e-06	231
+job_A	3tyf-assembly2.cif.gz_D	1	19.2	114	Escherichia coli	1.133e-05	230
+job_A	7t3m-assembly1.cif.gz_D	1	19.8	121	Escherichia coli	4.298e-06	229
+job_A	3oai-assembly2.cif.gz_B	1	15	120	Escherichia coli	2.508e-06	222
+job_A	3tyf-assembly1.cif.gz_B	1	20.1	114	Escherichia coli	1.565e-05	220
+job_A	6ysq-assembly2.cif.gz_H	1	13.4	126	Escherichia coli	8.656e-06	209
+job_A	8iw7-assembly1.cif.gz_S	1	15.5	122	Escherichia coli BL21(DE3)	2.049e-05	200
+job_A	8jd5-assembly1.cif.gz_H	1	16.5	115	Escherichia coli	0.0001031	192
+job_A	7y9u-assembly1.cif.gz_C	1	15.7	114	Escherichia coli	1.84e-05	191
+job_A	7q6z-assembly1.cif.gz_B	1	12.6	119	Escherichia coli K-12	3.91e-05	188
+job_A	6v3p-assembly2.cif.gz_C	1	17.7	124	Streptococcus agalactiae	4.354e-05	181
+job_A	6qd6-assembly9.cif.gz_I	1	14.6	109	Helicobacter pylori	5.7e-05	180
+job_A	7q1u-assembly1.cif.gz_B	1	14.1	106	Escherichia coli K-12	0.0001424	179
+job_A	6qd6-assembly5.cif.gz_E	1	13.8	108	Helicobacter pylori	7.874e-05	177
+job_A	6qd6-assembly2.cif.gz_B	1	16.2	111	Helicobacter pylori	0.0001967	171
+job_A	6qd6-assembly6.cif.gz_F	1	12.8	109	Helicobacter pylori	0.0001674	171
+job_A	6xvi-assembly2.cif.gz_B	1	14.6	109	Helicobacter pylori G27	0.0001278	169
+job_A	6qd6-assembly3.cif.gz_C	1	16.2	111	Helicobacter pylori	0.000244	168
+job_A	6qd6-assembly10.cif.gz_J	1	12.8	109	Helicobacter pylori	0.0002717	164
+job_A	6xvi-assembly1.cif.gz_A	1	15.5	109	Helicobacter pylori G27	0.0002076	162
+job_A	6qd6-assembly1.cif.gz_A	1	13.7	109	Helicobacter pylori	0.0003026	155
+job_A	6qd6-assembly7.cif.gz_G	1	15	113	Helicobacter pylori	0.0006788	155
+job_A	6xvi-assembly3.cif.gz_C	1	13.7	109	Helicobacter pylori G27	0.0004914	153
+job_A	6xux-assembly1.cif.gz_A	1	14.1	113	Escherichia coli K-12	0.0004914	151
+job_A	6xvi-assembly4.cif.gz_D	1	15	113	Helicobacter pylori G27	0.0003194	149
+job_A	6qd6-assembly4.cif.gz_D	1	15.3	111	Helicobacter pylori	0.0004412	147
+job_A	7qha-assembly1.cif.gz_C	1	18	83	Helicobacter pylori	0.001163	146
+job_A	4edq-assembly2.cif.gz_B	1	16.3	116	Escherichia coli K-12	9.767e-05	145
+job_A	8cxj-assembly4.cif.gz_H	1	16.3	122	Streptococcus pyogenes	0.0005185	135
+job_A	6vs7-assembly1.cif.gz_A	1	13.4	134	Streptococcus sanguinis SK1 = NCTC 7863	0.001295	121
+job_A	3pdg-assembly1.cif.gz_A	1	13.1	114	Acetivibrio thermocellus ATCC 27405	0.003066	118
+job_A	3o3u-assembly1.cif.gz_N	1	15.7	114	Escherichia coli	0.00222	114
+job_A	4uid-assembly1.cif.gz_A	1	12.7	118	Geobacillus stearothermophilus	0.007659	110
+job_A	3zss-assembly2.cif.gz_C	1	10.6	103	Streptomyces coelicolor	0.005851	108
+job_A	5vt4-assembly2.cif.gz_C	1	10	100	Streptomyces coelicolor A3(2)	0.005254	107
+job_A	6efa-assembly1.cif.gz_A	1	17.1	140	Streptococcus gordonii	0.003236	105
+job_A	5lgv-assembly1.cif.gz_B	1	10.6	103	Streptomyces coelicolor A3(2)	0.009002	104
+job_A	5icu-assembly1.cif.gz_A	1	9.7	123	Methylosinus trichosporium OB3b	0.002472	103
+job_A	6s5w-assembly2.cif.gz_B	1	12.9	124	Lactobacillus acidophilus	0.002342	103
+job_A	4guc-assembly2.cif.gz_B	0.999	9.6	114	Bacillus anthracis	0.002905	99
+job_A	3pdd-assembly1.cif.gz_A	0.999	13	115	Acetivibrio thermocellus ATCC 27405	0.02249	99
+job_A	6x3k-assembly1.cif.gz_A	0.999	10.8	138	Streptococcus gordonii str. Challis	0.01117	99
+job_A	4cn1-assembly1.cif.gz_B	0.999	10.3	106	Streptomyces coelicolor	0.01312	99
+job_A	3f65-assembly7.cif.gz_G	0.999	11.1	126	Escherichia coli	0.001607	98
+job_A	6efb-assembly1.cif.gz_A	0.999	14.6	130	Streptococcus gordonii	0.009002	98
+job_A	3pe9-assembly3.cif.gz_C	0.999	8.5	117	Acetivibrio thermocellus	0.01117	97
+job_A	4uid-assembly2.cif.gz_B	0.999	11.8	118	Geobacillus stearothermophilus	0.01058	97
+job_A	1l4i-assembly1.cif.gz_A	0.999	8.6	127	Escherichia coli	0.001522	97
+job_A	8d6k-assembly1.cif.gz_B	0.999	13.1	91	Streptomyces coelicolor A3(2)	0.007659	97
+job_A	1ix2-assembly1.cif.gz_A	0.998	10.1	118	Escherichia coli	0.006517	94
+job_A	6qd6-assembly8.cif.gz_H	0.998	13.8	101	Helicobacter pylori	0.01462	94
+job_A	4uj6-assembly1.cif.gz_A	0.998	13.7	124	Geobacillus stearothermophilus	0.01312	94
+job_A	3njm-assembly1.cif.gz_A	0.998	10.6	113	Shewanella oneidensis	0.03651	93
+job_A	6fjy-assembly2.cif.gz_C	0.998	6.2	129	Acinetobacter baumannii	0.001163	93
+job_A	5i0e-assembly1.cif.gz_B	0.998	11.6	103	Trueperella pyogenes	0.06256	93
+job_A	1lyq-assembly1.cif.gz_A	0.997	10.6	122	Escherichia coli	0.006517	92
+job_A	7kmj-assembly1.cif.gz_A	0.997	12.2	139	Streptococcus gordonii str. Challis	0.01813	92
+job_A	6x3q-assembly1.cif.gz_A	0.997	9.9	141	Streptococcus gordonii str. Challis	0.01628	92
+job_A	6k73-assembly2.cif.gz_B	0.997	12.6	126	Escherichia coli	0.005851	91
+job_A	3kpt-assembly1.cif.gz_A	0.997	7.7	155	Bacillus cereus ATCC 14579	0.002472	91
+job_A	4ncd-assembly1.cif.gz_A	0.996	12.5	127	Escherichia coli P0301867.5	0.008083	90
+job_A	6fqa-assembly2.cif.gz_C	0.996	4.7	126	Acinetobacter baumannii	0.005851	89
+job_A	2zxc-assembly2.cif.gz_B	0.996	11.6	129	Pseudomonas aeruginosa	0.007659	89
+job_A	2mw1-assembly1.cif.gz_A	0.995	10.4	124	Bacteroides thetaiotaomicron VPI-5482	0.01178	88
+job_A	1l4i-assembly1.cif.gz_B	0.995	7.9	126	Escherichia coli	0.003066	88
+job_A	6eff-assembly1.cif.gz_A	0.994	10.8	138	Streptococcus mitis	0.02373	87
+job_A	6eff-assembly2.cif.gz_B	0.994	11.9	134	Streptococcus mitis	0.01628	87
+job_A	6rw7-assembly1.cif.gz_A	0.994	9	121	Teredinibacter turnerae T7901	0.02944	87
+job_A	5eq4-assembly2.cif.gz_C	0.993	10.4	134	Streptococcus sanguinis SK36	0.01543	86
+job_A	1qpp-assembly1.cif.gz_A	0.993	8.6	127	Escherichia coli	0.00853	86
+job_A	2zws-assembly1.cif.gz_A	0.993	11.6	129	Pseudomonas aeruginosa	0.00853	86
+job_A	6ef9-assembly1.cif.gz_A	0.992	14	128	Streptococcus gordonii	0.01244	85
+job_A	5n1t-assembly1.cif.gz_M	0.991	9.3	129	Thioalkalivibrio paradoxus ARh 1	0.00853	84
+job_A	4dwh-assembly1.cif.gz_A	0.991	9	132	Escherichia coli	0.01543	84
+job_A	6fq0-assembly1.cif.gz_A	0.991	6.2	129	Acinetobacter baumannii	0.004717	84
+job_A	6fqa-assembly1.cif.gz_A	0.991	6.1	130	Acinetobacter baumannii	0.00447	84
+job_A	4pw9-assembly1.cif.gz_A	0.991	12.1	132	Sinorhizobium meliloti 1021	0.01543	84
+job_A	1edq-assembly1.cif.gz_A	0.991	10	130	Serratia marcescens	0.01813	84
+job_A	3mpc-assembly2.cif.gz_B	0.99	14.5	117	Acetivibrio thermocellus ATCC 27405	0.04529	83
+job_A	7okr-assembly1.cif.gz_AAA	0.99	6.8	116	Aliivibrio salmonicida LFI1238	0.06603	83
+job_A	5lxz-assembly1.cif.gz_B	0.99	17	117	Streptomyces lividans TK24	0.02019	83
+job_A	7lhi-assembly1.cif.gz_D	0.988	6.8	131	Escherichia coli	0.02643	82
+job_A	3qc5-assembly1.cif.gz_X	0.988	13.9	136	Streptococcus gordonii	0.04291	82
+job_A	2yhg-assembly1.cif.gz_A	0.988	9.9	121	Saccharophagus degradans 2-40	0.03853	82
+job_A	5ftx-assembly1.cif.gz_A	0.988	13.7	124	Geobacillus stearothermophilus	0.04291	82
+job_A	5f7s-assembly1.cif.gz_A	0.988	11.6	103	Trueperella pyogenes	0.1649	82
+job_A	2c9r-assembly1.cif.gz_A	0.986	9.2	119	Pseudomonas syringae pv. tomato	0.01178	81
+job_A	1ot4-assembly1.cif.gz_A	0.986	10	119	Pseudomonas syringae	0.008083	81
+job_A	8dek-assembly1.cif.gz_A	0.986	7.7	116	Akkermansia muciniphila	0.05044	81
+job_A	5f7s-assembly2.cif.gz_B	0.986	12.6	103	Trueperella pyogenes	0.1741	81
+job_A	7lsr-assembly1.cif.gz_A	0.986	14.7	129	Ruminococcus bromii	0.0095	81
+job_A	3nji-assembly1.cif.gz_A	0.984	9	110	Shewanella oneidensis	0.1016	80
+job_A	3njk-assembly1.cif.gz_A	0.984	11.3	115	Shewanella oneidensis	0.03107	80
+job_A	1qpx-assembly1.cif.gz_A	0.984	9.7	123	Escherichia coli	0.01913	80
+job_A	3qc6-assembly1.cif.gz_X	0.984	16	137	Streptococcus gordonii	0.05618	80
+job_A	4m8r-assembly1.cif.gz_A	0.984	12.6	111	Bacteroides caccae ATCC 43185	0.01058	80
+job_A	1eib-assembly1.cif.gz_A	0.984	10	130	Serratia marcescens	0.02789	80
+job_A	6dms-assembly1.cif.gz_A	0.984	10.5	123	Mariniflexile fucanivorans	0.01462	80
+job_A	3rkp-assembly2.cif.gz_B	0.981	7.7	155	Bacillus cereus ATCC 14579	0.01178	79
+job_A	5vi0-assembly2.cif.gz_B	0.981	15.7	127	Pseudomonas fluorescens	0.001367	79
+job_A	1k9t-assembly1.cif.gz_A	0.981	10	130	Serratia marcescens	0.03107	79
+job_A	5lqi-assembly1.cif.gz_A	0.981	15.7	121	Streptomyces lividans 1326	0.02643	79
+job_A	6fjy-assembly1.cif.gz_A	0.978	4.6	129	Acinetobacter baumannii	0.00853	78
+job_A	5irb-assembly2.cif.gz_B	0.978	13.4	126	Marinomonas primoryensis	0.05323	78
+job_A	5vi0-assembly1.cif.gz_A	0.978	15.8	126	Pseudomonas fluorescens	0.0006788	78
+job_A	5i0g-assembly1.cif.gz_B	0.978	10.3	126	Trueperella pyogenes	0.1016	78
+job_A	3pe9-assembly4.cif.gz_D	0.975	8.4	119	Acetivibrio thermocellus	0.06968	77
+job_A	7jgt-assembly1.cif.gz_A	0.975	9.7	113	Caldanaerobacter subterraneus subsp. tengcongensis MB4	0.03651	77
+job_A	4lba-assembly1.cif.gz_A	0.975	10.4	124	Bacteroides eggerthii DSM 20697	0.01058	77
+job_A	5ftz-assembly1.cif.gz_A-2	0.975	11.3	115	Streptomyces lividans 1326	0.02789	77
+job_A	4uj7-assembly1.cif.gz_A	0.975	11.8	118	Geobacillus stearothermophilus	0.0819	77
+job_A	5k3x-assembly1.cif.gz_A	0.975	12.1	132	Sinorhizobium meliloti 1021	0.03107	77
+job_A	5cgm-assembly1.cif.gz_B	0.975	6.2	112	Mycolicibacterium thermoresistibile ATCC 19527	0.04291	77
+job_A	5z06-assembly2.cif.gz_B	0.975	9.9	111	Parabacteroides distasonis ATCC 8503	0.2046	77
+job_A	1akp-assembly1.cif.gz_A	0.971	15.2	131	actinomycete ATCC 53650	0.006877	76
+job_A	3uc2-assembly3.cif.gz_C	0.971	8.4	107	Pseudomonas aeruginosa PAO1	0.03278	76
+job_A	7me6-assembly1.cif.gz_A	0.971	8.8	147	Bacillus subtilis	0.003236	76
+job_A	7ev9-assembly1.cif.gz_A	0.971	13.1	144	Methylococcus capsulatus str. Bath	0.01813	76
+job_A	6k73-assembly1.cif.gz_A	0.967	12.5	127	Escherichia coli	0.04529	75
+job_A	6efi-assembly1.cif.gz_A	0.967	9.4	138	Streptococcus sanguinis SK678	0.06968	75
+job_A	6fq0-assembly2.cif.gz_C	0.967	5.3	131	Acinetobacter baumannii	0.01543	75
+job_A	5k93-assembly2.cif.gz_B	0.967	9.4	127	Escherichia coli	0.03107	75
+job_A	6i0x-assembly1.cif.gz_A	0.967	10.9	119	Porphyromonas gingivalis W83	0.1131	75
+job_A	1x6n-assembly1.cif.gz_A	0.967	9.8	132	Serratia marcescens	0.04291	75
+job_A	1nh6-assembly1.cif.gz_A	0.967	9.8	132	Serratia marcescens	0.04291	75
+job_A	5b68-assembly1.cif.gz_A	0.967	12	108	Corynebacterium glutamicum	0.02789	75
+job_A	6hqc-assembly1.cif.gz_A	0.961	6.3	126	Bacillus subtilis	0.06603	74
+job_A	7zjb-assembly1.cif.gz_B	0.961	19.6	112	Streptomyces coelicolor A3(2)	0.00853	74
+job_A	4y2o-assembly1.cif.gz_A	0.961	11.2	125	Escherichia coli ETEC H10407	0.0478	74
+job_A	5n40-assembly1.cif.gz_A	0.961	9	122	Yersinia pseudotuberculosis IP 31758	0.03107	74
+job_A	8cka-assembly1.cif.gz_B	0.961	11.4	131	Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539	0.01718	74
+job_A	3vmp-assembly1.cif.gz_A	0.961	8.1	123	Streptococcus mutans	0.05928	74
+job_A	6dlh-assembly1.cif.gz_A	0.961	10.5	123	Mariniflexile fucanivorans	0.03278	74
+job_A	7fe6-assembly1.cif.gz_C	0.956	11.1	180	Streptomyces sp. NBRC 109436	0.004236	73
+job_A	5uwv-assembly1.cif.gz_B	0.956	9.7	113	Mycobacteroides abscessus ATCC 19977	0.04529	73
+job_A	5uwv-assembly3.cif.gz_D	0.956	9.2	119	Mycobacteroides abscessus ATCC 19977	0.01718	73
+job_A	8gum-assembly1.cif.gz_A	0.956	7.2	124	Vibrio campbellii ATCC BAA-1116	0.0346	73
+job_A	1ctn-assembly1.cif.gz_A	0.956	8.5	129	Serratia marcescens	0.03853	73
+job_A	3edd-assembly1.cif.gz_A	0.956	7.7	116	Flavobacterium sp. 92	0.04529	73
+job_A	3pe9-assembly2.cif.gz_B	0.949	7.5	119	Acetivibrio thermocellus	0.06256	72
+job_A	3uc2-assembly4.cif.gz_D	0.949	7	100	Pseudomonas aeruginosa PAO1	0.04066	72
+job_A	4djm-assembly5.cif.gz_E	0.949	11.7	128	Escherichia coli	0.04066	72
+job_A	1qpp-assembly1.cif.gz_B	0.949	9	133	Escherichia coli	0.04066	72
+job_A	8df2-assembly1.cif.gz_C	0.949	8.6	115	Akkermansia muciniphila	0.09626	72
+job_A	4p99-assembly4.cif.gz_D	0.949	8	125	Marinomonas primoryensis	0.1649	72
+job_A	6e3f-assembly1.cif.gz_A	0.949	12	158	Streptococcus intermedius	0.004014	72
+job_A	5fqh-assembly1.cif.gz_A	0.949	11.5	138	Clostridium perfringens	0.01913	72
+job_A	5lnd-assembly1.cif.gz_A	0.941	9.3	139	Yersinia enterocolitica	0.1072	71
+job_A	2l3b-assembly1.cif.gz_A	0.941	10.5	123	Bacteroides thetaiotaomicron	0.04291	71
+job_A	6kge-assembly2.cif.gz_A	0.941	10.8	147	Clostridium acetobutylicum ATCC 824	0.01058	71
+job_A	6twe-assembly1.cif.gz_A	0.941	11.9	117	Bacillus licheniformis DSM 13 = ATCC 14580	0.03853	71
+job_A	4u49-assembly1.cif.gz_A	0.941	14.8	108	Pectobacterium carotovorum	0.05618	71
+job_A	4u49-assembly2.cif.gz_B	0.941	11.7	111	Pectobacterium carotovorum	0.0346	71
+job_A	5wa0-assembly2.cif.gz_D	0.941	11	136	Sinorhizobium meliloti 1021	0.02019	71
+job_A	4exk-assembly1.cif.gz_A-2	0.941	8.7	126	Escherichia coli K-12	0.05044	71
+job_A	3edf-assembly1.cif.gz_B	0.941	8.6	116	Flavobacterium sp. 92	0.05323	71
+job_A	4unm-assembly1.cif.gz_A	0.941	15.7	121	Streptomyces lividans	0.06968	71
+job_A	8beg-assembly1.cif.gz_A	0.941	5.6	176	Enterococcus faecalis	0.06256	71
+job_A	3njh-assembly1.cif.gz_A	0.933	12.2	114	Shewanella oneidensis	0.06603	70
+job_A	5mkd-assembly4.cif.gz_D	0.933	10.6	131	Bacillus subtilis	0.02944	70
+job_A	4ni6-assembly1.cif.gz_A	0.933	10.6	150	Clostridium perfringens B str. ATCC 3626	0.03107	70
+job_A	1aoh-assembly1.cif.gz_A	0.933	8.2	146	Acetivibrio thermocellus ATCC 27405	0.02944	70
+job_A	2lhs-assembly1.cif.gz_A	0.933	10	120	Serratia marcescens	0.03278	70
+job_A	2j7l-assembly1.cif.gz_A-2	0.933	7	128	Escherichia coli	0.06968	70
+job_A	4b0m-assembly1.cif.gz_M	0.933	11.5	138	Yersinia pestis	0.05618	70
+job_A	2ca4-assembly1.cif.gz_A	0.933	6.1	131	Ancylobacter novellus	0.08643	70
+job_A	1h3g-assembly2.cif.gz_B	0.933	7.5	119	Flavobacterium sp. 92	0.05323	70
+job_A	5i0f-assembly1.cif.gz_B	0.933	12.6	111	Trueperella pyogenes	0.07353	70
+job_A	7fe0-assembly1.cif.gz_C	0.923	11.1	180	Streptomyces sp. NBRC 109436	0.007659	69
+job_A	3dos-assembly1.cif.gz_A	0.923	12.5	127	Yersinia pestis	0.09121	69
+job_A	5ldy-assembly1.cif.gz_A	0.923	11.4	114	Yersinia pseudotuberculosis YPIII	0.1131	69
+job_A	5uwv-assembly4.cif.gz_E	0.923	10.5	123	Mycobacteroides abscessus ATCC 19977	0.02373	69
+job_A	8df2-assembly1.cif.gz_D	0.923	7.8	115	Akkermansia muciniphila	0.09121	69
+job_A	6cxh-assembly1.cif.gz_A	0.923	14.8	141	Methylotuvimicrobium alcaliphilum 20Z	0.0478	69
+job_A	5lqi-assembly2.cif.gz_B	0.923	16.2	117	Streptomyces lividans 1326	0.07353	69
+job_A	5nok-assembly1.cif.gz_A	0.923	10.6	113	Bacteroides cellulosilyticus DSM 14838	0.07353	69
+job_A	6nfs-assembly1.cif.gz_A	0.912	7.8	115	Pseudomonas fluorescens	0.06603	68
+job_A	5mkd-assembly3.cif.gz_C	0.912	12.8	140	Bacillus subtilis	0.04066	68
+job_A	4be5-assembly1.cif.gz_A	0.912	9.4	116	Vibrio cholerae MJ-1236	0.1649	68
+job_A	6y0k-assembly1.cif.gz_AAA-2	0.912	7.3	136	Thermus thermophilus HB8	0.09626	68
+job_A	4u48-assembly1.cif.gz_A	0.912	8.6	115	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.09626	68
+job_A	4u4j-assembly1.cif.gz_A	0.912	8.6	115	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.09121	68
+job_A	7bk5-assembly1.cif.gz_AAA	0.9	9.7	113	Pseudomonas fluorescens SBW25	0.06256	67
+job_A	5dfk-assembly1.cif.gz_A	0.9	13.3	127	Escherichia coli	0.06968	67
+job_A	6tpl-assembly2.cif.gz_B	0.9	15.3	117	Escherichia coli	0.08643	67
+job_A	1z9s-assembly1.cif.gz_A	0.9	11.2	133	Yersinia pestis	0.0776	67
+job_A	1bf8-assembly1.cif.gz_A	0.9	11.5	138	Escherichia coli	0.06968	67
+job_A	2co6-assembly1.cif.gz_B	0.9	8.8	135	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.08643	67
+job_A	5kzs-assembly1.cif.gz_A	0.9	6.5	122	Listeria monocytogenes EGD-e	0.05323	67
+job_A	6pal-assembly1.cif.gz_A	0.9	10.5	133	Bacteroides uniformis	0.05928	67
+job_A	5ak7-assembly1.cif.gz_A	0.9	9.8	122	Porphyromonas gingivalis	0.2159	67
+job_A	5ak8-assembly1.cif.gz_A	0.9	10.7	121	Porphyromonas gingivalis	0.1837	67
+job_A	3lso-assembly2.cif.gz_B	0.9	9.4	117	Corynebacterium diphtheriae	0.5393	67
+job_A	3qe5-assembly2.cif.gz_B	0.9	11.4	157	Streptococcus mutans	0.01385	67
+job_A	3h7l-assembly1.cif.gz_A	0.9	14.7	115	Vibrio parahaemolyticus	0.05044	67
+job_A	4kdw-assembly1.cif.gz_A	0.887	7.3	123	Marinomonas primoryensis	0.08643	66
+job_A	3isy-assembly1.cif.gz_A	0.887	15.5	122	Bacillus subtilis	0.01543	66
+job_A	2okm-assembly1.cif.gz_A	0.887	5.9	151	Enterococcus faecalis	0.007659	66
+job_A	3dpa-assembly1.cif.gz_A	0.887	8.9	134	Escherichia coli	0.06968	66
+job_A	4kkr-assembly1.cif.gz_A	0.887	12.5	120	Vibrio cholerae MJ-1236	0.08643	66
+job_A	2ca3-assembly1.cif.gz_A	0.887	5.2	133	Ancylobacter novellus	0.133	66
+job_A	4cj0-assembly1.cif.gz_A	0.887	9.9	111	Acetivibrio thermocellus	0.05323	66
+job_A	3ars-assembly1.cif.gz_A	0.887	10.3	97	Vibrio harveyi	0.1649	66
+job_A	5cgm-assembly1.cif.gz_A	0.887	12.6	87	Mycolicibacterium thermoresistibile ATCC 19527	0.126	66
+job_A	6r5i-assembly1.cif.gz_B	0.887	11.5	130	Pseudomonas aeruginosa PAO1	0.02131	66
+job_A	4az8-assembly1.cif.gz_A	0.872	9	121	Yersinia pestis	0.04529	65
+job_A	4m00-assembly1.cif.gz_A	0.872	9.4	117	Staphylococcus aureus subsp. aureus NCTC 8325	0.09121	65
+job_A	8iua-assembly1.cif.gz_A	0.872	9.8	112	Flavobacterium johnsoniae UW101	0.126	65
+job_A	3ede-assembly1.cif.gz_B	0.872	8.6	116	Flavobacterium sp. 92	0.1016	65
+job_A	4unm-assembly2.cif.gz_B	0.872	15.5	116	Streptomyces lividans	0.06968	65
+job_A	5cj5-assembly1.cif.gz_B	0.872	10.2	107	Mycolicibacterium thermoresistibile ATCC 19527	0.1837	65
+job_A	5gzt-assembly1.cif.gz_B	0.872	8.1	110	Paenibacillus sp. FPU-7	0.05928	65
+job_A	4alc-assembly1.cif.gz_A	0.855	13	115	Enterococcus faecalis	0.06256	64
+job_A	4ayf-assembly1.cif.gz_A	0.855	11.9	126	Yersinia pestis	0.126	64
+job_A	4be6-assembly1.cif.gz_A	0.855	10.8	120	Vibrio cholerae MJ-1236	0.05323	64
+job_A	3b8y-assembly1.cif.gz_A	0.855	12.6	111	Dickeya chrysanthemi	0.2826	64
+job_A	2bpb-assembly1.cif.gz_A	0.855	6.2	128	Ancylobacter novellus	0.1741	64
+job_A	8dl0-assembly1.cif.gz_A	0.855	7.4	135	Aquifex aeolicus VF5	0.1403	64
+job_A	4igb-assembly4.cif.gz_D	0.855	8.6	151	Streptococcus gordonii str. Challis	0.05044	64
+job_A	3vmo-assembly1.cif.gz_A	0.855	10.1	128	Streptococcus mutans	0.1072	64
+job_A	5nok-assembly2.cif.gz_B	0.855	11.1	108	Bacteroides cellulosilyticus DSM 14838	0.1741	64
+job_A	5cim-assembly1.cif.gz_B	0.855	10.7	93	Mycolicibacterium thermoresistibile ATCC 19527	0.126	64
+job_A	6nfq-assembly1.cif.gz_A	0.837	7.7	116	Pseudomonas fluorescens	0.1016	63
+job_A	6nfr-assembly1.cif.gz_A	0.837	7.8	115	Pseudomonas fluorescens	0.1131	63
+job_A	5n1t-assembly1.cif.gz_W	0.837	9.7	133	Thioalkalivibrio paradoxus ARh 1	0.04066	63
+job_A	4bhu-assembly1.cif.gz_C	0.837	13	146	Bacillus subtilis subsp. subtilis NCIB 3610 = ATCC 6051 = DSM 10	0.04529	63
+job_A	3ul4-assembly1.cif.gz_A	0.837	6	148	Acetivibrio thermocellus ATCC 27405	0.01628	63
+job_A	6kg8-assembly1.cif.gz_A	0.837	9.4	148	Clostridium acetobutylicum ATCC 824	0.02505	63
+job_A	8iu9-assembly1.cif.gz_A	0.837	8.8	113	Flavobacterium johnsoniae UW101	0.09626	63
+job_A	1noa-assembly1.cif.gz_A	0.817	10.4	134	Streptomyces carzinostaticus	0.0776	62
+job_A	4bhu-assembly1.cif.gz_J	0.817	13.7	138	Bacillus subtilis subsp. subtilis NCIB 3610 = ATCC 6051 = DSM 10	0.05928	62
+job_A	4q14-assembly1.cif.gz_B	0.817	10.4	124	Brucella abortus 2308	0.09121	62
+job_A	6ndq-assembly2.cif.gz_B	0.817	13.4	119	[Kitasatospora] papulosa	0.0776	62
+job_A	3uam-assembly5.cif.gz_E	0.817	13.7	124	Burkholderia pseudomallei 1710b	0.09626	62
+job_A	4kkq-assembly1.cif.gz_B	0.817	11.6	120	Vibrio cholerae MJ-1236	0.1072	62
+job_A	4ofq-assembly2.cif.gz_B	0.817	8.3	167	Streptococcus pyogenes MGAS6180	0.09121	62
+job_A	6d5a-assembly1.cif.gz_A	0.817	3.3	118	Mycobacterium tuberculosis H37Rv	0.06256	62
+job_A	2c9x-assembly1.cif.gz_A	0.817	7.8	128	Ancylobacter novellus	0.1131	62
+job_A	8df2-assembly1.cif.gz_B	0.817	9.4	116	Akkermansia muciniphila	0.2159	62
+job_A	6dns-assembly1.cif.gz_A	0.817	10.9	119	Mariniflexile fucanivorans	0.06968	62
+job_A	7jgu-assembly1.cif.gz_A	0.795	13.9	115	Caldanaerobacter subterraneus subsp. tengcongensis MB4	0.0819	61
+job_A	7lgr-assembly1.cif.gz_A	0.795	6.7	149	Streptococcus mutans	0.02944	61
+job_A	2os7-assembly2.cif.gz_E	0.795	11.2	125	Yersinia pestis	0.06968	61
+job_A	4u4b-assembly1.cif.gz_A	0.795	14.5	110	Pectobacterium carotovorum	0.1016	61
+job_A	2xwx-assembly1.cif.gz_B	0.795	11.3	123	Vibrio cholerae	0.133	61
+job_A	1cvr-assembly1.cif.gz_A	0.795	8.1	110	Porphyromonas gingivalis	0.1194	61
+job_A	7l0o-assembly1.cif.gz_A	0.795	13.6	139	Streptococcus gordonii	0.01178	61
+job_A	4tsh-assembly1.cif.gz_B	0.795	12.3	162	Streptococcus mutans	0.01003	61
+job_A	6qx4-assembly1.cif.gz_B	0.795	9.1	120	Bacillus anthracis	0.05044	61
+job_A	5xcb-assembly1.cif.gz_A	0.772	4.2	165	Clostridium perfringens str. 13	0.0819	60
+job_A	4ief-assembly4.cif.gz_H	0.772	8.1	110	Porphyromonas gingivalis W83	0.133	60
+job_A	6u4z-assembly1.cif.gz_A	0.772	6.5	107	Bacteroides thetaiotaomicron	0.2278	60
+job_A	4u33-assembly2.cif.gz_C	0.772	9.7	103	Mycobacterium tuberculosis CDC1551	0.0478	60
+job_A	6r5v-assembly1.cif.gz_A	0.772	13.2	128	Pseudomonas aeruginosa PAO1	0.02131	60
+job_A	2ccl-assembly2.cif.gz_C	0.747	8	150	Acetivibrio thermocellus	0.09626	59
+job_A	1amx-assembly1.cif.gz_A	0.747	4.6	152	Staphylococcus aureus	0.0346	59
+job_A	5l2v-assembly2.cif.gz_B	0.747	12.9	116	Listeria monocytogenes 10403S	0.1649	59
+job_A	2ben-assembly2.cif.gz_B	0.747	13.5	118	Serratia marcescens	0.1741	59
+job_A	7pb7-assembly2.cif.gz_B	0.747	12.1	115	Vibrio cholerae O1	0.1194	59
+job_A	5opf-assembly1.cif.gz_A	0.747	12.9	116	Micromonospora aurantiaca ATCC 27029	0.1563	59
+job_A	5dza-assembly1.cif.gz_A	0.747	8	150	Streptococcus agalactiae NEM316	0.09121	59
+job_A	3b4n-assembly2.cif.gz_B	0.747	11.7	111	Dickeya chrysanthemi	0.2046	59
+job_A	6qx4-assembly1.cif.gz_A	0.747	10	120	Bacillus anthracis	0.0819	59
+job_A	6r5u-assembly1.cif.gz_A	0.747	13.2	128	Pseudomonas aeruginosa PAO1	0.02505	59
+job_A	4cu6-assembly1.cif.gz_A	0.747	5.6	141	Streptococcus pneumoniae TIGR4	0.08643	59
+job_A	6a6c-assembly1.cif.gz_A	0.72	10	100	Paenibacillus barengoltzii	0.4589	58
+job_A	7bk6-assembly1.cif.gz_AAA	0.72	13.9	115	Pseudomonas fluorescens SBW25	0.1481	58
+job_A	5nrm-assembly1.cif.gz_A	0.72	6	149	Acetivibrio cellulolyticus	0.04066	58
+job_A	7dm0-assembly1.cif.gz_B	0.72	11.2	116	Staphylococcus aureus	0.2982	58
+job_A	6tqd-assembly5.cif.gz_E	0.72	9.4	117	Escherichia coli O127:H6 str. E2348/69	0.1649	58
+job_A	4z23-assembly1.cif.gz_A	0.72	7.1	168	Streptococcus agalactiae	0.1741	58
+job_A	8dne-assembly1.cif.gz_C	0.72	7.8	114	Aquifex aeolicus VF5	0.1939	58
+job_A	7k2t-assembly1.cif.gz_A	0.72	6.8	131	Aquifex aeolicus VF5	0.1563	58
+job_A	6fwv-assembly2.cif.gz_B	0.72	8.9	145	Bacillus anthracis	0.1481	58
+job_A	8iu8-assembly1.cif.gz_A	0.72	9.8	112	Flavobacterium johnsoniae UW101	0.1016	58
+job_A	5xxn-assembly1.cif.gz_B	0.72	12.5	128	Bacteroides thetaiotaomicron VPI-5482	0.06256	58
+job_A	4jw3-assembly1.cif.gz_A	0.692	10.4	134	Streptomyces malayensis	0.1131	57
+job_A	4oy7-assembly4.cif.gz_D	0.692	12	108	Streptomyces coelicolor A3(2)	0.08643	57
+job_A	5j72-assembly2.cif.gz_B	0.692	7.4	107	Clostridioides difficile 630	0.08643	57
+job_A	3gm8-assembly1.cif.gz_A	0.692	12.8	117	Phocaeicola vulgatus ATCC 8482	0.2982	57
+job_A	5f7u-assembly1.cif.gz_A	0.692	9.7	113	Listeria monocytogenes EGD-e	0.09626	57
+job_A	6za2-assembly1.cif.gz_A	0.692	15.1	119	Porphyromonas gingivalis ATCC 33277	0.4348	57
+job_A	1cqy-assembly1.cif.gz_A	0.663	9.2	119	Bacillus cereus	0.1016	56
+job_A	2r5o-assembly1.cif.gz_A	0.663	13	130	Escherichia coli	0.133	56
+job_A	3b8y-assembly2.cif.gz_B	0.663	11.7	111	Dickeya chrysanthemi	0.3322	56
+job_A	6fwv-assembly1.cif.gz_A	0.663	9.7	144	Bacillus anthracis	0.1016	56
+job_A	6dht-assembly1.cif.gz_A	0.663	5.2	115	Bacteroides ovatus ATCC 8483	0.04291	56
+job_A	2uve-assembly2.cif.gz_B	0.663	5.9	118	Yersinia enterocolitica	0.4348	56
+job_A	5fr0-assembly1.cif.gz_A	0.663	9.3	150	Clostridium perfringens	0.02131	56
+job_A	2bzd-assembly3.cif.gz_C	0.663	15.9	119	Micromonospora viridifaciens	0.08643	56
+job_A	4ziq-assembly1.cif.gz_A-2	0.663	11.8	118	Escherichia coli K-12	0.2678	56
+job_A	2l7q-assembly1.cif.gz_A	0.632	8.9	123	Phocaeicola vulgatus ATCC 8482	0.2538	55
+job_A	6t5z-assembly3.cif.gz_C	0.632	4	122	Photorhabdus laumondii subsp. laumondii TTO1	0.2538	55
+job_A	8c5n-assembly1.cif.gz_A	0.632	14.9	114	Pseudomonas aeruginosa PA14	0.1837	55
+job_A	7sqx-assembly1.cif.gz_A	0.632	11.5	121	Pseudomonas aeruginosa PAO1	0.1481	55
+job_A	2uvf-assembly1.cif.gz_A	0.632	6	116	Yersinia enterocolitica	0.5692	55
+job_A	3bcf-assembly1.cif.gz_A	0.632	5.7	105	Halothermothrix orenii H 168	0.1939	55
+job_A	2ber-assembly1.cif.gz_A	0.632	14.7	122	Micromonospora viridifaciens	0.126	55
+job_A	3wdi-assembly1.cif.gz_A	0.632	5.1	117	Anoxybacillus sp. LM18-11	0.1649	55
+job_A	3wnn-assembly2.cif.gz_B	0.632	12	124	Niallia circulans	0.09626	55
+job_A	4kwu-assembly1.cif.gz_A	0.632	9.7	113	Listeria monocytogenes EGD-e	0.1072	55
+job_A	4rtd-assembly1.cif.gz_A	0.632	10.4	115	Escherichia coli K-12	0.3904	55
+job_A	6vjb-assembly1.cif.gz_A	0.632	14	121	Streptococcus pyogenes	0.1649	55
+job_A	5a42-assembly1.cif.gz_A	0.632	11.8	118	Escherichia coli K-12	0.2982	55
+job_A	2cbq-assembly3.cif.gz_E	0.601	9	133	Streptomyces carzinostaticus	0.3322	54
+job_A	4b9i-assembly1.cif.gz_A	0.601	9.2	140	Escherichia coli	0.1131	54
+job_A	1i8u-assembly1.cif.gz_A	0.601	7.4	148	Thermotoga maritima	0.1741	54
+job_A	1qpx-assembly1.cif.gz_B	0.601	10.1	118	Escherichia coli	0.1939	54
+job_A	3zmr-assembly2.cif.gz_B	0.601	4	122	Bacteroides ovatus	0.1837	54
+job_A	2z4t-assembly1.cif.gz_A	0.601	16.6	108	Photobacterium sp. JT-ISH-224	0.0776	54
+job_A	6r5p-assembly1.cif.gz_A	0.601	14.6	130	Pseudomonas aeruginosa PAO1	0.02373	54
+job_A	5xxo-assembly1.cif.gz_A	0.601	10.9	137	Bacteroides thetaiotaomicron VPI-5482	0.0776	54
+job_A	5t99-assembly2.cif.gz_B	0.601	7.6	131	Bacteroides uniformis	0.126	54
+job_A	6za2-assembly1.cif.gz_B	0.601	11.8	118	Porphyromonas gingivalis ATCC 33277	0.669	54
+job_A	3esm-assembly1.cif.gz_A-2	0.569	9.8	152	Nocardia farcinica	0.2678	53
+job_A	2lv4-assembly1.cif.gz_A	0.569	11.1	126	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.04291	53
+job_A	2o6c-assembly1.cif.gz_B	0.569	11.1	126	Treponema pallidum	0.2046	53
+job_A	4m02-assembly1.cif.gz_A	0.569	5.9	117	Staphylococcus aureus subsp. aureus NCTC 8325	0.511	53
+job_A	3q48-assembly2.cif.gz_B	0.569	14.5	124	Pseudomonas aeruginosa	0.126	53
+job_A	7k2t-assembly1.cif.gz_C	0.569	8.4	118	Aquifex aeolicus VF5	0.2678	53
+job_A	5fqe-assembly2.cif.gz_B	0.569	9.8	172	Clostridium perfringens	0.03651	53
+job_A	1w8n-assembly1.cif.gz_A	0.569	15	120	Micromonospora viridifaciens	0.1939	53
+job_A	4aq1-assembly4.cif.gz_C-3	0.569	4.7	146	Geobacillus stearothermophilus	0.745	53
+job_A	8jnx-assembly1.cif.gz_A	0.569	4.8	144	Alkalihalophilus pseudofirmus OF4	0.2159	53
+job_A	5xxl-assembly1.cif.gz_B	0.569	12.7	133	Bacteroides thetaiotaomicron VPI-5482	0.06256	53
+job_A	6r5n-assembly1.cif.gz_A	0.569	14.6	130	Pseudomonas aeruginosa PAO1	0.0346	53
+job_A	4kmq-assembly1.cif.gz_A	0.569	7.9	101	Listeria monocytogenes EGD-e	0.2678	53
+job_A	6tpb-assembly1.cif.gz_A	0.537	10.2	117	Pseudomonas fluorescens	0.1131	52
+job_A	2f1e-assembly1.cif.gz_A	0.537	10.6	103	Xanthomonas citri	0.133	52
+job_A	5uiz-assembly2.cif.gz_B	0.537	11.8	118	Thermobifida fusca	0.1131	52
+job_A	2os7-assembly2.cif.gz_C	0.537	11.2	125	Yersinia pestis	0.2278	52
+job_A	4bei-assembly1.cif.gz_H	0.537	13.8	123	Vibrio cholerae MJ-1236	0.1939	52
+job_A	2yn5-assembly1.cif.gz_B	0.537	12.3	121	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.4589	52
+job_A	4fl4-assembly4.cif.gz_L	0.537	7.6	157	Acetivibrio thermocellus	0.03651	52
+job_A	8gum-assembly1.cif.gz_B	0.537	13.9	115	Vibrio campbellii ATCC BAA-1116	0.2405	52
+job_A	3rfr-assembly1.cif.gz_I	0.537	13.4	134	Methylocystis sp. M	0.06603	52
+job_A	8dnc-assembly1.cif.gz_C	0.537	8.2	133	Aquifex aeolicus VF5	0.6339	52
+job_A	1veo-assembly1.cif.gz_A	0.537	5.9	118	Bacillus cereus	0.5393	52
+job_A	5axh-assembly1.cif.gz_A	0.537	13.3	120	Thermoanaerobacter pseudethanolicus ATCC 33223	0.2159	52
+job_A	5cim-assembly1.cif.gz_A	0.537	10.5	104	Mycolicibacterium thermoresistibile ATCC 19527	0.2678	52
+job_A	5euv-assembly1.cif.gz_B	0.537	7.4	121	Paracoccus sp. 32d	0.412	52
+job_A	5t9g-assembly1.cif.gz_A	0.537	10	139	Bacteroides uniformis	0.2046	52
+job_A	1xvs-assembly1.cif.gz_B	0.505	13.3	105	Vibrio cholerae	0.1939	51
+job_A	2hsi-assembly1.cif.gz_A	0.505	10.3	106	Pseudomonas aeruginosa PAO1	0.2278	51
+job_A	2yn3-assembly1.cif.gz_C	0.505	12.7	118	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.706	51
+job_A	4mkm-assembly1.cif.gz_A	0.505	9	133	Clostridium perfringens B str. ATCC 3626	0.1649	51
+job_A	4jx0-assembly1.cif.gz_A	0.505	6	150	Bacteroides fragilis NCTC 9343	0.2159	51
+job_A	8dl0-assembly1.cif.gz_C	0.505	6.5	123	Aquifex aeolicus VF5	0.3505	51
+job_A	6e9b-assembly3.cif.gz_C	0.505	6.6	106	Bacteroides ovatus ATCC 8483	0.9241	51
+job_A	3irp-assembly1.cif.gz_X	0.505	8.9	157	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292	0.1131	51
+job_A	6i9a-assembly1.cif.gz_A	0.505	10.8	111	Porphyromonas gingivalis	0.2046	51
+job_A	1wcq-assembly2.cif.gz_B	0.505	15	120	Micromonospora viridifaciens	0.2405	51
+job_A	4u3c-assembly3.cif.gz_E	0.505	8.4	107	Mycobacterium tuberculosis CDC1551	0.1016	51
+job_A	4bhu-assembly1.cif.gz_I	0.473	13.2	143	Bacillus subtilis subsp. subtilis NCIB 3610 = ATCC 6051 = DSM 10	0.09121	50
+job_A	6tct-assembly2.cif.gz_C	0.473	10	110	Vibrio cholerae O1 biovar El Tor str. N16961	0.1939	50
+job_A	8dne-assembly1.cif.gz_A	0.473	7.2	137	Aquifex aeolicus VF5	0.2538	50
+job_A	6e9b-assembly1.cif.gz_A	0.473	10.3	116	Bacteroides ovatus ATCC 8483	0.0819	50
+job_A	4phz-assembly1.cif.gz_A	0.473	13.5	133	Methylocystis sp. ATCC 49242	0.1072	50
+job_A	5t98-assembly2.cif.gz_B	0.473	7.6	131	Bacteroides uniformis	0.2405	50
+job_A	6brb-assembly1.cif.gz_D	0.442	8.1	111	Escherichia coli	0.2982	49
+job_A	4nla-assembly1.cif.gz_A	0.442	6.3	94	Listeria monocytogenes	0.4589	49
+job_A	1tza-assembly1.cif.gz_A	0.442	12.7	102	Shewanella oneidensis MR-1	0.3322	49
+job_A	5m2s-assembly1.cif.gz_A	0.442	9.6	145	Ruminococcus flavefaciens	0.1939	49
+job_A	3qs3-assembly3.cif.gz_C	0.442	8.5	175	Escherichia coli CFT073	0.1481	49
+job_A	4ay0-assembly1.cif.gz_B	0.442	10.5	123	Yersinia pestis	0.412	49
+job_A	2hsi-assembly2.cif.gz_B	0.442	9	99	Pseudomonas aeruginosa PAO1	0.2159	49
+job_A	4h44-assembly1.cif.gz_C	0.442	4.9	142	Nostoc sp. PCC 7120 = FACHB-418	0.1072	49
+job_A	2f68-assembly1.cif.gz_X	0.442	3.9	153	Staphylococcus aureus	0.1563	49
+job_A	3au0-assembly1.cif.gz_A-2	0.442	7.6	144	Staphylococcus aureus subsp. aureus N315	0.06603	49
+job_A	8gul-assembly1.cif.gz_B	0.442	12.7	118	Vibrio campbellii ATCC BAA-1116	0.3904	49
+job_A	5cj5-assembly1.cif.gz_A	0.442	12.6	95	Mycolicibacterium thermoresistibile ATCC 19527	0.5692	49
+job_A	4wrn-assembly1.cif.gz_A	0.442	11.1	143	Escherichia coli O157:H7	0.9753	49
+job_A	5xxm-assembly1.cif.gz_B	0.442	11.7	136	Bacteroides thetaiotaomicron VPI-5482	0.133	49
+job_A	5t9a-assembly2.cif.gz_B	0.442	10	139	Bacteroides uniformis	0.3322	49
+job_A	3njg-assembly1.cif.gz_A	0.411	11.3	97	Shewanella oneidensis	1.086	48
+job_A	2k70-assembly1.cif.gz_A	0.411	10.4	125	Thermus thermophilus HB8	0.09121	48
+job_A	6s09-assembly4.cif.gz_C	0.411	8	173	Escherichia coli	0.1649	48
+job_A	2jty-assembly1.cif.gz_A	0.411	5.5	161	Escherichia coli	0.1563	48
+job_A	4oy8-assembly1.cif.gz_A	0.411	11.2	116	Streptomyces coelicolor A3(2)	0.511	48
+job_A	5g50-assembly1.cif.gz_B	0.411	10.9	119	Vibrio cholerae MJ-1236	0.3505	48
+job_A	2yn3-assembly1.cif.gz_A	0.411	12	124	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	0.706	48
+job_A	4zfq-assembly1.cif.gz_A	0.411	6.6	121	Mycobacterium tuberculosis CDC1551	0.2982	48
+job_A	4ytg-assembly1.cif.gz_A	0.411	10.4	125	Porphyromonas gingivalis W83	0.6007	48
+job_A	4r83-assembly2.cif.gz_B	0.411	8.4	106	Photobacterium damselae	0.5393	48
+job_A	5l7u-assembly1.cif.gz_A	0.411	12.9	147	Phocaeicola vulgatus ATCC 8482	0.03278	48
+job_A	5t99-assembly1.cif.gz_A	0.411	7.6	131	Bacteroides uniformis	0.2982	48
+job_A	5dmy-assembly1.cif.gz_B	0.411	7.1	139	Bifidobacterium bifidum	0.3904	48
+job_A	4tn9-assembly1.cif.gz_A	0.382	7	114	Hathewaya histolytica	1.146	47
+job_A	2mcm-assembly1.cif.gz_A	0.382	9.7	113	Streptomyces macromomyceticus	0.1649	47
+job_A	5i0y-assembly1.cif.gz_A	0.382	6	164	Escherichia coli F11	0.0819	47
+job_A	6yro-assembly5.cif.gz_E	0.382	9	188	Streptococcus suis	0.669	47
+job_A	6go1-assembly2.cif.gz_B	0.382	12.8	117	Bacillus anthracis	0.412	47
+job_A	6xi3-assembly1.cif.gz_AAA	0.382	7.6	117	Marinobacter nauticus ATCC 49840	0.6007	47
+job_A	2xts-assembly1.cif.gz_C	0.382	9.5	94	Paracoccus pantotrophus	0.669	47
+job_A	6e57-assembly1.cif.gz_A	0.382	8.1	111	Bacteroides ovatus ATCC 8483	0.5393	47
+job_A	5h9x-assembly1.cif.gz_A	0.382	10	110	Paenibacillus barengoltzii	1.583	47
+job_A	1jf6-assembly1.cif.gz_B	0.382	6.6	120	Thermoactinomyces vulgaris	0.4348	47
+job_A	4cuc-assembly1.cif.gz_A	0.382	6.2	144	Streptococcus pneumoniae TIGR4	0.2405	47
+job_A	7bk7-assembly2.cif.gz_BBB	0.353	11.4	105	Pseudomonas fluorescens SBW25	0.3148	46
+job_A	1hzk-assembly1.cif.gz_A	0.353	15.2	125	Streptomyces globisporus	0.1837	46
+job_A	6l9s-assembly1.cif.gz_A	0.353	11	136	Roseiflexus castenholzii DSM 13941	0.4843	46
+job_A	4lzk-assembly1.cif.gz_E	0.353	7	114	Burkholderia cenocepacia J2315	0.5393	46
+job_A	6h3j-assembly1.cif.gz_C	0.353	9	144	Flavobacterium johnsoniae	0.1403	46
+job_A	5z18-assembly2.cif.gz_F	0.353	12.1	115	Mediterraneibacter gnavus	0.669	46
+job_A	4aq1-assembly1.cif.gz_A	0.353	7.1	153	Geobacillus stearothermophilus	0.6007	46
+job_A	6b6l-assembly2.cif.gz_B	0.353	13.8	123	Bacteroides cellulosilyticus DSM 14838	0.2678	46
+job_A	4ypj-assembly2.cif.gz_B	0.353	9	100	Niallia circulans	0.5692	46
+job_A	5t9a-assembly3.cif.gz_C	0.353	9.7	134	Bacteroides uniformis	0.4843	46
+job_A	6fhn-assembly1.cif.gz_A	0.353	11.9	117	Paenibacillus sp.	0.7863	46
+job_A	4u59-assembly1.cif.gz_A	0.353	8	137	Salmonella enterica subsp. enterica serovar Typhimurium	0.511	46
+job_A	2cbt-assembly1.cif.gz_B	0.326	13.8	123	Streptomyces carzinostaticus	0.2982	45
+job_A	6o14-assembly1.cif.gz_A	0.326	6.5	138	Aquifex aeolicus VF5	0.669	45
+job_A	5h9y-assembly1.cif.gz_A	0.326	10.9	110	Paenibacillus barengoltzii	2.436	45
+job_A	8cka-assembly1.cif.gz_A	0.326	9.3	118	Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539	1.964	45
+job_A	5k8g-assembly1.cif.gz_A	0.326	8.5	128	Marinomonas primoryensis	0.412	45
+job_A	1wzm-assembly1.cif.gz_A	0.326	4.9	101	Thermoactinomyces vulgaris	0.412	45
+job_A	5xxo-assembly1.cif.gz_B	0.326	13.4	134	Bacteroides thetaiotaomicron VPI-5482	0.09121	45
+job_A	6qud-assembly1.cif.gz_A	0.326	7.1	139	Bifidobacterium bifidum	0.706	45
+job_A	4zmh-assembly1.cif.gz_B	0.326	4.1	121	Saccharophagus degradans 2-40	0.6007	45
+job_A	3d33-assembly2.cif.gz_B	0.301	8.6	92	Phocaeicola vulgatus ATCC 8482	0.669	44
+job_A	3qzm-assembly2.cif.gz_B	0.301	8.6	104	Staphylococcus aureus subsp. aureus N315	1.146	44
+job_A	1ov8-assembly1.cif.gz_A	0.301	15.6	128	Chloroflexus aurantiacus	0.2538	44
+job_A	3qs3-assembly10.cif.gz_J	0.301	8.8	170	Escherichia coli CFT073	0.1563	44
+job_A	1r19-assembly3.cif.gz_C	0.301	7.7	154	Staphylococcus epidermidis	0.3505	44
+job_A	4z1p-assembly1.cif.gz_A	0.301	8.1	171	Streptococcus agalactiae	0.1939	44
+job_A	4r7f-assembly1.cif.gz_A-2	0.301	9.3	128	Parabacteroides merdae ATCC 43184	0.2159	44
+job_A	5axg-assembly1.cif.gz_B	0.301	12.2	122	Thermoanaerobacter pseudethanolicus ATCC 33223	0.4843	44
+job_A	1wzl-assembly1.cif.gz_A	0.301	6.2	96	Thermoactinomyces vulgaris	0.4348	44
+job_A	1ulv-assembly1.cif.gz_A	0.301	7.8	114	Arthrobacter globiformis	1.029	44
+job_A	7ui8-assembly1.cif.gz_A	0.277	11.5	104	Enterococcus columbae	0.1649	43
+job_A	2aan-assembly1.cif.gz_A	0.277	14.1	134	Chloroflexus aurantiacus	0.5692	43
+job_A	5lxv-assembly1.cif.gz_A	0.277	8.7	172	Ruminococcus flavefaciens FD-1	0.1939	43
+job_A	4ay0-assembly1.cif.gz_A	0.277	11.1	126	Yersinia pestis	0.6007	43
+job_A	2yn3-assembly3.cif.gz_D	0.277	11.3	123	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	1.277	43
+job_A	6x5v-assembly1.cif.gz_A	0.277	7.9	126	Marinomonas primoryensis	0.745	43
+job_A	8jmw-assembly1.cif.gz_A	0.277	10.7	139	Bacillus amyloliquefaciens	0.1194	43
+job_A	1wzk-assembly1.cif.gz_A	0.277	6.2	96	Thermoactinomyces vulgaris	0.5393	43
+job_A	7ehh-assembly1.cif.gz_A	0.277	12.6	111	Weissella cibaria	0.8757	43
+job_A	2w92-assembly1.cif.gz_A	0.277	11	109	Streptococcus pneumoniae TIGR4	0.9753	43
+job_A	1cyg-assembly1.cif.gz_A	0.277	10.6	113	Geobacillus stearothermophilus	1.21	43
+job_A	3dec-assembly1.cif.gz_A	0.277	10.2	117	Bacteroides thetaiotaomicron VPI-5482	1.21	43
+job_A	3uiz-assembly8.cif.gz_B	0.254	9.9	141	Salmonella enterica subsp. enterica serovar Enteritidis	0.6007	42
+job_A	4uyq-assembly1.cif.gz_A	0.254	8.8	147	Acetivibrio cellulolyticus	0.1837	42
+job_A	3is0-assembly1.cif.gz_X	0.254	10.8	148	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292	0.2982	42
+job_A	6bqm-assembly1.cif.gz_A	0.254	10.4	125	Vibrio cholerae O395	0.8757	42
+job_A	1j11-assembly4.cif.gz_D	0.254	6.2	128	Bacillus cereus	0.5393	42
+job_A	2d2o-assembly1.cif.gz_A	0.254	6.1	97	Thermoactinomyces vulgaris	0.669	42
+job_A	3qzl-assembly1.cif.gz_A	0.233	8.7	91	Staphylococcus aureus subsp. aureus N315	1.277	41
+job_A	5ag9-assembly2.cif.gz_B	0.233	7.6	117	Porphyromonas gingivalis W83	1.029	41
+job_A	4pib-assembly4.cif.gz_H	0.233	11.8	143	Burkholderia thailandensis E264	0.2826	41
+job_A	3is1-assembly1.cif.gz_X	0.233	10.9	137	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292	0.2159	41
+job_A	3irz-assembly1.cif.gz_A	0.233	10.5	151	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292	0.3699	41
+job_A	5z24-assembly2.cif.gz_B	0.233	10.3	155	Lacticaseibacillus rhamnosus GG	0.745	41
+job_A	5z24-assembly1.cif.gz_A	0.233	8.2	170	Lacticaseibacillus rhamnosus GG	0.5692	41
+job_A	1itc-assembly1.cif.gz_A	0.233	7.3	123	Bacillus cereus	0.8298	41
+job_A	1izk-assembly1.cif.gz_A	0.233	9.3	86	Thermoactinomyces vulgaris	0.3505	41
+job_A	7zdy-assembly1.cif.gz_Y	0.233	8.6	139	Thermotoga maritima MSB8	0.2678	41
+job_A	6fhj-assembly1.cif.gz_A	0.233	11.7	119	Paenibacillus	1.086	41
+job_A	5nhi-assembly1.cif.gz_A	0.214	10.6	131	Escherichia coli	0.6339	40
+job_A	4myp-assembly1.cif.gz_B	0.214	9	111	Listeria monocytogenes	0.6007	40
+job_A	4h8q-assembly1.cif.gz_A	0.214	4.1	97	Bacillus anthracis	1.671	40
+job_A	3qzo-assembly4.cif.gz_D	0.214	8.7	91	Staphylococcus aureus subsp. aureus N315	1.671	40
+job_A	5n5p-assembly2.cif.gz_C	0.214	8.4	153	Ruminococcus flavefaciens FD-1	0.3322	40
+job_A	6fwy-assembly4.cif.gz_D	0.214	11.8	144	Enterococcus faecium	0.669	40
+job_A	1r17-assembly2.cif.gz_B	0.214	8	175	Staphylococcus epidermidis	0.1649	40
+job_A	2ral-assembly1.cif.gz_A	0.214	7.8	153	Staphylococcus epidermidis	0.3505	40
+job_A	2wqs-assembly1.cif.gz_A	0.214	6.9	158	Streptococcus gordonii	0.2982	40
+job_A	5yu5-assembly1.cif.gz_A	0.214	7.6	171	Lacticaseibacillus rhamnosus GG	0.5692	40
+job_A	1g1y-assembly1.cif.gz_A	0.214	5.9	117	Thermoactinomyces vulgaris	1.146	40
+job_A	1jf5-assembly1.cif.gz_A	0.214	4.9	102	Thermoactinomyces vulgaris	0.4589	40
+job_A	1ji2-assembly1.cif.gz_B	0.214	6.1	97	Thermoactinomyces vulgaris	0.745	40
+job_A	5z0u-assembly1.cif.gz_A	0.214	9.3	86	Thermoactinomyces vulgaris	0.4348	40
+job_A	1izj-assembly1.cif.gz_A	0.214	6.8	88	Thermoactinomyces vulgaris	0.5393	40
+job_A	1uh3-assembly1.cif.gz_A	0.214	9.3	86	Thermoactinomyces vulgaris	0.4348	40
+job_A	7rsk-assembly2.cif.gz_B	0.214	12.7	118	Bacteroides cellulosilyticus DSM 14838	0.4348	40
+job_A	1tyj-assembly1.cif.gz_A	0.196	9.4	95	Pseudobacteroides cellulosolvens	0.2826	39
+job_A	2hb0-assembly2.cif.gz_B	0.196	8.9	168	Escherichia coli	0.3904	39
+job_A	6e57-assembly2.cif.gz_B	0.196	10.9	119	Bacteroides ovatus ATCC 8483	0.5692	39
+job_A	5yu5-assembly2.cif.gz_B	0.196	7.7	168	Lacticaseibacillus rhamnosus GG	0.706	39
+job_A	1xdt-assembly1.cif.gz_T	0.196	9.2	141	Corynebacterium diphtheriae	0.4348	39
+job_A	1vfm-assembly2.cif.gz_B	0.196	10.4	96	Thermoactinomyces vulgaris	0.4843	39
+job_A	7d9c-assembly1.cif.gz_A	0.196	12.1	115	Weissella confusa	0.5692	39
+job_A	7vt9-assembly1.cif.gz_B	0.196	12.8	101	Escherichia coli K-12	0.3904	39
+job_A	1uh4-assembly1.cif.gz_A	0.196	9.3	86	Thermoactinomyces vulgaris	0.5393	39
+job_A	5z0t-assembly1.cif.gz_A	0.196	9.3	86	Thermoactinomyces vulgaris	0.5393	39
+job_A	3d33-assembly1.cif.gz_A	0.179	8.6	92	Phocaeicola vulgatus ATCC 8482	1.583	38
+job_A	8aca-assembly1.cif.gz_C	0.179	5.3	113	Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539	2.073	38
+job_A	1xq4-assembly1.cif.gz_A	0.179	11.2	124	Bordetella pertussis	0.669	38
+job_A	4n2o-assembly11.cif.gz_F	0.179	10.3	174	Ruminococcus flavefaciens	0.412	38
+job_A	7nwq-assembly1.cif.gz_AAA	0.179	9.4	148	Caldicellulosiruptor acetigenus I77R1B	0.745	38
+job_A	5mkc-assembly3.cif.gz_C	0.179	5.8	154	Streptococcus pneumoniae	0.412	38
+job_A	1ven-assembly1.cif.gz_A	0.179	7.2	125	Bacillus cereus	0.9241	38
+job_A	1gvi-assembly1.cif.gz_A	0.179	7.7	103	Thermus sp.	1.277	38
+job_A	8opr-assembly1.cif.gz_A	0.179	10.2	127	Bacillus anthracis	1.764	38
+job_A	3wnk-assembly1.cif.gz_A	0.179	11.8	118	Niallia circulans	1.583	38
+job_A	6b6l-assembly1.cif.gz_A	0.179	14.4	118	Bacteroides cellulosilyticus DSM 14838	0.6339	38
+job_A	5lkh-assembly1.cif.gz_A	0.179	9	111	Photorhabdus luminescens	1.964	38
+job_A	6aem-assembly2.cif.gz_B	0.164	9.6	114	Vibrio anguillarum	1.5	37
+job_A	4h8p-assembly1.cif.gz_A	0.164	6.1	97	Bacillus anthracis	1.861	37
+job_A	2huh-assembly1.cif.gz_A-2	0.164	11.2	98	Bacteroides thetaiotaomicron	1.5	37
+job_A	2d0f-assembly1.cif.gz_A	0.164	9.3	86	Thermoactinomyces vulgaris	0.745	37
+job_A	4zmh-assembly1.cif.gz_A	0.164	4.1	120	Saccharophagus degradans 2-40	1.671	37
+job_A	3sik-assembly1.cif.gz_A	0.15	8.8	90	Bacillus anthracis	1.671	36
+job_A	6dnv-assembly2.cif.gz_B	0.15	6.8	116	Neisseria meningitidis alpha14	0.8298	36
+job_A	5yxo-assembly1.cif.gz_A	0.15	9.6	165	Lacticaseibacillus rhamnosus GG	2.187	36
+job_A	7d9b-assembly1.cif.gz_A-2	0.15	12.1	115	Weissella cibaria	0.9241	36
+job_A	6hpd-assembly1.cif.gz_A	0.15	10	119	Formosa agariphila KMM 3901	1.347	36
+job_A	1vrs-assembly2.cif.gz_B	0.138	7.4	135	Escherichia coli str. K-12 substr. W3110	1.21	35
+job_A	2wza-assembly1.cif.gz_A	0.138	6.9	158	Streptococcus gordonii	0.6007	35
+job_A	6e9b-assembly4.cif.gz_D	0.138	8.9	101	Bacteroides ovatus ATCC 8483	2.308	35
+job_A	5i82-assembly1.cif.gz_B	0.138	10	139	Corynebacterium diphtheriae	0.669	35
+job_A	5i82-assembly2.cif.gz_C	0.138	9.3	139	Corynebacterium diphtheriae	1.422	35
+job_A	1vep-assembly1.cif.gz_A	0.138	7.2	125	Bacillus cereus	1.422	35
+job_A	5gqx-assembly1.cif.gz_A	0.138	6.4	93	Crocosphaera subtropica ATCC 51142	1.764	35
+job_A	5gr5-assembly1.cif.gz_A	0.138	6.4	93	Crocosphaera subtropica ATCC 51142	1.861	35
+job_A	7zdy-assembly1.cif.gz_W	0.138	7.4	135	Thermotoga maritima MSB8	0.6339	35
+job_A	6ljl-assembly1.cif.gz_A	0.138	9.9	131	Bacteroides intestinalis DSM 17393	1.861	35
+job_A	3eif-assembly1.cif.gz_A	0.138	7.3	123	Streptococcus pyogenes	1.964	35
+job_A	4uzn-assembly1.cif.gz_B	0.126	10.2	107	Halalkalibacterium halodurans	1.422	34
+job_A	2o6p-assembly1.cif.gz_A	0.126	5.1	97	Staphylococcus aureus subsp. aureus N315	2.713	34
+job_A	7ylr-assembly1.cif.gz_A	0.126	6.2	80	Variovorax paradoxus	2.187	34
+job_A	5dmy-assembly1.cif.gz_C	0.126	12.9	108	Bifidobacterium bifidum	0.9241	34
+job_A	2mqc-assembly1.cif.gz_A	0.116	10.9	128	Phocaeicola vulgatus ATCC 8482	2.187	33
+job_A	4ilt-assembly2.cif.gz_B	0.116	9	143	Streptomyces sp. SirexAA-E	1.671	33
+job_A	6evg-assembly1.cif.gz_A	0.116	6.4	125	Ochrobactrum	2.187	33
+job_A	4jcm-assembly1.cif.gz_A	0.116	9.7	113	Evansella clarkii	2.863	33
+job_A	5gqy-assembly1.cif.gz_A	0.116	6.4	93	Crocosphaera subtropica ATCC 51142	2.436	33
+job_A	1xf1-assembly1.cif.gz_B	0.116	7.1	126	Streptococcus pyogenes	2.187	33
+job_A	3sz6-assembly2.cif.gz_B	0.106	7.6	92	Bacillus anthracis	2.713	32
+job_A	1jzd-assembly1.cif.gz_C	0.106	7.6	130	Escherichia coli	1.029	32
+job_A	1vrs-assembly1.cif.gz_A	0.106	8.6	127	Escherichia coli str. K-12 substr. W3110	1.347	32
+job_A	5boa-assembly1.cif.gz_A	0.106	8.7	183	Streptococcus suis 05ZYH33	3.189	32
+job_A	4b60-assembly1.cif.gz_A	0.106	5.4	146	Staphylococcus aureus subsp. aureus NCTC 8325	1.21	32
+job_A	6e9b-assembly2.cif.gz_B	0.106	7.7	103	Bacteroides ovatus ATCC 8483	4.649	32
+job_A	4ae0-assembly1.cif.gz_A-2	0.106	8.6	138	Corynebacterium diphtheriae	0.8757	32
+job_A	5gr6-assembly1.cif.gz_A	0.106	6.4	93	Crocosphaera subtropica ATCC 51142	2.713	32
+job_A	3qzn-assembly3.cif.gz_C	0.098	8.4	119	Staphylococcus aureus subsp. aureus N315	2.713	31
+job_A	3s48-assembly2.cif.gz_B	0.098	6	99	Staphylococcus aureus subsp. aureus MSSA476	2.308	31
+job_A	4ak2-assembly1.cif.gz_A	0.098	10.4	153	Bacteroides thetaiotaomicron VPI-5482	4.405	31
+job_A	5gqz-assembly1.cif.gz_A	0.098	6.4	93	Crocosphaera subtropica ATCC 51142	3.022	31
+job_A	5d1z-assembly1.cif.gz_J	0.09	4.8	104	Staphylococcus aureus subsp. aureus MSSA476	4.649	30
+job_A	4z7a-assembly1.cif.gz_A	0.09	7.4	121	Mycobacterium tuberculosis H37Ra	3.365	30
+job_A	3fhq-assembly1.cif.gz_A	0.09	5.7	105	Glutamicibacter protophormiae	4.906	30
+job_A	5gr4-assembly1.cif.gz_A	0.09	5	100	Crocosphaera subtropica ATCC 51142	4.649	30
+job_A	2xsk-assembly1.cif.gz_A	0.082	10.6	113	Escherichia coli	2.863	29
+job_A	2q7a-assembly1.cif.gz_A	0.082	9.3	107	Streptococcus pyogenes	1.964	29
+job_A	4ij2-assembly1.cif.gz_H	0.082	5.6	107	Staphylococcus aureus subsp. aureus USA300	2.571	29
+job_A	2z04-assembly1.cif.gz_B	0.082	8.5	94	Aquifex aeolicus	4.405	29
+job_A	1rq5-assembly1.cif.gz_A	0.082	8.3	120	Acetivibrio thermocellus	3.365	29
+job_A	5gr0-assembly1.cif.gz_A	0.082	6.4	93	Crocosphaera subtropica ATCC 51142	3.956	29
+job_A	6klf-assembly1.cif.gz_A	0.082	7.3	95	Crocosphaera subtropica ATCC 51142	3.552	29
+job_A	6lja-assembly1.cif.gz_A	0.082	9.9	141	Bacteroides intestinalis DSM 17393	1.964	29
+job_A	7bj3-assembly1.cif.gz_A	0.082	9.4	116	Streptococcus pyogenes	3.552	29
+job_A	3rur-assembly2.cif.gz_B	0.076	5.2	95	Staphylococcus aureus subsp. aureus N315	4.649	28
+job_A	4ij2-assembly1.cif.gz_G	0.076	5.6	107	Staphylococcus aureus subsp. aureus USA300	2.713	28
+job_A	5z0z-assembly1.cif.gz_A	0.076	7.6	170	Lacticaseibacillus rhamnosus GG	2.436	28
+job_A	5gr3-assembly1.cif.gz_A	0.076	7.3	95	Crocosphaera subtropica ATCC 51142	3.748	28
+job_A	8bty-assembly1.cif.gz_A	0.076	8.1	123	Streptococcus agalactiae	3.552	28
+job_A	6s6z-assembly1.cif.gz_A	0.076	12.2	114	Thermotoga maritima MSB8	2.863	28
+job_A	6h6e-assembly1.cif.gz_E	0.076	11.1	108	Photorhabdus luminescens	9.363	28
+job_A	4fc3-assembly1.cif.gz_E-2	0.069	5.7	105	Staphylococcus aureus subsp. aureus MW2	5.464	27
+job_A	4lzk-assembly1.cif.gz_C	0.069	6.2	128	Burkholderia cenocepacia J2315	1.347	27
+job_A	5bob-assembly2.cif.gz_B	0.069	9.6	166	Streptococcus suis 05ZYH33	5.178	27
+job_A	7r8p-assembly1.cif.gz_A	0.069	6.5	107	Staphylococcus aureus subsp. aureus NCTC 8325	3.956	27
+job_A	8sdb-assembly1.cif.gz_A	0.069	9	88	Escherichia coli	5.464	27
+job_A	3ujz-assembly1.cif.gz_A	0.069	7.6	117	Escherichia coli O157:H7	2.713	27
+job_A	7jfs-assembly1.cif.gz_A	0.069	9	110	Clostridium perfringens ATCC 13124	7.966	27
+job_A	7dre-assembly1.cif.gz_B	0.063	6.7	119	[Eubacterium] cellulosolvens 6	2.436	26
+job_A	4byy-assembly1.cif.gz_B	0.063	14	50	Corynebacterium glutamicum	3.365	26
+job_A	3ax6-assembly2.cif.gz_C	0.063	8	99	Thermotoga maritima MSB8	5.178	26
+job_A	5z0z-assembly2.cif.gz_B	0.063	7.6	170	Lacticaseibacillus rhamnosus GG	3.189	26
+job_A	6d1n-assembly1.cif.gz_A	0.063	6.9	115	Bacteroides uniformis	4.174	26
+job_A	5boa-assembly6.cif.gz_F	0.057	6.1	163	Streptococcus suis 05ZYH33	6.778	25
+job_A	3la7-assembly1.cif.gz_B	0.057	14.1	85	Nostoc sp. PCC 7120 = FACHB-418	2.863	25
+job_A	2z04-assembly1.cif.gz_A	0.057	5.1	97	Aquifex aeolicus	6.422	25
+job_A	4ma5-assembly1.cif.gz_A-2	0.057	6.7	104	Francisella tularensis subsp. tularensis SCHU S4	7.153	25
+job_A	3bws-assembly1.cif.gz_A	0.057	9.4	106	Leptospira interrogans	5.178	25
+job_A	5y9h-assembly3.cif.gz_C	0.057	9.2	140	Salmonella enterica subsp. enterica serovar Typhimurium	5.178	25
+job_A	5b0o-assembly4.cif.gz_D	0.057	11.3	97	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	3.748	25
+job_A	7yzx-assembly1.cif.gz_A	0.057	8.7	126	Streptococcus pyogenes	7.966	25
+job_A	3nkg-assembly2.cif.gz_B	0.051	7.4	67	Sulfurospirillum deleyianum DSM 6946	7.966	24
+job_A	3etj-assembly1.cif.gz_A	0.051	7.6	104	Escherichia coli K-12	7.153	24
+job_A	3orr-assembly1.cif.gz_B	0.051	8.1	98	Staphylococcus aureus subsp. aureus str. Newman	6.422	24
+job_A	3qff-assembly1.cif.gz_B	0.051	15.1	99	Bacillus anthracis str. A0248	6.422	24
+job_A	5cr8-assembly2.cif.gz_A	0.045	8.4	118	Streptococcus pneumoniae	3.748	23
+job_A	1vrs-assembly3.cif.gz_C	0.045	10	130	Escherichia coli str. K-12 substr. W3110	5.767	23
+job_A	5d1q-assembly1.cif.gz_E	0.045	7.3	95	Staphylococcus aureus RF122	9.881	23
+job_A	3f2z-assembly1.cif.gz_A	0.045	8.4	119	Bacteroides fragilis NCTC 9343	5.767	23
+job_A	6qdi-assembly1.cif.gz_A	0.045	7.4	121	Acetivibrio clariflavus	5.178	23
+job_A	4ij2-assembly1.cif.gz_F	0.045	5.6	107	Staphylococcus aureus subsp. aureus USA300	6.086	23
+job_A	1r8g-assembly1.cif.gz_A	0.045	11.2	62	Escherichia coli	4.405	23
+job_A	4ma0-assembly1.cif.gz_A	0.045	7.2	110	Francisella tularensis subsp. tularensis SCHU S4	5.767	23
+job_A	4fgm-assembly1.cif.gz_A	0.045	8.1	110	Idiomarina loihiensis L2TR	5.178	23
+job_A	1y0h-assembly1.cif.gz_B	0.04	11.7	68	Mycobacterium tuberculosis	4.649	22
+job_A	6c29-assembly3.cif.gz_C	0.04	6.9	130	Proteus mirabilis HI4320	6.086	22
+job_A	3fbq-assembly1.cif.gz_A	0.04	6.8	132	Bacillus anthracis str. Sterne	7.153	22
+job_A	3h3z-assembly1.cif.gz_A	0.034	8.9	78	Ruegeria pomeroyi DSS-3	4.649	21
+job_A	1b6r-assembly1.cif.gz_A-2	0.034	11.3	97	Escherichia coli	9.881	21
+job_A	3ax6-assembly1.cif.gz_B	0.034	8	99	Thermotoga maritima MSB8	9.881	21
+job_A	2wdb-assembly3.cif.gz_C	0.029	8.7	103	Clostridium perfringens	6.422	20
+job_A	3px3-assembly1.cif.gz_D	0.029	5.6	106	Streptomyces fradiae	9.363	20
+job_A	4e4t-assembly1.cif.gz_A	0.029	7	100	Burkholderia ambifaria MC40-6	9.881	20
+job_A	1txk-assembly1.cif.gz_A	0.029	9.6	124	Escherichia coli	7.966	20
+job_A	4oqe-assembly1.cif.gz_A	0.024	7.8	102	Streptomyces fradiae	6.086	19
+job_A	1tt4-assembly1.cif.gz_B	0.024	14.2	77	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	6.086	19
+job_A	6lpi-assembly1.cif.gz_E	0.016	5.7	69	Escherichia coli K-12	9.363	17
+job_A	7krt-assembly3.cif.gz_C	0.016	8.6	93	Escherichia coli K-12	8.872	17

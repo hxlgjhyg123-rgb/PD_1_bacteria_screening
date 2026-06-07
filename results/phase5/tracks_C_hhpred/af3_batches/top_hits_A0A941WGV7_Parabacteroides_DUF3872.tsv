@@ -1,0 +1,26 @@
+target_id	eval_full	score_full	bias_full	eval_best_dom	score_best_dom	genome_id	lineage	country	phylum
+MGYG000028841_01839	1.4e-67	235.5	0.3	1.7e-67	235.3	MGYG000028841	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides uniformis	Spain	Bacteroidota
+MGYG000061532_01452	4.5e-67	233.9	0.6	5.8e-67	233.5	MGYG000061532	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola;s__Phocaeicola dorei	Finland	Bacteroidota
+MGYG000216573_00477	1.1e-66	232.5	0.8	1.3e-66	232.4	MGYG000216573	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides uniformis	China	Bacteroidota
+MGYG000102527_02688	2.5e-66	231.4	0.7	3e-66	231.2	MGYG000102527	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides;s__Parabacteroides johnsonii	Denmark	Bacteroidota
+MGYG000169726_00748	2.8e-66	231.3	0.3	3.5e-66	231.0	MGYG000169726	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella lascolaii	China	Bacteroidota
+MGYG000157136_01612	3.7e-66	230.9	0.4	4.2e-66	230.7	MGYG000157136	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Rikenellaceae;g__Alistipes;s__Alistipes shahii	United States	Bacteroidota
+MGYG000135328_02623	4.2e-66	230.7	0.4	5.1e-66	230.4	MGYG000135328	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Rikenellaceae;g__Alistipes;s__Alistipes onderdonkii	United States	Bacteroidota
+MGYG000204220_02021	4.5e-66	230.6	0.1	5.2e-66	230.4	MGYG000204220	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Rikenellaceae;g__Alistipes;s__Alistipes senegalensis	United Kingdom	Bacteroidota
+MGYG000007645_02915	5.2e-66	230.4	0.4	6.3e-66	230.1	MGYG000007645	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Coprobacteraceae;g__Coprobacter;s__Coprobacter fastidiosus	China	Bacteroidota
+MGYG000159924_03121	5.4e-66	230.3	0.5	6.3e-66	230.1	MGYG000159924	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides;s__Parabacteroides distasonis	United Kingdom	Bacteroidota
+MGYG000096156_03357	7.5e-66	229.9	0.3	8.7e-66	229.7	MGYG000096156	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola;s__Phocaeicola dorei	China	Bacteroidota
+MGYG000003374_01541	2.1e-65	228.4	0.7	2.6e-65	228.1	MGYG000003374	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella bivia	United States	Bacteroidota
+MGYG000091007_00354	2.7e-65	228.1	0.3	3.4e-65	227.8	MGYG000091007	d__Bacteria;p__Firmicutes_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Eubacterium_G;s__Eubacterium_G sp000434315	China	Firmicutes_A
+MGYG000164615_02438	2.9e-65	228.0	0.0	3.2e-65	227.8	MGYG000164615	d__Bacteria;p__Cyanobacteria;c__Vampirovibrionia;o__Gastranaerophilales;f__Gastranaerophilaceae;g__CAG-196;s__CAG-196 sp002102975	Denmark	Cyanobacteria
+MGYG000091512_01058	4.4e-65	227.4	0.5	5e-65	227.2	MGYG000091512	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Muribaculaceae;g__CAG-279;s__CAG-279 sp000437795	China	Bacteroidota
+MGYG000199354_02801	5.4e-65	227.1	0.5	6.5e-65	226.8	MGYG000199354	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Tannerellaceae;g__Parabacteroides;s__Parabacteroides distasonis	Kazakhstan	Bacteroidota
+MGYG000096678_01991	5.6e-65	227.1	0.5	6.3e-65	226.9	MGYG000096678	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Marinifilaceae;g__Odoribacter;s__Odoribacter splanchnicus	United States	Bacteroidota
+MGYG000136430_00948	5.6e-65	227.1	0.5	6.4e-65	226.9	MGYG000136430	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides thetaiotaomicron	United States	Bacteroidota
+MGYG000003353_00648	6e-65	226.9	0.2	7.7e-65	226.6	MGYG000003353	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella corporis	China	Bacteroidota
+MGYG000143247_01148	7.2e-65	226.7	0.2	9e-65	226.4	MGYG000143247	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Prevotella;s__Prevotella stercorea	United States	Bacteroidota
+MGYG000082530_00589	3.5e-64	224.5	0.9	4.3e-64	224.2	MGYG000082530	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola;s__Phocaeicola dorei	United States	Bacteroidota
+MGYG000004291_00429	3.8e-64	224.3	0.2	4.9e-64	224.0	MGYG000004291	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Alloprevotella;s__Alloprevotella tannerae	China	Bacteroidota
+MGYG000066711_01515	3.9e-64	224.3	1.0	4.7e-64	224.0	MGYG000066711	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Muribaculaceae;g__CAG-279;s__CAG-279 sp000437795	France	Bacteroidota
+MGYG000000923_00360	4.3e-64	224.2	0.3	4.9e-64	224.0	MGYG000000923	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola;s__Phocaeicola sp900552645	China	Bacteroidota
+MGYG000000788_00728	4.8e-64	224.0	2.0	5.9e-64	223.7	MGYG000000788	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides pyogenes	China	Bacteroidota

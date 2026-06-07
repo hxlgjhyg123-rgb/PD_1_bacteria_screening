@@ -54,9 +54,9 @@ results/stage4/tier3_af3/downloads/
 results/stage4/homologs/tmp_mmseqs*/
 results/stage4/homologs/*.zip
 
-# Phase 5 Track A: downloaded PRIDE OMV bundles (rebuildable from PRIDE FTP).
-# Extracted proteinGroups.txt + parameters.txt are kept (small; carry the
-# analysis-ready data).
+# Phase 5 Track A: downloaded PRIDE OMV bundles + raw MaxQuant per-peptide
+# tables (rebuildable from PRIDE FTP). Keep only proteinGroups.txt +
+# parameters.txt + summary.txt + analysis subset.
 results/phase5/tracks_A_omv/*/Mucin.zip
 results/phase5/tracks_A_omv/*/Mannose.zip
 results/phase5/tracks_A_omv/*/Heprin.zip
@@ -64,3 +64,7 @@ results/phase5/tracks_A_omv/*/strach.zip
 results/phase5/tracks_A_omv/*/*.raw
 results/phase5/tracks_A_omv/*/*.mzML
 results/phase5/tracks_A_omv/*/*.mzXML
+results/phase5/tracks_A_omv/*/*/evidence.txt
+results/phase5/tracks_A_omv/*/*/peptides.txt
+results/phase5/tracks_A_omv/*/*/modificationSpecificPeptides.txt
+results/phase5/tracks_A_omv/*/*/Oxidation*Sites.txt

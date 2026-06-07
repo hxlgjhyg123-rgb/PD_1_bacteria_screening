@@ -1,0 +1,24 @@
+[
+  {
+    "name": "HMMER_MGYG000000788_00728",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "PPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDCRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKAQIKESLRAELRVTERRAE",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MKKKIINTMWVMGVLALAGFCLSACDNELDIQQAYPFTVETMPVQKHIVKGQTAEIRCTLKREGNFADTHYTIRYFQSDGKGRLKMDDGTVFKPNDRYTLTKEEFRLYYTSAFSEQQTIDVYVEDNFGQTKKLSFEFNSQKDEEKEKKDEDRK",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

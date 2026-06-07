@@ -1,0 +1,13 @@
+target_id	eval_full	score_full	bias_full	eval_best_dom	score_best_dom	genome_id	lineage	country	phylum
+MGYG000166459_02122	1e-23	92.9	78.4	2.9	17.4	MGYG000166459	d__Bacteria;p__Firmicutes;c__Bacilli;o__Paenibacillales;f__Paenibacillaceae;g__Paenibacillus_F;s__Paenibacillus_F sp000411255		Firmicutes
+MGYG000001549_04319	7.8e-21	83.7	21.0	4.7e-08	42.5	MGYG000001549	d__Bacteria;p__Firmicutes;c__Bacilli;o__Bacillales_D;f__Amphibacillaceae;g__Gracilibacillus;s__Gracilibacillus phocaeensis	not provided	Firmicutes
+MGYG000001549_01816	7.5e-16	67.6	22.8	0.0058	26.1	MGYG000001549	d__Bacteria;p__Firmicutes;c__Bacilli;o__Bacillales_D;f__Amphibacillaceae;g__Gracilibacillus;s__Gracilibacillus phocaeensis	not provided	Firmicutes
+MGYG000057034_02411	3.3e-12	55.9	124.4	15.0	15.1	MGYG000057034	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter nosocomialis	United States	Proteobacteria
+MGYG000001557_00587	8.8e-12	54.5	32.4	1200.0	9.0	MGYG000001557	d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__F0040;s__F0040 sp900095835	not provided	Bacteroidota
+MGYG000072579_01046	4.4e-08	42.6	191.7	6.5	16.2	MGYG000072579	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter nosocomialis	United States	Proteobacteria
+MGYG000189272_00751	5.7e-08	42.2	31.7	3.8	17.0	MGYG000189272	d__Bacteria;p__Firmicutes_A;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Ruminococcus_A;s__Ruminococcus_A faecicola	Sweden	Firmicutes_A
+MGYG000002407_02881	1e-07	41.4	21.5	99.0	12.4	MGYG000002407	d__Bacteria;p__Firmicutes;c__Bacilli;o__Paenibacillales;f__Paenibacillaceae;g__Cohnella;s__Cohnella sp900169535	not provided	Firmicutes
+MGYG000114401_01640	4.8e-07	39.2	6.1	24.0	14.4	MGYG000114401	d__Bacteria;p__Firmicutes;c__Bacilli;o__Lactobacillales;f__Enterococcaceae;g__Enterococcus_B;s__Enterococcus_B durans		Firmicutes
+MGYG000064739_00967	2.4e-06	37.0	5.7	290.0	10.9	MGYG000064739	d__Bacteria;p__Firmicutes_A;c__Clostridia;o__Clostridiales;f__Clostridiaceae;g__Clostridium_J;s__Clostridium_J sp000821305		Firmicutes_A
+MGYG000001525_00493	2.7e-06	36.8	2.4	0.61	19.6	MGYG000001525	d__Bacteria;p__Firmicutes;c__Bacilli;o__Paenibacillales;f__Paenibacillaceae;g__Paenibacillus_A;s__Paenibacillus_A rubinfantis	not provided	Firmicutes
+MGYG000068603_03011	4.3e-06	36.1	129.1	14.0	15.1	MGYG000068603	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Pseudomonadales;f__Moraxellaceae;g__Acinetobacter;s__Acinetobacter nosocomialis	United States	Proteobacteria

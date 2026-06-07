@@ -1,0 +1,1001 @@
+query	target	prob	seqid	alnlen	taxname	eval	score
+job_A	AF-A0AB34R2X7-F1-model_v6	1	10	100	Sanguibacteroides justesenii	0.01132	173
+job_A	AF-A0A0C3M8J7-F1-model_v6	1	12.3	97	Sanguibacteroides justesenii	0.009142	172
+job_A	AF-L7MTK9-F1-model_v6	1	18.2	82	Escherichia coli	0.0193	157
+job_A	AF-A0A938SRX3-F1-model_v6	1	20	95	Phycisphaerae bacterium	0.01645	153
+job_A	AF-A0AB34R3N8-F1-model_v6	1	14.1	85	Sanguibacteroides justesenii	0.05923	136
+job_A	AF-A0A7Y5RYB3-F1-model_v6	1	25	96	Phycisphaerae bacterium	0.0193	133
+job_A	AF-A0A7X0R3R4-F1-model_v6	1	20.7	101	Pontibacter sp. Tf4	0.03121	128
+job_A	AF-A0A971FJP4-F1-model_v6	1	19.1	94	Candidatus Hydrogenedentota bacterium	0.1066	122
+job_A	AF-A0A9W4TQK2-F1-model_v6	1	12.2	98	Commensalibacter communis	0.05923	122
+job_A	AF-A0A7Y7PBX0-F1-model_v6	1	16.6	96	Bacteroidota bacterium	0.08159	121
+job_A	AF-A0A934V9P3-F1-model_v6	1	14.8	94	Haloferula rosea	0.05923	114
+job_A	AF-A0A3C0NLJ8-F1-model_v6	1	13.7	102	Clostridiales bacterium	0.07735	108
+job_A	AF-A0A1V5Z6Z2-F1-model_v6	1	15.9	94	Candidatus Hydrogenedentes bacterium ADurb.Bin179	0.3838	106
+job_A	AF-A0A969U4H0-F1-model_v6	1	13.5	96	Richelia sp. CSU_2_1	0.1817	103
+job_A	AF-A0A7V2X7D6-F1-model_v6	1	19.8	101	Candidatus Hydrogenedentota bacterium	0.2938	103
+job_A	AF-A0A916CXW5-F1-model_v6	1	20.7	82	Phycisphaerales bacterium	0.3449	101
+job_A	AF-A0A7X8EVX3-F1-model_v6	1	17.8	95	Planctomycetota bacterium	0.2133	100
+job_A	AF-A0A918TGJ6-F1-model_v6	0.999	12.9	93	Roseibacillus persicicus	0.1468	99
+job_A	AF-A0A949XSR4-F1-model_v6	0.999	12.7	102	Acidobacteriaceae bacterium	0.1548	98
+job_A	AF-A0A7V2X7Q7-F1-model_v6	0.999	14.5	96	Candidatus Hydrogenedentota bacterium	0.7283	96
+job_A	AF-A0A3C1HB66-F1-model_v6	0.999	17.2	93	Verrucomicrobiales bacterium	0.7283	96
+job_A	AF-A0A972M7W5-F1-model_v6	0.998	15.1	86	Chloroflexota bacterium	0.07333	94
+job_A	AF-A0A9W4EW97-F1-model_v6	0.998	11.1	81	Bacillus thuringiensis serovar tolworthi	0.1319	93
+job_A	AF-A0A2E7E2S9-F1-model_v6	0.998	8.6	81	Legionellales bacterium	0.8548	93
+job_A	AF-A0A969BSZ6-F1-model_v6	0.997	7.3	95	Akkermansiaceae bacterium	0.5012	92
+job_A	AF-A0A357TIW8-F1-model_v6	0.996	10.5	104	Verrucomicrobiales bacterium	0.1392	90
+job_A	AF-A0AA97E061-F1-model_v6	0.996	15.6	96	Marinomonas sp. GJ51-6	0.1917	89
+job_A	AF-A0A916H4Q1-F1-model_v6	0.995	13.1	99	Flavobacteriales bacterium	0.2938	88
+job_A	AF-A0A8J3DI01-F1-model_v6	0.994	10.1	99	Cerasicoccus arenae	0.327	87
+job_A	AF-A0A1F9Q9A7-F1-model_v6	0.993	11.5	95	Elusimicrobia bacterium GWA2_64_40	0.05615	86
+job_A	AF-A0A934R1Z4-F1-model_v6	0.993	14	100	Luteolibacter yonseiensis	0.2641	86
+job_A	AF-A0A2V8FWG6-F1-model_v6	0.992	8.6	93	Acidobacteriota bacterium	0.5287	85
+job_A	AF-A0A7Y5XY26-F1-model_v6	0.991	11.4	96	Thermoleophilia bacterium	0.2133	84
+job_A	AF-A0A358KLP6-F1-model_v6	0.991	9.6	104	Verrucomicrobiales bacterium	0.2133	84
+job_A	AF-A0A1G1Z057-F1-model_v6	0.991	7.5	93	Candidatus Buchananbacteria bacterium RIFCSPLOWO2_02_FULL_46_11b	2.008	84
+job_A	AF-A0A838D488-F1-model_v6	0.99	11.8	93	Solirubrobacterales bacterium	0.7682	83
+job_A	AF-A0A968U971-F1-model_v6	0.99	4.2	94	Pseudanabaena sp. SU_2_4	0.3638	83
+job_A	AF-A0A920B0F8-F1-model_v6	0.99	9.2	97	bacterium	0.5012	83
+job_A	AF-A0A3N5GAL7-F1-model_v6	0.99	11.7	94	Acidobacteriota bacterium	0.6545	83
+job_A	AF-A0A7X3RGW8-F1-model_v6	0.99	13.1	91	Gemmatimonadota bacterium	0.2504	83
+job_A	AF-A0A3C1Q5D0-F1-model_v6	0.99	15.4	97	Verrucomicrobiales bacterium	0.1723	83
+job_A	AF-A0A3N5YIM1-F1-model_v6	0.988	9.8	81	Acidobacteriota bacterium	0.6205	82
+job_A	AF-A0A954ZA55-F1-model_v6	0.988	20.4	98	Planctomycetales bacterium	1.178	82
+job_A	AF-A0A8J7VEK0-F1-model_v6	0.988	10.7	93	Candidatus Didemnitutus sp.	0.3838	82
+job_A	AF-A0A959CDY9-F1-model_v6	0.984	11.5	113	Saprospiraceae bacterium	0.1319	80
+job_A	AF-A0A919JMH5-F1-model_v6	0.984	14.1	78	Actinoplanes nipponensis	1.116	80
+job_A	AF-A0A2V7XXT4-F1-model_v6	0.984	9.8	91	Acidobacteriota bacterium	0.9511	80
+job_A	AF-A0A3M1AR82-F1-model_v6	0.981	7.6	92	Calditrichota bacterium	1.116	79
+job_A	AF-A0A538K985-F1-model_v6	0.981	18	94	Actinomycetes bacterium	0.3838	79
+job_A	AF-A0A928F0V3-F1-model_v6	0.981	16.8	83	Oscillospiraceae bacterium	0.327	79
+job_A	AF-A0A971RP22-F1-model_v6	0.978	13.9	93	Clostridiaceae bacterium	0.7682	78
+job_A	AF-A0A9D1KPS3-F1-model_v6	0.978	11.5	95	Candidatus Ornithomonoglobus intestinigallinarum	0.5287	78
+job_A	AF-M5TC19-F1-model_v6	0.978	13.5	103	Rhodopirellula sp. SWK7	0.2133	78
+job_A	AF-A0A949WE99-F1-model_v6	0.978	14.8	101	Prosthecobacter sp.	2.118	78
+job_A	AF-A0A2W5Y076-F1-model_v6	0.975	12.9	93	Solirubrobacterales bacterium	1.31	77
+job_A	AF-A0A954CU18-F1-model_v6	0.975	10.7	93	Planctomycetota bacterium	0.2373	77
+job_A	AF-B5JLG3-F1-model_v6	0.975	17.7	96	Verrucomicrobiia bacterium DG1235	0.1468	77
+job_A	AF-A0A7X1E4Q5-F1-model_v6	0.975	14.6	89	Puniceicoccus vermicola	0.101	77
+job_A	AF-A0A7V2RLV4-F1-model_v6	0.975	13.8	94	Bacteroidota bacterium	4.473	77
+job_A	AF-A0A928TBD4-F1-model_v6	0.975	15.1	99	Verrucomicrobiaceae bacterium	0.1548	77
+job_A	AF-A0A938NH57-F1-model_v6	0.971	13.7	102	bacterium	0.3449	76
+job_A	AF-A0A949RPU0-F1-model_v6	0.971	5.3	93	Bryobacteraceae bacterium	1.058	76
+job_A	AF-A0A2E7FMP4-F1-model_v6	0.971	12.6	95	Opitutaceae bacterium	2.918	76
+job_A	AF-A0A538L6J3-F1-model_v6	0.967	10.7	93	Actinomycetes bacterium	2.767	75
+job_A	AF-A0A934S8G8-F1-model_v6	0.967	10.6	94	Luteolibacter pohnpeiensis	0.5012	75
+job_A	AF-A0A2N1WA69-F1-model_v6	0.967	10.4	96	Gemmatimonadetes bacterium HGW-Gemmatimonadetes-1	1.058	75
+job_A	AF-A0A2S9I2J5-F1-model_v6	0.961	12.6	79	Bacillus sp. MYb56	0.3638	74
+job_A	AF-A0A966XUJ6-F1-model_v6	0.961	10.7	93	Betaproteobacteria bacterium	0.5882	74
+job_A	AF-A0A351F2U9-F1-model_v6	0.961	4.3	92	Saprospirales bacterium	3.247	74
+job_A	AF-A0A538KSU2-F1-model_v6	0.961	13.9	93	Actinomycetes bacterium	1.003	74
+job_A	AF-A0A1G2X600-F1-model_v6	0.961	12.7	110	Planctomycetes bacterium GWC2_39_26	0.7283	74
+job_A	AF-A0A1J5BAT3-F1-model_v6	0.956	17.5	91	Candidatus Beckwithbacteria bacterium CG2_30_44_31	0.7682	73
+job_A	AF-A0A454VXR7-F1-model_v6	0.956	12.7	102	Streptomyces sp. WAC02707	0.4504	73
+job_A	AF-A0A2V9IN38-F1-model_v6	0.956	3.6	82	Acidobacteriota bacterium	1.711	73
+job_A	AF-A0A925MP53-F1-model_v6	0.956	11.1	99	Akkermansiaceae bacterium	0.7682	73
+job_A	AF-A0AAJ2F6T7-F1-model_v6	0.956	9.6	83	Arcicella sp. BE140	0.7682	73
+job_A	AF-A0A3E1EU13-F1-model_v6	0.956	12.5	104	Verrucomicrobiota bacterium	0.5287	73
+job_A	AF-A0A940BXR4-F1-model_v6	0.956	12.6	71	Ruminococcus sp.	1.242	73
+job_A	AF-A0A1C7PEB6-F1-model_v6	0.956	12.5	80	Akkermansia glycaniphila	2.767	73
+job_A	AF-A0A4Q2XGZ7-F1-model_v6	0.956	12	91	Verrucomicrobiaceae bacterium	1.622	73
+job_A	AF-A0A7V4S3Y3-F1-model_v6	0.956	8.6	93	Elusimicrobiota bacterium	1.31	73
+job_A	AF-A0A9E0Y752-F1-model_v6	0.949	9.3	96	Acidobacteriota bacterium	1.458	72
+job_A	AF-A0A6C0GMC4-F1-model_v6	0.949	4.3	92	Rhodocytophaga rosea	2.008	72
+job_A	AF-A0A1G1VQ95-F1-model_v6	0.949	12.2	90	Candidatus Chisholmbacteria bacterium RIFCSPHIGHO2_01_FULL_48_12	0.8103	72
+job_A	AF-A0A660TSL3-F1-model_v6	0.949	10.7	93	Spirochaetota bacterium	0.7283	72
+job_A	AF-A0A5C4PME4-F1-model_v6	0.949	15.1	99	Pasteurellaceae bacterium USgator41	0.5882	72
+job_A	AF-A0A940J2P2-F1-model_v6	0.949	9.6	93	Solirubrobacteraceae bacterium	2.767	72
+job_A	AF-A0A1Y3QRF7-F1-model_v6	0.949	9.8	91	Paenibacillaceae bacterium ZCTH02-B3	0.7682	72
+job_A	AF-A0A2E8HMB7-F1-model_v6	0.949	10.3	97	Gemmatimonadota bacterium	1.904	72
+job_A	AF-A0A090YBD7-F1-model_v6	0.941	12.2	90	Bacillus clarus	0.4751	71
+job_A	AF-A0A432FW68-F1-model_v6	0.941	10.7	102	Fidelibacterota bacterium	0.3638	71
+job_A	AF-A0A952WM57-F1-model_v6	0.941	11.2	80	Phycisphaeraceae bacterium	1.003	71
+job_A	AF-A0A838LJB6-F1-model_v6	0.941	11.3	79	Nocardioides sp. CGMCC 1.13656	2.235	71
+job_A	AF-A0A847QDG3-F1-model_v6	0.941	9.9	111	Erysipelotrichaceae bacterium	0.4751	71
+job_A	AF-A0A3D2TTS7-F1-model_v6	0.941	9.9	111	Oscillospiraceae bacterium	0.1723	71
+job_A	AF-A0A934S5R4-F1-model_v6	0.941	12.6	103	Luteolibacter pohnpeiensis	0.225	71
+job_A	AF-A0A960SE98-F1-model_v6	0.941	13.6	95	Verrucomicrobiia bacterium	0.7682	71
+job_A	AF-A0A496TSL7-F1-model_v6	0.941	14.4	90	Candidatus Zhuqueibacterota bacterium	3.247	71
+job_A	AF-A0A3A4NPG8-F1-model_v6	0.941	12.9	93	Candidatus Omnitrophota bacterium	1.711	71
+job_A	AF-A0A946E8B2-F1-model_v6	0.933	10.9	91	Crocinitomicaceae bacterium	1.805	70
+job_A	AF-A0A952KS52-F1-model_v6	0.933	10.6	94	Acidobacteriota bacterium	2.008	70
+job_A	AF-A0A0S8J5E7-F1-model_v6	0.933	14.1	99	candidate division Zixibacteria bacterium SM1_73	0.2641	70
+job_A	AF-A0A317ZHM9-F1-model_v6	0.933	10.8	101	Coraliomargarita sinensis	1.116	70
+job_A	AF-A0A349N9T8-F1-model_v6	0.933	13.4	82	Opitutia bacterium	3.811	70
+job_A	AF-A0A4S1ZKB7-F1-model_v6	0.933	17	94	Bacteroidales bacterium	2.118	70
+job_A	AF-D5ENX4-F1-model_v6	0.933	10.3	97	Coraliomargarita akajimensis DSM 45221	1.382	70
+job_A	AF-A0A533I3F6-F1-model_v6	0.933	6.2	80	Gemella sp.	1.31	70
+job_A	AF-D5EL64-F1-model_v6	0.933	9	88	Coraliomargarita akajimensis DSM 45221	1.622	70
+job_A	AF-A0A936FVP6-F1-model_v6	0.933	16.8	95	Saprospiraceae bacterium	3.247	70
+job_A	AF-A0A2A2Q8P8-F1-model_v6	0.933	12.7	86	Verrucomicrobiia bacterium Tous-C4TDCM	0.8103	70
+job_A	AF-A0A3N5PV02-F1-model_v6	0.923	9.1	87	Planctomycetaceae bacterium	0.1917	69
+job_A	AF-A0A0E3BA64-F1-model_v6	0.923	8.2	97	Comamonas thiooxydans	2.118	69
+job_A	AF-A0A444W994-F1-model_v6	0.923	10.6	103	Flavobacterium beibuense	0.427	69
+job_A	AF-A0A8T5W8V6-F1-model_v6	0.923	13.4	97	Bacillota bacterium	0.7682	69
+job_A	AF-A0A6N9GBW2-F1-model_v6	0.923	10.6	94	Gemmatimonadota bacterium	3.811	69
+job_A	AF-A0A9E2SFF5-F1-model_v6	0.923	17.2	93	Pinibacter aurantiacus	4.977	69
+job_A	AF-A0A953UBW1-F1-model_v6	0.923	10.9	91	Terriglobia bacterium	2.235	69
+job_A	AF-D3F4V7-F1-model_v6	0.923	12	91	Conexibacter woesei DSM 14684	1.805	69
+job_A	AF-A0A960XP09-F1-model_v6	0.923	11.5	95	Verrucomicrobiia bacterium	0.7682	69
+job_A	AF-A0A961VAW2-F1-model_v6	0.923	14.7	102	Rhodobiaceae bacterium	1.242	69
+job_A	AF-A0A800CHH4-F1-model_v6	0.923	11.7	94	Anaerolineae bacterium	1.382	69
+job_A	AF-A0A285ZUL6-F1-model_v6	0.923	18.2	93	Pedobacter xixiisoli	2.235	69
+job_A	AF-A0A920VKC4-F1-model_v6	0.923	13.5	96	Gemmatimonadota bacterium	2.767	69
+job_A	AF-A0A967IE08-F1-model_v6	0.912	13.9	93	Desulfuromonadales bacterium	1.904	68
+job_A	AF-A0A958HTJ1-F1-model_v6	0.912	13	100	Anaerolineae bacterium	0.2938	68
+job_A	AF-A0A5Q6RZT2-F1-model_v6	0.912	17.2	93	Mumia zhuanghuii	2.118	68
+job_A	AF-A0A537ZKR8-F1-model_v6	0.912	13.2	98	Actinomycetes bacterium	1.242	68
+job_A	AF-A0A838GYB2-F1-model_v6	0.912	15.3	91	Euzebyales bacterium	2.235	68
+job_A	AF-A0A952AXI5-F1-model_v6	0.912	15.2	92	Planctomycetota bacterium	2.767	68
+job_A	AF-A0A1V5Q138-F1-model_v6	0.912	14.2	84	Firmicutes bacterium ADurb.Bin354	0.7283	68
+job_A	AF-A0A971PIP1-F1-model_v6	0.912	13.8	101	Chlamydiota bacterium	0.4504	68
+job_A	AF-A0A1G2HRL7-F1-model_v6	0.912	8.4	83	Candidatus Staskawiczbacteria bacterium RIFCSPHIGHO2_01_FULL_41_41	1.242	68
+job_A	AF-A0A955E9I4-F1-model_v6	0.912	7.4	108	Phycisphaerales bacterium	1.116	68
+job_A	AF-A0A9E1HZY6-F1-model_v6	0.912	15.1	99	Eubacteriales bacterium	1.904	68
+job_A	AF-A0A960LZ91-F1-model_v6	0.912	10.9	91	Kiritimatiellia bacterium	1.904	68
+job_A	AF-A0A179B4H9-F1-model_v6	0.912	14.2	98	Peptidiphaga gingivicola	0.6904	68
+job_A	AF-A0A2E5K1E7-F1-model_v6	0.9	8.4	83	Opitutaceae bacterium	0.2938	67
+job_A	AF-A0ABC9YVF3-F1-model_v6	0.9	15.3	91	Nocardia seriolae	0.5576	67
+job_A	AF-A0A1F9SHA5-F1-model_v6	0.9	13	100	Elusimicrobia bacterium GWB2_63_22	0.31	67
+job_A	AF-A0A7W1DVG1-F1-model_v6	0.9	8.6	81	Chloroflexia bacterium	2.118	67
+job_A	AF-A0A3M1F1L0-F1-model_v6	0.9	15.5	90	Caldilineae bacterium	0.7682	67
+job_A	AF-A0A661X1Z4-F1-model_v6	0.9	15	93	Candidatus Zhuqueibacterota bacterium	1.178	67
+job_A	AF-A0A4Q2XHG6-F1-model_v6	0.9	12.2	90	Verrucomicrobiaceae bacterium	1.458	67
+job_A	AF-A0A969RQG2-F1-model_v6	0.9	8.4	95	Leptolyngbyaceae cyanobacterium CRU_2_3	1.382	67
+job_A	AF-A0A1I6BT29-F1-model_v6	0.887	8.6	115	Hymenobacter arizonensis	0.327	66
+job_A	AF-A0A519FUU2-F1-model_v6	0.887	8.8	90	Microbacterium sp.	2.357	66
+job_A	AF-A0AAV6CMB2-F1-model_v6	0.887	8.6	93	Candidatus Methylomirabilota bacterium	1.058	66
+job_A	AF-A0AAW5HVG1-F1-model_v6	0.887	12.7	102	Corynebacterium lipophilum	0.9511	66
+job_A	AF-A0A3D4B1X0-F1-model_v6	0.887	9.6	93	Candidatus Latescibacterota bacterium	7.629	66
+job_A	AF-A0A6J4N067-F1-model_v6	0.887	10.1	99	uncultured Phycisphaerae bacterium	2.357	66
+job_A	AF-D6GSR6-F1-model_v6	0.887	8.3	108	Filifactor alocis ATCC 35896	1.003	66
+job_A	AF-A0A556QL50-F1-model_v6	0.887	11.2	98	Rariglobus hedericola	0.5287	66
+job_A	AF-A0A2I0STD9-F1-model_v6	0.887	15	93	Streptomyces populi	2.008	66
+job_A	AF-A0A518K1Y9-F1-model_v6	0.887	8.6	92	Rosistilla carotiformis	4.02	66
+job_A	AF-C4FK93-F1-model_v6	0.872	10.1	99	Sulfurihydrogenibium yellowstonense SS-5	1.242	65
+job_A	AF-A0A965DB87-F1-model_v6	0.872	8.5	94	Betaproteobacteria bacterium	0.9511	65
+job_A	AF-A0A7K0S023-F1-model_v6	0.872	15.2	92	Actinomycetota bacterium	2.235	65
+job_A	AF-A0A351MN89-F1-model_v6	0.872	11.1	99	Armatimonadota bacterium	4.473	65
+job_A	AF-A0A133SGX0-F1-model_v6	0.872	6.5	107	Megasphaera sp. MJR8396C	0.9016	65
+job_A	AF-A0A975IZS7-F1-model_v6	0.872	10.4	96	Luteolibacter ambystomatis	0.9016	65
+job_A	AF-B4CY63-F1-model_v6	0.872	11.5	104	Chthoniobacter flavus Ellin428	1.31	65
+job_A	AF-A0A1Q6MA08-F1-model_v6	0.872	10.7	93	Clostridium sp. CAG:307_30_263	1.178	65
+job_A	AF-A0A7C1GS25-F1-model_v6	0.872	9.3	96	Candidatus Hydrogenedentota bacterium	3.613	65
+job_A	AF-A0A931C3S6-F1-model_v6	0.855	16	100	Pontibacter rufus	0.5287	64
+job_A	AF-A0A1V5P3M4-F1-model_v6	0.855	9	110	Bacteroidetes bacterium ADurb.Bin397	0.7682	64
+job_A	AF-A0A925MHE8-F1-model_v6	0.855	7.6	105	Akkermansiaceae bacterium	1.382	64
+job_A	AF-A0A0G1RXK3-F1-model_v6	0.855	17.5	91	Candidatus Beckwithbacteria bacterium GW2011_GWB1_47_15	1.382	64
+job_A	AF-A0A936JUU7-F1-model_v6	0.855	8	100	Opitutaceae bacterium	1.116	64
+job_A	AF-A0A7Y5HHW3-F1-model_v6	0.855	9.7	82	Planctomycetaceae bacterium	1.458	64
+job_A	AF-A0A960T0I4-F1-model_v6	0.855	14	100	Verrucomicrobiia bacterium	1.458	64
+job_A	AF-D5EQ69-F1-model_v6	0.855	9	99	Coraliomargarita akajimensis DSM 45221	5.538	64
+job_A	AF-A0A1G7BV34-F1-model_v6	0.837	6.1	81	Ulvibacter litoralis	3.811	63
+job_A	AF-A0A7H0GV54-F1-model_v6	0.837	10.4	96	Hymenobacter qilianensis	3.078	63
+job_A	AF-A0A944D509-F1-model_v6	0.837	11.6	86	Pasteurella sp.	1.622	63
+job_A	AF-A0ABC8AMH5-F1-model_v6	0.837	15.3	91	Nocardia seriolae	0.7283	63
+job_A	AF-A0A2I0N201-F1-model_v6	0.837	15.7	95	Clostridiaceae bacterium JG1575	0.6545	63
+job_A	AF-A0A923Q4S3-F1-model_v6	0.837	13.4	82	Frankiales bacterium	4.02	63
+job_A	AF-A0A936BTJ3-F1-model_v6	0.837	18.7	96	Opitutaceae bacterium	6.857	63
+job_A	AF-A0A259LXQ3-F1-model_v6	0.837	10.7	102	Rhodobacterales bacterium 34-62-10	1.31	63
+job_A	AF-A0A2C4PWD3-F1-model_v6	0.837	7.6	104	Bacillus wiedmannii	0.8103	63
+job_A	AF-A0A0M4GE83-F1-model_v6	0.837	10.9	91	Bacillus sp. FJAT-22090	1.382	63
+job_A	AF-A0A7C5YE64-F1-model_v6	0.837	11.8	93	Armatimonadota bacterium	3.613	63
+job_A	AF-A0A7Z2V7R4-F1-model_v6	0.837	8.6	92	Xanthomonas campestris pv. badrii	3.811	63
+job_A	AF-A0A3D4H6B8-F1-model_v6	0.837	12.6	79	Opitutia bacterium	6.162	63
+job_A	AF-A0AAQ3QWN9-F1-model_v6	0.837	8.6	93	Rubellicoccus peritrichatus	2.486	63
+job_A	AF-A0A960XQN5-F1-model_v6	0.837	8.8	102	Verrucomicrobiia bacterium	2.623	63
+job_A	AF-A0A0E3YYA7-F1-model_v6	0.837	18	100	Verrucomicrobia bacterium IMCC26134	0.4751	63
+job_A	AF-A0A2M9A7Y5-F1-model_v6	0.817	8.6	92	Hallerella succinigenes	2.767	62
+job_A	AF-A0A7W0RB36-F1-model_v6	0.817	9.5	94	Thermoleophilaceae bacterium	6.857	62
+job_A	AF-A0A955ETE4-F1-model_v6	0.817	6.3	95	Planctomycetota bacterium	2.918	62
+job_A	AF-A0A524BGD6-F1-model_v6	0.817	7	100	Actinomycetales bacterium mxb001	8.489	62
+job_A	AF-A0A3P1SXZ7-F1-model_v6	0.817	19.3	93	Prevotella sp. OH937_COT-195	3.811	62
+job_A	AF-A0A139TMM2-F1-model_v6	0.817	8.7	80	Akkermansia sp. KLE1798	6.857	62
+job_A	AF-A0A3D0HR57-F1-model_v6	0.817	6.9	101	Lachnospiraceae bacterium	1.538	62
+job_A	AF-A0A3D4A1A9-F1-model_v6	0.817	9.9	101	Planctomycetaceae bacterium	3.078	62
+job_A	AF-A0A117S9V0-F1-model_v6	0.817	8.5	94	bacterium BRH_c32	4.718	62
+job_A	AF-A0A2G4FW74-F1-model_v6	0.817	7.4	94	Gemmatimonadota bacterium	3.425	62
+job_A	AF-A0A960T296-F1-model_v6	0.795	10.2	98	Verrucomicrobiia bacterium	0.427	61
+job_A	AF-A0A6G3S7T9-F1-model_v6	0.795	9.4	95	Streptomyces sp. SID14478	1.904	61
+job_A	AF-A0A965RED3-F1-model_v6	0.795	8.5	82	Betaproteobacteria bacterium	1.622	61
+job_A	AF-A0A2A2QGK1-F1-model_v6	0.795	6.8	102	Verrucomicrobiia bacterium Tous-C4TDCM	1.116	61
+job_A	AF-A0AAU6XM10-F1-model_v6	0.795	9.5	94	Streptomyces sp. BRB040	3.613	61
+job_A	AF-A0A660SN91-F1-model_v6	0.795	8.1	111	candidate division TA06 bacterium	0.5576	61
+job_A	AF-A0A2K2HDZ6-F1-model_v6	0.795	10.5	104	Geothermobacter hydrogeniphilus	2.235	61
+job_A	AF-A0A2T4UCT6-F1-model_v6	0.795	11.5	95	Paraconexibacter algicola	8.954	61
+job_A	AF-A0A969C5R7-F1-model_v6	0.795	13.2	98	Verrucomicrobiia bacterium	1.178	61
+job_A	AF-A0A971PH29-F1-model_v6	0.795	12.2	98	Chlamydiota bacterium	3.613	61
+job_A	AF-A0A7C4X602-F1-model_v6	0.795	11.8	93	Desulfobacteraceae bacterium	1.058	61
+job_A	AF-A0A838FTH0-F1-model_v6	0.795	7.1	98	Chthoniobacterales bacterium	0.9511	61
+job_A	AF-A0A7G9FQD3-F1-model_v6	0.795	8.9	101	Wujia chipingensis	1.242	61
+job_A	AF-A0A940FD12-F1-model_v6	0.795	14.8	94	Solirubrobacteraceae bacterium	2.008	61
+job_A	AF-A0A9D1T2Z2-F1-model_v6	0.795	13.4	104	Candidatus Spyradenecus faecavium	0.3638	61
+job_A	AF-A0A957BRC3-F1-model_v6	0.795	16.3	98	Anaerolineae bacterium	0.7283	61
+job_A	AF-A0A120GBP2-F1-model_v6	0.795	17.5	97	Erythrobacter sp. AP23	0.8548	61
+job_A	AF-A0A9D8MJ35-F1-model_v6	0.795	10.7	93	Lentisphaeria bacterium	2.008	61
+job_A	AF-A0A3C0W1E6-F1-model_v6	0.795	9.7	92	Verrucomicrobiales bacterium	7.629	61
+job_A	AF-A0A3B9ALD4-F1-model_v6	0.772	9.7	92	Saprospirales bacterium	2.357	60
+job_A	AF-A0A6N8UYF1-F1-model_v6	0.772	10.9	82	Rhodospirillales bacterium	1.242	60
+job_A	AF-A0A1I5UCD6-F1-model_v6	0.772	9.4	95	Oscillibacter sp. PC13	2.357	60
+job_A	AF-A0A0B4BK32-F1-model_v6	0.772	7.2	97	Leisingera sp. ANG-Vp	1.382	60
+job_A	AF-A0A8T3U4M8-F1-model_v6	0.772	9.2	108	Clostridiales bacterium	1.538	60
+job_A	AF-A0A7V2ZGQ7-F1-model_v6	0.772	11.5	95	Elusimicrobiota bacterium	3.425	60
+job_A	AF-A0A4V1K463-F1-model_v6	0.772	14.2	91	Muribaculaceae bacterium Isolate-001 (NCI)	3.613	60
+job_A	AF-A0A7V4E6G2-F1-model_v6	0.772	10.5	104	candidate division WOR-3 bacterium	0.7682	60
+job_A	AF-A0A937YYP3-F1-model_v6	0.772	11.3	97	Armatimonadota bacterium	9.963	60
+job_A	AF-A0A1Q6EC49-F1-model_v6	0.772	8	99	Bacteroidales bacterium 52_46	2.918	60
+job_A	AF-A0A849UCB4-F1-model_v6	0.772	7.2	96	Methylococcaceae bacterium	1.904	60
+job_A	AF-A0A1M6S938-F1-model_v6	0.747	11.1	99	Maribacter aquivivus	0.5012	59
+job_A	AF-A0A7V9FZG7-F1-model_v6	0.747	8.7	80	Actinomycetes bacterium	2.623	59
+job_A	AF-A0A3D0DW51-F1-model_v6	0.747	10	80	Massilia sp.	4.241	59
+job_A	AF-A0A2W1B922-F1-model_v6	0.747	7.4	94	Chloroflexota bacterium	4.473	59
+job_A	AF-A0A060BWN6-F1-model_v6	0.747	11.6	129	uncultured Mycobacterium sp.	0.5882	59
+job_A	AF-A0A919Z3G8-F1-model_v6	0.747	12.3	105	Paenibacillus sp. J2TS4	1.242	59
+job_A	AF-A0A7Y9LRR1-F1-model_v6	0.747	12.6	79	Psychromicrobium silvestre	1.458	59
+job_A	AF-A0A2T2WYS2-F1-model_v6	0.747	14.7	95	Sulfobacillus thermosulfidooxidans	4.02	59
+job_A	AF-A0A956CBG8-F1-model_v6	0.747	12	100	Myxococcales bacterium	1.904	59
+job_A	AF-A0A7Y9YHU8-F1-model_v6	0.747	19.1	94	Nocardioides marinus	7.629	59
+job_A	AF-A0A3A0DC95-F1-model_v6	0.747	10.8	83	Planctomycetota bacterium	4.241	59
+job_A	AF-A0A2I2KTU9-F1-model_v6	0.747	11.4	96	Frankia canadensis	3.078	59
+job_A	AF-A0A9X2F9N2-F1-model_v6	0.747	12.5	96	Aeoliella straminimaris	4.977	59
+job_A	AF-A0A2E7RKG8-F1-model_v6	0.747	14.5	96	Planctomycetota bacterium	0.8548	59
+job_A	AF-A0A5B8L0S3-F1-model_v6	0.747	10.9	82	Nitratireductor mangrovi	1.058	59
+job_A	AF-A0A7X3W9R5-F1-model_v6	0.747	10.8	92	Gemmatimonadota bacterium	7.233	59
+job_A	AF-A0A258B0Z2-F1-model_v6	0.747	7	85	Verrucomicrobia bacterium 12-59-8	3.613	59
+job_A	AF-A0A3C1KT94-F1-model_v6	0.72	13.3	105	Haliea salexigens	1.31	58
+job_A	AF-A0AB73SAL8-F1-model_v6	0.72	6.3	79	Bacillus toyonensis	2.486	58
+job_A	AF-D6Q0E9-F1-model_v6	0.72	18.1	99	Streptoalloteichus sp. ATCC 53650	2.118	58
+job_A	AF-A0A9D7QVT4-F1-model_v6	0.72	7.1	112	Bacteroidota bacterium	1.242	58
+job_A	AF-A0A5C1WD86-F1-model_v6	0.72	7.2	96	Labrys sp. KNU-23	2.357	58
+job_A	AF-A0A6L7GMT8-F1-model_v6	0.72	12.7	102	Gordonia mangrovi	2.623	58
+job_A	AF-A0A662DWI6-F1-model_v6	0.72	10.3	97	Acidobacteriota bacterium	6.162	58
+job_A	AF-A0A200HAN6-F1-model_v6	0.72	14.8	81	Aeromicrobium sp. PE09-221	4.718	58
+job_A	AF-A0A949HCF0-F1-model_v6	0.72	7.6	91	Acidobacteriota bacterium	1.904	58
+job_A	AF-A0A4R1C2X5-F1-model_v6	0.72	11.5	78	Nocardioides jejuensis	3.811	58
+job_A	AF-A0A5B8YIU0-F1-model_v6	0.72	12.3	105	Antarcticibacterium arcticum	1.382	58
+job_A	AF-A0A6N7ETP2-F1-model_v6	0.72	6.8	87	Ostreibacterium oceani	1.31	58
+job_A	AF-A0A836W1J9-F1-model_v6	0.72	13.6	95	Calditrichota bacterium	4.977	58
+job_A	AF-A0A972KBM9-F1-model_v6	0.72	10.4	105	Actinomycetota bacterium	0.8548	58
+job_A	AF-A0A960XRZ0-F1-model_v6	0.72	9.2	97	Verrucomicrobiia bacterium	4.977	58
+job_A	AF-A0A661UN67-F1-model_v6	0.72	7.5	106	Candidatus Cloacimonadota bacterium	1.178	58
+job_A	AF-A0A943ALU7-F1-model_v6	0.72	13.1	99	Alistipes sp.	3.811	58
+job_A	AF-A0A0S9RCY9-F1-model_v6	0.72	7.9	88	Aeromicrobium sp. Leaf289	6.162	58
+job_A	AF-A0A971BG87-F1-model_v6	0.72	10.8	92	Solirubrobacterales bacterium	3.811	58
+job_A	AF-A0A955X1R5-F1-model_v6	0.72	10.7	93	Myxococcales bacterium	5.538	58
+job_A	AF-A0A7X9KYK8-F1-model_v6	0.72	12.9	93	Christensenellaceae bacterium	4.718	58
+job_A	AF-A0A4R3MND9-F1-model_v6	0.72	9.6	104	Natranaerovirga pectinivora	0.8548	58
+job_A	AF-A0A1M5XAS6-F1-model_v6	0.72	10.5	85	Clostridium grantii DSM 8605	2.357	58
+job_A	AF-A0A2E0VZD9-F1-model_v6	0.72	7.4	94	Ignavibacteriota bacterium	6.857	58
+job_A	AF-A0A290Q2T9-F1-model_v6	0.72	8.5	94	Nibricoccus aquaticus	1.31	58
+job_A	AF-A0A5D8YM49-F1-model_v6	0.72	15	106	Pedobacter sp. BS3	1.458	58
+job_A	AF-A0A1T4X7F8-F1-model_v6	0.692	8.3	84	Paucidesulfovibrio gracilis DSM 16080	1.711	57
+job_A	AF-A0A9E2V078-F1-model_v6	0.692	9	100	Pseudomonadota bacterium	2.118	57
+job_A	AF-A0A2E0FMG3-F1-model_v6	0.692	12.3	81	Crocinitomicaceae bacterium	2.357	57
+job_A	AF-A0A939G9Z9-F1-model_v6	0.692	9.3	96	Fibrella rubiginis	2.767	57
+job_A	AF-A0AAU7AP22-F1-model_v6	0.692	12.5	96	Paraconexibacter sp. AEG42_29	6.5	57
+job_A	AF-A0AAP2FME3-F1-model_v6	0.692	16	100	Klebsiella oxytoca	1.805	57
+job_A	AF-A0A1F9ATN2-F1-model_v6	0.692	9.7	82	Deltaproteobacteria bacterium RBG_13_61_14	2.623	57
+job_A	AF-A0A1G8UPU0-F1-model_v6	0.692	6.1	97	Lachnospiraceae bacterium G41	3.811	57
+job_A	AF-A0A950YBU8-F1-model_v6	0.692	18.3	98	Solirubrobacterales bacterium	1.31	57
+job_A	AF-A0A957R5X5-F1-model_v6	0.692	15	100	Anaerolineales bacterium	3.078	57
+job_A	AF-A0A7W1M567-F1-model_v6	0.692	11.9	92	Solirubrobacterales bacterium	6.857	57
+job_A	AF-A0A0K1PR66-F1-model_v6	0.692	12.9	93	Labilithrix luteola	5.538	57
+job_A	AF-W7YA04-F1-model_v6	0.692	9	99	Paenibacillus pini JCM 16418	4.241	57
+job_A	AF-A0A919NXA0-F1-model_v6	0.692	13	92	Paractinoplanes tereljensis	7.233	57
+job_A	AF-A0A3D5AJM3-F1-model_v6	0.692	21.2	80	Micromonosporaceae bacterium	1.458	57
+job_A	AF-A0A7C3Z289-F1-model_v6	0.692	11.7	94	candidate division WOR-3 bacterium	6.857	57
+job_A	AF-A0A3D1UU02-F1-model_v6	0.692	9.5	94	Lentisphaeria bacterium	3.078	57
+job_A	AF-A0A7W0NYV8-F1-model_v6	0.692	11.7	102	Acidimicrobiia bacterium	0.8103	57
+job_A	AF-A0AA87AWC8-F1-model_v6	0.692	6.9	86	Gemella haemolysans M341	3.425	57
+job_A	AF-A0A934VN44-F1-model_v6	0.692	13.1	99	Roseibacillus ishigakijimensis	2.918	57
+job_A	AF-A0A367ZMA7-F1-model_v6	0.692	10.6	94	Candidatus Ozemobacter sibiricus	7.629	57
+job_A	AF-A0A8T6IH30-F1-model_v6	0.663	6.4	93	Chloroflexota bacterium	2.235	56
+job_A	AF-A0A2E6V8E3-F1-model_v6	0.663	11.1	108	Winogradskyella sp.	1.242	56
+job_A	AF-A0A370QFY9-F1-model_v6	0.663	9.7	82	Marinirhabdus gelatinilytica	5.25	56
+job_A	AF-A0A1Z4C4Q9-F1-model_v6	0.663	9.5	105	Methylovulum psychrotolerans	3.613	56
+job_A	AF-A0A946S624-F1-model_v6	0.663	9.5	115	Flavobacteriales bacterium	0.2022	56
+job_A	AF-W6SDS8-F1-model_v6	0.663	9.1	98	Clostridium bornimense	1.458	56
+job_A	AF-A0A0A6RNX5-F1-model_v6	0.663	14.1	99	Candidatus Thiomargarita nelsonii	4.02	56
+job_A	AF-A0A9D9R794-F1-model_v6	0.663	11.7	94	Muribaculaceae bacterium	3.078	56
+job_A	AF-A0A3D0IG61-F1-model_v6	0.663	9.7	82	Clostridiales bacterium	4.473	56
+job_A	AF-A0A1G8WX11-F1-model_v6	0.663	12	108	Arthrobacter cupressi	0.6205	56
+job_A	AF-A0A3E1EST5-F1-model_v6	0.663	8.9	101	Verrucomicrobiota bacterium	3.613	56
+job_A	AF-A0A486XPG4-F1-model_v6	0.663	10.5	76	Candidatus Rhabdochlamydia sp. T3358	2.118	56
+job_A	AF-A0A943L9R4-F1-model_v6	0.663	11.4	105	Clostridium sp.	1.058	56
+job_A	AF-A0A7Y9YDX1-F1-model_v6	0.663	12.5	88	Nocardioides marinus	3.078	56
+job_A	AF-A0A3A4XTT5-F1-model_v6	0.663	18.2	82	Desulfobacteraceae bacterium	3.078	56
+job_A	AF-A0A7C4K3I6-F1-model_v6	0.663	14.7	88	Anaerolineae bacterium	3.811	56
+job_A	AF-A0A1G1HZV3-F1-model_v6	0.663	13.8	108	Nitrospirae bacterium RBG_16_64_22	1.382	56
+job_A	AF-A0A0G0H1Y5-F1-model_v6	0.663	12.9	93	Candidatus Nomurabacteria bacterium GW2011_GWA1_36_15	4.718	56
+job_A	AF-A0A521KE71-F1-model_v6	0.663	9.2	108	Planctomycetota bacterium	5.538	56
+job_A	AF-Q0B0I2-F1-model_v6	0.663	10.9	82	Syntrophomonas wolfei subsp. wolfei str. Goettingen G311	5.25	56
+job_A	AF-A0A4Q2Y588-F1-model_v6	0.663	14.1	92	Verrucomicrobiaceae bacterium	6.162	56
+job_A	AF-A0A3E1ELA6-F1-model_v6	0.663	8.6	93	Verrucomicrobiota bacterium	2.118	56
+job_A	AF-A0A496QCL6-F1-model_v6	0.663	15	106	Thermotogota bacterium	0.6205	56
+job_A	AF-A0A1E4B8V1-F1-model_v6	0.663	8.5	94	Gemmatimonadetes bacterium SCN 70-22	7.233	56
+job_A	AF-A0A3E1EJV7-F1-model_v6	0.663	12.3	97	Verrucomicrobiota bacterium	0.5576	56
+job_A	AF-E6U581-F1-model_v6	0.663	17.9	106	Ethanoligenens harbinense YUAN-3	3.078	56
+job_A	AF-A0A939R1F3-F1-model_v6	0.632	8.1	98	Bacteroidales bacterium	3.247	55
+job_A	AF-A0A7K0RI53-F1-model_v6	0.632	10	80	Actinomycetes bacterium	5.842	55
+job_A	AF-A0A0H3ZNC9-F1-model_v6	0.632	12.6	95	Vibrio splendidus	9.445	55
+job_A	AF-A0A2E5GAT8-F1-model_v6	0.632	10.4	96	Flavobacteriales bacterium	0.427	55
+job_A	AF-A0A923N883-F1-model_v6	0.632	11.3	97	Pontibacter cellulosilyticus	2.118	55
+job_A	AF-A0A533RS36-F1-model_v6	0.632	14.4	83	Actinomycetota bacterium	5.25	55
+job_A	AF-A0A6N7PDS1-F1-model_v6	0.632	10.9	91	Chitinophaga sp. SYP-B3965	1.003	55
+job_A	AF-A0A955TCP3-F1-model_v6	0.632	7.6	92	Candidatus Omnitrophota bacterium	2.118	55
+job_A	AF-A0A951G8A3-F1-model_v6	0.632	13.5	81	Solirubrobacterales bacterium	7.629	55
+job_A	AF-A0A9D6HY31-F1-model_v6	0.632	10.7	93	Gemmatimonadota bacterium	8.489	55
+job_A	AF-A0A928XW98-F1-model_v6	0.632	9.4	85	Verrucomicrobiaceae bacterium	1.622	55
+job_A	AF-A0A4Q5X8Q9-F1-model_v6	0.632	9.7	92	Myxococcales bacterium	4.473	55
+job_A	AF-A0A936E8Z7-F1-model_v6	0.632	10.5	95	Opitutaceae bacterium	3.425	55
+job_A	AF-A0A511QEA4-F1-model_v6	0.632	6.1	113	Vibrio sagamiensis NBRC 104589	0.4751	55
+job_A	AF-A0A7Y1VWS1-F1-model_v6	0.632	9.3	86	Saprospiraceae bacterium	4.02	55
+job_A	AF-A0A961DEC2-F1-model_v6	0.632	7.1	98	Prosthecobacter sp.	4.02	55
+job_A	AF-A0A842HF66-F1-model_v6	0.632	6.9	101	Ruficoccus amylovorans	3.811	55
+job_A	AF-A0A2W5KG99-F1-model_v6	0.632	14	100	Ancylobacter novellus	4.241	55
+job_A	AF-A0A7W0MU95-F1-model_v6	0.601	10.7	93	Solirubrobacterales bacterium	0.31	54
+job_A	AF-A0A496ZQT8-F1-model_v6	0.601	8.7	103	Candidatus Cloacimonadota bacterium	1.242	54
+job_A	AF-D2S872-F1-model_v6	0.601	10.2	98	Geodermatophilus obscurus DSM 43160	2.486	54
+job_A	AF-A0A928XIK7-F1-model_v6	0.601	8.4	107	Anaerolineales bacterium	3.613	54
+job_A	AF-A0A9E1H757-F1-model_v6	0.601	10.5	95	Roseburia sp.	7.233	54
+job_A	AF-A0A956VZM1-F1-model_v6	0.601	7	113	Dehalococcoidia bacterium	2.767	54
+job_A	AF-A0A946TUC8-F1-model_v6	0.601	9.7	92	Akkermansiaceae bacterium	8.489	54
+job_A	AF-A0AAU7AQ15-F1-model_v6	0.601	17.3	92	Paraconexibacter sp. AEG42_29	6.5	54
+job_A	AF-A0A350ETE0-F1-model_v6	0.601	10.5	95	Verrucomicrobiales bacterium	2.486	54
+job_A	AF-A0A4P7UFF9-F1-model_v6	0.601	11.1	99	Nocardioides daphniae	4.473	54
+job_A	AF-A0A838GBP0-F1-model_v6	0.601	12.1	107	Nocardioidaceae bacterium	0.9511	54
+job_A	AF-A0A947SD33-F1-model_v6	0.601	8.7	103	Patescibacteria group bacterium	1.622	54
+job_A	AF-A0A2D7Q7D0-F1-model_v6	0.601	8.5	94	Rickettsiales bacterium	2.767	54
+job_A	AF-A0A8J7DJ81-F1-model_v6	0.601	10.5	85	Nodosilinea sp. LEGE 07298	3.811	54
+job_A	AF-A6EM76-F1-model_v6	0.601	8	100	unidentified eubacterium SCB49	1.805	54
+job_A	AF-A0A660NX34-F1-model_v6	0.601	11.8	93	Prevotella sp.	5.842	54
+job_A	AF-A0A3D2CHU4-F1-model_v6	0.601	15.7	89	Deltaproteobacteria bacterium	1.538	54
+job_A	AF-A0A9D2H1E1-F1-model_v6	0.601	9.6	83	Candidatus Gallimonas gallistercoris	6.5	54
+job_A	AF-A0A2E8CGM5-F1-model_v6	0.601	8.5	82	Deltaproteobacteria bacterium	4.718	54
+job_A	AF-A0A928RT09-F1-model_v6	0.601	8.9	101	Clostridiales bacterium	1.382	54
+job_A	AF-A0A4Q2Y6E1-F1-model_v6	0.601	8.4	95	Verrucomicrobiaceae bacterium	2.918	54
+job_A	AF-A0A257M2M5-F1-model_v6	0.601	13.5	96	Verrucomicrobiales bacterium VVV1	2.008	54
+job_A	AF-P41249-F1-model_v6	0.569	20.4	98	actinomycete ATCC 53650	2.357	53
+job_A	AF-A0A927DMR8-F1-model_v6	0.569	5.6	107	Enterobacter hormaechei	2.767	53
+job_A	AF-A0A925TNR5-F1-model_v6	0.569	12.8	78	Chlorobiales bacterium	4.473	53
+job_A	AF-A0A7V9WMJ8-F1-model_v6	0.569	12.7	94	Thermoleophilaceae bacterium	9.963	53
+job_A	AF-A0A6N8YRG4-F1-model_v6	0.569	14.6	82	Chloroflexota bacterium	2.118	53
+job_A	AF-A0A7D5S0Z8-F1-model_v6	0.569	12.7	94	Bacteroidota bacterium	5.538	53
+job_A	AF-A0A7V9EWY3-F1-model_v6	0.569	14.2	91	Acidimicrobiia bacterium	5.538	53
+job_A	AF-A0A257LZW0-F1-model_v6	0.569	12.2	98	Verrucomicrobiales bacterium VVV1	2.357	53
+job_A	AF-A0A661AVJ3-F1-model_v6	0.569	13.2	106	bacterium	1.058	53
+job_A	AF-A0A2I6SB40-F1-model_v6	0.569	6.6	105	Pseudazoarcus pumilus	2.486	53
+job_A	AF-A0A6G4WZM4-F1-model_v6	0.569	11.1	99	Streptomyces boncukensis	1.805	53
+job_A	AF-A0A7W0LVU5-F1-model_v6	0.569	12.7	86	Thermoleophilaceae bacterium	4.718	53
+job_A	AF-A0A843RX35-F1-model_v6	0.569	6.9	115	Luteitalea sp.	1.116	53
+job_A	AF-A0A1I2X579-F1-model_v6	0.569	14.4	97	Desulfotruncus arcticus DSM 17038	2.357	53
+job_A	AF-A0A3M1AD23-F1-model_v6	0.569	8.4	106	Calditrichota bacterium	1.538	53
+job_A	AF-A0A354T6P1-F1-model_v6	0.569	9	100	Verrucomicrobiales bacterium	1.458	53
+job_A	AF-A0AAP6BJR3-F1-model_v6	0.569	10.1	108	Streptomyces acidiscabies	3.811	53
+job_A	AF-A0A7V9RQL8-F1-model_v6	0.569	11.7	94	Geodermatophilaceae bacterium	6.857	53
+job_A	AF-A0A8J6ZCL3-F1-model_v6	0.569	5.4	111	Quinella sp. 2Q5	3.613	53
+job_A	AF-K0Y5E8-F1-model_v6	0.569	6.3	95	Lachnoanaerobaculum sp. OBRC5-5	2.918	53
+job_A	AF-A0A552WPN8-F1-model_v6	0.569	13	92	Georgenia yuyongxinii	4.241	53
+job_A	AF-A0A1G9WP64-F1-model_v6	0.569	13.4	67	Pseudomonas antarctica	6.162	53
+job_A	AF-A0A926CSC4-F1-model_v6	0.569	12.3	97	Anaerolineae bacterium	4.718	53
+job_A	AF-A0A918KNU5-F1-model_v6	0.569	11.3	106	Saccharospirillum salsuginis	3.811	53
+job_A	AF-A0A928F6D3-F1-model_v6	0.569	8.6	104	Oscillospiraceae bacterium	2.918	53
+job_A	AF-A0A9D1E6D9-F1-model_v6	0.569	8.5	105	Candidatus Coproplasma avicola	2.118	53
+job_A	AF-A0AAQ3QUQ0-F1-model_v6	0.569	8.8	79	Rubellicoccus peritrichatus	4.241	53
+job_A	AF-A0A858RM82-F1-model_v6	0.569	12.2	98	Luteolibacter luteus	3.078	53
+job_A	AF-A0A496YXY4-F1-model_v6	0.569	7	99	Deltaproteobacteria bacterium	6.162	53
+job_A	AF-A0A958ZP50-F1-model_v6	0.569	8.6	93	Cyclobacteriaceae bacterium	4.718	53
+job_A	AF-A0A949QCL7-F1-model_v6	0.569	8.3	108	Chlorobium sp.	2.118	53
+job_A	AF-A0A1Z5HUS0-F1-model_v6	0.569	11.1	108	Calderihabitans maritimus	0.6904	53
+job_A	AF-A0A2T0JZD4-F1-model_v6	0.537	13	92	Actinoplanes italicus	4.718	52
+job_A	AF-A0A7C4X4M4-F1-model_v6	0.537	10.9	110	Desulfobacteraceae bacterium	1.622	52
+job_A	AF-A0A955XLJ2-F1-model_v6	0.537	10.2	88	Myxococcales bacterium	5.842	52
+job_A	AF-A0A927CHZ2-F1-model_v6	0.537	10.7	93	Paenibacillus oceani	3.811	52
+job_A	AF-A0A3D0FS57-F1-model_v6	0.537	12.1	140	Rikenellaceae bacterium	0.3838	52
+job_A	AF-A0A4Y9NTF8-F1-model_v6	0.537	1.8	107	Bradyrhizobium frederickii	2.623	52
+job_A	AF-K0YHL2-F1-model_v6	0.537	11.2	107	Corynebacterium otitidis ATCC 51513	1.31	52
+job_A	AF-A0A2W5IF77-F1-model_v6	0.537	10.3	97	Lawsonella clevelandensis	4.473	52
+job_A	AF-A0A117LMH8-F1-model_v6	0.537	12.5	72	Synergistales bacterium 53_16	1.382	52
+job_A	AF-A0A5S4H5Z1-F1-model_v6	0.537	11.7	94	Actinomadura geliboluensis	5.842	52
+job_A	AF-A0A933RRE4-F1-model_v6	0.537	9.7	92	Candidatus Poribacteria bacterium	2.767	52
+job_A	AF-A0A970XA24-F1-model_v6	0.537	12	100	Solirubrobacterales bacterium	4.718	52
+job_A	AF-A0A3N0IRR3-F1-model_v6	0.537	7.5	79	Eggerthella sinensis	1.904	52
+job_A	AF-A0A5B8UAC9-F1-model_v6	0.537	9.1	109	Baekduia soli	1.805	52
+job_A	AF-A0A538KLI0-F1-model_v6	0.537	17.2	93	Actinomycetes bacterium	8.954	52
+job_A	AF-A0A352DXL0-F1-model_v6	0.537	12.3	89	Planctomycetaceae bacterium	3.078	52
+job_A	AF-A0A4R1RRZ4-F1-model_v6	0.537	15.4	97	Mariniflexile fucanivorans	1.538	52
+job_A	AF-A0A9D1S468-F1-model_v6	0.537	12.3	81	Candidatus Fimadaptatus faecigallinarum	3.613	52
+job_A	AF-A0A271IWA2-F1-model_v6	0.537	13.7	80	Rubrivirga marina	8.954	52
+job_A	AF-A0A0S8BQW0-F1-model_v6	0.537	17.3	104	Anaerolineae bacterium SG8_19	5.842	52
+job_A	AF-A0A7Y2EQU2-F1-model_v6	0.537	22.6	84	Rhodothermales bacterium	5.538	52
+job_A	AF-A0A1F7FLG7-F1-model_v6	0.537	8	99	Candidatus Raymondbacteria bacterium RIFOXYD12_FULL_49_13	4.977	52
+job_A	AF-A0A957JV39-F1-model_v6	0.537	15	93	Anaerolineales bacterium	3.425	52
+job_A	AF-A0A4Q2XI99-F1-model_v6	0.537	11.7	102	Verrucomicrobiaceae bacterium	1.904	52
+job_A	AF-A0A2P6G303-F1-model_v6	0.505	5.4	92	Paracoccaceae bacterium	5.842	51
+job_A	AF-A0A7X0EXV2-F1-model_v6	0.505	11	109	Nonomuraea muscovyensis	1.538	51
+job_A	AF-A0A2M8BXW4-F1-model_v6	0.505	9.8	102	Chloroflexi bacterium CG_4_9_14_3_um_filter_45_9	2.357	51
+job_A	AF-A0A1I0T6E9-F1-model_v6	0.505	18.8	90	Parageobacillus thermantarcticus	1.31	51
+job_A	AF-A0A1E7K0U3-F1-model_v6	0.505	5.9	84	Streptomyces qinglanensis	4.473	51
+job_A	AF-A0A895YCK1-F1-model_v6	0.505	9.5	94	Natronosporangium hydrolyticum	5.25	51
+job_A	AF-A0A7V6NZB8-F1-model_v6	0.505	7.7	77	Clostridiaceae bacterium	2.623	51
+job_A	AF-A0A2H0P951-F1-model_v6	0.505	11.9	109	Elusimicrobia bacterium CG11_big_fil_rev_8_21_14_0_20_64_6	1.458	51
+job_A	AF-A0A3D1BIW9-F1-model_v6	0.505	12.7	94	Patescibacteria group bacterium	1.805	51
+job_A	AF-A0A7X7NAJ6-F1-model_v6	0.505	11.4	96	Lentisphaerota bacterium	1.904	51
+job_A	AF-A0A971AGT0-F1-model_v6	0.505	10.2	107	Lysobacteraceae bacterium	2.486	51
+job_A	AF-A0A967GWN5-F1-model_v6	0.505	10.1	99	Akkermansiaceae bacterium	4.977	51
+job_A	AF-A0A2D7FXY6-F1-model_v6	0.505	14.2	77	Gammaproteobacteria bacterium	4.473	51
+job_A	AF-E1IDZ1-F1-model_v6	0.505	14.4	104	Oscillochloris trichoides DG-6	3.613	51
+job_A	AF-A0A9D1EWT4-F1-model_v6	0.505	14.7	115	Candidatus Limivivens intestinipullorum	1.116	51
+job_A	AF-A0A6I3CJC2-F1-model_v6	0.505	10.3	97	Actinomycetes bacterium	1.458	51
+job_A	AF-A0A9D8RX73-F1-model_v6	0.505	4.8	104	Clostridia bacterium	2.486	51
+job_A	AF-A0A9Q8N895-F1-model_v6	0.505	5.2	96	Weissella cibaria	1.538	51
+job_A	AF-A0A3B9MT39-F1-model_v6	0.505	11.3	106	Lachnospiraceae bacterium	1.382	51
+job_A	AF-A0A926ZJ37-F1-model_v6	0.505	16.1	93	Aerosakkonema funiforme FACHB-1375	5.842	51
+job_A	AF-A0A847RST3-F1-model_v6	0.505	12.6	103	Chitinophaga varians	3.613	51
+job_A	AF-A0A7C6E8M6-F1-model_v6	0.505	7.5	80	Candidatus Solibacter sp.	3.247	51
+job_A	AF-A0A7X8Z1U1-F1-model_v6	0.505	13.6	88	Phycisphaerales bacterium	1.242	51
+job_A	AF-A0A927V6H7-F1-model_v6	0.505	8.6	104	Lachnospiraceae bacterium	3.613	51
+job_A	AF-A0A420XKK3-F1-model_v6	0.505	16.9	112	Motilibacter peucedani	2.918	51
+job_A	AF-A0A0K2RBY3-F1-model_v6	0.473	12.2	106	Arthrobacter sp. Hiyo8	1.622	50
+job_A	AF-A0A2M6Y6N3-F1-model_v6	0.473	9.3	118	Elusimicrobia bacterium CG08_land_8_20_14_0_20_59_10	0.8103	50
+job_A	AF-A0A5B3H5I8-F1-model_v6	0.473	13	92	Alistipes onderdonkii	4.473	50
+job_A	AF-A0A2M6Y6Q6-F1-model_v6	0.473	8.2	109	Elusimicrobia bacterium CG08_land_8_20_14_0_20_59_10	1.003	50
+job_A	AF-A0A6I3KQA2-F1-model_v6	0.473	12.2	106	Nocardia aurantiaca	3.078	50
+job_A	AF-A0A6C1PA02-F1-model_v6	0.473	16.8	77	Balneolaceae bacterium	8.489	50
+job_A	AF-A0AAU6XRJ4-F1-model_v6	0.473	8.5	94	Streptomyces sp. BRB040	7.629	50
+job_A	AF-A0A4Q7NPD8-F1-model_v6	0.473	11.9	84	Motilibacter rhizosphaerae	6.857	50
+job_A	AF-A0A4P8XXC7-F1-model_v6	0.473	10	110	Ruminococcus bovis	1.711	50
+job_A	AF-A0A0Q9P1R1-F1-model_v6	0.473	10.8	83	Arthrobacter sp. Soil762	4.473	50
+job_A	AF-A0A3B8L1Y9-F1-model_v6	0.473	18.4	92	Planctomycetaceae bacterium	9.963	50
+job_A	AF-Q7WWL1-F1-model_v6	0.473	11.2	89	Salinivibrio costicola	1.622	50
+job_A	AF-A0A258HYJ9-F1-model_v6	0.473	18.1	99	Novosphingobium sp. 32-60-15	1.178	50
+job_A	AF-A0A356J4B4-F1-model_v6	0.473	9.5	94	Verrucomicrobiota bacterium	5.842	50
+job_A	AF-A0A090X3W6-F1-model_v6	0.473	10	110	Nonlabens ulvanivorans	2.008	50
+job_A	AF-A0A257TRL8-F1-model_v6	0.473	11.8	93	Planctomycetia bacterium 21-64-5	2.767	50
+job_A	AF-A0A3D1TIA6-F1-model_v6	0.473	3.1	95	Verrucomicrobiota bacterium	7.629	50
+job_A	AF-A0A398CW97-F1-model_v6	0.473	10.9	91	Candidatus Cryosericum terrychapinii	5.25	50
+job_A	AF-A0A3D3QZB6-F1-model_v6	0.473	8.8	102	Gimesia maris	4.718	50
+job_A	AF-A0A3N9MR81-F1-model_v6	0.473	11.2	89	Calditrichota bacterium	7.629	50
+job_A	AF-A0A7C5ZQ64-F1-model_v6	0.473	10.6	94	bacterium	0.5576	50
+job_A	AF-R5VLW7-F1-model_v6	0.473	5.4	110	Clostridium sp. CAG:167	2.486	50
+job_A	AF-A0A975IXZ5-F1-model_v6	0.473	9.3	96	Luteolibacter ambystomatis	1.904	50
+job_A	AF-A0A9E4KEY3-F1-model_v6	0.473	9.7	92	Gemmatimonadota bacterium	8.489	50
+job_A	AF-A0A925MK48-F1-model_v6	0.473	16.1	93	Akkermansiaceae bacterium	6.857	50
+job_A	AF-A0A7C2TZP8-F1-model_v6	0.473	11.8	93	bacterium	8.489	50
+job_A	AF-A0AAU5YB94-F1-model_v6	0.442	8.8	90	Streptomyces sp. NBC_01485	8.489	49
+job_A	AF-A0A5S9IKD0-F1-model_v6	0.442	7.5	93	Candidatus Uabimicrobium amorphum	3.811	49
+job_A	AF-A0A947MVY6-F1-model_v6	0.442	13	84	Aquabacterium sp.	0.7283	49
+job_A	AF-A0A370I7M0-F1-model_v6	0.442	7.8	114	Nocardia pseudobrasiliensis	0.7283	49
+job_A	AF-A0A976KTG8-F1-model_v6	0.442	8.9	101	Myxococcales bacterium FL481	2.357	49
+job_A	AF-A0A7Z9ULB8-F1-model_v6	0.442	12.3	97	Fidelibacterota bacterium	0.6545	49
+job_A	AF-A0A1V9FZW9-F1-model_v6	0.442	14.2	105	Niastella vici	4.718	49
+job_A	AF-A0A933TSN2-F1-model_v6	0.442	10.7	84	Chloroflexota bacterium	7.629	49
+job_A	AF-A0A7W5P7Y3-F1-model_v6	0.442	12.7	110	Microlunatus antarcticus	2.118	49
+job_A	AF-A0A416VZ56-F1-model_v6	0.442	8.3	96	Eubacterium sp. AF15-50	3.811	49
+job_A	AF-A0A7K0PCX4-F1-model_v6	0.442	6	82	Actinomycetes bacterium	8.489	49
+job_A	AF-A0A7Y3IYY5-F1-model_v6	0.442	11.7	94	Spirochaetales bacterium	3.811	49
+job_A	AF-A0A7K3WZP5-F1-model_v6	0.442	15.7	95	Micromonospora sp. PPF5-17B	6.5	49
+job_A	AF-A0A3D5WI25-F1-model_v6	0.442	5.7	105	Lachnospiraceae bacterium	4.473	49
+job_A	AF-A0A9D6NRW9-F1-model_v6	0.442	11.9	92	Acidobacteriota bacterium	1.382	49
+job_A	AF-A0A5C7GGE1-F1-model_v6	0.442	13.1	91	Seonamhaeicola maritimus	2.486	49
+job_A	AF-A0A957DZ31-F1-model_v6	0.442	10.7	93	Anaerolineales bacterium	4.241	49
+job_A	AF-A0A7C7QR28-F1-model_v6	0.442	13.2	106	Anaerolineae bacterium	1.805	49
+job_A	AF-A0A521UN88-F1-model_v6	0.442	13.1	91	Myxococcaceae bacterium	2.767	49
+job_A	AF-K9PQZ8-F1-model_v6	0.442	10.3	87	Calothrix sp. PCC 7507	1.622	49
+job_A	AF-A0A1F7FEK9-F1-model_v6	0.442	8.5	105	Candidatus Raymondbacteria bacterium RIFOXYD12_FULL_49_13	4.718	49
+job_A	AF-A0A7V4JFB8-F1-model_v6	0.442	12.7	94	Actinomycetes bacterium	6.5	49
+job_A	AF-A0A960SW35-F1-model_v6	0.442	7.9	88	Verrucomicrobiia bacterium	2.767	49
+job_A	AF-A0A0M9DY98-F1-model_v6	0.442	14.2	98	Candidatus Magnetomorum sp. HK-1	6.857	49
+job_A	AF-A0A9E3IN79-F1-model_v6	0.442	10.8	92	Verrucomicrobiota bacterium	4.473	49
+job_A	AF-A0A2R7REC4-F1-model_v6	0.411	10.7	84	Arthrobacter sp. HMWF013	5.25	48
+job_A	AF-A0A7Y9QUV5-F1-model_v6	0.411	16.3	98	Sphaerotilus montanus	3.078	48
+job_A	AF-A0A4V2EV43-F1-model_v6	0.411	13.4	104	Sphaerotilus mobilis	0.9511	48
+job_A	AF-A0A135L1I6-F1-model_v6	0.411	10.5	85	Tepidibacillus decaturensis	3.425	48
+job_A	AF-A0A2N5LZH7-F1-model_v6	0.411	17.6	85	Peribacillus deserti	2.357	48
+job_A	AF-A0A958B7W0-F1-model_v6	0.411	11.2	89	Anaerolineae bacterium	8.489	48
+job_A	AF-A0A3M1EE64-F1-model_v6	0.411	13.5	96	Deltaproteobacteria bacterium	3.811	48
+job_A	AF-A0A1G9BU79-F1-model_v6	0.411	10.7	112	Aneurinibacillus migulanus	3.811	48
+job_A	AF-A0A2H0B7C9-F1-model_v6	0.411	7	100	Candidatus Beckwithbacteria bacterium CG23_combo_of_CG06-09_8_20_14_all_34_8	5.25	48
+job_A	AF-A0A7V4ZDK2-F1-model_v6	0.411	16.9	106	Anaerolineae bacterium	6.5	48
+job_A	AF-A0A0S7YBM8-F1-model_v6	0.411	11	100	candidate division TA06 bacterium DG_78	2.486	48
+job_A	AF-A0A933PG64-F1-model_v6	0.411	9	100	Actinomycetota bacterium	4.02	48
+job_A	AF-A0A9X4EP81-F1-model_v6	0.411	17.1	105	Tenacibaculum larymnensis	4.02	48
+job_A	AF-A0A931RIS6-F1-model_v6	0.411	10	90	Candidatus Levyibacteriota bacterium	7.629	48
+job_A	AF-A0A3A4WII2-F1-model_v6	0.411	15.3	91	Actinomycetes bacterium	6.5	48
+job_A	AF-A0A1G1M1I4-F1-model_v6	0.411	15.3	111	Nitrospirae bacterium RIFCSPLOWO2_12_FULL_63_8	1.904	48
+job_A	AF-A0A842JLK9-F1-model_v6	0.411	10.5	85	Gordonibacter massiliensis (ex Traore et al. 2017)	2.767	48
+job_A	AF-A0A1Q3ZKD8-F1-model_v6	0.411	13.6	95	Flavobacteriia bacterium 40-80	6.857	48
+job_A	AF-A0A6J4RIV8-F1-model_v6	0.411	16	106	uncultured Solirubrobacteraceae bacterium	1.003	48
+job_A	AF-A0A922Z8X6-F1-model_v6	0.411	10.7	102	bacterium	7.629	48
+job_A	AF-A0A1C5QWA2-F1-model_v6	0.411	7.1	70	uncultured Clostridium sp.	5.538	48
+job_A	AF-A0A953WWK3-F1-model_v6	0.411	9.7	113	Hyphomonas sp.	1.904	48
+job_A	AF-A0AAU3NET7-F1-model_v6	0.411	7.6	104	Streptomyces sp. NBC_01384	6.5	48
+job_A	AF-A0A6H1A2D2-F1-model_v6	0.411	8.9	89	Nocardioides sp. JQ2195	8.489	48
+job_A	AF-A0A1V5GUI8-F1-model_v6	0.411	9.8	91	candidate division BRC1 bacterium ADurb.BinA364	7.629	48
+job_A	AF-A0A9D8YRB7-F1-model_v6	0.411	8.7	91	Rhodothermales bacterium	9.963	48
+job_A	AF-A0A957JFR8-F1-model_v6	0.411	18	100	Anaerolineales bacterium	4.02	48
+job_A	AF-A0A6J4SVM3-F1-model_v6	0.411	14.9	87	uncultured Solirubrobacteraceae bacterium	2.486	48
+job_A	AF-A0A3A4N8D0-F1-model_v6	0.411	11.5	113	Candidatus Abyssobacteria bacterium SURF_5	4.977	48
+job_A	AF-A0A3A0DI05-F1-model_v6	0.411	12.1	99	Planctomycetota bacterium	7.629	48
+job_A	AF-A0A9D5MPD0-F1-model_v6	0.411	6.7	104	Lachnospiraceae bacterium	4.977	48
+job_A	AF-A0A1V4SM69-F1-model_v6	0.411	15.2	92	Ruminiclostridium hungatei	3.613	48
+job_A	AF-A0A1S6HTV2-F1-model_v6	0.411	10.9	82	Shewanella psychrophila	3.425	48
+job_A	AF-A0A957J7T2-F1-model_v6	0.411	14.5	96	Anaerolineales bacterium	5.25	48
+job_A	AF-A0A9C8HTY0-F1-model_v6	0.411	8.2	109	Bacillota bacterium	5.25	48
+job_A	AF-A0A935M139-F1-model_v6	0.411	13.1	99	Ignavibacteria bacterium	4.02	48
+job_A	AF-A0A2E8UH01-F1-model_v6	0.382	9.4	95	Porticoccaceae bacterium	4.241	47
+job_A	AF-A0A534PIJ6-F1-model_v6	0.382	8	100	Deltaproteobacteria bacterium	5.842	47
+job_A	AF-A0A967YFV0-F1-model_v6	0.382	10	119	Candidatus Saccharimonadota bacterium	2.008	47
+job_A	AF-B3QSG2-F1-model_v6	0.382	20.5	78	Chloroherpeton thalassium ATCC 35110	8.489	47
+job_A	AF-H8MGT7-F1-model_v6	0.382	13.4	89	Corallococcus coralloides DSM 2259	5.25	47
+job_A	AF-A0A3A4P3Q8-F1-model_v6	0.382	11.2	80	Candidatus Abyssobacteria bacterium SURF_5	3.247	47
+job_A	AF-A0A2A3XZI2-F1-model_v6	0.382	12.7	94	Glutamicibacter sp. BW80	0.9016	47
+job_A	AF-A0A4Q2XWB8-F1-model_v6	0.382	11.5	104	Verrucomicrobiaceae bacterium	4.241	47
+job_A	AF-A0A955R4C0-F1-model_v6	0.382	9.7	92	Nitrospina sp.	9.445	47
+job_A	AF-A0A3C0K773-F1-model_v6	0.382	10.7	102	Chloroflexota bacterium	1.242	47
+job_A	AF-A0A355GZC0-F1-model_v6	0.382	11.8	93	Bacillota bacterium	9.963	47
+job_A	AF-A0A7C6TP68-F1-model_v6	0.382	10.8	92	Clostridiales bacterium	7.233	47
+job_A	AF-A0A9J7A4G8-F1-model_v6	0.382	10.6	94	Gilvimarinus sp. DA14	3.425	47
+job_A	AF-A0A1F4Z9W0-F1-model_v6	0.382	11.4	87	Candidatus Amesbacteria bacterium RIFCSPLOWO2_01_FULL_48_25	4.718	47
+job_A	AF-A0A971MQS4-F1-model_v6	0.382	11.1	36	Bacillota bacterium	8.954	47
+job_A	AF-A0A8A4TYV8-F1-model_v6	0.382	11.7	94	Sulfidibacter corallicola	3.078	47
+job_A	AF-A0A494XD39-F1-model_v6	0.382	6.6	106	Pararobbsia silviterrae	4.718	47
+job_A	AF-A0A971IVB4-F1-model_v6	0.382	13.9	93	Bacteroidales bacterium	4.718	47
+job_A	AF-A0A1Z8ZV87-F1-model_v6	0.382	4.2	94	Verrucomicrobiaceae bacterium TMED86	6.162	47
+job_A	AF-A0A1C6MHB5-F1-model_v6	0.382	9.5	105	Streptomyces sp. AmelKG-E11A	6.857	47
+job_A	AF-A0A1H6F513-F1-model_v6	0.382	9.3	118	Candidatus Venteria ishoeyi	1.904	47
+job_A	AF-A0A957JHD9-F1-model_v6	0.382	9.2	97	Anaerolineales bacterium	2.357	47
+job_A	AF-A0A021VU53-F1-model_v6	0.382	13.7	102	Actinotalea ferrariae CF5-4	3.247	47
+job_A	AF-A0A1F9Z1M4-F1-model_v6	0.382	10.2	98	Elusimicrobia bacterium RIFOXYD2_FULL_34_15	3.078	47
+job_A	AF-A0A2G6P1U3-F1-model_v6	0.382	5.8	85	Candidatus Delongbacteria bacterium	8.489	47
+job_A	AF-A0A9D6WSX8-F1-model_v6	0.382	18.6	102	Chloroflexota bacterium	0.6545	47
+job_A	AF-A0A7K1T8J6-F1-model_v6	0.382	8.1	86	Adlercreutzia rubneri	3.425	47
+job_A	AF-A0A934YB01-F1-model_v6	0.382	14.9	107	Saprospiraceae bacterium	4.718	47
+job_A	AF-A0A258HBC0-F1-model_v6	0.382	16.6	102	Candidatus Saccharibacteria bacterium 32-50-13	8.954	47
+job_A	AF-A0A2U1AYH1-F1-model_v6	0.353	11.4	87	Victivallis vadensis	6.857	46
+job_A	AF-A0A4Q7VWD3-F1-model_v6	0.353	12.8	109	Rivibacter subsaxonicus	4.241	46
+job_A	AF-A0A4P6G6J4-F1-model_v6	0.353	10	109	Pseudomonas arsenicoxydans	5.842	46
+job_A	AF-A0A4Q3SK33-F1-model_v6	0.353	10.4	105	Chitinophagaceae bacterium	6.5	46
+job_A	AF-A0A838J107-F1-model_v6	0.353	7.9	101	Trueperaceae bacterium	5.842	46
+job_A	AF-A0A522SVN9-F1-model_v6	0.353	14.4	90	Rhodanobacter sp.	1.805	46
+job_A	AF-A0A7K2A6A0-F1-model_v6	0.353	13.6	95	Acidimicrobiaceae bacterium	4.473	46
+job_A	AF-A0A937KDT3-F1-model_v6	0.353	8.4	106	Fulvivirga marina	4.977	46
+job_A	AF-A0A1L8ZDH8-F1-model_v6	0.353	9	88	Borreliella bissettiae	9.963	46
+job_A	AF-A0A956H1H3-F1-model_v6	0.353	10.2	88	Myxococcales bacterium	3.078	46
+job_A	AF-A0A1H4Y0I0-F1-model_v6	0.353	7.5	106	Tenacibaculum sp. MAR_2009_124	4.977	46
+job_A	AF-F9P9R8-F1-model_v6	0.353	19.7	86	Streptococcus constellatus subsp. pharyngis SK1060 = CCUG 46377	1.711	46
+job_A	AF-A0AAW6E1H2-F1-model_v6	0.353	10.1	89	Ruminococcus bicirculans (ex Wegman et al. 2014)	5.842	46
+job_A	AF-A0A512RDM4-F1-model_v6	0.353	10.2	88	Chitinophaga cymbidii	5.538	46
+job_A	AF-A0A5B8UB44-F1-model_v6	0.353	10.7	102	Baekduia soli	8.489	46
+job_A	AF-A0A7U9SE37-F1-model_v6	0.353	15.8	107	Lachnospiraceae bacterium	5.842	46
+job_A	AF-R5YEN5-F1-model_v6	0.353	16	106	Roseburia sp. CAG:197	1.904	46
+job_A	AF-A0A7X3BYT0-F1-model_v6	0.353	9.4	106	Streptococcus pneumoniae	2.357	46
+job_A	AF-A0A3C1ITX5-F1-model_v6	0.353	13.9	93	Porphyromonadaceae bacterium	8.489	46
+job_A	AF-A0A7C8GQ98-F1-model_v6	0.353	7.2	138	Gracilibacillus oryzae	0.6545	46
+job_A	AF-A0A6P2C5X1-F1-model_v6	0.353	14.9	107	Trebonia kvetii	4.977	46
+job_A	AF-A0A950ZZS7-F1-model_v6	0.353	8.4	106	Chloroflexota bacterium	6.857	46
+job_A	AF-A0A964EJW2-F1-model_v6	0.353	15.3	91	Lewinellaceae bacterium	2.623	46
+job_A	AF-A0A6G8FJX4-F1-model_v6	0.353	13.6	88	Leucobacter insecticola	2.918	46
+job_A	AF-A0A1G2BEQ2-F1-model_v6	0.353	14.4	118	Candidatus Kerfeldbacteria bacterium RIFOXYB2_FULL_38_14	1.538	46
+job_A	AF-A0A4P5Z3M3-F1-model_v6	0.353	7.1	98	Verrucomicrobiota bacterium	9.445	46
+job_A	AF-A0A957HYB3-F1-model_v6	0.353	7.2	96	Anaerolineales bacterium	4.977	46
+job_A	AF-A0A1I2SWL5-F1-model_v6	0.353	8.4	95	Desulfotruncus arcticus DSM 17038	4.02	46
+job_A	AF-E3J8N9-F1-model_v6	0.353	14.7	95	Pseudofrankia inefficax	8.954	46
+job_A	AF-A0A1I5IGE6-F1-model_v6	0.353	12.7	94	Prevotella sp. tf2-5	7.629	46
+job_A	AF-A0A9D6XH34-F1-model_v6	0.353	12.6	87	Burkholderiales bacterium	6.162	46
+job_A	AF-A0A9D5PSX1-F1-model_v6	0.353	11.1	99	Oscillospiraceae bacterium	8.954	46
+job_A	AF-A0A2A2UTS0-F1-model_v6	0.353	10.7	102	Pseudoalteromonas sp. HM-SA03	1.382	46
+job_A	AF-A0A955PA77-F1-model_v6	0.353	11.9	92	Candidatus Omnitrophota bacterium	7.233	46
+job_A	AF-A0A956LZS7-F1-model_v6	0.353	9.1	98	Candidatus Eiseniibacteriota bacterium	9.963	46
+job_A	AF-A0A931G8S0-F1-model_v6	0.326	10.8	101	Arthrobacter terrae	2.623	45
+job_A	AF-A0A5C4RTE6-F1-model_v6	0.326	9.4	95	Prosthecochloris vibrioformis	2.486	45
+job_A	AF-A0A2A3Y5Y6-F1-model_v6	0.326	8	99	Glutamicibacter sp. BW77	6.5	45
+job_A	AF-A0A973PDG8-F1-model_v6	0.326	12.6	103	Nonomuraea sp.	2.118	45
+job_A	AF-A0A8J7KNK0-F1-model_v6	0.326	10.4	86	Longispora fulva	4.241	45
+job_A	AF-A0A081SFX8-F1-model_v6	0.326	16	100	[Candidatus Thermochlorobacteriaceae] bacterium GBChlB	4.02	45
+job_A	AF-A0A6L7Y4V8-F1-model_v6	0.326	12.7	94	Chloroflexota bacterium	2.008	45
+job_A	AF-A0A9X3D353-F1-model_v6	0.326	12.1	82	Gordonia aquimaris	9.445	45
+job_A	AF-A0A1M6HXB2-F1-model_v6	0.326	8.5	82	Mesonia phycicola	8.954	45
+job_A	AF-A0A951G9C0-F1-model_v6	0.326	13.2	98	Solirubrobacterales bacterium	5.538	45
+job_A	AF-A0A521YSV3-F1-model_v6	0.326	7.6	91	Aquabacterium sp.	2.486	45
+job_A	AF-A0A932DWB4-F1-model_v6	0.326	13.4	97	Candidatus Uhrbacteria bacterium	6.857	45
+job_A	AF-A0A964NGL3-F1-model_v6	0.326	13.6	66	Myxococcales bacterium	4.241	45
+job_A	AF-A0A4R4R954-F1-model_v6	0.326	13	92	Micromonospora sp. KC207	1.538	45
+job_A	AF-A0A7Y5DXP8-F1-model_v6	0.326	11.8	93	Polyangiaceae bacterium	1.538	45
+job_A	AF-A0A957BFZ9-F1-model_v6	0.326	14.2	70	Anaerolineae bacterium	6.5	45
+job_A	AF-A0A2G2FIW0-F1-model_v6	0.326	5.2	96	Fluviicola sp.	1.622	45
+job_A	AF-A0A2N2UYD6-F1-model_v6	0.326	10.1	108	Betaproteobacteria bacterium HGW-Betaproteobacteria-11	3.425	45
+job_A	AF-A0A9E0IKM4-F1-model_v6	0.326	13.2	98	Kofleriaceae bacterium	3.811	45
+job_A	AF-A0A2V2CW62-F1-model_v6	0.326	13.8	94	Clostridiales bacterium	8.489	45
+job_A	AF-I3YP28-F1-model_v6	0.326	11.3	97	Alistipes finegoldii DSM 17242	8.489	45
+job_A	AF-A0A0Q5N3M0-F1-model_v6	0.326	9.4	106	Frigoribacterium sp. Leaf172	2.623	45
+job_A	AF-A0A7V6AR40-F1-model_v6	0.326	10.1	99	Candidatus Zixiibacteriota bacterium	5.25	45
+job_A	AF-A0A4Q5WLY1-F1-model_v6	0.326	14.5	96	Chitinophagaceae bacterium	6.5	45
+job_A	AF-A0A1M7HHJ3-F1-model_v6	0.326	8.8	102	Chitinophaga jiangningensis	0.7682	45
+job_A	AF-A0A484HL10-F1-model_v6	0.326	12.5	120	uncultured Desulfobacteraceae bacterium	2.008	45
+job_A	AF-A0A928EMY5-F1-model_v6	0.326	12.9	108	Oscillospiraceae bacterium	1.538	45
+job_A	AF-A0A847HYP8-F1-model_v6	0.326	7.6	92	Deinococcales bacterium	7.233	45
+job_A	AF-A0A847F5W4-F1-model_v6	0.326	14.7	95	Sandaracinaceae bacterium	7.629	45
+job_A	AF-A0A937ARC9-F1-model_v6	0.326	15.8	107	Phycisphaerales bacterium	5.538	45
+job_A	AF-A0A1H5MFF9-F1-model_v6	0.326	10.4	96	Streptomyces sp. Ag109_O5-10	8.954	45
+job_A	AF-A0A848FC63-F1-model_v6	0.326	12	58	Azohydromonas caseinilytica	2.008	45
+job_A	AF-D1J8R3-F1-model_v6	0.326	7.7	116	Metamycoplasma hominis ATCC 23114	1.805	45
+job_A	AF-A0A8T6PG20-F1-model_v6	0.326	11.2	80	Chloroflexota bacterium	8.954	45
+job_A	AF-A0A2M9CDE1-F1-model_v6	0.326	13.8	108	Sediminihabitans luteus	4.718	45
+job_A	AF-A0A4Q5V0G5-F1-model_v6	0.326	11.3	106	Chitinophagaceae bacterium	7.233	45
+job_A	AF-A0A4U2Z1U1-F1-model_v6	0.326	7.4	108	Lysinibacillus mangiferihumi	4.02	45
+job_A	AF-A0A4Y8PT39-F1-model_v6	0.326	9	111	Paenibacillus athensensis	6.857	45
+job_A	AF-A0A957IT04-F1-model_v6	0.326	10.8	83	Anaerolineales bacterium	4.718	45
+job_A	AF-A0A3C1ZC62-F1-model_v6	0.326	13.8	94	Porphyromonadaceae bacterium	4.241	45
+job_A	AF-A0A926YSS0-F1-model_v6	0.326	13.7	80	Microcoleus sp. FACHB-1515	8.489	45
+job_A	AF-A0A844RIX2-F1-model_v6	0.301	5.3	93	Eggerthella lenta	9.445	44
+job_A	AF-A0A7C3I8S8-F1-model_v6	0.301	15.3	104	Gracilinema caldarium	5.842	44
+job_A	AF-A0A386C7E3-F1-model_v6	0.301	12.7	86	uncultured bacterium	2.767	44
+job_A	AF-A0A521X8R4-F1-model_v6	0.301	12	91	Dehalococcoidia bacterium	4.473	44
+job_A	AF-A0A2U2BSN2-F1-model_v6	0.301	5.6	106	Marinicauda salina	6.162	44
+job_A	AF-A0A965U2G0-F1-model_v6	0.301	8	87	Clostridia bacterium	2.357	44
+job_A	AF-A0A3D5ZBE2-F1-model_v6	0.301	9.5	105	Flavobacteriales bacterium	5.25	44
+job_A	AF-A0A1H7HYB7-F1-model_v6	0.301	10.7	84	Roseateles sp. YR242	1.538	44
+job_A	AF-A0A9E0IMI8-F1-model_v6	0.301	10.2	127	Kofleriaceae bacterium	1.116	44
+job_A	AF-A0A3B9BYF2-F1-model_v6	0.301	14.7	102	Chitinophagaceae bacterium	2.008	44
+job_A	AF-A0A7C3PAX4-F1-model_v6	0.301	13.9	86	Bacillota bacterium	4.977	44
+job_A	AF-A0A2G8DET5-F1-model_v6	0.301	12	108	Mesotoga sp. H07.pep.5.3	3.425	44
+job_A	AF-A0A6H9KKN5-F1-model_v6	0.301	19.4	103	Calditrichota bacterium	2.118	44
+job_A	AF-A0A944BSY9-F1-model_v6	0.301	6.3	110	Bacilli bacterium	3.247	44
+job_A	AF-A0A258SBI8-F1-model_v6	0.301	6.4	62	Hydrogenophilales bacterium 16-62-9	3.425	44
+job_A	AF-A0A972Z8M4-F1-model_v6	0.301	11.4	114	Syntrophaceae bacterium	1.538	44
+job_A	AF-A0A957K8X7-F1-model_v6	0.301	17	100	Anaerolineales bacterium	6.162	44
+job_A	AF-A0A956AVV7-F1-model_v6	0.301	8.6	104	Myxococcales bacterium	7.233	44
+job_A	AF-A0A7V9B488-F1-model_v6	0.301	19.2	109	Acidimicrobiia bacterium	2.767	44
+job_A	AF-A0A955CPW8-F1-model_v6	0.301	12.2	49	Phycisphaerales bacterium	6.857	44
+job_A	AF-A0A8J7GC58-F1-model_v6	0.301	11.7	51	Longispora fulva	2.623	44
+job_A	AF-A0A1C0ASB2-F1-model_v6	0.301	9.1	98	Tessaracoccus lapidicaptus	8.489	44
+job_A	AF-A0A9D5YFW1-F1-model_v6	0.301	10.4	105	Oscillospiraceae bacterium	2.767	44
+job_A	AF-A0A955LN96-F1-model_v6	0.301	7	99	Candidatus Omnitrophota bacterium	9.445	44
+job_A	AF-A0A7X8IES1-F1-model_v6	0.301	6.6	106	Planctomycetota bacterium	7.233	44
+job_A	AF-A0A936W589-F1-model_v6	0.301	8	100	Saprospiraceae bacterium	2.357	44
+job_A	AF-A0A381J6H6-F1-model_v6	0.301	7.6	105	Clostridium putrefaciens	6.162	44
+job_A	AF-A0A0G1XD99-F1-model_v6	0.301	13.8	101	Parcubacteria group bacterium GW2011_GWB1_52_7	2.118	44
+job_A	AF-A0A7C3WTY7-F1-model_v6	0.301	7	99	Candidatus Hydrogenedentota bacterium	7.233	44
+job_A	AF-A0A524LQ15-F1-model_v6	0.301	10.3	106	Calditrichales bacterium	5.25	44
+job_A	AF-A0A960KT06-F1-model_v6	0.301	11.4	105	Calditrichota bacterium	9.963	44
+job_A	AF-A0A9D2IE36-F1-model_v6	0.277	7.6	78	Candidatus Alistipes avicola	6.857	43
+job_A	AF-A0A7S6MP88-F1-model_v6	0.277	13.4	104	Gammaproteobacteria bacterium	1.805	43
+job_A	AF-A0A060JMI9-F1-model_v6	0.277	7.6	91	Rhodoluna lacicola	9.963	43
+job_A	AF-H5WKW8-F1-model_v6	0.277	10.4	96	Burkholderiales bacterium JOSHI_001	9.445	43
+job_A	AF-A0A931B7V2-F1-model_v6	0.277	12.1	99	Streptacidiphilus fuscans	3.078	43
+job_A	AF-A0A327QXT1-F1-model_v6	0.277	10.2	88	Chitinophaga skermanii	6.857	43
+job_A	AF-A0A2E5I7C3-F1-model_v6	0.277	18	94	Fidelibacterota bacterium	1.622	43
+job_A	AF-A0A947CNY7-F1-model_v6	0.277	7.9	113	Deltaproteobacteria bacterium	4.02	43
+job_A	AF-A0A7M1PWY4-F1-model_v6	0.277	8.3	96	Clostridium sp. 'deep sea'	7.629	43
+job_A	AF-A0A1F4ZW28-F1-model_v6	0.277	12.9	93	Candidatus Amesbacteria bacterium RIFOXYB1_FULL_44_23	2.008	43
+job_A	AF-A0A7C3SUD9-F1-model_v6	0.277	10.8	74	Candidatus Hydrogenedentota bacterium	6.162	43
+job_A	AF-U3G674-F1-model_v6	0.277	9.3	107	Ralstonia sp. 5_2_56FAA	4.473	43
+job_A	AF-A0A661VBN1-F1-model_v6	0.277	11.3	97	Chloroflexota bacterium	3.425	43
+job_A	AF-A0A6S7ATJ9-F1-model_v6	0.277	7.5	106	Pararobbsia alpina	4.02	43
+job_A	AF-A0A2G6NHB0-F1-model_v6	0.277	11.2	116	Deltaproteobacteria bacterium	2.918	43
+job_A	AF-A0A3P5XYG8-F1-model_v6	0.277	7.2	97	Pseudogemmobacter humi	3.425	43
+job_A	AF-A0A523T7X4-F1-model_v6	0.277	6.1	98	Candidatus Aminicenantes bacterium	3.078	43
+job_A	AF-A0A353EXZ7-F1-model_v6	0.277	12.1	99	Clostridiales bacterium	2.918	43
+job_A	AF-A0A1G9NEK5-F1-model_v6	0.277	9	121	Daejeonella rubra	3.811	43
+job_A	AF-M2Q593-F1-model_v6	0.277	10.8	92	Eggerthia catenaformis OT 569 = DSM 20559	9.445	43
+job_A	AF-A0A3M1XBT9-F1-model_v6	0.277	9.7	92	Bacteroidota bacterium	8.048	43
+job_A	AF-A0A521S9G7-F1-model_v6	0.277	10.6	94	Patescibacteria group bacterium	7.629	43
+job_A	AF-A0AAN0NDA7-F1-model_v6	0.277	10.5	95	Erysipelothrix sp. D19-032	2.623	43
+job_A	AF-A0A960VZ40-F1-model_v6	0.277	8.1	98	Leptospiraceae bacterium	4.718	43
+job_A	AF-A0A956PEC3-F1-model_v6	0.277	13.4	97	Vulcanimicrobiota bacterium	9.445	43
+job_A	AF-A0A3A4W9A9-F1-model_v6	0.277	14.4	97	Actinomycetes bacterium	5.538	43
+job_A	AF-A0A3D3JDQ4-F1-model_v6	0.277	12.2	98	Bacteroidota bacterium	2.235	43
+job_A	AF-A0A180F022-F1-model_v6	0.277	6.7	89	Bacteroidales bacterium Barb4	9.963	43
+job_A	AF-A0A351WMM8-F1-model_v6	0.277	7.2	96	Verrucomicrobiota bacterium	8.954	43
+job_A	AF-A0A4Q2YJP3-F1-model_v6	0.277	15.7	95	Verrucomicrobiaceae bacterium	5.538	43
+job_A	AF-A0A931DBK6-F1-model_v6	0.277	6.1	97	Zhihengliuella flava	6.857	43
+job_A	AF-A0A959FL39-F1-model_v6	0.277	14	100	Lewinella sp.	9.445	43
+job_A	AF-A0A4Q9VCS5-F1-model_v6	0.277	5.3	56	Siculibacillus lacustris	6.162	43
+job_A	AF-A0A0G2ZDZ4-F1-model_v6	0.277	10.3	106	Kosmotoga pacifica	5.538	43
+job_A	AF-A0A383R878-F1-model_v6	0.254	13.4	97	Paenibacillus alvei	2.623	42
+job_A	AF-A0A0P7AFH7-F1-model_v6	0.254	8.8	102	Croceitalea dokdonensis DOKDO 023	3.078	42
+job_A	AF-A0A937NJH5-F1-model_v6	0.254	13.8	94	Anaerolineae bacterium	7.233	42
+job_A	AF-A0A0Q4QXD3-F1-model_v6	0.254	9	88	Sphingomonas sp. Leaf242	2.357	42
+job_A	AF-A0A5Q4FZ79-F1-model_v6	0.254	12.5	104	Trueperaceae bacterium	2.623	42
+job_A	AF-A0A970YN13-F1-model_v6	0.254	13.8	108	Thermotogaceae bacterium	4.977	42
+job_A	AF-A0A1V6EDU7-F1-model_v6	0.254	13.4	67	Candidatus Hydrogenedentes bacterium ADurb.Bin101	9.963	42
+job_A	AF-A0A957JLQ9-F1-model_v6	0.254	11.1	117	Anaerolineales bacterium	3.811	42
+job_A	AF-A0A520A362-F1-model_v6	0.254	8.4	106	Pedobacter sp.	8.489	42
+job_A	AF-A0A941HR27-F1-model_v6	0.254	6.9	86	Proteiniclasticum sediminis	8.954	42
+job_A	AF-A0A258FUG7-F1-model_v6	0.254	17.6	85	Brevundimonas subvibrioides	5.538	42
+job_A	AF-A0A942G712-F1-model_v6	0.254	12.8	109	Dethiobacter sp.	4.241	42
+job_A	AF-A0A8J3GES5-F1-model_v6	0.254	10.9	82	Cerasicoccus arenae	2.357	42
+job_A	AF-A0A949YWP5-F1-model_v6	0.254	19.7	71	Deltaproteobacteria bacterium	2.357	42
+job_A	AF-A0A954QQV8-F1-model_v6	0.254	14.5	103	Planctomycetales bacterium	2.235	42
+job_A	AF-A0A428YSL7-F1-model_v6	0.254	13.2	53	Actinoplanes sp. ATCC 53533	2.357	42
+job_A	AF-A0A1G1HF63-F1-model_v6	0.254	9.3	118	Nitrospirae bacterium RBG_13_43_8	8.048	42
+job_A	AF-A0A951CFG9-F1-model_v6	0.254	12.7	94	Verrucomicrobiota bacterium	2.008	42
+job_A	AF-A0A6F8XVG1-F1-model_v6	0.254	19.2	52	Phytohabitans flavus	4.977	42
+job_A	AF-A0A5S3VAW5-F1-model_v6	0.254	9.8	91	Pseudoalteromonas aurantia	4.473	42
+job_A	AF-A0A971UPU2-F1-model_v6	0.254	10	90	Phycisphaerae bacterium	6.857	42
+job_A	AF-A0A497D8L7-F1-model_v6	0.254	7.4	135	Bacteroidota bacterium	8.954	42
+job_A	AF-A0A953CMF3-F1-model_v6	0.254	10.6	103	Burkholderiaceae bacterium	6.857	42
+job_A	AF-A0A3S7UUG2-F1-model_v6	0.254	16.6	54	Hyalangium minutum	3.425	42
+job_A	AF-A0A1C6D067-F1-model_v6	0.254	7.9	101	uncultured Clostridium sp.	8.489	42
+job_A	AF-A0A1J5IXD4-F1-model_v6	0.254	8.2	109	Zetaproteobacteria bacterium CG2_30_46_52	3.247	42
+job_A	AF-U1XYT3-F1-model_v6	0.254	11.6	112	Aneurinibacillus aneurinilyticus ATCC 12856	7.629	42
+job_A	AF-A0A973GN90-F1-model_v6	0.254	15.1	99	Nitrospirota bacterium	9.963	42
+job_A	AF-A0A932B5D3-F1-model_v6	0.254	20.3	54	Aquabacterium sp.	3.078	42
+job_A	AF-A0A349DGX8-F1-model_v6	0.254	7.6	105	Microscillaceae bacterium	5.538	42
+job_A	AF-A0A5Y3XHI9-F1-model_v6	0.233	9.7	92	Salmonella enterica subsp. salamae	9.963	41
+job_A	AF-A0A3A4Q2U8-F1-model_v6	0.233	14.1	92	Phycisphaerales bacterium	2.008	41
+job_A	AF-A0A349B6B7-F1-model_v6	0.233	9.5	94	Acidimicrobiaceae bacterium	9.963	41
+job_A	AF-A0A495XUM9-F1-model_v6	0.233	13.5	118	Terracoccus luteus	4.473	41
+job_A	AF-A0A916GQQ0-F1-model_v6	0.233	11.8	101	Flavobacteriales bacterium	2.623	41
+job_A	AF-A0A9E0I6F2-F1-model_v6	0.233	6.6	90	Aquabacterium sp.	2.623	41
+job_A	AF-A0AB38CXD7-F1-model_v6	0.233	8	100	Mycobacteroides abscessus subsp. abscessus	3.247	41
+job_A	AF-A0A953MF48-F1-model_v6	0.233	9.5	105	Melioribacteraceae bacterium	5.842	41
+job_A	AF-A0A399Y5U0-F1-model_v6	0.233	9.2	140	Anaerolineae bacterium	2.918	41
+job_A	AF-A0A3N1GF56-F1-model_v6	0.233	8.6	58	Couchioplanes caeruleus	2.118	41
+job_A	AF-A0A3C1WL49-F1-model_v6	0.233	13.9	93	Bacteroidota bacterium	2.918	41
+job_A	AF-A0A1D7QXW9-F1-model_v6	0.233	8	87	Salisediminibacterium beveridgei	4.718	41
+job_A	AF-A0A931QZY8-F1-model_v6	0.233	10.2	117	Acidobacteriota bacterium	4.977	41
+job_A	AF-A0A7W1PRX1-F1-model_v6	0.233	6.6	105	Bacteroidota bacterium	9.963	41
+job_A	AF-A0A1F8SGT7-F1-model_v6	0.233	11.7	119	Chloroflexi bacterium RBG_19FT_COMBO_47_15	2.767	41
+job_A	AF-A0AAU2TI66-F1-model_v6	0.233	8.8	113	Streptomyces sp. NBC_00015	7.233	41
+job_A	AF-A0A554KYZ4-F1-model_v6	0.233	10.6	94	Parcubacteria group bacterium Gr01-1014_8	9.963	41
+job_A	AF-A0A928DTX5-F1-model_v6	0.233	15.4	97	Planctomycetaceae bacterium	1.538	41
+job_A	AF-A0A915YCW0-F1-model_v6	0.233	4.7	106	Aureispira anguillae	8.489	41
+job_A	AF-A0A5C6DE92-F1-model_v6	0.233	9.2	119	Novipirellula artificiosorum	1.058	41
+job_A	AF-A0A957LCK5-F1-model_v6	0.233	17.6	85	Anaerolineales bacterium	7.233	41
+job_A	AF-W4VMX5-F1-model_v6	0.233	8.6	81	Gracilibacillus boraciitolerans JCM 21714	8.954	41
+job_A	AF-A0A7U4TJ18-F1-model_v6	0.233	10.3	87	Candidatus Desulfofervidus auxilii	1.711	41
+job_A	AF-A0A1H3YVB9-F1-model_v6	0.233	7.5	132	Selenomonas ruminantium	3.613	41
+job_A	AF-A0A0C1KWK4-F1-model_v6	0.233	13.1	91	Flavihumibacter sp. ZG627	5.842	41
+job_A	AF-A0A2V8IV91-F1-model_v6	0.233	7.5	106	Acidobacteriota bacterium	6.5	41
+job_A	AF-A0A7Y9J9K9-F1-model_v6	0.233	21.8	96	Nocardioides panaciterrulae	9.963	41
+job_A	AF-E3GKX8-F1-model_v6	0.233	12.7	94	Eubacterium callanderi	1.904	41
+job_A	AF-A0A1W1HNB1-F1-model_v6	0.233	8.5	94	Nitrospira sp. ND1	2.008	41
+job_A	AF-A0A151A486-F1-model_v6	0.233	6.7	89	Staphylococcus kloosii	8.489	41
+job_A	AF-A0A6P0R784-F1-model_v6	0.233	6.6	90	Okeania sp. SIO3I5	5.25	41
+job_A	AF-A0A7V0XUY1-F1-model_v6	0.233	18.1	55	Pseudomonadota bacterium	5.25	41
+job_A	AF-A0A7X9BRS5-F1-model_v6	0.233	8.7	91	Clostridiaceae bacterium	8.489	41
+job_A	AF-A0A7X4WAB2-F1-model_v6	0.233	11	100	Photobacterium halotolerans	5.842	41
+job_A	AF-A0A378QNZ2-F1-model_v6	0.214	10	70	Moraxella equi	7.629	40
+job_A	AF-A0A2N6EAM8-F1-model_v6	0.214	13	84	Desulfuromonas sp.	2.486	40
+job_A	AF-A0A2R7YRP2-F1-model_v6	0.214	9.4	95	Nocardioides currus	6.5	40
+job_A	AF-A0A2N2XW88-F1-model_v6	0.214	7.2	97	Bacteroidetes bacterium HGW-Bacteroidetes-21	8.954	40
+job_A	AF-A0A7W7RDE5-F1-model_v6	0.214	12.8	109	Lipingzhangella halophila	3.425	40
+job_A	AF-A0A960HT05-F1-model_v6	0.214	8.7	103	Ilumatobacter sp.	2.235	40
+job_A	AF-A0A953F334-F1-model_v6	0.214	11.7	94	Flavobacteriales bacterium	4.718	40
+job_A	AF-A0A2T7N5V0-F1-model_v6	0.214	16.6	108	Mesotoga sp. Brook.08.105.5.1	6.5	40
+job_A	AF-A0A9D9TFP8-F1-model_v6	0.214	12.5	80	Pseudarcicella sp.	7.629	40
+job_A	AF-A0A3N2DQ29-F1-model_v6	0.214	11.8	93	Sinobacterium caligoides	5.538	40
+job_A	AF-A0A9D8SE37-F1-model_v6	0.214	9.7	92	Alistipes sp.	9.445	40
+job_A	AF-A0A157SWR9-F1-model_v6	0.214	11.2	71	Bordetella trematum	2.357	40
+job_A	AF-A0A9E1MHR6-F1-model_v6	0.214	13	84	Bacillota bacterium	6.5	40
+job_A	AF-A0A5C8JXS8-F1-model_v6	0.214	11.9	109	Nonomuraea sp. C10	9.445	40
+job_A	AF-A0A955HU34-F1-model_v6	0.214	11.2	107	Candidatus Woesebacteria bacterium	7.629	40
+job_A	AF-A0A9X2ACM9-F1-model_v6	0.214	13.4	104	Sulfoacidibacillus ferrooxidans	6.5	40
+job_A	AF-A0A5S3UXH6-F1-model_v6	0.214	15.7	95	Pseudoalteromonas rubra	3.078	40
+job_A	AF-A0A1G2TVC9-F1-model_v6	0.214	17.4	103	Candidatus Zambryskibacteria bacterium RIFCSPLOWO2_01_FULL_35_19	2.008	40
+job_A	AF-A0A6J4MN81-F1-model_v6	0.214	14.4	90	uncultured Frankineae bacterium	5.842	40
+job_A	AF-A0A1T5CKQ7-F1-model_v6	0.214	7.4	108	Lysinibacillus sp. AC-3	7.233	40
+job_A	AF-A0A923PIL6-F1-model_v6	0.214	12.1	115	Neolewinella lacunae	5.25	40
+job_A	AF-A0A932NUV8-F1-model_v6	0.214	9.4	116	Candidatus Peregrinibacteria bacterium	4.02	40
+job_A	AF-A0A5M8SSY2-F1-model_v6	0.214	13.4	97	Acidobacteria bacterium AB60	9.445	40
+job_A	AF-A0A515LA96-F1-model_v6	0.214	11.2	107	Altererythrobacter sp. TH136	1.622	40
+job_A	AF-A0A2H0JXG1-F1-model_v6	0.214	11.8	93	Bacteroidetes bacterium CG12_big_fil_rev_8_21_14_0_65_60_17	8.954	40
+job_A	AF-V8CB53-F1-model_v6	0.214	10.5	95	[Ruminococcus] lactaris CC59_002D	5.25	40
+job_A	AF-A0A413HXF6-F1-model_v6	0.214	11.3	88	Blautia sp. OF03-15BH	3.811	40
+job_A	AF-A0A800G2F3-F1-model_v6	0.214	17.5	91	Planctomycetota bacterium	4.473	40
+job_A	AF-A0A523WDA6-F1-model_v6	0.214	11.7	102	Candidatus Aerophobota bacterium	1.622	40
+job_A	AF-A0A7X9KZL0-F1-model_v6	0.214	12.6	95	Christensenellaceae bacterium	8.048	40
+job_A	AF-A0A7Y4WKC5-F1-model_v6	0.214	15.3	98	Planctomycetota bacterium	8.489	40
+job_A	AF-A0A8J3S7R6-F1-model_v6	0.214	9.4	53	Planobispora rosea	4.02	40
+job_A	AF-A0A972PN80-F1-model_v6	0.214	12.7	110	Anaerolineae bacterium	4.977	40
+job_A	AF-A0A2R4C506-F1-model_v6	0.214	9	121	Pseudoduganella armeniaca	2.118	40
+job_A	AF-A0A8T7JEB1-F1-model_v6	0.214	6.4	108	Gammaproteobacteria bacterium	2.486	40
+job_A	AF-A0A923DDK7-F1-model_v6	0.214	9.1	98	Odoribacter sp.	2.767	40
+job_A	AF-A0A3B8TXY8-F1-model_v6	0.196	11	100	Bacteroidota bacterium	2.767	39
+job_A	AF-A0A924E555-F1-model_v6	0.196	15.8	63	Candidatus Sericytochromatia bacterium	2.918	39
+job_A	AF-A0A660MUN5-F1-model_v6	0.196	5.5	108	Candidatus Altimarinota bacterium	2.623	39
+job_A	AF-A0A524KSM9-F1-model_v6	0.196	8.6	115	Syntrophobacterales bacterium	2.767	39
+job_A	AF-A0A968HV57-F1-model_v6	0.196	11.4	96	Deltaproteobacteria bacterium	2.357	39
+job_A	AF-W7SQL9-F1-model_v6	0.196	11.1	99	Kutzneria sp. 744	6.5	39
+job_A	AF-A0A7V3D7I4-F1-model_v6	0.196	9.3	64	Gemmataceae bacterium	4.977	39
+job_A	AF-A0A2D7AGJ4-F1-model_v6	0.196	10.5	85	Balneola sp.	4.473	39
+job_A	AF-A0A7Z7QX87-F1-model_v6	0.196	13.3	90	Staphylococcus schleiferi	1.904	39
+job_A	AF-A0AB39KZU0-F1-model_v6	0.196	11.9	84	Sinomonas puerhi	9.963	39
+job_A	AF-A0A916LL51-F1-model_v6	0.196	14.9	87	Candidatus Kryptobacter tengchongensis	2.008	39
+job_A	AF-A0A6B2DR40-F1-model_v6	0.196	10.3	97	Amycolatopsis sp. SID8362	8.048	39
+job_A	AF-A0A952D332-F1-model_v6	0.196	12.1	99	Burkholderiaceae bacterium	5.538	39
+job_A	AF-A0A971GJX5-F1-model_v6	0.196	16.3	104	Clostridiaceae bacterium	2.918	39
+job_A	AF-A0A9X3NEA3-F1-model_v6	0.196	13	107	Solirubrobacter phytolaccae	8.954	39
+job_A	AF-A0A285GAD0-F1-model_v6	0.196	9.3	118	Orenia metallireducens	4.718	39
+job_A	AF-A0AAF0A1N9-F1-model_v6	0.196	9.6	104	Streptococcus dysgalactiae	5.842	39
+job_A	AF-A0A534T7E9-F1-model_v6	0.196	11.6	120	Deltaproteobacteria bacterium	6.162	39
+job_A	AF-A0A967VM92-F1-model_v6	0.196	11.8	101	Gammaproteobacteria bacterium	9.963	39
+job_A	AF-A0A317FQV6-F1-model_v6	0.196	19.5	82	Pseudoalteromonas sp. meg-B1	3.247	39
+job_A	AF-A0A959XWW4-F1-model_v6	0.196	11.9	109	Flavobacteriales bacterium	7.629	39
+job_A	AF-A0A967EPF2-F1-model_v6	0.196	8.8	90	Planctomycetia bacterium	9.445	39
+job_A	AF-A0A957IWU6-F1-model_v6	0.196	11.8	101	Anaerolineales bacterium	9.963	39
+job_A	AF-A0A958XM64-F1-model_v6	0.196	12.7	86	Saprospiraceae bacterium	9.445	39
+job_A	AF-A0A3N5H2W3-F1-model_v6	0.196	8	99	Myxococcaceae bacterium	6.5	39
+job_A	AF-A0A8T6PFS3-F1-model_v6	0.196	14.8	81	Chloroflexota bacterium	4.02	39
+job_A	AF-A0A3A9CB59-F1-model_v6	0.196	11.4	87	bacterium C-53	6.857	39
+job_A	AF-A0A7V0XI23-F1-model_v6	0.196	12.3	97	Fidelibacterota bacterium	3.247	39
+job_A	AF-A0A7X7ZRA6-F1-model_v6	0.196	15	113	Atopobium sp.	7.629	39
+job_A	AF-A0A3M1EIT5-F1-model_v6	0.196	10.7	93	Chloroflexota bacterium	3.078	39
+job_A	AF-A0A535KRR7-F1-model_v6	0.196	9.2	97	Chloroflexota bacterium	2.767	39
+job_A	AF-A0A7X8W443-F1-model_v6	0.196	11	100	Spirochaetales bacterium	7.629	39
+job_A	AF-A0AAE4L2R9-F1-model_v6	0.179	4.4	90	Enterococcus gallinarum	2.235	38
+job_A	AF-A0A852SKI6-F1-model_v6	0.179	11.2	98	Herbiconiux flava	2.623	38
+job_A	AF-A0A7H1J3L7-F1-model_v6	0.179	7.8	64	Marinomonas arctica	7.233	38
+job_A	AF-A0A968TI99-F1-model_v6	0.179	6.7	89	Chloroflexaceae bacterium	2.918	38
+job_A	AF-A0AAE4KZB8-F1-model_v6	0.179	3.4	88	Enterococcus gallinarum	2.357	38
+job_A	AF-A0A3B7MYD2-F1-model_v6	0.179	7.3	95	Paraflavitalea soli	9.445	38
+job_A	AF-A0A916RVW8-F1-model_v6	0.179	7.3	95	Ornithinibacillus halotolerans	6.5	38
+job_A	AF-A0A2V8SFB8-F1-model_v6	0.179	8.5	82	Acidobacteriota bacterium	9.445	38
+job_A	AF-A0A2D6E381-F1-model_v6	0.179	15	93	bacterium	2.235	38
+job_A	AF-A0A0S8AIM2-F1-model_v6	0.179	7.5	120	Desulfobacterales bacterium SG8_35	6.5	38
+job_A	AF-A0A9D8X9H0-F1-model_v6	0.179	15.7	95	Thermoguttaceae bacterium	2.357	38
+job_A	AF-D6XZR4-F1-model_v6	0.179	17.2	93	[Bacillus] selenitireducens MLS10	6.5	38
+job_A	AF-A0A2V8CPY3-F1-model_v6	0.179	11.1	99	Acidobacteriota bacterium	4.718	38
+job_A	AF-F3ZRP4-F1-model_v6	0.179	3.9	102	Bacteroides coprosuis DSM 18011	6.162	38
+job_A	AF-A0A1H0I228-F1-model_v6	0.179	6.7	89	Actinacidiphila guanduensis	7.629	38
+job_A	AF-A0A952X5B5-F1-model_v6	0.179	10.2	107	Planctomyces sp.	3.425	38
+job_A	AF-A0A959ACX3-F1-model_v6	0.179	18.9	111	Saprospiraceae bacterium	6.162	38
+job_A	AF-A0A956RMN0-F1-model_v6	0.179	13.5	103	Candidatus Eiseniibacteriota bacterium	3.811	38
+job_A	AF-A0A661KN33-F1-model_v6	0.179	10.1	118	Deltaproteobacteria bacterium	4.241	38
+job_A	AF-A0A3N4S940-F1-model_v6	0.179	9.6	93	Streptomyces sp. Ag109_O5-1	9.963	38
+job_A	AF-A0A7X5KR85-F1-model_v6	0.179	10.7	93	Lachnospiraceae bacterium MD329	9.963	38
+job_A	AF-A0A9D0ZZ20-F1-model_v6	0.179	4.4	67	Candidatus Aveggerthella stercoripullorum	4.718	38
+job_A	AF-A0A5R9GCH7-F1-model_v6	0.179	12.6	95	Paenibacillus antri	3.078	38
+job_A	AF-A0A315XY94-F1-model_v6	0.179	10.6	94	Ruminococcus flavefaciens	9.963	38
+job_A	AF-A0A1Y4ULY0-F1-model_v6	0.179	13.1	122	Tyzzerella sp. An114	6.857	38
+job_A	AF-A0A845ZAQ2-F1-model_v6	0.179	12.7	94	Okeania sp. SIO3B3	9.963	38
+job_A	AF-A0AAE3UFE2-F1-model_v6	0.179	9.6	93	Xanthocytophaga agilis	4.473	38
+job_A	AF-A0A964YLW3-F1-model_v6	0.179	9.3	75	Chitinophagia bacterium	7.629	38
+job_A	AF-A0A3D5RUA7-F1-model_v6	0.179	13.7	102	Cytophagales bacterium	4.718	38
+job_A	AF-A0A1Y4LFN0-F1-model_v6	0.179	12.5	104	Pseudoflavonifractor sp. An184	7.629	38
+job_A	AF-A0A953A227-F1-model_v6	0.179	3.4	87	Sphaerobacter sp.	8.489	38
+job_A	AF-A0A935Q8N8-F1-model_v6	0.164	5.8	86	Chitinophagaceae bacterium	8.954	37
+job_A	AF-A0A7Y2E069-F1-model_v6	0.164	6.5	91	Bacteroidia bacterium	7.629	37
+job_A	AF-A0A1H1VWD4-F1-model_v6	0.164	13.2	98	Actinopolymorpha singaporensis	5.538	37
+job_A	AF-A0A810DXH6-F1-model_v6	0.164	10.4	86	Paenibacillus sp. URB8-2	5.25	37
+job_A	AF-A0A3D0LW79-F1-model_v6	0.164	9.4	85	Betaproteobacteria bacterium	5.538	37
+job_A	AF-A0A357TP75-F1-model_v6	0.164	3.2	91	Oscillospiraceae bacterium	6.5	37
+job_A	AF-A0A838F8Y0-F1-model_v6	0.164	9.4	127	Chitinophagales bacterium	5.842	37
+job_A	AF-A0A7C3TQA6-F1-model_v6	0.164	8.4	119	bacterium	8.954	37
+job_A	AF-A0A6P0TMB3-F1-model_v6	0.164	12.7	94	Okeania sp. SIO3C4	8.954	37
+job_A	AF-A0A4U8VDE3-F1-model_v6	0.164	8.4	107	Imbroritus primus	7.629	37
+job_A	AF-A0ABD5GIQ9-F1-model_v6	0.164	8	112	Pseudomonas sp. zfem003	8.489	37
+job_A	AF-A0A6B0D0S3-F1-model_v6	0.164	15	80	Staphylococcus aureus	3.078	37
+job_A	AF-A0A553JYW6-F1-model_v6	0.164	8.9	101	Tessaracoccus rhinocerotis	9.963	37
+job_A	AF-A0A6N8Z9P5-F1-model_v6	0.164	10.4	86	Chloroflexota bacterium	8.048	37
+job_A	AF-A0A7C7D339-F1-model_v6	0.164	8.9	112	Bacillota bacterium	5.538	37
+job_A	AF-A0A3T0RN14-F1-model_v6	0.164	14.2	56	Bdellovibrio sp. qaytius	4.977	37
+job_A	AF-A0A4U0RIU8-F1-model_v6	0.164	9.1	98	Actinacidiphila oryziradicis	5.538	37
+job_A	AF-A0A2W5D8B0-F1-model_v6	0.164	13.5	59	Pseudomonas kuykendallii	2.767	37
+job_A	AF-D9THG4-F1-model_v6	0.164	11.5	104	Caldicellulosiruptor obsidiansis OB47	8.048	37
+job_A	AF-A0A239JYT2-F1-model_v6	0.164	10.2	49	Noviherbaspirillum humi	5.842	37
+job_A	AF-A0A6I1MV29-F1-model_v6	0.164	7.4	107	Clostridium tarantellae	9.445	37
+job_A	AF-A0A4Q2LJ32-F1-model_v6	0.15	10.7	56	Paenibacillaceae bacterium	5.25	36
+job_A	AF-A0A3D3XN27-F1-model_v6	0.15	11.3	53	Cryomorphaceae bacterium	5.842	36
+job_A	AF-A0A925WBJ4-F1-model_v6	0.15	8	100	Pseudonocardia sp.	9.963	36
+job_A	AF-A0A1S1Q4P3-F1-model_v6	0.15	17.1	76	Parafrankia soli	9.445	36
+job_A	AF-A0A1F6DRR9-F1-model_v6	0.15	10.8	120	Candidatus Kaiserbacteria bacterium RIFCSPHIGHO2_02_FULL_54_11b	2.623	36
+job_A	AF-A0A927YQD0-F1-model_v6	0.15	9	66	Lachnospiraceae bacterium	5.842	36
+job_A	AF-A0A3N0DRU6-F1-model_v6	0.15	12.6	95	Nocardioides marmorisolisilvae	9.963	36
+job_A	AF-A0A2F0ARR1-F1-model_v6	0.15	16.1	118	Myxococcales bacterium	3.811	36
+job_A	AF-A0A1V4EGX5-F1-model_v6	0.15	9.6	93	Microbispora sp. GKU 823	5.538	36
+job_A	AF-A0A3S1BL51-F1-model_v6	0.15	12.5	120	Paenibacillus anaericanus	9.963	36
+job_A	AF-A0A9E6Y2Y2-F1-model_v6	0.15	8.1	110	Capillimicrobium parvum	4.977	36
+job_A	AF-A0A2V2ZU91-F1-model_v6	0.15	10.3	106	Chryseobacterium sp. AG844	3.613	36
+job_A	AF-A0A928MIN5-F1-model_v6	0.15	9.6	104	Oscillospiraceae bacterium	5.25	36
+job_A	AF-A0A9D1LVV9-F1-model_v6	0.15	12.3	89	Candidatus Avimonoglobus intestinipullorum	8.048	36
+job_A	AF-A0A9C8JCP0-F1-model_v6	0.15	12.9	54	Methylophaga sp.	2.918	36
+job_A	AF-A0A316EM18-F1-model_v6	0.15	11.7	94	Actinoplanes xinjiangensis	3.078	36
+job_A	AF-R6QSV3-F1-model_v6	0.15	13.1	91	Butyrivibrio sp. CAG:318	3.613	36
+job_A	AF-A0A1E7J4F1-F1-model_v6	0.15	10.5	104	Desulfobacterales bacterium S5133MH4	3.425	36
+job_A	AF-A0A8J3LS12-F1-model_v6	0.15	12.5	56	Planosporangium flavigriseum	5.538	36
+job_A	AF-A0A9Q4GJ37-F1-model_v6	0.15	9.5	94	Corynebacterium pygosceleis	4.241	36
+job_A	AF-A0A956Y9I9-F1-model_v6	0.15	13	130	Anaerolineae bacterium	3.425	36
+job_A	AF-A0A1Z5HPF2-F1-model_v6	0.15	16.1	105	Calderihabitans maritimus	8.954	36
+job_A	AF-A0A954LF59-F1-model_v6	0.15	13.7	87	Planctomycetaceae bacterium	4.241	36
+job_A	AF-A0A7C4V901-F1-model_v6	0.15	12	91	Gemmataceae bacterium	3.811	36
+job_A	AF-A0A1V5FL42-F1-model_v6	0.15	8.6	115	candidate division BRC1 bacterium ADurb.BinA292	9.963	36
+job_A	AF-A0A2A5IVU2-F1-model_v6	0.138	9.8	81	Bacillus pumilus	8.489	35
+job_A	AF-A0A938E0F0-F1-model_v6	0.138	12.9	108	Actinomycetota bacterium	8.048	35
+job_A	AF-A0A925AWB7-F1-model_v6	0.138	14.1	113	Gemmatimonadaceae bacterium	6.5	35
+job_A	AF-A0A5C6ZUF3-F1-model_v6	0.138	4.3	92	Mitsuaria sp. TWR114	6.857	35
+job_A	AF-A0A2E5I7V0-F1-model_v6	0.138	16.3	98	Fidelibacterota bacterium	4.977	35
+job_A	AF-A0A2E6HXE0-F1-model_v6	0.138	11.6	120	Gemmatimonadota bacterium	5.842	35
+job_A	AF-A0A363UJ50-F1-model_v6	0.138	21.8	55	Abyssibacter profundi	4.241	35
+job_A	AF-A0A849NJ74-F1-model_v6	0.138	8.3	84	Ignavibacteriota bacterium	8.954	35
+job_A	AF-A0A958X369-F1-model_v6	0.138	11.9	109	Saprospiraceae bacterium	8.489	35
+job_A	AF-A0A1M4UWM3-F1-model_v6	0.138	11.8	101	Vibrio gazogenes DSM 21264 = NBRC 103151	5.25	35
+job_A	AF-A0A285IRB8-F1-model_v6	0.138	13.5	59	Paractinoplanes atraurantiacus	5.538	35
+job_A	AF-C7R064-F1-model_v6	0.138	8.6	93	Jonesia denitrificans DSM 20603	6.857	35
+job_A	AF-A0A1G3PDL7-F1-model_v6	0.138	12.5	104	Spirochaetes bacterium GWF1_31_7	2.918	35
+job_A	AF-A0A1Q8BMJ2-F1-model_v6	0.138	12.5	120	Cyanobacteria bacterium 13_1_20CM_4_61_6	9.963	35
+job_A	AF-A0A9E2M4I5-F1-model_v6	0.138	14.1	99	Candidatus Zixiibacteriota bacterium	4.977	35
+job_A	AF-A0A3N5Q2S9-F1-model_v6	0.138	11.6	103	Ignavibacteriota bacterium	6.162	35
+job_A	AF-A0A955GA69-F1-model_v6	0.126	10.7	84	Candidatus Saccharimonadota bacterium	7.629	34
+job_A	AF-A0A9D0L584-F1-model_v6	0.126	13.7	102	Sorangium sp.	4.718	34
+job_A	AF-A0A960SCG7-F1-model_v6	0.126	9.2	108	Verrucomicrobiia bacterium	8.048	34
+job_A	AF-A0A538DL63-F1-model_v6	0.126	14.4	111	Actinomycetes bacterium	4.718	34
+job_A	AF-K9TWU0-F1-model_v6	0.126	11	109	Chroococcidiopsis thermalis PCC 7203	4.241	34
+job_A	AF-A0A1F8NNA0-F1-model_v6	0.126	15.6	51	Chloroflexi bacterium RBG_13_68_17	9.963	34
+job_A	AF-A0AAW9PTZ0-F1-model_v6	0.126	10.4	96	Tumidithrix elongata BACA0141	5.538	34
+job_A	AF-A0A3M1BPX8-F1-model_v6	0.126	13	92	Aquificota bacterium	7.629	34
+job_A	AF-A0A4R6EEH3-F1-model_v6	0.126	17.8	56	Azoarcus indigens	8.489	34
+job_A	AF-A0A9X3NI47-F1-model_v6	0.126	21.8	87	Solirubrobacter phytolaccae	4.718	34
+job_A	AF-A0A8J3SMK4-F1-model_v6	0.126	6.3	95	Planobispora siamensis	4.977	34
+job_A	AF-A0A9E2QM26-F1-model_v6	0.126	10.1	89	Bacteroidota bacterium	6.162	34
+job_A	AF-A0A1I6YT34-F1-model_v6	0.126	15.6	96	Geodermatophilus amargosae	8.954	34
+job_A	AF-A0A2G6CMK5-F1-model_v6	0.126	15.6	96	Pseudomonadota bacterium	4.473	34
+job_A	AF-B1ZMZ1-F1-model_v6	0.126	12.3	81	Opitutus terrae PB90-1	7.233	34
+job_A	AF-A0A1Z3N672-F1-model_v6	0.126	11.4	61	Bdellovibrio bacteriovorus	5.538	34
+job_A	AF-A0A1E4FVP6-F1-model_v6	0.126	17.8	56	bacterium SCN 62-11	6.5	34
+job_A	AF-A0A1C6SSH0-F1-model_v6	0.126	10.7	112	Micromonospora nigra	6.5	34
+job_A	AF-A0A2D5GE09-F1-model_v6	0.126	13.1	61	Oceanospirillum sp.	4.473	34
+job_A	AF-A0A3B9AJE8-F1-model_v6	0.126	16.9	106	Saprospirales bacterium	7.233	34
+job_A	AF-A0A932NJW8-F1-model_v6	0.126	11.3	106	Ignavibacteriota bacterium	4.718	34
+job_A	AF-A0A511FHT1-F1-model_v6	0.116	14.6	82	Cellulomonas hominis	9.445	33
+job_A	AF-A0A7H1RM99-F1-model_v6	0.116	15.3	91	Thermomonas sp. XSG	8.489	33
+job_A	AF-A0A7G8H4P5-F1-model_v6	0.116	12.9	124	Synechococcus sp. A15-62	6.5	33
+job_A	AF-A0A090YLM4-F1-model_v6	0.116	10	100	Bacillus clarus	6.5	33
+job_A	AF-A0A3N5FZH2-F1-model_v6	0.116	14.1	99	bacterium	6.857	33
+job_A	AF-A0A7Z9G8K1-F1-model_v6	0.116	6.4	108	Myxococcales bacterium	7.233	33
+job_A	AF-A0A352CIH1-F1-model_v6	0.116	9.2	76	Chitinophagaceae bacterium	9.963	33
+job_A	AF-A0A7V9I0X0-F1-model_v6	0.116	5.5	90	Acidobacteriota bacterium	8.489	33
+job_A	AF-A0A917LI81-F1-model_v6	0.116	10.7	56	Rhodococcoides trifolii	8.489	33
+job_A	AF-A0A0R2AYU1-F1-model_v6	0.116	13.6	88	Lacticaseibacillus brantae DSM 23927	8.048	33
+job_A	AF-A0A0N0D5F3-F1-model_v6	0.116	10.1	118	Candidatus Magnetomorum sp. HK-1	6.857	33
+job_A	AF-A0A966WGZ1-F1-model_v6	0.116	7.6	117	Chitinophagia bacterium	5.538	33
+job_A	AF-A0AAE4AWW4-F1-model_v6	0.116	15	53	Catenuloplanes indicus	7.629	33
+job_A	AF-A0A968GKB9-F1-model_v6	0.116	13.6	88	Anaerolineae bacterium	6.857	33
+job_A	AF-A0A1M7RXU6-F1-model_v6	0.116	10.9	110	Fervidobacterium gondwanense DSM 13020	5.538	33
+job_A	AF-A0A7V9MHM8-F1-model_v6	0.116	10.1	99	Thermoleophilaceae bacterium	7.629	33
+job_A	AF-A0A960J0J5-F1-model_v6	0.116	14.9	87	Acidimicrobiales bacterium	4.718	33
+job_A	AF-A0A7V8E0Z8-F1-model_v6	0.106	12.3	97	Planctomycetota bacterium	8.954	32
+job_A	AF-A0A846J3X8-F1-model_v6	0.106	14.2	98	Clostridium botulinum	4.473	32
+job_A	AF-A0A1T4ZCV9-F1-model_v6	0.106	10.8	129	Planktothrix sp. PCC 11201	8.954	32
+job_A	AF-A0A9E5Z155-F1-model_v6	0.106	7.5	93	SAR202 cluster bacterium	8.489	32
+job_A	AF-A0A3M1TVA2-F1-model_v6	0.106	10	90	Bacteroidota bacterium	8.048	32
+job_A	AF-A0A4Z1BNF4-F1-model_v6	0.106	11.5	52	Marinobacter confluentis	7.629	32
+job_A	AF-A0A6B0CKY9-F1-model_v6	0.106	12.5	88	Staphylococcus aureus	7.233	32
+job_A	AF-A0A957JJB4-F1-model_v6	0.106	15.7	108	Anaerolineales bacterium	9.963	32
+job_A	AF-A0A923PLF2-F1-model_v6	0.106	14	107	Neolewinella lacunae	8.048	32
+job_A	AF-A0A7V5WEM1-F1-model_v6	0.106	8.8	102	Anaerolineae bacterium	8.489	32
+job_A	AF-A0A4P5YSP6-F1-model_v6	0.106	14.1	113	Verrucomicrobiota bacterium	5.842	32
+job_A	AF-A0A7Z1TNU5-F1-model_v6	0.106	13.2	121	Holophagae bacterium	9.963	32
+job_A	AF-A0A959G3S8-F1-model_v6	0.106	10	160	Saprospiraceae bacterium	4.473	32
+job_A	AF-A0A4Y6V7T4-F1-model_v6	0.106	8.9	112	Neokomagataea tanensis	8.954	32
+job_A	AF-A0A1E3Y5A0-F1-model_v6	0.106	10.3	116	Acidobacteria bacterium SCN 69-37	9.963	32
+job_A	AF-A0A346QYG4-F1-model_v6	0.106	6.9	101	Breoghania sp. L-A4	9.445	32
+job_A	AF-A0A7X7LE86-F1-model_v6	0.106	17.2	87	bacterium	6.5	32
+job_A	AF-A0A956WMP0-F1-model_v6	0.106	11.4	96	Anaerolineales bacterium	8.489	32
+job_A	AF-A0A7C1Z5Z8-F1-model_v6	0.106	14.5	55	Methylophaga sp.	7.233	32
+job_A	AF-A0A2V6NDK2-F1-model_v6	0.106	17.6	51	Verrucomicrobiota bacterium	8.489	32
+job_A	AF-A0A2D6QXE1-F1-model_v6	0.098	10.2	88	Acidobacteriota bacterium	8.048	31
+job_A	AF-A0A9E5UXY7-F1-model_v6	0.098	7.4	107	Anaerolineae bacterium	8.954	31
+job_A	AF-A0A6H9YKK2-F1-model_v6	0.098	8.3	96	Actinomadura rudentiformis	8.954	31
+job_A	AF-A0A344TJ47-F1-model_v6	0.098	13.3	112	Runella rosea	8.489	31
+job_A	AF-A0A966MRT9-F1-model_v6	0.098	9.3	75	Gemmatimonadaceae bacterium	6.5	31
+job_A	AF-A0A0A1DQ06-F1-model_v6	0.098	9	88	Pimelobacter simplex	6.857	31
+job_A	AF-A0A955U4N9-F1-model_v6	0.098	8.6	116	Myxococcales bacterium	9.963	31
+job_A	AF-A0A950Y5V6-F1-model_v6	0.098	15.4	84	Solirubrobacterales bacterium	9.963	31
+job_A	AF-A0A4Q6G141-F1-model_v6	0.098	9	110	Pseudomonadota bacterium	9.963	31
+job_A	AF-A0A1F9LQG1-F1-model_v6	0.098	10.8	148	Deltaproteobacteria bacterium RIFOXYA12_FULL_61_11	8.048	31
+job_A	AF-A0A0P1HSM7-F1-model_v6	0.098	7.4	54	Phaeobacter sp. CECT 5382	9.963	31
+job_A	AF-A0A0K8Q1C3-F1-model_v6	0.09	14	107	Arthrobacter sp. Hiyo6	8.048	30
+job_A	AF-A0A450YH92-F1-model_v6	0.09	9	55	Candidatus Kentron sp. SD	9.445	30
+job_A	AF-A0A170NKL0-F1-model_v6	0.09	7.3	109	Clostridium ljungdahlii	8.489	30
+job_A	AF-A0A967EKQ6-F1-model_v6	0.09	7.8	76	Planctomycetia bacterium	9.963	30
+job_A	AF-A0A832BNK5-F1-model_v6	0.09	10.9	82	Chitinophagaceae bacterium	8.954	30
+job_A	AF-A0A955U2A9-F1-model_v6	0.09	11.5	104	Myxococcales bacterium	9.963	30
+job_A	AF-A0A1C0ZWW0-F1-model_v6	0.09	7.8	89	Paenibacillus pectinilyticus	8.954	30
+job_A	AF-A0A1B9YBF9-F1-model_v6	0.09	13.7	102	Chryseobacterium sp. CBo1	8.489	30
+job_A	AF-A0A1D8T2J2-F1-model_v6	0.082	12.1	74	Rhodococcus sp. WMMA185	9.963	29
+job_A	AF-A0A7C7QIV1-F1-model_v6	0.082	9	121	Desulfobacterales bacterium	9.445	29
+job_A	AF-A0A965FD07-F1-model_v6	0.082	10.1	128	Actinomycetota bacterium	9.445	29
