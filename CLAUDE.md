@@ -175,3 +175,30 @@
      - [results/stage4/homologs/REPORT.md](results/stage4/homologs/REPORT.md) - A0A919JMV3 & A0A1L7CFB1 的 UHGG 同源搜索报告
      - [results/stage4/homologs/_batch_*.json](results/stage4/homologs/) - 增量 AF3 batch JSONs(part2/3/4/audit/scramble/citrobacter)以便延续
      - [scripts/stage4/](scripts/stage4/) - 所有 Stage 4 脚本(boltz rescreen、tier2 consolidator、AF3 integrate、final selection、UHGG search 等)
+- [2026-06-07] **Phase 5 扩展(5 个并行 track)+ Track D 对称 PD-1 pipeline Stage 1'-3' 完整跑通**(spec: `docs/superpowers/specs/2026-06-05-phase5-expansion.md`)。无 Modal 成本,纯本地 + 网络 + AF3 web 队列。
+  1. **Track A++(B. theta OMV family-level 验证 + Stage 4 cross-ref)**:**hallucination 教训**——首轮 Agent 文献搜索捏造了 PRIDE PXD051464 / Wei 2024 / Choi 2020 Science 等不存在的 dataset accession。REST API 直接验证后改用真实存在的 Sartorio 2023 *B. thetaiotaomicron* OMV 数据(PXD036181,4 个 carbon 条件 union 后 2543 OMV-detected proteins,**robust core 630 个全 4 条件检出**)。DUF3872 = **PF12988**(我之前误用 PF13880 是 ESCO acetyltransferase)。**Stage 4 Tier 2(358 候选)× B. theta OMV family cross-ref 发现 99/358 (28%) 有 OMV cargo class 家族匹配**(52 DUF + 43 Ig-fold + 4 lipoprotein),这给 Track B AF3 sweep **优先级**提供了实证依据。
+  2. **Track B(Stage 4 剩余 328 Tier 2 候选的 AF3 sweep)**:33 个 batch × 10 jobs 已就绪,等用户每日上传(~50-100 天)。
+  3. **Track C(jackhmmer 替代 HHpred 远端,因 UniRef30 50GB 在国内带宽太慢)**:**A0A941WGV7 在 UHGG 里找到 567 个远缘同源,其中 23 个肠 Bacteroidota**(mmseqs 之前 0 hit,jackhmmer profile-iterative 完胜)+ **62 个 AF3 jobs 在 10 batches 待传**。**A0A1L7CFB1 真孤儿**:UHGG 0 strict hits + 人源 0 hits → 纯**趋同进化**案例,湿实验框定为"非肠菌 Corynebacterium PD-L1 拟态独立起源"而非"广泛肠菌 mechanism"。
+  4. **Track D(PD-1 对称 pipeline 完整跑通到 Stage 3')**:
+     - Stage 1' search.foldseek.com 用 PD-1 full + IgV + taxfilter=2(Bacteria)→ **4869 raw hits**。无 taxfilter 时 top hits 全是脊椎动物 PD-1 旁系物(Stage 1 同样陷阱,重新提交)。
+     - Stage 2' full ∩ IgV 交集 + 人源同源过滤 → **287 strict candidates**(111 AFDB + 176 MGnify)。
+     - Stage 2'+ UHGG gut filter(AFDB 用 UniProt phylum,MGnify mgn_unresolved)→ **30 严格肠菌候选**。
+     - **6 个 dual-mechanism 候选**(同时在 PD-1 mimic Track D + PD-L1 mimic Stage 4 池):AF-A0AB34R2X7(*Sanguibacteroides justesenii* 肠 Bacteroidota,Stage 4 Tier 2 pass)、AF-A0A7X0R3R4(*Pontibacter sp.* Tf4,Tier 2)、AF-A0A7V2X7D6(*Cand. Hydrogenedentota*)、AF-A0A916CXW5(Phycisphaerales)、MGYP000285023581、MGYP000126085973。**dual-mechanism 是最强机制假设**——单蛋白同时拟态 PD-1 AND PD-L1 → 双 checkpoint 阻断。
+     - Stage 3' AF3 batches:28 jobs / 4 batches,priority sort 把 3 个 AFDB dual-mechanism 排在 top batch。
+     - 注意:NCBI lineage 加了 "Pseudomonadati"/"Bacillati" clade 层在 Bacteria 和 phylum 之间,phylum 提取要跳过 `-ati` 后缀。**Bug 修正**:之前 `endswith("eria")` 匹配会把 "Bacteria" 自身当 phylum——改用 known-phylum-set 白名单(35 个)。
+  5. **Track E(Citrobacter big-adhesin Ig 重复全扫)**:用预算 UHGG InterProScan 注释(PF17936 Bacterial Ig domain)直接抽 5 个肠菌巨型 adhesin 的 76 个 Ig 重复 → 10 个 AF3 batches。预期 7-15 个新候选(若 10% 通过率)。
+  6. **方法论教训(写入 PHASE5 SOP)**:(a)**任何 Agent 给的 accession 必须 REST API 验证后才能下游使用**——Phase 5 Track A 三连 hallucinate;(b)Foldseek `taxfilter=2` 必须传,否则脊椎动物 PD 旁系物饱和 top 1000;(c)HHsuite 50 GB UniRef30 在国内不实用,**jackhmmer vs UHGG-90 是最佳本地替代**(3 轮迭代,5-10 min,sensitivity ≈ HHsearch);(d)**taxfilter 应用 server-side 比 client-side 后过滤效率高 100×**(避免下载 1000 hits 后 99% 丢);(e)NCBI 最新 lineage 在 Bacteria 与 phylum 之间加 "Pseudomonadati"/"Bacillati" clade,需在 phylum 启发式跳过。
+  7. **GitHub remote**:配置 https://github.com/hxlgjhyg123-rgb/PD_1_bacteria_screening(private)。PAT 一次性用 `credential.helper=cache --timeout=600` 内存缓存推完 stage3-design + main,立即 `git credential-cache exit`,用户随即吊销 PAT。
+  8. **产物**:
+     - [docs/superpowers/specs/2026-06-05-phase5-expansion.md](docs/superpowers/specs/2026-06-05-phase5-expansion.md) - 5 track master spec
+     - [docs/superpowers/specs/2026-06-05-pd1-symmetric-design.md](docs/superpowers/specs/2026-06-05-pd1-symmetric-design.md) - Track D 完整 Stage 1'-5' 设计
+     - [results/phase5/tracks_A_omv/REPORT.md](results/phase5/tracks_A_omv/REPORT.md) + [btheta_omv_family_summary.md](results/phase5/tracks_A_omv/btheta_omv_family_summary.md) - OMV 验证完整报告
+     - [results/phase5/tracks_A_omv/stage4_tier2_omv_xref.tsv](results/phase5/tracks_A_omv/stage4_tier2_omv_xref.tsv) - 99/358 OMV-family 匹配候选
+     - [results/phase5/tracks_C_hhpred/A0A1L7CFB1_no_homologs_finding.md](results/phase5/tracks_C_hhpred/A0A1L7CFB1_no_homologs_finding.md) - 孤儿 finding
+     - [results/phase5/tracks_D_pd1_symmetric/stage2/stage2_pd1_pool_gut_filtered.tsv](results/phase5/tracks_D_pd1_symmetric/stage2/stage2_pd1_pool_gut_filtered.tsv) - 30 严格肠菌 PD-1 mimic 候选
+     - [results/phase5/tracks_D_pd1_symmetric/stage2/dual_mechanism_expanded.tsv](results/phase5/tracks_D_pd1_symmetric/stage2/dual_mechanism_expanded.tsv) - 6 dual-mechanism 候选
+     - [results/phase5/tracks_D_pd1_symmetric/stage3/_batch_pd1mimic_part0[1-4].json](results/phase5/tracks_D_pd1_symmetric/stage3/) - AF3 队列
+     - [results/phase5/tracks_C_hhpred/af3_batches/](results/phase5/tracks_C_hhpred/af3_batches/) - jackhmmer 62 distant homologs AF3 队列
+     - [results/phase5/tracks_E_ig_repeats/](results/phase5/tracks_E_ig_repeats/) - 76 Ig domains AF3 队列
+     - [results/phase5/tracks_B_af3_sweep/](results/phase5/tracks_B_af3_sweep/) - 328 Stage 4 Tier 2 sweep AF3 队列
+     - [scripts/phase5/](scripts/phase5/) - 所有 phase 5 脚本(15+ 个)
