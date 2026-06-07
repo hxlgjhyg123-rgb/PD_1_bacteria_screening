@@ -1,0 +1,288 @@
+target_id	source_db	fs_prob_full	fs_prob_igv	seq_identity_full	aln_length_full	organism	eval_full	eval_igv	human_homology	uhgg_genome_hint	lineage	phylum	gut_confirmed	also_in_stage4_strict
+AF-A0AB34R2X7-F1-model_v6	AFDB	1.0	1.0	10.8	120	Sanguibacteroides justesenii	6.723e-06	0.01132	no_hit		Sanguibacteroides justesenii	Bacteroidota	phylum_known	True
+AF-A0A7V2X7D6-F1-model_v6	AFDB	1.0	1.0	14.0	128	Candidatus Hydrogenedentota bacterium	0.01747	0.2938	no_hit		Candidatus Hydrogenedentota bacterium		False	True
+AF-A0A916CXW5-F1-model_v6	AFDB	1.0	1.0	17.0	117	Phycisphaerales bacterium	0.001634	0.3449	no_hit		Phycisphaerales bacterium		False	True
+MGYP000285023581	MGnify	1.0	1.0	18.1	121		1.719e-06	0.003428	no_hit				False	True
+MGYP000126085973	MGnify	1.0	1.0	10.6	122		3.855e-06	0.007238	no_hit				False	True
+AF-A0A7X0R3R4-F1-model_v6	AFDB	1.0	1.0	16.6	126	Pontibacter sp. Tf4	0.0002351	0.03121	no_hit		Pontibacter sp. Tf4		False	False
+AF-A0A938SRX3-F1-model_v6	AFDB	1.0	1.0	20.7	111	Phycisphaerae bacterium	8.449e-05	0.01645	soft_hgt		Phycisphaerae bacterium	Planctomycetota	phylum_known	False
+AF-A0A7X8EVX3-F1-model_v6	AFDB	1.0	1.0	17.2	116	Planctomycetota bacterium	0.001467	0.2133	no_hit		Planctomycetota bacterium		False	False
+AF-A0A0C3M8J7-F1-model_v6	AFDB	1.0	1.0	12.8	117	Sanguibacteroides justesenii	9.288e-06	0.009142	no_hit		Sanguibacteroides justesenii	Bacteroidota	phylum_known	False
+AF-A0AB34R3N8-F1-model_v6	AFDB	1.0	1.0	11.2	116	Sanguibacteroides justesenii	9.931e-05	0.05923	no_hit		Sanguibacteroides justesenii	Bacteroidota	phylum_known	False
+AF-A0A3C0NLJ8-F1-model_v6	AFDB	1.0	1.0	14.0	128	Clostridiales bacterium	0.0004251	0.07735	no_hit		Clostridiales bacterium		False	False
+AF-L7MTK9-F1-model_v6	AFDB	1.0	1.0	17.1	111	Escherichia coli	3.523e-06	0.0193	no_hit		Escherichia coli	Proteobacteria	phylum_known	False
+AF-A0A7Y5RYB3-F1-model_v6	AFDB	1.0	1.0	25.2	115	Phycisphaerae bacterium	0.0001372	0.0193	soft_hgt		Phycisphaerae bacterium	Planctomycetota	phylum_known	False
+AF-A0A9W4TQK2-F1-model_v6	AFDB	1.0	1.0	12.1	107	Commensalibacter communis	0.04605	0.05923	no_hit		Commensalibacter communis		False	False
+MGYP002748768339	MGnify	1.0	1.0	20.8	91		0.01716	0.001059	soft_hgt				False	False
+MGYP000319751593	MGnify	1.0	1.0	18.1	121		0.0001277	0.07188	no_hit				False	False
+MGYP000270397569	MGnify	1.0	1.0	13.4	119		2.984e-05	0.01892	no_hit				False	False
+MGYP000341481371	MGnify	1.0	1.0	15.1	119		3.108e-06	0.008054	no_hit				False	False
+MGYP003512957354	MGnify	1.0	1.0	18.4	114		9.631e-06	0.005254	no_hit				False	False
+MGYP000194041299	MGnify	1.0	1.0	14.7	95		0.0001277	0.005542	no_hit				False	False
+MGYP002716838700	MGnify	1.0	1.0	19.8	116		4.591e-05	0.003081	no_hit				False	False
+MGYP000666371355	MGnify	1.0	1.0	18.9	116		1.838e-05	0.01302	no_hit				False	False
+MGYP003573978435	MGnify	1.0	1.0	16.1	118		0.003412	0.02105	no_hit				False	False
+MGYP000565586783	MGnify	1.0	1.0	12.1	107		0.0001862	0.03404	no_hit				False	False
+MGYP001493360997	MGnify	1.0	1.0	17.5	120		3.653e-06	0.0005291	no_hit				False	False
+MGYP002751231270	MGnify	1.0	1.0	16.5	115		1.244e-06	0.001539	no_hit				False	False
+MGYP001796122541	MGnify	1.0	1.0	12.1	115		0.0009368	0.2454	no_hit				False	False
+MGYP001324091047	MGnify	1.0	1.0	18.6	102		7.867e-05	0.008961	no_hit				False	False
+MGYP001492417261	MGnify	1.0	1.0	17.6	119		1.404e-05	0.01374	no_hit				False	False
+MGYP002745321970	MGnify	1.0	1.0	17.3	115		1.132e-05	0.003814	no_hit				False	False
+MGYP003581385245	MGnify	1.0	1.0	24.3	115		7.357e-06	0.01996	soft_hgt				False	False
+MGYP000514788212	MGnify	1.0	1.0	11.2	125		2.132e-06	0.005846	no_hit				False	False
+MGYP000664808641	MGnify	1.0	1.0	14.5	117		0.001226	0.01528	no_hit				False	False
+MGYP001918260105	MGnify	1.0	1.0	17.5	114		0.0001277	0.003814	no_hit				False	False
+MGYP000220579503	MGnify	1.0	1.0	14.7	115		2.539e-05	0.004023	no_hit				False	False
+MGYP001638795166	MGnify	1.0	1.0	14.6	116		4.591e-05	0.05504	no_hit				False	False
+MGYP000565985389	MGnify	1.0	1.0	17.3	115		3.108e-06	0.03996	no_hit				False	False
+MGYP002787758808	MGnify	1.0	1.0	16.5	115		0.0005467	0.0117	no_hit				False	False
+MGYP001478886572	MGnify	1.0	1.0	22.9	109		6.972e-06	0.0005887	soft_hgt				False	False
+MGYP000225393030	MGnify	1.0	1.0	20.0	130		4.069e-06	0.01612	no_hit				False	False
+MGYP000915401324	MGnify	1.0	1.0	20.1	119		3.507e-05	0.009971	soft_hgt				False	False
+MGYP002260065826	MGnify	1.0	1.0	18.4	119		3.108e-06	0.006862	no_hit				False	False
+MGYP003571916744	MGnify	1.0	1.0	12.9	116		0.001605	0.3205	no_hit				False	False
+MGYP002790236167	MGnify	1.0	1.0	11.2	107		0.0001501	0.03996	no_hit				False	False
+MGYP000240942662	MGnify	1.0	1.0	17.6	113		0.001991	0.0469	no_hit				False	False
+MGYP000276610153	MGnify	1.0	1.0	19.6	117		0.0004909	0.01996	no_hit				False	False
+MGYP000642655971	MGnify	1.0	1.0	15.5	122		3.653e-06	0.0002643	no_hit				False	False
+MGYP002749662501	MGnify	1.0	1.0	20.0	95		0.0003023	2.523e-05	no_hit				False	False
+MGYP000251836756	MGnify	1.0	1.0	15.3	117		4.35e-05	0.03591	no_hit				False	False
+MGYP002477815948	MGnify	1.0	1.0	22.6	97		0.0004177	5.327e-05	soft_hgt				False	False
+MGYP000264121454	MGnify	1.0	1.0	21.3	103		8.302e-05	0.00325	soft_hgt				False	False
+MGYP000633415284	MGnify	1.0	1.0	15.1	119		2.828e-05	0.03996	no_hit				False	False
+MGYP000645604339	MGnify	1.0	1.0	20.1	104		6.342e-05	0.007238	soft_hgt				False	False
+MGYP000204673065	MGnify	1.0	1.0	15.3	111		6.26e-06	0.003428	no_hit				False	False
+MGYP002338491593	MGnify	1.0	1.0	20.7	111		7.867e-05	0.07188	soft_hgt				False	False
+MGYP000980362022	MGnify	1.0	1.0	14.5	103		0.0001862	0.01449	no_hit				False	False
+MGYP000043653193	MGnify	1.0	1.0	15.8	120		6.693e-05	0.0469	no_hit				False	False
+MGYP000597364815	MGnify	1.0	1.0	20.5	117		0.001101	0.05218	soft_hgt				False	False
+MGYP002423982667	MGnify	1.0	1.0	18.0	122		4.591e-05	0.0469	no_hit				False	False
+MGYP000356624913	MGnify	1.0	1.0	15.1	86		0.001162	0.0001819	no_hit				False	False
+MGYP003588180827	MGnify	1.0	1.0	17.6	130		8.194e-06	0.006862	no_hit				False	False
+MGYP002790014528	MGnify	1.0	1.0	18.4	125		1.482e-05	0.01996	no_hit				False	False
+MGYP002539108748	MGnify	1.0	1.0	17.3	121		1.608e-07	0.000655	no_hit				False	False
+MGYP000704187266	MGnify	1.0	1.0	15.1	119		4.531e-06	0.006862	no_hit				False	False
+MGYP002786692369	MGnify	1.0	1.0	15.4	110		0.01911	0.1045	no_hit				False	False
+MGYP002477874525	MGnify	1.0	1.0	17.7	135		1.195e-05	0.00325	no_hit				False	False
+MGYP003406726463	MGnify	1.0	1.0	17.0	117		1.814e-06	0.002488	no_hit				False	False
+MGYP003336271154	MGnify	1.0	1.0	18.4	114		2.984e-05	0.03059	no_hit				False	False
+MGYP002080013784	MGnify	1.0	1.0	15.5	122		2.506e-06	0.001243	no_hit				False	False
+MGYP000751367257	MGnify	1.0	1.0	14.5	124		2.679e-05	0.01612	no_hit				False	False
+MGYP002338492541	MGnify	1.0	1.0	24.2	99		0.0001501	0.0008109	soft_hgt				False	False
+MGYP002717266696	MGnify	1.0	1.0	15.9	113		1.564e-05	0.001623	no_hit				False	False
+MGYP001942925019	MGnify	1.0	1.0	16.5	127		3.507e-05	0.02343	no_hit				False	False
+MGYP000343259039	MGnify	1.0	1.0	18.5	113		0.0001348	0.02607	no_hit				False	False
+MGYP002715606094	MGnify	1.0	1.0	13.8	101		0.01057	0.06815	no_hit				False	False
+MGYP000333161568	MGnify	1.0	1.0	21.6	111		2.644e-06	0.001117	soft_hgt				False	False
+MGYP000182916774	MGnify	1.0	1.0	15.8	120		1.386e-06	0.001311	no_hit				False	False
+MGYP000378625073	MGnify	1.0	1.0	14.1	120		2.539e-05	0.03227	no_hit				False	False
+MGYP000656683666	MGnify	1.0	1.0	14.4	118		9.246e-05	0.008495	no_hit				False	False
+MGYP001577123873	MGnify	1.0	1.0	21.7	115		5.113e-05	0.05504	soft_hgt				False	False
+MGYP001507017342	MGnify	1.0	1.0	20.1	114		9.631e-06	0.008961	soft_hgt				False	False
+MGYP001318994851	MGnify	1.0	1.0	16.2	117		0.0002715	0.002769	no_hit				False	False
+MGYP000638151903	MGnify	1.0	1.0	12.8	109		0.0004408	0.09902	no_hit				False	False
+MGYP000211731799	MGnify	1.0	1.0	14.6	116		3.323e-05	0.009971	no_hit				False	False
+MGYP001796198515	MGnify	1.0	1.0	12.6	126		0.0002715	0.03404	no_hit				False	False
+MGYP000188133449	MGnify	1.0	1.0	10.0	120		0.0002715	0.07582	no_hit				False	False
+MGYP000488204394	MGnify	1.0	1.0	17.6	119		3.653e-06	0.0009518	no_hit				False	False
+MGYP000574868593	MGnify	1.0	1.0	20.9	105		0.001694	0.07188	soft_hgt				False	False
+MGYP000314944008	MGnify	1.0	1.0	15.4	123		1.742e-05	0.01996	no_hit				False	False
+MGYP000014162061	MGnify	1.0	1.0	16.2	117		0.0001584	0.1518	no_hit				False	False
+MGYP000275263142	MGnify	1.0	1.0	17.8	95		0.001605	0.03059	no_hit				False	False
+MGYP000411204874	MGnify	1.0	1.0	14.4	83		0.006871	0.02471	no_hit				False	False
+MGYP000688441967	MGnify	1.0	1.0	15.9	113		0.0002437	0.06815	no_hit				False	False
+MGYP001794290692	MGnify	1.0	1.0	16.5	115		0.0001501	0.1045	no_hit				False	False
+MGYP002153705097	MGnify	1.0	1.0	19.4	108		8.761e-05	0.1518	no_hit				False	False
+MGYP000524853659	MGnify	1.0	1.0	21.9	82		0.000797	0.004981	soft_hgt				False	False
+MGYP000670569091	MGnify	1.0	1.0	14.8	121		1.059e-06	0.0002788	no_hit				False	False
+MGYP002751091908	MGnify	1.0	1.0	15.2	118		2.02e-06	0.0006909	no_hit				False	False
+MGYP001128268662	MGnify	1.0	1.0	10.6	122		2.539e-05	0.01996	no_hit				False	False
+MGYP000696045493	MGnify	1.0	1.0	16.1	118		6.881e-07	0.001004	no_hit				False	False
+MGYP003689777953	MGnify	1.0	1.0	19.6	117		9.382e-08	0.0009023	no_hit				False	False
+MGYP002653979592	MGnify	1.0	1.0	21.4	112		3.323e-05	0.002769	soft_hgt				False	False
+MGYP000017365792	MGnify	1.0	1.0	14.1	113		7.454e-05	0.03227	no_hit				False	False
+MGYP000188136740	MGnify	1.0	1.0	9.8	122		0.0006426	0.1162	no_hit				False	False
+MGYP001023033076	MGnify	1.0	1.0	13.9	115		4.35e-05	0.01794	no_hit				False	False
+MGYP003385730846	MGnify	1.0	1.0	18.9	116		8.302e-05	0.0008554	no_hit				False	False
+MGYP000129860075	MGnify	1.0	1.0	17.2	116		2.945e-06	0.0005291	no_hit				False	False
+MGYP002714642984	MGnify	1.0	1.0	11.3	123		0.0001423	0.0646	no_hit				False	False
+MGYP002213401395	MGnify	1.0	1.0	19.4	118		5.854e-07	0.0003102	no_hit				False	False
+MGYP000386464039	MGnify	1.0	1.0	15.5	122		1.003e-06	0.001178	no_hit				False	False
+MGYP000642655676	MGnify	1.0	1.0	19.8	121		0.003233	0.089	no_hit				False	False
+MGYP000352120464	MGnify	1.0	1.0	13.9	122		0.0003958	0.1439	no_hit				False	False
+MGYP002649546786	MGnify	1.0	1.0	19.3	119		1.482e-05	0.004244	no_hit				False	False
+MGYP001221582916	MGnify	1.0	1.0	17.0	117		6.693e-05	0.04446	no_hit				False	False
+MGYP000277014358	MGnify	1.0	1.0	26.5	83		0.003412	0.0002252	soft_hgt				False	False
+MGYP003684521115	MGnify	1.0	1.0	14.6	116		0.0004408	0.1601	no_hit				False	False
+MGYP001278053517	MGnify	1.0	1.0	14.6	116		0.001162	0.1226	no_hit				False	False
+MGYP003640172089	MGnify	1.0	1.0	10.3	116		2.539e-05	0.04215	no_hit				False	False
+MGYP000090608351	MGnify	1.0	1.0	9.0	121		0.0001348	0.1982	no_hit				False	False
+MGYP000323470740	MGnify	1.0	1.0	19.2	130		8.302e-05	0.0117	no_hit				False	False
+MGYP003573090411	MGnify	1.0	1.0	15.5	116		2.679e-05	0.0117	no_hit				False	False
+MGYP002745521891	MGnify	1.0	1.0	19.8	111		4.122e-05	0.004023	no_hit				False	False
+MGYP002378879464	MGnify	1.0	1.0	16.3	122		4.531e-06	0.0007688	no_hit				False	False
+MGYP003571908596	MGnify	1.0	1.0	19.3	119		0.0002437	0.029	no_hit				False	False
+MGYP000303147831	MGnify	1.0	1.0	16.5	115		0.0001348	0.1689	no_hit				False	False
+MGYP000990026376	MGnify	1.0	1.0	12.5	112		8.647e-06	0.0007288	no_hit				False	False
+AF-A0A7V2X7Q7-F1-model_v6	AFDB	1.0	0.999	16.2	117	Candidatus Hydrogenedentota bacterium	0.001467	0.7283	no_hit		Candidatus Hydrogenedentota bacterium		False	False
+MGYP000364035709	MGnify	1.0	0.999	14.7	122		0.001043	0.2454	no_hit				False	False
+MGYP003330614046	MGnify	1.0	0.999	14.5	131		0.000797	0.2206	no_hit				False	False
+MGYP001099905414	MGnify	1.0	0.997	16.9	112		0.008075	0.3566	no_hit				False	False
+MGYP000503659631	MGnify	1.0	0.996	22.0	136		0.0002074	0.1982	soft_hgt				False	False
+MGYP003326125609	MGnify	1.0	0.994	15.7	114		0.0003367	0.5182	no_hit				False	False
+MGYP000517362586	MGnify	1.0	0.991	10.7	121		0.00651	0.7139	no_hit				False	False
+MGYP003573281095	MGnify	1.0	0.991	8.8	113		0.0004909	0.4657	no_hit				False	False
+AF-A0A919JMH5-F1-model_v6	AFDB	1.0	0.984	14.0	114	Actinoplanes nipponensis	0.004545	1.116	no_hit		Actinoplanes nipponensis	Actinomycetota	phylum_known	False
+AF-A0A538K985-F1-model_v6	AFDB	1.0	0.981	18.2	115	Actinomycetes bacterium	0.0004486	0.3838	no_hit		Actinomycetes bacterium		False	False
+AF-A0A2E7FMP4-F1-model_v6	AFDB	1.0	0.971	12.3	113	Opitutaceae bacterium	0.02287	2.918	no_hit		Opitutaceae bacterium		False	False
+AF-A0A538KSU2-F1-model_v6	AFDB	1.0	0.961	11.2	116	Actinomycetes bacterium	0.01334	1.003	no_hit		Actinomycetes bacterium		False	False
+MGYP000694299983	MGnify	1.0	0.956	12.5	127		0.0005467	0.4913	no_hit				False	False
+MGYP003378405545	MGnify	1.0	0.956	11.8	110		0.001694	0.6768	no_hit				False	False
+AF-A0A6C0GMC4-F1-model_v6	AFDB	1.0	0.949	6.8	116	Rhodocytophaga rosea	0.008674	2.008	no_hit		Rhodocytophaga rosea		False	False
+AF-A0A2E8HMB7-F1-model_v6	AFDB	1.0	0.949	12.0	116	Gemmatimonadota bacterium	0.01264	1.904	no_hit		Gemmatimonadota bacterium		False	False
+AF-A0A838LJB6-F1-model_v6	AFDB	1.0	0.941	11.6	112	Nocardioides sp. CGMCC 1.13656	0.07477	2.235	no_hit		Nocardioides sp. CGMCC 1.13656		False	False
+AF-A0A349N9T8-F1-model_v6	AFDB	1.0	0.933	11.5	113	Opitutia bacterium	0.04364	3.811	no_hit		Opitutia bacterium		False	False
+AF-D3F4V7-F1-model_v6	AFDB	1.0	0.923	14.4	118	Conexibacter woesei DSM 14684	0.003664	1.805	no_hit		Conexibacter woesei DSM 14684		False	False
+AF-A0A958HTJ1-F1-model_v6	AFDB	1.0	0.912	12.0	125	Anaerolineae bacterium	0.002382	0.2938	no_hit		Anaerolineae bacterium		False	False
+AF-A0A838GYB2-F1-model_v6	AFDB	1.0	0.912	16.2	111	Euzebyales bacterium	0.005638	2.235	no_hit		Euzebyales bacterium		False	False
+AF-A0A6J4N067-F1-model_v6	AFDB	1.0	0.887	8.8	113	uncultured Phycisphaerae bacterium	0.01486	2.357	no_hit		uncultured Phycisphaerae bacterium	Planctomycetota	phylum_known	False
+AF-A0A2I0STD9-F1-model_v6	AFDB	1.0	0.887	15.9	113	Streptomyces populi	0.006993	2.008	no_hit		Streptomyces populi	Actinomycetota	phylum_known	False
+MGYP000589594985	MGnify	1.0	0.872	7.0	114		0.00275	0.9834	no_hit				False	False
+AF-A0A931C3S6-F1-model_v6	AFDB	1.0	0.855	14.1	120	Pontibacter rufus	0.003472	0.5287	no_hit		Pontibacter rufus		False	False
+AF-A0A3D4H6B8-F1-model_v6	AFDB	1.0	0.837	9.7	113	Opitutia bacterium	0.05412	6.162	no_hit		Opitutia bacterium		False	False
+AF-A0A923Q4S3-F1-model_v6	AFDB	1.0	0.837	13.2	113	Frankiales bacterium	0.003472	4.02	no_hit		Frankiales bacterium		False	False
+AF-A0A971PH29-F1-model_v6	AFDB	1.0	0.795	11.9	117	Chlamydiota bacterium	0.007788	3.613	no_hit		Chlamydiota bacterium		False	False
+MGYP003292351615	MGnify	1.0	0.795	6.7	118		0.001162	0.5466	no_hit				False	False
+AF-A0A2E7RKG8-F1-model_v6	AFDB	1.0	0.747	17.3	121	Planctomycetota bacterium	0.008219	0.8548	no_hit		Planctomycetota bacterium		False	False
+MGYP000291578788	MGnify	1.0	0.747	10.0	120		0.01541	0.3968	no_hit				False	False
+AF-A0A949HCF0-F1-model_v6	AFDB	1.0	0.72	9.8	112	Acidobacteriota bacterium	0.01135	1.904	no_hit		Acidobacteriota bacterium		False	False
+MGYP003494914810	MGnify	1.0	0.72	11.2	116		0.001366	3.183	no_hit				False	False
+AF-A0AAU7AP22-F1-model_v6	AFDB	1.0	0.692	10.3	116	Paraconexibacter sp. AEG42_29	0.0486	6.5	no_hit		Paraconexibacter sp. AEG42_29		False	False
+MGYP000930386115	MGnify	1.0	0.692	11.1	117		0.009491	3.183	no_hit				False	False
+AF-A0A955TCP3-F1-model_v6	AFDB	1.0	0.632	7.2	124	Candidatus Omnitrophota bacterium	0.00966	2.118	no_hit		Candidatus Omnitrophota bacterium		False	False
+AF-A0A7W0MU95-F1-model_v6	AFDB	1.0	0.601	12.7	118	Solirubrobacterales bacterium	0.001548	0.31	no_hit		Solirubrobacterales bacterium		False	False
+MGYP001309606949	MGnify	1.0	0.601	11.2	125		0.01242	2.311	no_hit				False	False
+AF-A0AAP6BJR3-F1-model_v6	AFDB	1.0	0.569	12.9	116	Streptomyces acidiscabies	0.109	3.811	no_hit		Streptomyces acidiscabies	Actinomycetota	phylum_known	False
+MGYP001395809163	MGnify	1.0	0.505	8.0	125		0.02129	1.866	no_hit				False	False
+MGYP001590192277	MGnify	1.0	0.473	15.0	120		0.007652	0.4186	no_hit				False	False
+AF-A0A5C7GGE1-F1-model_v6	AFDB	1.0	0.442	11.6	120	Seonamhaeicola maritimus	0.005638	2.486	no_hit		Seonamhaeicola maritimus		False	False
+AF-A0A933PG64-F1-model_v6	AFDB	1.0	0.411	8.1	122	Actinomycetota bacterium	0.01198	4.02	no_hit		Actinomycetota bacterium		False	False
+AF-A0A135L1I6-F1-model_v6	AFDB	1.0	0.411	9.8	112	Tepidibacillus decaturensis	0.0486	3.425	no_hit		Tepidibacillus decaturensis		False	False
+AF-A0A6J4RIV8-F1-model_v6	AFDB	1.0	0.411	17.5	120	uncultured Solirubrobacteraceae bacterium	0.004081	1.003	no_hit		uncultured Solirubrobacteraceae bacterium		False	False
+AF-A0A9D5PSX1-F1-model_v6	AFDB	1.0	0.353	11.9	117	Oscillospiraceae bacterium	0.004307	8.954	no_hit		Oscillospiraceae bacterium		False	False
+AF-A0A6G8FJX4-F1-model_v6	AFDB	1.0	0.353	14.1	127	Leucobacter insecticola	0.005342	2.918	no_hit		Leucobacter insecticola		False	False
+MGYP001388146749	MGnify	1.0	0.353	14.1	127		0.005846	7.479	no_hit				False	False
+AF-A0A957LCK5-F1-model_v6	AFDB	1.0	0.233	15.4	123	Anaerolineales bacterium	0.009154	7.233	no_hit		Anaerolineales bacterium		False	False
+MGYP001410242107	MGnify	1.0	0.233	16.1	142		0.001694	2.311	no_hit				False	False
+AF-B1ZMZ1-F1-model_v6	AFDB	1.0	0.126	13.2	113	Opitutus terrae PB90-1	0.07891	7.233	no_hit		Opitutus terrae PB90-1		False	False
+MGYP003383274189	MGnify	1.0	0.09	13.2	113		0.04287	9.767	no_hit				False	False
+MGYP000076506008	MGnify	0.999	0.933	12.3	121		0.01811	0.5766	no_hit				False	False
+AF-A0A7C1GS25-F1-model_v6	AFDB	0.999	0.872	7.9	113	Candidatus Hydrogenedentota bacterium	0.06028	3.613	no_hit		Candidatus Hydrogenedentota bacterium		False	False
+AF-A0A524BGD6-F1-model_v6	AFDB	0.999	0.817	13.2	113	Actinomycetales bacterium mxb001	0.109	8.489	no_hit		Actinomycetales bacterium mxb001		False	False
+AF-E6U581-F1-model_v6	AFDB	0.999	0.663	16.4	128	Ethanoligenens harbinense YUAN-3	0.0486	3.078	no_hit		Ethanoligenens harbinense YUAN-3		False	False
+AF-A0A6N7PDS1-F1-model_v6	AFDB	0.999	0.632	9.4	138	Chitinophaga sp. SYP-B3965	0.005062	1.003	no_hit		Chitinophaga sp. SYP-B3965		False	False
+AF-A0A7V4ZDK2-F1-model_v6	AFDB	0.999	0.411	15.8	126	Anaerolineae bacterium	0.03518	6.5	no_hit		Anaerolineae bacterium		False	False
+AF-A0A1F4ZW28-F1-model_v6	AFDB	0.999	0.277	13.4	126	Candidatus Amesbacteria bacterium RIFOXYB1_FULL_44_23	0.01019	2.008	no_hit		Candidatus Amesbacteria bacterium RIFOXYB1_FULL_44_23		False	False
+MGYP003315579593	MGnify	0.999	0.164	9.5	115		0.05612	3.941	no_hit				False	False
+AF-A0A3N5FZH2-F1-model_v6	AFDB	0.999	0.116	13.6	139	bacterium	0.004797	6.857	no_hit		bacterium		False	False
+MGYP000314038530	MGnify	0.999	0.098	7.2	124		0.01311	9.259	no_hit				False	False
+AF-A0A3M1F1L0-F1-model_v6	AFDB	0.998	0.9	14.5	124	Caldilineae bacterium	0.02053	0.7682	no_hit		Caldilineae bacterium		False	False
+AF-A0A3A0DC95-F1-model_v6	AFDB	0.998	0.747	11.6	120	Planctomycetota bacterium	0.03918	4.241	no_hit		Planctomycetota bacterium		False	False
+AF-A0A521KE71-F1-model_v6	AFDB	0.998	0.663	9.2	141	Planctomycetota bacterium	0.1868	5.538	no_hit		Planctomycetota bacterium		False	False
+AF-A0A3A0DI05-F1-model_v6	AFDB	0.998	0.411	12.6	119	Planctomycetota bacterium	0.05412	7.629	no_hit		Planctomycetota bacterium		False	False
+MGYP001355037746	MGnify	0.997	0.997	17.9	128		0.008522	0.0646	no_hit				False	False
+AF-Q7WWL1-F1-model_v6	AFDB	0.997	0.473	10.7	121	Salinivibrio costicola	0.03713	1.622	no_hit		Salinivibrio costicola		False	False
+AF-A0A2E5I7C3-F1-model_v6	AFDB	0.997	0.277	15.3	143	Fidelibacterota bacterium	0.01264	1.622	no_hit		Fidelibacterota bacterium		False	False
+AF-A0A5C4PME4-F1-model_v6	AFDB	0.996	0.949	15.0	120	Pasteurellaceae bacterium USgator41	0.05712	0.5882	no_hit		Pasteurellaceae bacterium USgator41		False	False
+MGYP002621454502	MGnify	0.996	0.569	12.0	124		0.01057	1.677	no_hit				False	False
+MGYP002015169824	MGnify	0.996	0.569	11.8	144		0.00275	0.2206	no_hit				False	False
+AF-A0A957IT04-F1-model_v6	AFDB	0.996	0.326	8.8	125	Anaerolineales bacterium	0.01843	4.718	no_hit		Anaerolineales bacterium		False	False
+AF-A0A957K8X7-F1-model_v6	AFDB	0.996	0.301	10.9	128	Anaerolineales bacterium	0.04605	6.162	no_hit		Anaerolineales bacterium		False	False
+AF-A0A957JFR8-F1-model_v6	AFDB	0.995	0.411	13.4	126	Anaerolineales bacterium	0.03713	4.02	no_hit		Anaerolineales bacterium		False	False
+MGYP003622223007	MGnify	0.995	0.353	13.5	118		0.006871	3.736	no_hit				False	False
+MGYP000510099753	MGnify	0.995	0.233	11.9	134		0.008075	2.437	no_hit				False	False
+MGYP000450169366	MGnify	0.994	0.164	14.3	146		0.009491	2.712	no_hit				False	False
+MGYP001407333308	MGnify	0.994	0.116	8.9	145		0.009491	5.429	no_hit				False	False
+AF-A0A957JV39-F1-model_v6	AFDB	0.993	0.537	12.8	117	Anaerolineales bacterium	0.07477	3.425	no_hit		Anaerolineales bacterium		False	False
+AF-A0A1F4Z9W0-F1-model_v6	AFDB	0.993	0.382	12.5	128	Candidatus Amesbacteria bacterium RIFCSPLOWO2_01_FULL_48_25	0.1427	4.718	no_hit		Candidatus Amesbacteria bacterium RIFCSPLOWO2_01_FULL_48_25		False	False
+MGYP000126620636	MGnify	0.993	0.254	13.6	125		0.1015	7.09	no_hit				False	False
+AF-A0A7Y9J9K9-F1-model_v6	AFDB	0.993	0.233	19.4	118	Nocardioides panaciterrulae	0.06361	9.963	no_hit		Nocardioides panaciterrulae		False	False
+MGYP000319756787	MGnify	0.992	0.301	12.5	127		0.02129	6.721	no_hit				False	False
+AF-A0A957JLQ9-F1-model_v6	AFDB	0.992	0.254	11.2	124	Anaerolineales bacterium	0.03159	3.811	no_hit		Anaerolineales bacterium		False	False
+MGYP001220897478	MGnify	0.992	0.254	9.1	142		0.009491	1.507	no_hit				False	False
+AF-A0A956RMN0-F1-model_v6	AFDB	0.992	0.179	14.2	119	Candidatus Eiseniibacteriota bacterium	0.01486	3.811	no_hit		Candidatus Eiseniibacteriota bacterium		False	False
+AF-A0A7Y5DXP8-F1-model_v6	AFDB	0.991	0.326	10.3	135	Polyangiaceae bacterium	0.04605	1.538	no_hit		Polyangiaceae bacterium		False	False
+MGYP001082653618	MGnify	0.99	0.126	14.4	125		0.04525	7.889	no_hit				False	False
+MGYP003995097703	MGnify	0.988	0.254	10.2	146		0.006871	1.218	no_hit				False	False
+AF-A0A534T7E9-F1-model_v6	AFDB	0.988	0.196	11.6	129	Deltaproteobacteria bacterium	0.01135	6.162	no_hit		Deltaproteobacteria bacterium		False	False
+MGYP001120373409	MGnify	0.988	0.164	7.7	142		0.04287	3.358	no_hit				False	False
+AF-A0A957HYB3-F1-model_v6	AFDB	0.984	0.353	10.0	120	Anaerolineales bacterium	0.07085	4.977	no_hit		Anaerolineales bacterium		False	False
+AF-A0A957IWU6-F1-model_v6	AFDB	0.984	0.196	12.0	124	Anaerolineales bacterium	0.09274	9.963	no_hit		Anaerolineales bacterium		False	False
+AF-A0A916LL51-F1-model_v6	AFDB	0.984	0.196	11.2	125	Candidatus Kryptobacter tengchongensis	0.05129	2.008	no_hit		Candidatus Kryptobacter tengchongensis		False	False
+AF-A0A971PIP1-F1-model_v6	AFDB	0.981	0.912	16.2	129	Chlamydiota bacterium	0.06028	0.4504	no_hit		Chlamydiota bacterium		False	False
+MGYP001494009762	MGnify	0.981	0.164	11.1	143		0.02017	3.358	no_hit				False	False
+AF-A0A832BNK5-F1-model_v6	AFDB	0.981	0.09	10.2	107	Chitinophagaceae bacterium	0.07085	8.954	no_hit		Chitinophagaceae bacterium		False	False
+AF-A0A919NXA0-F1-model_v6	AFDB	0.978	0.692	12.6	111	Paractinoplanes tereljensis	0.5484	7.233	no_hit		Paractinoplanes tereljensis		False	False
+AF-A0A973GN90-F1-model_v6	AFDB	0.978	0.254	12.3	146	Nitrospirota bacterium	0.08788	9.963	no_hit		Nitrospirota bacterium		False	False
+MGYP001455152843	MGnify	0.978	0.15	9.0	143		0.02502	3.542	no_hit				False	False
+MGYP003322122164	MGnify	0.978	0.082	10.8	148		0.02129	9.767	no_hit				False	False
+AF-A0A7G9FQD3-F1-model_v6	AFDB	0.975	0.795	6.0	115	Wujia chipingensis	0.1971	1.242	no_hit		Wujia chipingensis		False	False
+AF-A0A1G2BEQ2-F1-model_v6	AFDB	0.975	0.353	13.7	138	Candidatus Kerfeldbacteria bacterium RIFOXYB2_FULL_38_14	0.03918	1.538	no_hit		Candidatus Kerfeldbacteria bacterium RIFOXYB2_FULL_38_14		False	False
+AF-A0A497D8L7-F1-model_v6	AFDB	0.971	0.254	5.6	159	Bacteroidota bacterium	0.09274	8.954	no_hit		Bacteroidota bacterium		False	False
+AF-A0A800G2F3-F1-model_v6	AFDB	0.967	0.214	17.1	128	Planctomycetota bacterium	0.02993	4.473	no_hit		Planctomycetota bacterium		False	False
+AF-A0A934V9P3-F1-model_v6	AFDB	0.961	1.0	14.5	103	Haloferula rosea	0.397	0.05923	no_hit		Haloferula rosea		False	False
+MGYP000063348020	MGnify	0.961	0.126	10.9	128		0.03275	3.358	no_hit				False	False
+AF-A0A2N5LZH7-F1-model_v6	AFDB	0.956	0.411	14.5	110	Peribacillus deserti	0.1281	2.357	no_hit		Peribacillus deserti		False	False
+AF-A0A1H6F513-F1-model_v6	AFDB	0.956	0.382	8.6	93	Candidatus Venteria ishoeyi	0.258	1.904	no_hit		Candidatus Venteria ishoeyi		False	False
+AF-A0A918TGJ6-F1-model_v6	AFDB	0.941	0.999	9.8	102	Roseibacillus persicicus	0.4421	0.1468	no_hit		Roseibacillus persicicus		False	False
+MGYP000850508625	MGnify	0.941	0.992	7.2	111		0.4584	0.3038	no_hit				False	False
+AF-A0A1G2X600-F1-model_v6	AFDB	0.941	0.961	11.3	123	Planctomycetes bacterium GWC2_39_26	0.2317	0.7283	no_hit		Planctomycetes bacterium GWC2_39_26		False	False
+AF-A0A258HYJ9-F1-model_v6	AFDB	0.941	0.473	11.9	134	Novosphingobium sp. 32-60-15	0.1033	1.178	no_hit		Novosphingobium sp. 32-60-15		False	False
+AF-A0A7X8IES1-F1-model_v6	AFDB	0.933	0.301	9.7	123	Planctomycetota bacterium	0.1214	7.233	no_hit		Planctomycetota bacterium		False	False
+MGYP002763374452	MGnify	0.923	0.411	12.6	134		0.09616	1.094	no_hit				False	False
+AF-A0A2E5I7V0-F1-model_v6	AFDB	0.923	0.138	11.6	146	Fidelibacterota bacterium	0.0486	4.977	no_hit		Fidelibacterota bacterium		False	False
+AF-A0A1G1M1I4-F1-model_v6	AFDB	0.912	0.411	15.1	86	Nitrospirae bacterium RIFCSPLOWO2_12_FULL_63_8	0.3564	1.904	no_hit		Nitrospirae bacterium RIFCSPLOWO2_12_FULL_63_8		False	False
+MGYP002347481105	MGnify	0.9	0.214	6.3	110		0.1739	2.712	no_hit				False	False
+AF-A0A317FQV6-F1-model_v6	AFDB	0.9	0.196	14.7	115	Pseudoalteromonas sp. meg-B1	0.32	3.247	no_hit		Pseudoalteromonas sp. meg-B1		False	False
+MGYP003611983695	MGnify	0.887	0.99	17.2	87		0.2157	0.06124	no_hit				False	False
+AF-A0A0Q4QXD3-F1-model_v6	AFDB	0.887	0.254	9.7	113	Sphingomonas sp. Leaf242	0.08788	2.357	no_hit		Sphingomonas sp. Leaf242		False	False
+MGYP002868379711	MGnify	0.887	0.164	11.5	138		0.2402	8.321	no_hit				False	False
+AF-A0A3A9CB59-F1-model_v6	AFDB	0.872	0.196	11.2	124	bacterium C-53	0.2723	6.857	no_hit		bacterium C-53		False	False
+MGYP003381742922	MGnify	0.872	0.164	9.4	137		0.1259	8.321	no_hit				False	False
+MGYP001591071582	MGnify	0.872	0.09	8.1	148		0.07753	5.727	no_hit				False	False
+AF-A0AAU2TI66-F1-model_v6	AFDB	0.855	0.233	11.8	110	Streptomyces sp. NBC_00015	1.046	7.233	no_hit		Streptomyces sp. NBC_00015	Actinomycetota	phylum_known	False
+AF-A0A7V6AR40-F1-model_v6	AFDB	0.837	0.326	11.1	117	Candidatus Zixiibacteriota bacterium	0.4189	5.25	no_hit		Candidatus Zixiibacteriota bacterium		False	False
+MGYP001378629142	MGnify	0.795	0.992	9.5	94		0.9743	0.5766	no_hit				False	False
+MGYP003388608205	MGnify	0.795	0.986	8.5	105		0.5388	0.2327	no_hit				False	False
+MGYP000038172628	MGnify	0.795	0.126	10.4	134		0.1648	6.041	no_hit				False	False
+AF-A0A959FL39-F1-model_v6	AFDB	0.772	0.277	10.7	130	Lewinella sp.	0.6802	9.445	no_hit		Lewinella sp.		False	False
+MGYP000980841466	MGnify	0.747	0.99	7.8	115		0.4116	0.2206	no_hit				False	False
+AF-A0A2A2Q8P8-F1-model_v6	AFDB	0.747	0.933	10.3	87	Verrucomicrobiia bacterium Tous-C4TDCM	2.347	0.8103	no_hit		Verrucomicrobiia bacterium Tous-C4TDCM		False	False
+AF-A0A7Z9ULB8-F1-model_v6	AFDB	0.747	0.442	10.4	134	Fidelibacterota bacterium	0.3564	0.6545	no_hit		Fidelibacterota bacterium		False	False
+AF-A0A1J5IXD4-F1-model_v6	AFDB	0.747	0.254	9.6	125	Zetaproteobacteria bacterium CG2_30_46_52	0.2445	3.247	no_hit		Zetaproteobacteria bacterium CG2_30_46_52		False	False
+MGYP001130692806	MGnify	0.747	0.126	10.0	129		0.4838	7.479	no_hit				False	False
+AF-A0A4Q2XGZ7-F1-model_v6	AFDB	0.72	0.956	10.9	110	Verrucomicrobiaceae bacterium	1.892	1.622	no_hit		Verrucomicrobiaceae bacterium	Verrucomicrobiota	phylum_known	False
+MGYP000916898889	MGnify	0.692	0.956	10.8	83		1.209	0.3381	no_hit				False	False
+AF-A0A4Q2XHG6-F1-model_v6	AFDB	0.632	0.9	8.1	86	Verrucomicrobiaceae bacterium	4.245	1.458	no_hit		Verrucomicrobiaceae bacterium	Verrucomicrobiota	phylum_known	False
+AF-A0A964NGL3-F1-model_v6	AFDB	0.632	0.326	12.3	105	Myxococcales bacterium	0.4189	4.241	no_hit		Myxococcales bacterium		False	False
+AF-A0A021VU53-F1-model_v6	AFDB	0.601	0.382	15.5	122	Actinotalea ferrariae CF5-4	0.8437	3.247	no_hit		Actinotalea ferrariae CF5-4		False	False
+MGYP000418670848	MGnify	0.569	0.967	6.4	93		3.548	1.507	no_hit				False	False
+AF-A0A969C5R7-F1-model_v6	AFDB	0.569	0.795	10.2	107	Verrucomicrobiia bacterium	1.699	1.178	no_hit		Verrucomicrobiia bacterium		False	False
+MGYP001112592218	MGnify	0.537	0.988	14.5	110		0.7855	0.1982	no_hit				False	False
+MGYP003797437473	MGnify	0.537	0.855	13.5	81		1.499	0.5766	no_hit				False	False
+AF-A0A1G1HF63-F1-model_v6	AFDB	0.505	0.254	9.2	119	Nitrospirae bacterium RBG_13_43_8	1.526	8.048	no_hit		Nitrospirae bacterium RBG_13_43_8		False	False
+AF-A0A2V8CPY3-F1-model_v6	AFDB	0.505	0.179	13.5	96	Acidobacteriota bacterium	0.7575	4.718	no_hit		Acidobacteriota bacterium		False	False
+MGYP001613006449	MGnify	0.505	0.098	5.4	110		1.669	7.479	no_hit				False	False
+MGYP003353954641	MGnify	0.505	0.076	7.9	113		1.275	8.778	no_hit				False	False
+AF-A0A0S7YBM8-F1-model_v6	AFDB	0.442	0.411	10.3	97	candidate division TA06 bacterium DG_78	0.7995	2.486	no_hit		candidate division TA06 bacterium DG_78		False	False
+AF-A0A5S3VAW5-F1-model_v6	AFDB	0.442	0.254	8.7	126	Pseudoalteromonas aurantia	3.243	4.473	no_hit		Pseudoalteromonas aurantia		False	False
+MGYP000001570486	MGnify	0.411	0.941	13.2	113		1.028	0.4186	no_hit				False	False
+AF-A0A556QL50-F1-model_v6	AFDB	0.411	0.887	9.6	114	Rariglobus hedericola	1.793	0.5287	no_hit		Rariglobus hedericola		False	False
+AF-A0A8J7VEK0-F1-model_v6	AFDB	0.353	0.988	12.5	112	Candidatus Didemnitutus sp.	8.548	0.3838	no_hit		Candidatus Didemnitutus sp.		False	False
+MGYP001198540119	MGnify	0.301	0.992	12.7	133		2.071	0.3205	no_hit				False	False
+MGYP001430209380	MGnify	0.277	0.978	11.5	95		5.761	0.753	no_hit				False	False
+AF-A0A3N1GF56-F1-model_v6	AFDB	0.138	0.233	7.5	53	Couchioplanes caeruleus	5.556	2.118	no_hit		Couchioplanes caeruleus		False	False
+AF-A0A848FC63-F1-model_v6	AFDB	0.126	0.326	12.0	58	Azohydromonas caseinilytica	7.675	2.008	no_hit		Azohydromonas caseinilytica		False	False
+AF-A0A8T6PFS3-F1-model_v6	AFDB	0.126	0.196	12.9	93	Chloroflexota bacterium	7.273	4.02	no_hit		Chloroflexota bacterium		False	False
+MGYP000981138040	MGnify	0.09	0.214	20.3	54		9.872	3.183	soft_hgt				False	False
